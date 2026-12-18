@@ -1,0 +1,892 @@
+{
+  "01-valle-quests-capital": {
+    "nombre": "Valle de las Quests — Capital",
+    "tamano_tiles": [
+      256,
+      256
+    ],
+    "zonas_spawn": [
+      {
+        "zona": "Pradera sur (inicio)",
+        "x": 128,
+        "y": 225,
+        "radio_tiles": 26,
+        "monstruo_openmu": "Larva",
+        "cantidad": 14,
+        "nivel_sugerido": 3
+      },
+      {
+        "zona": "Bosque noroeste",
+        "x": 48,
+        "y": 52,
+        "radio_tiles": 30,
+        "monstruo_openmu": "Spider",
+        "cantidad": 12,
+        "nivel_sugerido": 8
+      },
+      {
+        "zona": "Colinas noreste",
+        "x": 208,
+        "y": 55,
+        "radio_tiles": 28,
+        "monstruo_openmu": "Hound",
+        "cantidad": 12,
+        "nivel_sugerido": 12
+      },
+      {
+        "zona": "Ribera del río",
+        "x": 70,
+        "y": 178,
+        "radio_tiles": 24,
+        "monstruo_openmu": "BudgeDragon",
+        "cantidad": 10,
+        "nivel_sugerido": 16
+      },
+      {
+        "zona": "Ruinas del este",
+        "x": 222,
+        "y": 140,
+        "radio_tiles": 24,
+        "monstruo_openmu": "SkeletonWarrior",
+        "cantidad": 12,
+        "nivel_sugerido": 22
+      },
+      {
+        "zona": "Cueva del oeste",
+        "x": 34,
+        "y": 140,
+        "radio_tiles": 22,
+        "monstruo_openmu": "HellSpider",
+        "cantidad": 10,
+        "nivel_sugerido": 28
+      },
+      {
+        "zona": "Lago sureste",
+        "x": 185,
+        "y": 205,
+        "radio_tiles": 20,
+        "monstruo_openmu": "PoisonBull",
+        "cantidad": 8,
+        "nivel_sugerido": 34
+      },
+      {
+        "zona": "Boss: Gorgona del valle",
+        "x": 235,
+        "y": 225,
+        "radio_tiles": 14,
+        "monstruo_openmu": "Gorgon",
+        "cantidad": 1,
+        "nivel_sugerido": 40
+      }
+    ],
+    "npc": [
+      {
+        "npc": "Herrero",
+        "x": 118,
+        "y": 112
+      },
+      {
+        "npc": "Mercader",
+        "x": 138,
+        "y": 112
+      },
+      {
+        "npc": "Sacerdotisa (quests de evolución)",
+        "x": 128,
+        "y": 104
+      },
+      {
+        "npc": "Guardia de la plaza",
+        "x": 128,
+        "y": 128
+      },
+      {
+        "npc": "Entrenador de mascotas",
+        "x": 112,
+        "y": 128
+      },
+      {
+        "npc": "Banquero / baúl",
+        "x": 144,
+        "y": 128
+      },
+      {
+        "npc": "Maestro de gremios",
+        "x": 120,
+        "y": 96
+      },
+      {
+        "npc": "Marlon (quest 2ª clase)",
+        "x": 160,
+        "y": 160
+      }
+    ],
+    "portales": [
+      {
+        "portal": "Portal a Cumbres Heladas",
+        "x": 128,
+        "y": 8,
+        "nivel_requerido": 40
+      },
+      {
+        "portal": "Portal a Selva Oscura",
+        "x": 248,
+        "y": 118,
+        "nivel_requerido": 120
+      },
+      {
+        "portal": "Portal a Desierto de Ceniza",
+        "x": 8,
+        "y": 118,
+        "nivel_requerido": 150
+      },
+      {
+        "portal": "Warp a Ciudad Sumergida",
+        "x": 128,
+        "y": 246,
+        "nivel_requerido": 80
+      }
+    ]
+  },
+  "02-cumbres-heladas": {
+    "nombre": "Cumbres Heladas",
+    "tamano_tiles": [
+      256,
+      256
+    ],
+    "zonas_spawn": [
+      {
+        "zona": "Valle de entrada",
+        "x": 128,
+        "y": 205,
+        "radio_tiles": 26,
+        "monstruo_openmu": "Yeti",
+        "cantidad": 14,
+        "nivel_sugerido": 45
+      },
+      {
+        "zona": "Bosque de pinos oeste",
+        "x": 55,
+        "y": 150,
+        "radio_tiles": 28,
+        "monstruo_openmu": "EliteYeti",
+        "cantidad": 12,
+        "nivel_sugerido": 60
+      },
+      {
+        "zona": "Lago congelado",
+        "x": 55,
+        "y": 205,
+        "radio_tiles": 24,
+        "monstruo_openmu": "IceMonster",
+        "cantidad": 12,
+        "nivel_sugerido": 70
+      },
+      {
+        "zona": "Paso central",
+        "x": 135,
+        "y": 130,
+        "radio_tiles": 24,
+        "monstruo_openmu": "Assassin",
+        "cantidad": 12,
+        "nivel_sugerido": 80
+      },
+      {
+        "zona": "Ladera este",
+        "x": 186,
+        "y": 155,
+        "radio_tiles": 26,
+        "monstruo_openmu": "Hommerd",
+        "cantidad": 12,
+        "nivel_sugerido": 92
+      },
+      {
+        "zona": "Grieta norte",
+        "x": 120,
+        "y": 80,
+        "radio_tiles": 22,
+        "monstruo_openmu": "IceQueen",
+        "cantidad": 8,
+        "nivel_sugerido": 105
+      },
+      {
+        "zona": "Cima noreste",
+        "x": 215,
+        "y": 55,
+        "radio_tiles": 20,
+        "monstruo_openmu": "EliteYeti",
+        "cantidad": 10,
+        "nivel_sugerido": 112
+      },
+      {
+        "zona": "Boss: Reina de Hielo",
+        "x": 150,
+        "y": 28,
+        "radio_tiles": 16,
+        "monstruo_openmu": "IceQueen",
+        "cantidad": 1,
+        "nivel_sugerido": 120
+      }
+    ],
+    "npc": [
+      {
+        "npc": "Herrero de la aldea",
+        "x": 120,
+        "y": 224
+      },
+      {
+        "npc": "Mercader",
+        "x": 138,
+        "y": 224
+      },
+      {
+        "npc": "Guardia del paso",
+        "x": 128,
+        "y": 180
+      },
+      {
+        "npc": "Marlon",
+        "x": 197,
+        "y": 48
+      }
+    ],
+    "portales": [
+      {
+        "portal": "Portal a la Capital",
+        "x": 128,
+        "y": 248,
+        "nivel_requerido": 1
+      },
+      {
+        "portal": "Portal a Ciudad Sumergida",
+        "x": 20,
+        "y": 235,
+        "nivel_requerido": 80
+      },
+      {
+        "portal": "Portal a Islas del Cielo",
+        "x": 150,
+        "y": 10,
+        "nivel_requerido": 180
+      }
+    ]
+  },
+  "03-ciudad-sumergida": {
+    "nombre": "Ciudad Sumergida",
+    "tamano_tiles": [
+      256,
+      256
+    ],
+    "zonas_spawn": [
+      {
+        "zona": "Arrecife sur",
+        "x": 128,
+        "y": 228,
+        "radio_tiles": 28,
+        "monstruo_openmu": "Vepar",
+        "cantidad": 14,
+        "nivel_sugerido": 85
+      },
+      {
+        "zona": "Ruinas oeste",
+        "x": 55,
+        "y": 160,
+        "radio_tiles": 26,
+        "monstruo_openmu": "LizardWarrior",
+        "cantidad": 12,
+        "nivel_sugerido": 100
+      },
+      {
+        "zona": "Plaza sumergida",
+        "x": 140,
+        "y": 150,
+        "radio_tiles": 30,
+        "monstruo_openmu": "LizardKing",
+        "cantidad": 12,
+        "nivel_sugerido": 115
+      },
+      {
+        "zona": "Canal norte",
+        "x": 120,
+        "y": 95,
+        "radio_tiles": 24,
+        "monstruo_openmu": "Hydra",
+        "cantidad": 8,
+        "nivel_sugerido": 128
+      },
+      {
+        "zona": "Templo este",
+        "x": 215,
+        "y": 150,
+        "radio_tiles": 24,
+        "monstruo_openmu": "Tantallos",
+        "cantidad": 10,
+        "nivel_sugerido": 138
+      },
+      {
+        "zona": "Trinchera profunda",
+        "x": 200,
+        "y": 70,
+        "radio_tiles": 20,
+        "monstruo_openmu": "Zaikan",
+        "cantidad": 8,
+        "nivel_sugerido": 148
+      },
+      {
+        "zona": "Boss: Bahamut",
+        "x": 140,
+        "y": 118,
+        "radio_tiles": 16,
+        "monstruo_openmu": "Bahamut",
+        "cantidad": 1,
+        "nivel_sugerido": 160
+      }
+    ],
+    "npc": [
+      {
+        "npc": "Mercader submarino",
+        "x": 128,
+        "y": 210
+      },
+      {
+        "npc": "Sacerdotisa del templo",
+        "x": 150,
+        "y": 140
+      }
+    ],
+    "portales": [
+      {
+        "portal": "Portal a la Capital",
+        "x": 128,
+        "y": 248,
+        "nivel_requerido": 1
+      },
+      {
+        "portal": "Portal a Selva Oscura",
+        "x": 248,
+        "y": 200,
+        "nivel_requerido": 120
+      }
+    ]
+  },
+  "04-selva-oscura": {
+    "nombre": "Selva Oscura",
+    "tamano_tiles": [
+      256,
+      256
+    ],
+    "zonas_spawn": [
+      {
+        "zona": "Claro de la aldea",
+        "x": 70,
+        "y": 150,
+        "radio_tiles": 26,
+        "monstruo_openmu": "ForestMonster",
+        "cantidad": 14,
+        "nivel_sugerido": 125
+      },
+      {
+        "zona": "Ribera oeste",
+        "x": 85,
+        "y": 90,
+        "radio_tiles": 24,
+        "monstruo_openmu": "Hunter",
+        "cantidad": 12,
+        "nivel_sugerido": 140
+      },
+      {
+        "zona": "Canopia central",
+        "x": 140,
+        "y": 140,
+        "radio_tiles": 28,
+        "monstruo_openmu": "ForestOrc",
+        "cantidad": 14,
+        "nivel_sugerido": 155
+      },
+      {
+        "zona": "Pantano sureste",
+        "x": 201,
+        "y": 195,
+        "radio_tiles": 24,
+        "monstruo_openmu": "DeathTree",
+        "cantidad": 10,
+        "nivel_sugerido": 170
+      },
+      {
+        "zona": "Ruinas del río",
+        "x": 115,
+        "y": 205,
+        "radio_tiles": 22,
+        "monstruo_openmu": "Werewolf",
+        "cantidad": 10,
+        "nivel_sugerido": 182
+      },
+      {
+        "zona": "Templo norte",
+        "x": 195,
+        "y": 80,
+        "radio_tiles": 22,
+        "monstruo_openmu": "DeathSpirit",
+        "cantidad": 10,
+        "nivel_sugerido": 192
+      },
+      {
+        "zona": "Boss: Erohim del templo",
+        "x": 215,
+        "y": 55,
+        "radio_tiles": 16,
+        "monstruo_openmu": "Erohim",
+        "cantidad": 1,
+        "nivel_sugerido": 200
+      }
+    ],
+    "npc": [
+      {
+        "npc": "Mercader de la aldea",
+        "x": 48,
+        "y": 120
+      },
+      {
+        "npc": "Herrero",
+        "x": 56,
+        "y": 136
+      },
+      {
+        "npc": "Sacerdotisa",
+        "x": 40,
+        "y": 136
+      }
+    ],
+    "portales": [
+      {
+        "portal": "Portal a la Capital",
+        "x": 14,
+        "y": 128,
+        "nivel_requerido": 1
+      },
+      {
+        "portal": "Portal a Desierto de Ceniza",
+        "x": 248,
+        "y": 60,
+        "nivel_requerido": 150
+      },
+      {
+        "portal": "Portal a Mazmorra",
+        "x": 218,
+        "y": 250,
+        "nivel_requerido": 250
+      }
+    ]
+  },
+  "05-desierto-ceniza": {
+    "nombre": "Desierto de Ceniza",
+    "tamano_tiles": [
+      256,
+      256
+    ],
+    "zonas_spawn": [
+      {
+        "zona": "Campamento sur",
+        "x": 85,
+        "y": 205,
+        "radio_tiles": 24,
+        "monstruo_openmu": "ChainScorpion",
+        "cantidad": 14,
+        "nivel_sugerido": 155
+      },
+      {
+        "zona": "Oasis",
+        "x": 105,
+        "y": 150,
+        "radio_tiles": 24,
+        "monstruo_openmu": "BeetleMonster",
+        "cantidad": 12,
+        "nivel_sugerido": 170
+      },
+      {
+        "zona": "Dunas oeste",
+        "x": 45,
+        "y": 110,
+        "radio_tiles": 28,
+        "monstruo_openmu": "EliteGoblin",
+        "cantidad": 14,
+        "nivel_sugerido": 185
+      },
+      {
+        "zona": "Dunas centrales",
+        "x": 140,
+        "y": 120,
+        "radio_tiles": 26,
+        "monstruo_openmu": "DeathCow",
+        "cantidad": 12,
+        "nivel_sugerido": 200
+      },
+      {
+        "zona": "Cañón este",
+        "x": 212,
+        "y": 140,
+        "radio_tiles": 20,
+        "monstruo_openmu": "Cyclops",
+        "cantidad": 10,
+        "nivel_sugerido": 218
+      },
+      {
+        "zona": "Ruinas norte",
+        "x": 105,
+        "y": 70,
+        "radio_tiles": 22,
+        "monstruo_openmu": "DeathGorgon",
+        "cantidad": 10,
+        "nivel_sugerido": 235
+      },
+      {
+        "zona": "Boss: Balrog de las ruinas",
+        "x": 128,
+        "y": 42,
+        "radio_tiles": 16,
+        "monstruo_openmu": "Balrog",
+        "cantidad": 1,
+        "nivel_sugerido": 250
+      }
+    ],
+    "npc": [
+      {
+        "npc": "Mercader del campamento",
+        "x": 60,
+        "y": 208
+      },
+      {
+        "npc": "Herrero",
+        "x": 68,
+        "y": 222
+      },
+      {
+        "npc": "Guía del desierto",
+        "x": 85,
+        "y": 138
+      }
+    ],
+    "portales": [
+      {
+        "portal": "Portal a la Capital",
+        "x": 60,
+        "y": 248,
+        "nivel_requerido": 1
+      },
+      {
+        "portal": "Portal a Volcán Infernal",
+        "x": 237,
+        "y": 131,
+        "nivel_requerido": 200
+      },
+      {
+        "portal": "Portal a Islas del Cielo",
+        "x": 128,
+        "y": 12,
+        "nivel_requerido": 180
+      }
+    ]
+  },
+  "06-islas-del-cielo": {
+    "nombre": "Islas del Cielo",
+    "tamano_tiles": [
+      256,
+      256
+    ],
+    "zonas_spawn": [
+      {
+        "zona": "Isla de llegada",
+        "x": 128,
+        "y": 218,
+        "radio_tiles": 30,
+        "monstruo_openmu": "Alquamos",
+        "cantidad": 12,
+        "nivel_sugerido": 185
+      },
+      {
+        "zona": "Isla oeste",
+        "x": 70,
+        "y": 150,
+        "radio_tiles": 26,
+        "monstruo_openmu": "Valkyrie",
+        "cantidad": 12,
+        "nivel_sugerido": 205
+      },
+      {
+        "zona": "Isla este",
+        "x": 185,
+        "y": 145,
+        "radio_tiles": 26,
+        "monstruo_openmu": "SilverValkyrie",
+        "cantidad": 12,
+        "nivel_sugerido": 220
+      },
+      {
+        "zona": "Isla central",
+        "x": 128,
+        "y": 92,
+        "radio_tiles": 26,
+        "monstruo_openmu": "BeamKnight",
+        "cantidad": 12,
+        "nivel_sugerido": 240
+      },
+      {
+        "zona": "Isla noroeste",
+        "x": 60,
+        "y": 55,
+        "radio_tiles": 22,
+        "monstruo_openmu": "DeathBeamKnight",
+        "cantidad": 10,
+        "nivel_sugerido": 258
+      },
+      {
+        "zona": "Isla noreste",
+        "x": 200,
+        "y": 48,
+        "radio_tiles": 22,
+        "monstruo_openmu": "DarkPhoenix",
+        "cantidad": 8,
+        "nivel_sugerido": 270
+      },
+      {
+        "zona": "Boss: Fénix Oscuro",
+        "x": 128,
+        "y": 30,
+        "radio_tiles": 16,
+        "monstruo_openmu": "DarkPhoenix",
+        "cantidad": 1,
+        "nivel_sugerido": 280
+      }
+    ],
+    "npc": [
+      {
+        "npc": "Sacerdotisa del cielo",
+        "x": 118,
+        "y": 210
+      },
+      {
+        "npc": "Mercader alado",
+        "x": 140,
+        "y": 224
+      }
+    ],
+    "portales": [
+      {
+        "portal": "Portal a la Capital (requiere alas)",
+        "x": 128,
+        "y": 246,
+        "nivel_requerido": 180
+      },
+      {
+        "portal": "Portal a Volcán Infernal",
+        "x": 237,
+        "y": 54,
+        "nivel_requerido": 200
+      }
+    ]
+  },
+  "07-volcan-infernal": {
+    "nombre": "Volcán Infernal",
+    "tamano_tiles": [
+      256,
+      256
+    ],
+    "zonas_spawn": [
+      {
+        "zona": "Llanura de ceniza",
+        "x": 150,
+        "y": 215,
+        "radio_tiles": 26,
+        "monstruo_openmu": "FireGolem",
+        "cantidad": 14,
+        "nivel_sugerido": 205
+      },
+      {
+        "zona": "Río de lava sur",
+        "x": 130,
+        "y": 180,
+        "radio_tiles": 22,
+        "monstruo_openmu": "BurningLavaGiant",
+        "cantidad": 10,
+        "nivel_sugerido": 222
+      },
+      {
+        "zona": "Ladera oeste",
+        "x": 45,
+        "y": 150,
+        "radio_tiles": 24,
+        "monstruo_openmu": "HellHound",
+        "cantidad": 14,
+        "nivel_sugerido": 238
+      },
+      {
+        "zona": "Ladera este",
+        "x": 205,
+        "y": 110,
+        "radio_tiles": 24,
+        "monstruo_openmu": "Balram",
+        "cantidad": 12,
+        "nivel_sugerido": 255
+      },
+      {
+        "zona": "Arena de Balgass",
+        "x": 205,
+        "y": 200,
+        "radio_tiles": 26,
+        "monstruo_openmu": "Soram",
+        "cantidad": 12,
+        "nivel_sugerido": 275
+      },
+      {
+        "zona": "Borde del cráter",
+        "x": 113,
+        "y": 47,
+        "radio_tiles": 18,
+        "monstruo_openmu": "Persona",
+        "cantidad": 10,
+        "nivel_sugerido": 295
+      },
+      {
+        "zona": "Boss: Balgass",
+        "x": 205,
+        "y": 185,
+        "radio_tiles": 16,
+        "monstruo_openmu": "Balgass",
+        "cantidad": 1,
+        "nivel_sugerido": 320
+      }
+    ],
+    "npc": [
+      {
+        "npc": "Herrero de la fortaleza",
+        "x": 208,
+        "y": 230
+      },
+      {
+        "npc": "Mercader",
+        "x": 224,
+        "y": 240
+      },
+      {
+        "npc": "Guardia",
+        "x": 215,
+        "y": 220
+      }
+    ],
+    "portales": [
+      {
+        "portal": "Portal a la Capital",
+        "x": 240,
+        "y": 248,
+        "nivel_requerido": 1
+      },
+      {
+        "portal": "Portal a Mazmorra del Inframundo",
+        "x": 248,
+        "y": 200,
+        "nivel_requerido": 250
+      }
+    ]
+  },
+  "08-mazmorra-inframundo": {
+    "nombre": "Mazmorra del Inframundo",
+    "tamano_tiles": [
+      256,
+      256
+    ],
+    "zonas_spawn": [
+      {
+        "zona": "Entrada sur",
+        "x": 128,
+        "y": 225,
+        "radio_tiles": 22,
+        "monstruo_openmu": "SkeletonWarrior",
+        "cantidad": 16,
+        "nivel_sugerido": 255
+      },
+      {
+        "zona": "Salas bajas",
+        "x": 60,
+        "y": 180,
+        "radio_tiles": 24,
+        "monstruo_openmu": "SkeletonArcher",
+        "cantidad": 16,
+        "nivel_sugerido": 270
+      },
+      {
+        "zona": "Cripta oeste",
+        "x": 44,
+        "y": 129,
+        "radio_tiles": 22,
+        "monstruo_openmu": "Ghost",
+        "cantidad": 14,
+        "nivel_sugerido": 288
+      },
+      {
+        "zona": "Cripta este",
+        "x": 210,
+        "y": 130,
+        "radio_tiles": 22,
+        "monstruo_openmu": "CursedWizard",
+        "cantidad": 14,
+        "nivel_sugerido": 305
+      },
+      {
+        "zona": "Salas de élite",
+        "x": 128,
+        "y": 140,
+        "radio_tiles": 26,
+        "monstruo_openmu": "EliteSkeleton",
+        "cantidad": 16,
+        "nivel_sugerido": 325
+      },
+      {
+        "zona": "Cámara de los Death Knight",
+        "x": 80,
+        "y": 80,
+        "radio_tiles": 22,
+        "monstruo_openmu": "DeathKnight",
+        "cantidad": 12,
+        "nivel_sugerido": 348
+      },
+      {
+        "zona": "Antesala del boss",
+        "x": 170,
+        "y": 70,
+        "radio_tiles": 20,
+        "monstruo_openmu": "Shadow",
+        "cantidad": 12,
+        "nivel_sugerido": 368
+      },
+      {
+        "zona": "Boss final: Kundun",
+        "x": 128,
+        "y": 30,
+        "radio_tiles": 20,
+        "monstruo_openmu": "Kundun",
+        "cantidad": 1,
+        "nivel_sugerido": 400
+      }
+    ],
+    "npc": [
+      {
+        "npc": "Sacerdotisa (entrada)",
+        "x": 118,
+        "y": 238
+      },
+      {
+        "npc": "Mercader oscuro",
+        "x": 140,
+        "y": 238
+      }
+    ],
+    "portales": [
+      {
+        "portal": "Portal a la Capital",
+        "x": 128,
+        "y": 248,
+        "nivel_requerido": 1
+      }
+    ]
+  }
+}

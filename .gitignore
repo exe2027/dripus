@@ -1,0 +1,30 @@
+# Material ajeno: nunca entra al repo
+MuMain/
+OpenMU/
+Data/
+rootfs*/
+layers/
+tools/
+
+# Binarios y compilación
+*.exe
+*.dll
+*.so
+out/
+build/
+__pycache__/
+*.pyc
+
+# Datos locales y secretos
+pgdata/
+pgrun/
+*.log
+.env
+*.ini.local
+config.ini
+
+# Respaldos de datos plantilla y capturas pesadas
+respaldo-antes*/
+fase0-capturas/
+fase1-capturas/
+fase2-capturas/
