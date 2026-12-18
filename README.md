@@ -49,6 +49,12 @@ de Webzen forma parte de este repositorio.
   182 ítems con iconos y 16 armas 3D, base de los 8 mapas con spawns.
   Es base low-poly de prototipo, no arte final.
 
+## Retomar en otra máquina
+
+Leer primero `HANDOFF-RECONSTRUCCION.md` y `ESTADO-Y-PLAN.md`.
+Inventario y verificación del paquete: `MANIFIESTO.md` y
+`scripts/verificar_respaldo.py`.
+
 ## Qué hay en este repo
 
 - `docs/` — arquitectura y plan del cliente, auditoría + lluvia de ideas,
@@ -62,6 +68,11 @@ de Webzen forma parte de este repositorio.
 - `cliente-overlay/` — todo lo nuestro que va encima del cliente: tema de
   interfaz, scripts de renombrado y poda, overlay de localización, overlay
   glTF del golem.
+- `mockups/` — mockups aprobados: sets 15 por raza (multicolor/únicos),
+  kits universales, poderes, ítems, identidad, referencias monstruos.
+- `catalogos/` — pilotos propios: Shadow Knight por capas/cuerpos,
+  ítems y poderes Shadow Knight, evoluciones quest, corrección
+  personajes, monstruos.
 - `capturas/` y `video-concepto-dripus.mp4` — evidencia visual y video
   concepto ingreso → selección → plaza → mapa.
 
