@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0.0",
+  "proyecto": "DRIPUS",
+  "frente": "gemini/lore-poderes-quests",
+  "fecha": "2026-12-18",
+  "tono": "oscuro_epico",
+  "mito_fundacional": {
+    "titulo": "La Gota de Rubí",
+    "resumen": "Dripus nació de una herida en el cielo. En la primera noche, una gota de rubí cayó sobre el valle y no se rompió: latió. Su pulso levantó la Capital, tiñó los ríos de luz roja al atardecer y despertó a las siete estirpes.",
+    "conflicto_central": "Siglos después, la Gota empezó a sangrar hacia los bordes del mundo. Los 8 mapas son las ocho heridas de una misma caída; los monstruos son criaturas tocadas por esa luz y los bosses son guardianes corrompidos o pretendientes de un fragmento.",
+    "sentido_evolucion": "Evolucionar no es simplemente subir de rango: es demostrar que el personaje puede cargar una parte mayor de la Gota sin romperse.",
+    "sentido_reset": "El reset es una nueva vida registrada por el cronista, nunca amnesia: conserva la evolución alcanzada y el lore vivido, mientras los poderes se vuelven a despertar por nivel y prueba."
+  },
+  "mapas_8": [
+    {
+      "id": 1,
+      "nombre": "Valle de las Quests — Capital",
+      "tamano_tiles": "256x256",
+      "rango_nivel": "1-40",
+      "indice_warp_interno": 2,
+      "requiere_alas_item": false,
+      "herida_de_la_gota": "Corazón y juramento",
+      "estirpes_ligadas": ["Todas"],
+      "lugar_sagrado": "Altar del Pulso Rojo (plaza central de tregua)",
+      "lugar_prohibido": "Catacumba del Juramento Roto",
+      "boss_dripus": "Górgona del Valle",
+      "conflicto": "Mantener la tregua entre las siete estirpes mientras la Gota sangra hacia afuera."
+    },
+    {
+      "id": 2,
+      "nombre": "Cumbres Heladas",
+      "tamano_tiles": "256x256",
+      "rango_nivel": "40-120",
+      "indice_warp_interno": 4,
+      "requiere_alas_item": false,
+      "herida_de_la_gota": "Luz congelada",
+      "estirpes_ligadas": ["Ice Knight"],
+      "lugar_sagrado": "Espejo del Glaciar Quieto",
+      "lugar_prohibido": "Grieta del Deshielo Silencioso",
+      "boss_dripus": "Reina de la Escarcha",
+      "conflicto": "El hielo guarda un fragmento de la Gota y se niega a soltarlo."
+    },
+    {
+      "id": 3,
+      "nombre": "Ciudad Sumergida",
+      "tamano_tiles": "256x256",
+      "rango_nivel": "80-160",
+      "indice_warp_interno": 8,
+      "requiere_alas_item": false,
+      "herida_de_la_gota": "Luz ahogada",
+      "estirpes_ligadas": ["Dark Sage", "Witch"],
+      "lugar_sagrado": "Biblioteca de las Sílabas Hundidas",
+      "lugar_prohibido": "Fosa de los Nombres Borrados",
+      "boss_dripus": "Leviatán Abisal",
+      "conflicto": "Saberes prohibidos y ecos de nombres resonando bajo el agua."
+    },
+    {
+      "id": 4,
+      "nombre": "Selva Oscura",
+      "tamano_tiles": "256x256",
+      "rango_nivel": "120-200",
+      "indice_warp_interno": 11,
+      "requiere_alas_item": false,
+      "herida_de_la_gota": "Luz que germina",
+      "estirpes_ligadas": ["Elf Huntress"],
+      "lugar_sagrado": "Árbol de la Memoria Viva",
+      "lugar_prohibido": "Claro de la Savia Carmesí",
+      "boss_dripus": "Erohim de la Raíz Corrupta",
+      "conflicto": "La selva cura y devora a la vez a quien entra sin permiso."
+    },
+    {
+      "id": 5,
+      "nombre": "Desierto de Ceniza",
+      "tamano_tiles": "256x256",
+      "rango_nivel": "150-250",
+      "indice_warp_interno": 21,
+      "requiere_alas_item": false,
+      "herida_de_la_gota": "Luz quemada",
+      "estirpes_ligadas": ["Viking", "Orc Brute"],
+      "lugar_sagrado": "Círculo de los Lobos de Ceniza",
+      "lugar_prohibido": "Ruta de los Esclavistas de Sal",
+      "boss_dripus": "Coloso de Ceniza",
+      "conflicto": "Clanes guerreros disputan rutas comerciales, agua y libertad."
+    },
+    {
+      "id": 6,
+      "nombre": "Islas del Cielo",
+      "tamano_tiles": "256x256",
+      "rango_nivel": "180-280",
+      "indice_warp_interno": 23,
+      "requiere_alas_item": true,
+      "herida_de_la_gota": "Luz que vuela",
+      "estirpes_ligadas": ["Todas"],
+      "lugar_sagrado": "Puente del Primer Vuelo",
+      "lugar_prohibido": "Nido de la Tempestad Carmesí",
+      "boss_dripus": "Fénix del Eclipse",
+      "conflicto": "Solo quien porta alas como ítem equipado puede reclamar el cielo."
+    },
+    {
+      "id": 7,
+      "nombre": "Volcán Infernal",
+      "tamano_tiles": "256x256",
+      "rango_nivel": "200-320",
+      "indice_warp_interno": 25,
+      "requiere_alas_item": false,
+      "herida_de_la_gota": "Luz furiosa",
+      "estirpes_ligadas": ["Shadow Knight", "Orc Brute"],
+      "lugar_sagrado": "Yunque de la Cadena Rota",
+      "lugar_prohibido": "Cráter de los Juramentos Ardientes",
+      "boss_dripus": "Señor de la Fragua",
+      "conflicto": "La forja y la guerra se alimentan del mismo fuego subterráneo."
+    },
+    {
+      "id": 8,
+      "nombre": "Mazmorra del Inframundo",
+      "tamano_tiles": "256x256",
+      "rango_nivel": "250-400",
+      "indice_warp_interno": 30,
+      "requiere_alas_item": false,
+      "herida_de_la_gota": "Luz enterrada",
+      "estirpes_ligadas": ["Witch", "Shadow Knight"],
+      "lugar_sagrado": "Salón del Sello Silencioso",
+      "lugar_prohibido": "Trono de la Octava Herida",
+      "boss_dripus": "Señor del Inframundo",
+      "conflicto": "Lo que la Gota no quiso mostrar quedó sellado en lo más hondo."
+    }
+  ],
+  "npcs_estirpe_capital": [
+    {
+      "clase_id": "shadow_knight",
+      "mentor": { "id": "npc_sk_mentor", "nombre": "Capitán Vaelen del Juramento", "rol": "Entrega quests 150 y 380/400; enseña disciplina de espada." },
+      "rival": { "id": "npc_sk_rival", "nombre": "Ser Davor el Perjuro", "rol": "Desafía en duelos; encarna la tentación de vender la Gota." },
+      "cronista": { "id": "npc_sk_cronista", "nombre": "Archivista Kora de la Guardia", "rol": "Registra resets como nuevas vigilias y narra la primera noche." }
+    },
+    {
+      "clase_id": "dark_sage",
+      "mentor": { "id": "npc_ds_mentor", "nombre": "Maestra Olenna de la Tinta", "rol": "Entrega quests de evolución; explica la gramática de la Gota." },
+      "rival": { "id": "npc_ds_rival", "nombre": "Escriba Malrik el Impaciente", "rol": "Busca terminar la frase a cualquier precio." },
+      "cronista": { "id": "npc_ds_cronista", "nombre": "Bibliotecario Soren", "rol": "Anota cada reset como un nuevo capítulo del mismo volumen." }
+    },
+    {
+      "clase_id": "elf_huntress",
+      "mentor": { "id": "npc_ef_mentor", "nombre": "Rastreadora Liriel de la Raíz", "rol": "Entrega quests de la Selva Oscura y la canción de la musa." },
+      "rival": { "id": "npc_ef_rival", "nombre": "Cazadora Vexia Sin Permiso", "rol": "Poda sin escuchar a la selva." },
+      "cronista": { "id": "npc_ef_cronista", "nombre": "Cantora Sylra", "rol": "Teje cada reset en la memoria de los árboles." }
+    },
+    {
+      "clase_id": "ice_knight",
+      "mentor": { "id": "npc_ik_mentor", "nombre": "Duelista Torin del Glaciar", "rol": "Guía la cadena 380/400 para romper el hielo del pecho." },
+      "rival": { "id": "npc_ik_rival", "nombre": "Halvor el Corazón Detenido", "rol": "Defiende congelar el mundo para evitar el dolor." },
+      "cronista": { "id": "npc_ik_cronista", "nombre": "Vigía Freya de la Escarcha", "rol": "Graba cada reset en estelas de cristal." }
+    },
+    {
+      "clase_id": "viking",
+      "mentor": { "id": "npc_vk_mentor", "nombre": "Jarl Bjorn Colmillo Rojo", "rol": "Guía la prueba nocturna de la manada en 380/400." },
+      "rival": { "id": "npc_vk_rival", "nombre": "Ulf el Sin Manada", "rol": "Caza lobos y rompe las leyes de ruta." },
+      "cronista": { "id": "npc_vk_cronista", "nombre": "Escalda Ragna", "rol": "Canta los resets como nuevas sagas del mismo guerrero." }
+    },
+    {
+      "clase_id": "orc_brute",
+      "mentor": { "id": "npc_ob_mentor", "nombre": "Forjador Grak Rompecadenas", "rol": "Guía la prueba 380/400 en las minas del Volcán Infernal." },
+      "rival": { "id": "npc_ob_rival", "nombre": "Capataz Krag el Cruel", "rol": "Confunde fuerza con tiranía sobre los débiles." },
+      "cronista": { "id": "npc_ob_cronista", "nombre": "Anciano Tusk de Ceniza", "rol": "Marca cada reset en huesos de ancestros." }
+    },
+    {
+      "clase_id": "witch",
+      "mentor": { "id": "npc_wt_mentor", "nombre": "Dama Morwen del Pacto", "rol": "Entrega las pruebas de sangre y vacío (150 y 380/400)." },
+      "rival": { "id": "npc_wt_rival", "nombre": "Cobradura Nera Sin Nombre", "rol": "Vendió su propio nombre por poder inmediato." },
+      "cronista": { "id": "npc_wt_cronista", "nombre": "Notaria Vespera", "rol": "Lleva el libro de deudas y nuevas vidas tras cada reset." }
+    }
+  ],
+  "eventos_lore": [
+    { "id": "evt_castillo_carmesi", "nombre": "Castillo Carmesí", "instancias": "1-8", "lore": "Defender un fragmento de la Gota que sangra bajo asedio." },
+    { "id": "evt_plaza_juicio", "nombre": "Plaza del Juicio", "instancias": "1-7", "lore": "La Gota juzga la resistencia de las siete estirpes ante oleadas corrompidas." },
+    { "id": "evt_castillo_caos", "nombre": "Castillo del Caos", "instancias": "1-7", "lore": "Fragmentos inestables chocan entre sí; solo queda un portador en pie." },
+    { "id": "evt_caida_gota", "nombre": "La Caída de la Gota", "instancias": "1-4", "lore": "Recreación ritual de la primera noche sobre el valle." },
+    { "id": "evt_torre_fragua", "nombre": "Torre de la Fragua", "instancias": "1", "lore": "Guerra por el fuego ancestral y los metales de la Gota." },
+    { "id": "evt_guardia_imperial", "nombre": "Guardia Imperial", "instancias": "Lunes-Domingo", "lore": "Expediciones diarias contra bastiones que acaparan fragmentos." }
+  ]
+}

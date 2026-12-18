@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.0.0",
+  "proyecto": "DRIPUS",
+  "frente": "gemini/lore-poderes-quests",
+  "fecha": "2026-12-18",
+  "estado_verificacion": {
+    "reglas_y_esquema_offline": "verificado_por_script",
+    "alas_en_bd_local_muse": "aplicadas_en_bd_pero_pendiente_completar_quest_en_vivo",
+    "prueba_en_cliente_real": "pendiente"
+  },
+  "regla_alas_y_evolucion": {
+    "completar_quest_no_muestra_alas_en_cuerpo": true,
+    "alas_entregadas_como_item_en_inventario": true,
+    "auto_equipa_alas": false,
+    "alas_evolucion_ligadas_al_personaje": true,
+    "alas_crafteables_via_b_activas": true,
+    "quest_220_evoluciona_clase": false
+  },
+  "quest_madurez_220": {
+    "id": "q220_juramento_gota",
+    "nombre_dripus": "Juramento de Madurez de la Gota",
+    "nivel_minimo": 220,
+    "grupo_plantilla_openmu": 0,
+    "numero_plantilla_openmu": 2,
+    "evoluciona_clase": false,
+    "genera_etapa_visual": false,
+    "mapa_inicio": "Valle de las Quests — Capital",
+    "recompensa_estadistica": "+1 punto de atributo por nivel adicional",
+    "lore": "Juramento común ante los mentores de la Capital. Es una prueba de madurez, no una transformación de estirpe.",
+    "nota_recompensa_alas_evo1": "En la BD de OpenMU (reglas/alas_evolucion.sql), esta quest entrega el ítem ligado de alas evo1 al inventario (sin equipar) para las 4 clases de 2 evoluciones; para Ice Knight, Viking y Orc Brute las alas/capa evo1 se entregan en la quest de ruta aérea (grupo 18, núm 88)."
+  },
+  "quests_evolucion_150": [
+    {
+      "id": "q150_shadow_knight",
+      "clase_id": "shadow_knight",
+      "etapa_origen": "Shadow Knight",
+      "etapa_destino": "Blade Warden",
+      "nivel_minimo": 150,
+      "npc_mentor_id": "npc_sk_mentor",
+      "mapas_prueba": ["Valle de las Quests — Capital", "Volcán Infernal"],
+      "item_quest_unico": "Sello de la Frontera Carmesí (no comerciable)",
+      "lore": "Custodiar la línea entre la tregua de la Capital y el fuego del Volcán Infernal sin ceder al rencor.",
+      "poderes_desbloqueados": ["sk_05_blood_storm", "sk_06_death_mark", "sk_07_rageful_blow"],
+      "recompensa_alas": {
+        "nombre_item": "Alas de evolución — Caballero Oscuro",
+        "entrega_alas_como_item_en_inventario": true,
+        "auto_equipa_alas": false,
+        "bound_to_character": true,
+        "tradable": false
+      }
+    },
+    {
+      "id": "q150_dark_sage",
+      "clase_id": "dark_sage",
+      "etapa_origen": "Dark Sage",
+      "etapa_destino": "Soul Sage",
+      "nivel_minimo": 150,
+      "npc_mentor_id": "npc_ds_mentor",
+      "mapas_prueba": ["Valle de las Quests — Capital", "Ciudad Sumergida"],
+      "item_quest_unico": "Pergamino del Nombre Invertido (no comerciable)",
+      "lore": "Descender a la Ciudad Sumergida y soportar escuchar su propio nombre pronunciado al revés.",
+      "poderes_desbloqueados": ["ds_05_soul_nova", "ds_06_chain_of_names", "ds_07_hellfire_lecture"],
+      "recompensa_alas": {
+        "nombre_item": "Alas de evolución — Mago Oscuro",
+        "entrega_alas_como_item_en_inventario": true,
+        "auto_equipa_alas": false,
+        "bound_to_character": true,
+        "tradable": false
+      }
+    },
+    {
+      "id": "q150_elf_huntress",
+      "clase_id": "elf_huntress",
+      "etapa_origen": "Elf Huntress",
+      "etapa_destino": "Elf Muse",
+      "nivel_minimo": 150,
+      "npc_mentor_id": "npc_ef_mentor",
+      "mapas_prueba": ["Valle de las Quests — Capital", "Selva Oscura"],
+      "item_quest_unico": "Hoja de la Canción Viva (no comerciable)",
+      "lore": "Escuchar la Selva Oscura hasta que los árboles le devuelvan una canción con su propia voz.",
+      "poderes_desbloqueados": ["ef_05_muses_damage", "ef_06_summon_grove_spirit", "ef_07_ice_arrow_song"],
+      "recompensa_alas": {
+        "nombre_item": "Alas de evolución — Elfa",
+        "entrega_alas_como_item_en_inventario": true,
+        "auto_equipa_alas": false,
+        "bound_to_character": true,
+        "tradable": false
+      }
+    },
+    {
+      "id": "q150_witch",
+      "clase_id": "witch",
+      "etapa_origen": "Witch",
+      "etapa_destino": "Blood Witch",
+      "nivel_minimo": 150,
+      "npc_mentor_id": "npc_wt_mentor",
+      "mapas_prueba": ["Valle de las Quests — Capital", "Ciudad Sumergida"],
+      "item_quest_unico": "Pacto de Tinta Viva (no comerciable)",
+      "lore": "Firmar un pacto con su propia sangre sin permitir que la tinta se seque ni que el vacío reclame su nombre.",
+      "poderes_desbloqueados": ["wt_05_chain_lightning_pact", "wt_06_berserker_debt", "wt_07_explosion_hex"],
+      "recompensa_alas": {
+        "nombre_item": "Alas de evolución — Bruja",
+        "entrega_alas_como_item_en_inventario": true,
+        "auto_equipa_alas": false,
+        "bound_to_character": true,
+        "tradable": false
+      }
+    }
+  ],
+  "quests_evolucion_380_400": [
+    {
+      "id": "q400_shadow_knight",
+      "clase_id": "shadow_knight",
+      "etapa_origen": "Blade Warden",
+      "etapa_destino": "Blade Sovereign",
+      "nivel_inicio_cadena": 380,
+      "nivel_cierre": 400,
+      "grupo_plantilla_openmu": 0,
+      "numero_plantilla_openmu": 6,
+      "npc_mentor_id": "npc_sk_mentor",
+      "mapas_prueba": ["Volcán Infernal", "Mazmorra del Inframundo"],
+      "item_quest_unico": "Fragmento del Juramento Intacto (no comerciable)",
+      "lore": "Descender a la Mazmorra del Inframundo, enfrentar la tentación del fragmento enterrado y regresar soberano de su juramento.",
+      "poderes_desbloqueados": ["sk_08_sovereign_fall", "sk_09_crescent_eclipse", "sk_10_ruby_judgment"],
+      "recompensa_alas": {
+        "nombre_item": "Alas épicas — Caballero Oscuro",
+        "entrega_alas_como_item_en_inventario": true,
+        "auto_equipa_alas": false,
+        "bound_to_character": true,
+        "tradable": false
+      }
+    },
+    {
+      "id": "q400_dark_sage",
+      "clase_id": "dark_sage",
+      "etapa_origen": "Soul Sage",
+      "etapa_destino": "Archmage",
+      "nivel_inicio_cadena": 380,
+      "nivel_cierre": 400,
+      "grupo_plantilla_openmu": 0,
+      "numero_plantilla_openmu": 6,
+      "npc_mentor_id": "npc_ds_mentor",
+      "mapas_prueba": ["Ciudad Sumergida", "Mazmorra del Inframundo"],
+      "item_quest_unico": "Diagrama de las Ocho Heridas (no comerciable)",
+      "lore": "Unir las ocho heridas del mundo en un solo diagrama arcano y decidir qué preguntas quedan prohibidas.",
+      "poderes_desbloqueados": ["ds_08_starfall_ruin", "ds_09_ice_storm_thesis", "ds_10_eighth_wound"],
+      "recompensa_alas": {
+        "nombre_item": "Alas épicas — Mago Oscuro",
+        "entrega_alas_como_item_en_inventario": true,
+        "auto_equipa_alas": false,
+        "bound_to_character": true,
+        "tradable": false
+      }
+    },
+    {
+      "id": "q400_elf_huntress",
+      "clase_id": "elf_huntress",
+      "etapa_origen": "Elf Muse",
+      "etapa_destino": "Elf Queen",
+      "nivel_inicio_cadena": 380,
+      "nivel_cierre": 400,
+      "grupo_plantilla_openmu": 0,
+      "numero_plantilla_openmu": 6,
+      "npc_mentor_id": "npc_ef_mentor",
+      "mapas_prueba": ["Selva Oscura", "Valle de las Quests — Capital"],
+      "item_quest_unico": "Semilla de la Gota Viva (no comerciable)",
+      "lore": "Plantar en secreto una semilla de la Gota en la Capital para sostener el equilibrio entre las estirpes.",
+      "poderes_desbloqueados": ["ef_08_arrow_rain", "ef_09_party_healing_grove", "ef_10_queens_canopy"],
+      "recompensa_alas": {
+        "nombre_item": "Alas épicas — Elfa",
+        "entrega_alas_como_item_en_inventario": true,
+        "auto_equipa_alas": false,
+        "bound_to_character": true,
+        "tradable": false
+      }
+    },
+    {
+      "id": "q400_ice_knight",
+      "clase_id": "ice_knight",
+      "etapa_origen": "Ice Knight",
+      "etapa_destino": "Frost Duelist",
+      "nivel_inicio_cadena": 380,
+      "nivel_cierre": 400,
+      "grupo_plantilla_openmu": 0,
+      "numero_plantilla_openmu": 6,
+      "npc_mentor_id": "npc_ik_mentor",
+      "mapas_prueba": ["Cumbres Heladas", "Islas del Cielo"],
+      "item_quest_unico": "Astilla del Pecho Helado (no comerciable)",
+      "lore": "Romper el hielo de su propio pecho en lo alto de las Cumbres Heladas y sobrevivir con el pulso intacto.",
+      "poderes_desbloqueados": ["ik_07_glacier_break", "ik_08_earth_prison", "ik_09_gigantic_storm", "ik_10_absolute_zero_oath"],
+      "recompensa_alas": {
+        "nombre_item": "Alas épicas — Caballero de Hielo",
+        "entrega_alas_como_item_en_inventario": true,
+        "auto_equipa_alas": false,
+        "bound_to_character": true,
+        "tradable": false
+      }
+    },
+    {
+      "id": "q400_viking",
+      "clase_id": "viking",
+      "etapa_origen": "Viking",
+      "etapa_destino": "Wolf Emperor",
+      "nivel_inicio_cadena": 380,
+      "nivel_cierre": 400,
+      "grupo_plantilla_openmu": 0,
+      "numero_plantilla_openmu": 6,
+      "npc_mentor_id": "npc_vk_mentor",
+      "mapas_prueba": ["Desierto de Ceniza", "Cumbres Heladas"],
+      "item_quest_unico": "Colmillo de la Noche Sin Luna (no comerciable)",
+      "lore": "Soportar la vigilia sin luna en el Desierto de Ceniza hasta ser reconocido por la manada.",
+      "poderes_desbloqueados": ["vk_07_pack_hunt", "vk_08_fire_scream", "vk_09_emperors_iron", "vk_10_night_of_the_pack"],
+      "recompensa_alas": {
+        "nombre_item": "Alas épicas — Vikingo",
+        "entrega_alas_como_item_en_inventario": true,
+        "auto_equipa_alas": false,
+        "bound_to_character": true,
+        "tradable": false
+      }
+    },
+    {
+      "id": "q400_orc_brute",
+      "clase_id": "orc_brute",
+      "etapa_origen": "Orc Brute",
+      "etapa_destino": "Fist Tyrant",
+      "nivel_inicio_cadena": 380,
+      "nivel_cierre": 400,
+      "grupo_plantilla_openmu": 0,
+      "numero_plantilla_openmu": 6,
+      "npc_mentor_id": "npc_ob_mentor",
+      "mapas_prueba": ["Desierto de Ceniza", "Volcán Infernal"],
+      "item_quest_unico": "Eslabón Roto del Cráter (no comerciable)",
+      "lore": "Romper con las manos la cadena de la mina del Volcán Infernal liberando primero a sus hermanos.",
+      "poderes_desbloqueados": ["ob_07_rage_roar", "ob_08_dragon_slasher", "ob_09_charge_of_chains", "ob_10_tyrant_slam"],
+      "recompensa_alas": {
+        "nombre_item": "Alas épicas — Orco",
+        "entrega_alas_como_item_en_inventario": true,
+        "auto_equipa_alas": false,
+        "bound_to_character": true,
+        "tradable": false
+      }
+    },
+    {
+      "id": "q400_witch",
+      "clase_id": "witch",
+      "etapa_origen": "Blood Witch",
+      "etapa_destino": "Void Witch",
+      "nivel_inicio_cadena": 380,
+      "nivel_cierre": 400,
+      "grupo_plantilla_openmu": 0,
+      "numero_plantilla_openmu": 6,
+      "npc_mentor_id": "npc_wt_mentor",
+      "mapas_prueba": ["Ciudad Sumergida", "Mazmorra del Inframundo"],
+      "item_quest_unico": "Sello de la Deuda Final (no comerciable)",
+      "lore": "Mirar dentro de la Gota en la Mazmorra del Inframundo y negociar de igual a igual con lo que devuelve la mirada.",
+      "poderes_desbloqueados": ["wt_08_void_rift", "wt_09_pollution_of_names", "wt_10_raven_court"],
+      "recompensa_alas": {
+        "nombre_item": "Alas épicas — Bruja",
+        "entrega_alas_como_item_en_inventario": true,
+        "auto_equipa_alas": false,
+        "bound_to_character": true,
+        "tradable": false
+      }
+    }
+  ],
+  "recompensa_alas_evo1_clases_1_evolucion": [
+    {
+      "clase_id": "ice_knight",
+      "grupo_plantilla_openmu": 18,
+      "numero_plantilla_openmu": 88,
+      "mapa_objetivo": "Islas del Cielo",
+      "nombre_item": "Alas de evolución — Caballero de Hielo",
+      "entrega_alas_como_item_en_inventario": true,
+      "auto_equipa_alas": false,
+      "bound_to_character": true,
+      "tradable": false
+    },
+    {
+      "clase_id": "viking",
+      "grupo_plantilla_openmu": 18,
+      "numero_plantilla_openmu": 88,
+      "mapa_objetivo": "Islas del Cielo",
+      "nombre_item": "Capa de evolución — Vikingo",
+      "entrega_alas_como_item_en_inventario": true,
+      "auto_equipa_alas": false,
+      "bound_to_character": true,
+      "tradable": false
+    },
+    {
+      "clase_id": "orc_brute",
+      "grupo_plantilla_openmu": 18,
+      "numero_plantilla_openmu": 88,
+      "mapa_objetivo": "Islas del Cielo",
+      "nombre_item": "Capa de evolución — Orco",
+      "entrega_alas_como_item_en_inventario": true,
+      "auto_equipa_alas": false,
+      "bound_to_character": true,
+      "tradable": false
+    }
+  ]
+}

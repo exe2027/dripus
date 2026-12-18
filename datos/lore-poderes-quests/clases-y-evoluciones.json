@@ -1,0 +1,451 @@
+{
+  "schema_version": "1.0.0",
+  "proyecto": "DRIPUS",
+  "frente": "gemini/lore-poderes-quests",
+  "fecha": "2026-12-18",
+  "estado_verificacion": {
+    "offline_datos_y_reglas": "verificado_por_script",
+    "servidor_openmu_en_vivo": "no_aplicado_en_esta_rama",
+    "cliente_mumain_en_vivo": "pendiente_piloto_en_muse"
+  },
+  "reglas_globales_clases": {
+    "total_clases": 7,
+    "total_etapas_visuales": 18,
+    "alas_solo_como_item_equipable": true,
+    "reset_conserva_evolucion": true,
+    "reset_conserva_lore": true,
+    "reset_reaprende_poderes": true,
+    "quest_220_evoluciona": false,
+    "tono_lore": "oscuro_epico"
+  },
+  "clases": [
+    {
+      "id": "shadow_knight",
+      "nombre_base": "Shadow Knight",
+      "estirpe_es": "Caballero Oscuro",
+      "plantilla_interna_codigo": "DK",
+      "evoluciones_total": 2,
+      "nace_segunda_clase": false,
+      "etapa_final": "Blade Sovereign",
+      "mapas_ligados": [
+        "Valle de las Quests — Capital",
+        "Volcán Infernal",
+        "Mazmorra del Inframundo"
+      ],
+      "mascota_exclusiva_separada": null,
+      "usa_escudo_item": true,
+      "reglas_modelo_base": {
+        "alas_en_modelo_base": false,
+        "arma_pegada": false,
+        "escudo_fusionado": false,
+        "set_pegado": false,
+        "mascota_en_modelo": false,
+        "sin_tunica_larga": true,
+        "pantalon_y_botas_visibles": true,
+        "rostro_y_raza_visibles": true
+      },
+      "lore": {
+        "origen": "Descendientes de la guardia que rodeó la Gota de Rubí la primera noche. Juraron no dejar que nadie la tocara, ni siquiera ellos. Su armadura negra es una promesa de no brillar más que la Gota; el rojo aparece cuando la promesa sangra.",
+        "cultura": "Disciplina, duelos de honor y silencio. Desprecian a quien vende fragmentos de la Gota.",
+        "enemigos": "Saqueadores, cultos del volcán y caballeros caídos que rompieron el juramento.",
+        "fuente_poder": "Juramento de sangre y disciplina marcial ligada a la Gota."
+      },
+      "etapas": [
+        {
+          "orden": 1,
+          "id": "shadow_knight",
+          "nombre": "Shadow Knight",
+          "desbloqueo": "creacion",
+          "nivel_requerido": 1,
+          "quest_id": null,
+          "cambios_visuales_base": "Rostro joven, ropa oscura de guardia, pantalón y botas simples, porte contenido sin set ni armas pegadas.",
+          "lore_etapa": "Aprende a cortar sin odio mientras custodia las puertas de la tregua."
+        },
+        {
+          "orden": 2,
+          "id": "blade_warden",
+          "nombre": "Blade Warden",
+          "desbloqueo": "quest_150",
+          "nivel_requerido": 150,
+          "quest_id": "q150_shadow_knight",
+          "cambios_visuales_base": "Rostro endurecido, marca carmesí en mejilla, ropa base con refuerzos de guardia y capa corta que no tapa piernas ni alas equipables.",
+          "lore_etapa": "Tras superar la prueba entre la Capital y el Volcán Infernal, ya no guarda una puerta: guarda una frontera."
+        },
+        {
+          "orden": 3,
+          "id": "blade_sovereign",
+          "nombre": "Blade Sovereign",
+          "desbloqueo": "cadena_380_400",
+          "nivel_requerido": 400,
+          "quest_id": "q400_shadow_knight",
+          "cambios_visuales_base": "Rostro veterano y severo, diadema/visera de juramento integrada en porte base, ropa base oscura ornamentada con gema rubí intensa, sin alas ni armas pegadas.",
+          "lore_etapa": "Desciende a la Mazmorra del Inframundo y vuelve sin pedir permiso. No es rey de personas: es soberano de su juramento."
+        }
+      ]
+    },
+    {
+      "id": "dark_sage",
+      "nombre_base": "Dark Sage",
+      "estirpe_es": "Mago Oscuro",
+      "plantilla_interna_codigo": "DW",
+      "evoluciones_total": 2,
+      "nace_segunda_clase": false,
+      "etapa_final": "Archmage",
+      "mapas_ligados": [
+        "Valle de las Quests — Capital",
+        "Ciudad Sumergida"
+      ],
+      "mascota_exclusiva_separada": null,
+      "usa_escudo_item": false,
+      "reglas_modelo_base": {
+        "alas_en_modelo_base": false,
+        "arma_pegada": false,
+        "escudo_fusionado": false,
+        "set_pegado": false,
+        "mascota_en_modelo": false,
+        "sin_tunica_larga": true,
+        "pantalon_y_botas_visibles": true,
+        "rostro_y_raza_visibles": true
+      },
+      "lore": {
+        "origen": "Eruditos que escucharon la Gota de Rubí como una voz. No la adoran: la estudian. Creen que cada fragmento es una palabra y que el mundo es una frase incompleta.",
+        "cultura": "Bibliotecas hundidas, pactos de silencio y duelos de voluntad.",
+        "enemigos": "Cultos que queman libros, espíritus de la Ciudad Sumergida y magos que vendieron su alma por una respuesta rápida.",
+        "fuente_poder": "Estudio arcano de las sílabas de la Gota y disciplina mental."
+      },
+      "etapas": [
+        {
+          "orden": 1,
+          "id": "dark_sage",
+          "nombre": "Dark Sage",
+          "desbloqueo": "creacion",
+          "nivel_requerido": 1,
+          "quest_id": null,
+          "cambios_visuales_base": "Torso ajustado oscuro y pantalón completo con botas visibles (prohibida túnica larga), rostro atento, manos marcadas por tinta violeta; capucha solo como ítem.",
+          "lore_etapa": "Descifra las primeras sílabas de la Gota sin romper su cordura."
+        },
+        {
+          "orden": 2,
+          "id": "soul_sage",
+          "nombre": "Soul Sage",
+          "desbloqueo": "quest_150",
+          "nivel_requerido": 150,
+          "quest_id": "q150_dark_sage",
+          "cambios_visuales_base": "Pelo más largo, marcas arcanas en el rostro, ropa base con bordados de alma y faldón corto trasero que deja pantalón y botas completamente visibles.",
+          "lore_etapa": "Baja a la Ciudad Sumergida y escucha su propio nombre pronunciado al revés."
+        },
+        {
+          "orden": 3,
+          "id": "archmage",
+          "nombre": "Archmage",
+          "desbloqueo": "cadena_380_400",
+          "nivel_requerido": 400,
+          "quest_id": "q400_dark_sage",
+          "cambios_visuales_base": "Rostro sereno y terrible, marcas luminosas violetas, ropa base majestuosa asimétrica sin tapar piernas ni botas.",
+          "lore_etapa": "Une las ocho heridas en un solo diagrama. Ya no busca la respuesta: decide qué preguntas están prohibidas."
+        }
+      ]
+    },
+    {
+      "id": "elf_huntress",
+      "nombre_base": "Elf Huntress",
+      "estirpe_es": "Elfa",
+      "plantilla_interna_codigo": "FE",
+      "evoluciones_total": 2,
+      "nace_segunda_clase": false,
+      "etapa_final": "Elf Queen",
+      "mapas_ligados": [
+        "Valle de las Quests — Capital",
+        "Selva Oscura"
+      ],
+      "mascota_exclusiva_separada": null,
+      "usa_escudo_item": false,
+      "reglas_modelo_base": {
+        "alas_en_modelo_base": false,
+        "arma_pegada": false,
+        "escudo_fusionado": false,
+        "set_pegado": false,
+        "mascota_en_modelo": false,
+        "sin_tunica_larga": true,
+        "pantalon_y_botas_visibles": true,
+        "rostro_y_raza_visibles": true
+      },
+      "lore": {
+        "origen": "Hijas de la Selva Oscura, donde la luz de la Gota germinó en árboles que recuerdan nombres. No cazan por deporte: podan lo que la selva no puede curar.",
+        "cultura": "Canciones de caza, juramentos de raíz y memoria larga.",
+        "enemigos": "Leñadores de fragmentos, bestias corrompidas y la propia selva cuando una elfa olvida pedir permiso.",
+        "fuente_poder": "Pacto vivo con la Selva Oscura y la savia iluminada por la Gota."
+      },
+      "etapas": [
+        {
+          "orden": 1,
+          "id": "elf_huntress",
+          "nombre": "Elf Huntress",
+          "desbloqueo": "creacion",
+          "nivel_requerido": 1,
+          "quest_id": null,
+          "cambios_visuales_base": "Orejas largas visibles, ropa base de cuero verde, pantalón y botas visibles, rostro joven con mirada de rastreadora.",
+          "lore_etapa": "Rastrea la corrupción que brota en los bordes de la Selva Oscura."
+        },
+        {
+          "orden": 2,
+          "id": "elf_muse",
+          "nombre": "Elf Muse",
+          "desbloqueo": "quest_150",
+          "nivel_requerido": 150,
+          "quest_id": "q150_elf_huntress",
+          "cambios_visuales_base": "Pelo más largo, marcas de hoja en el rostro, ropa base verde y plata con paneles cortos laterales que dejan el pantalón visible.",
+          "lore_etapa": "La selva le devuelve una canción con su propia voz; su flecha ya no solo hiere, inspira."
+        },
+        {
+          "orden": 3,
+          "id": "elf_queen",
+          "nombre": "Elf Queen",
+          "desbloqueo": "cadena_380_400",
+          "nivel_requerido": 400,
+          "quest_id": "q400_elf_huntress",
+          "cambios_visuales_base": "Rostro majestuoso, trenzas con brotes vivos, ropa base regia esmeralda y mithril con piernas y botas visibles.",
+          "lore_etapa": "Planta una semilla de la Gota en la Capital sin que nadie la vea. No reina sobre elfos: reina sobre el equilibrio."
+        }
+      ]
+    },
+    {
+      "id": "ice_knight",
+      "nombre_base": "Ice Knight",
+      "estirpe_es": "Caballero de Hielo",
+      "plantilla_interna_codigo": "MG",
+      "evoluciones_total": 1,
+      "nace_segunda_clase": true,
+      "etapa_final": "Frost Duelist",
+      "mapas_ligados": [
+        "Valle de las Quests — Capital",
+        "Cumbres Heladas"
+      ],
+      "mascota_exclusiva_separada": null,
+      "usa_escudo_item": true,
+      "reglas_modelo_base": {
+        "alas_en_modelo_base": false,
+        "arma_pegada": false,
+        "escudo_fusionado": false,
+        "set_pegado": false,
+        "mascota_en_modelo": false,
+        "sin_tunica_larga": true,
+        "pantalon_y_botas_visibles": true,
+        "rostro_y_raza_visibles": true
+      },
+      "lore": {
+        "origen": "Nacidos en las Cumbres Heladas, donde un fragmento de la Gota quedó congelado antes de tocar tierra. Su corazón late lento para no derretirlo; nacen ya templados como segunda clase.",
+        "cultura": "Duelos al amanecer, juramentos en hielo y respeto por quien no retrocede.",
+        "enemigos": "Saqueadores del deshielo, bestias de tormenta y la tentación de congelar el mundo entero.",
+        "fuente_poder": "Escarcha contenida en el pulso y acero templado en glaciar."
+      },
+      "etapas": [
+        {
+          "orden": 1,
+          "id": "ice_knight",
+          "nombre": "Ice Knight",
+          "desbloqueo": "creacion",
+          "nivel_requerido": 1,
+          "quest_id": null,
+          "cambios_visuales_base": "Ropa/armadura base plateada y celeste, rostro frío, pelo claro, porte de duelista, estrictamente sin escudo fusionado ni arma pegada.",
+          "lore_etapa": "Nace ya templado por las Cumbres Heladas para sostener duelos sin perder el pulso."
+        },
+        {
+          "orden": 2,
+          "id": "frost_duelist",
+          "nombre": "Frost Duelist",
+          "desbloqueo": "cadena_380_400",
+          "nivel_requerido": 400,
+          "quest_id": "q400_ice_knight",
+          "cambios_visuales_base": "Rostro afilado con marcas de escarcha, ropa base cristalina azul-plata, escudo siempre como ítem separado y nunca parte del cuerpo.",
+          "lore_etapa": "Rompe el hielo de su propio pecho y sobrevive para imponer su juramento."
+        }
+      ]
+    },
+    {
+      "id": "viking",
+      "nombre_base": "Viking",
+      "estirpe_es": "Vikingo",
+      "plantilla_interna_codigo": "DL",
+      "evoluciones_total": 1,
+      "nace_segunda_clase": true,
+      "etapa_final": "Wolf Emperor",
+      "mapas_ligados": [
+        "Valle de las Quests — Capital",
+        "Desierto de Ceniza"
+      ],
+      "mascota_exclusiva_separada": {
+        "id": "pet_viking_wolf",
+        "nombre": "Clan Wolf",
+        "es_item_separado": true,
+        "rig_propio": true,
+        "aparece_por_defecto": false,
+        "lore": "No es mascota doméstica: es testigo, hermano y juez del clan."
+      },
+      "usa_escudo_item": true,
+      "reglas_modelo_base": {
+        "alas_en_modelo_base": false,
+        "arma_pegada": false,
+        "escudo_fusionado": false,
+        "set_pegado": false,
+        "mascota_en_modelo": false,
+        "sin_tunica_larga": true,
+        "pantalon_y_botas_visibles": true,
+        "rostro_y_raza_visibles": true
+      },
+      "lore": {
+        "origen": "Clanes del Desierto de Ceniza y las rutas frías que aprendieron a seguir lobos cuando los mapas dejaron de servir.",
+        "cultura": "Banquetes, deudas de sangre pagadas con trabajo y respeto absoluto por la manada.",
+        "enemigos": "Clanes que cazan lobos, esclavistas de rutas y la soledad.",
+        "fuente_poder": "Pacto de manada, fuerza de clan y liderazgo en batalla."
+      },
+      "etapas": [
+        {
+          "orden": 1,
+          "id": "viking",
+          "nombre": "Viking",
+          "desbloqueo": "creacion",
+          "nivel_requerido": 1,
+          "quest_id": null,
+          "cambios_visuales_base": "Barba roja, rostro curtido, pieles de clan, pantalón y botas visibles; estrictamente sin lobo en el modelo base.",
+          "lore_etapa": "Nace como guía de rutas y protector de caravanas bajo la ley de la manada."
+        },
+        {
+          "orden": 2,
+          "id": "wolf_emperor",
+          "nombre": "Wolf Emperor",
+          "desbloqueo": "cadena_380_400",
+          "nivel_requerido": 400,
+          "quest_id": "q400_viking",
+          "cambios_visuales_base": "Barba larga trenzada, cicatriz de colmillo, ropa base de pieles nobles y bronce de clan; lobo solo si se equipa el ítem de mascota.",
+          "lore_etapa": "La manada lo elige en una noche sin luna. No manda lobos: los lobos lo reconocen."
+        }
+      ]
+    },
+    {
+      "id": "orc_brute",
+      "nombre_base": "Orc Brute",
+      "estirpe_es": "Orco",
+      "plantilla_interna_codigo": "RF",
+      "evoluciones_total": 1,
+      "nace_segunda_clase": true,
+      "etapa_final": "Fist Tyrant",
+      "mapas_ligados": [
+        "Valle de las Quests — Capital",
+        "Desierto de Ceniza",
+        "Volcán Infernal"
+      ],
+      "mascota_exclusiva_separada": null,
+      "usa_escudo_item": false,
+      "reglas_modelo_base": {
+        "alas_en_modelo_base": false,
+        "arma_pegada": false,
+        "escudo_fusionado": false,
+        "set_pegado": false,
+        "mascota_en_modelo": false,
+        "sin_tunica_larga": true,
+        "pantalon_y_botas_visibles": true,
+        "rostro_y_raza_visibles": true
+      },
+      "lore": {
+        "origen": "Forjados en el Volcán Infernal y en minas donde la luz de la Gota endureció la piel y la voluntad. Su primera ley es no golpear a quien no puede defenderse, salvo en guerra.",
+        "cultura": "Pruebas de fuerza, huesos de ancestros y respeto por quien se levanta tras caer.",
+        "enemigos": "Capataces de mina, bestias de lava y orcos que confunden crueldad con fuerza.",
+        "fuente_poder": "Furia templada en magma, voluntad inquebrantable y fuerza bruta."
+      },
+      "etapas": [
+        {
+          "orden": 1,
+          "id": "orc_brute",
+          "nombre": "Orc Brute",
+          "desbloqueo": "creacion",
+          "nivel_requerido": 1,
+          "quest_id": null,
+          "cambios_visuales_base": "Piel verde, colmillos visibles, mohawk, ropa base de cuero y hueso con pantalón y botas visibles.",
+          "lore_etapa": "Sobreviviente de las minas volcánicas que convierte sus cadenas en armas."
+        },
+        {
+          "orden": 2,
+          "id": "fist_tyrant",
+          "nombre": "Fist Tyrant",
+          "desbloqueo": "cadena_380_400",
+          "nivel_requerido": 400,
+          "quest_id": "q400_orc_brute",
+          "cambios_visuales_base": "Colmillos más grandes, marcas tribales de magma, ropa base reforzada con hueso y hierro tosco.",
+          "lore_etapa": "Rompe la cadena de la mina con las manos y libera a otros antes de liberarse. Tirano de la cadena, no de su pueblo."
+        }
+      ]
+    },
+    {
+      "id": "witch",
+      "nombre_base": "Witch",
+      "estirpe_es": "Bruja",
+      "plantilla_interna_codigo": "SUM",
+      "evoluciones_total": 2,
+      "nace_segunda_clase": false,
+      "etapa_final": "Void Witch",
+      "mapas_ligados": [
+        "Valle de las Quests — Capital",
+        "Ciudad Sumergida",
+        "Mazmorra del Inframundo"
+      ],
+      "mascota_exclusiva_separada": {
+        "id": "pet_witch_raven",
+        "nombre": "Debt Raven",
+        "es_item_separado": true,
+        "rig_propio": true,
+        "aparece_por_defecto": false,
+        "lore": "No trae mensajes: trae nombres de muertos que aún deben algo."
+      },
+      "usa_escudo_item": false,
+      "reglas_modelo_base": {
+        "alas_en_modelo_base": false,
+        "arma_pegada": false,
+        "escudo_fusionado": false,
+        "set_pegado": false,
+        "mascota_en_modelo": false,
+        "sin_tunica_larga": true,
+        "pantalon_y_botas_visibles": true,
+        "rostro_y_raza_visibles": true
+      },
+      "lore": {
+        "origen": "Mujeres que escucharon lo que la Gota escondió bajo tierra. Cobran, perdonan o maldicen según el precio exacto de cada deuda.",
+        "cultura": "Pactos claros, deudas anotadas y nada gratis.",
+        "enemigos": "Inquisidores de la Capital, cultos del vacío y brujas que vendieron su propio nombre.",
+        "fuente_poder": "Pactos de sangre, deudas de los muertos y negociación con el vacío."
+      },
+      "etapas": [
+        {
+          "orden": 1,
+          "id": "witch",
+          "nombre": "Witch",
+          "desbloqueo": "creacion",
+          "nivel_requerido": 1,
+          "quest_id": null,
+          "cambios_visuales_base": "Rostro pálido, pelo negro, torso ajustado y pantalón/leggings con botas visibles (prohibida túnica larga); estrictamente sin cuervo en el modelo base.",
+          "lore_etapa": "Aprende a anotar deudas y cobrar intereses sin quedar atrapada en el pacto."
+        },
+        {
+          "orden": 2,
+          "id": "blood_witch",
+          "nombre": "Blood Witch",
+          "desbloqueo": "quest_150",
+          "nivel_requerido": 150,
+          "quest_id": "q150_witch",
+          "cambios_visuales_base": "Pelo con mechones rojos, marcas rituales en el rostro, ropa base carmesí y morada con piernas y botas visibles.",
+          "lore_etapa": "Firma con su propia sangre y la tinta no se seca; su maldición ya tiene precio."
+        },
+        {
+          "orden": 3,
+          "id": "void_witch",
+          "nombre": "Void Witch",
+          "desbloqueo": "cadena_380_400",
+          "nivel_requerido": 400,
+          "quest_id": "q400_witch",
+          "cambios_visuales_base": "Rostro majestuoso y frío, diadema oscura lunar, ropa base violeta y negra ornamentada sin tapar pantalón ni botas; cuervo solo si se equipa el ítem de mascota.",
+          "lore_etapa": "Mira dentro de la Gota y algo le devuelve la mirada. No sirve al vacío: negocia con él."
+        }
+      ]
+    }
+  ]
+}
