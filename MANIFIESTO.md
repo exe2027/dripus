@@ -9,8 +9,8 @@ pasada**: la subida por tandas la ejecuta/verifica el padre.
 
 Comando: `python3 scripts/verificar_respaldo.py`
 
-- **Archivos: 2.272**
-- **Tamaño total: 571.919.701 bytes (545,4 MiB)**
+- **Archivos: 2.345**
+- **Tamaño total: 712.159.393 bytes (679,2 MiB)**
 - **Ningún archivo > 25 MB** (sin partir, sin LFS): el mayor es
   `video-concepto-dripus.mp4` con 13.364.400 bytes.
 - **Sin secretos por patrones**: tokens GitHub/AWS, claves privadas,
@@ -35,7 +35,7 @@ Comando: `python3 scripts/verificar_respaldo.py`
 |---|---|---|---|
 | `assets/` | 760 | 153,8 MiB | Modelos .glb propios: pack v1, pack v2 por capas, ítems (iconos + armas), prueba Sculta (sin logs), referencias |
 | `audio/` | 940 | 95,0 MiB | Pack propio + overlay de reemplazo completo (875 efectos + 43 músicas), generadores |
-| `catalogos/` | 339 | 182,1 MiB | Pilotos propios: Shadow Knight capas/cuerpos (.glb/.blend), ítems y poderes Shadow Knight, evoluciones quest, corrección personajes, monstruos |
+| `catalogos/` | 412 | 315,8 MiB | Pilotos propios: Shadow Knight capas/cuerpos (.glb/.blend), ítems y poderes Shadow Knight, evoluciones quest, corrección personajes, monstruos híbridos 16+4 (GLB, referencias, overlay v13, capturas, plan 55 tipos) |
 | `mockups/` | 98 | 80,0 MiB | Mockups aprobados: sets 15 por raza multicolor/únicos, kits universales, poderes, ítems, identidad, referencias monstruos |
 | `cliente-overlay/` | 48 | 14,6 MiB | Tema interfaz Dripus, renombrado/localización, overlay glTF golem |
 | `mapas-8/` | 50 | 2,4 MiB | Diseño/scripts/datos propios de los 8 mapas 256×256 (sin binarios de terreno heredados) |
@@ -71,7 +71,7 @@ Comando: `python3 scripts/verificar_respaldo.py`
 2. Subir **por tandas** (un commit por carpeta, en este orden):
    raíz+`docs/`+`scripts/`+`servidor/`+`cliente-codigo/` →
    `mockups/` → `catalogos/` → `cliente-overlay/`+`mapas-8/`+
-   `capturas/` → `assets/` → `audio/`. Total 545,4 MiB; ningún
+   `capturas/` → `assets/` → `audio/`. Total 679,2 MiB; ningún
    archivo exige LFS (>25 MB: ninguno).
 3. Si se usa la API `push_files`, recordar que payloads grandes
    aplican parcial: verificar leyendo de vuelta y comparando
@@ -79,6 +79,6 @@ Comando: `python3 scripts/verificar_respaldo.py`
    (.glb/.wav/.webp) conviene subirlos por git, no por API de texto.
 4. Tras subir: clonar/leer de vuelta, correr
    `scripts/verificar_respaldo.py` sobre lo bajado y comparar
-   conteos/tamaños con este manifiesto (2.272 archivos,
-   571.919.701 bytes, con la salvedad del tamaño de este mismo
+   conteos/tamaños con este manifiesto (2.345 archivos,
+   712.159.393 bytes, con la salvedad del tamaño de este mismo
    manifiesto si se edita después de medir).

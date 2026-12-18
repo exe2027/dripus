@@ -1,7 +1,7 @@
 # DRIPUS — Estado, memoria y planificación
 
 Documento de traspaso. Permite retomar el proyecto sin la conversación original.
-Última actualización: **18 de diciembre de 2026, 01:39 (America/Santiago)**.
+Última actualización: **18 de diciembre de 2026, 19:19 (America/Santiago)** (decisiones de lore/poderes; el resto conserva su fecha por frente).
 Respaldo: repositorio privado de GitHub **`exe2027/dripus`**, creado el 18-dic-2026
 por orden del usuario, por si se acaban los tokens del asistente y hay que retomar
 el proyecto desde otra cuenta o con otra persona.
@@ -64,16 +64,21 @@ Todas tomadas entre el 17 y el 18 de diciembre de 2026. Son finales salvo que
    caballero oscuro (Dark Knight), mago oscuro (Dark Wizard), elfa (Fairy
    Elf), caballero de hielo (Magic Gladiator), vikingo con lobo acompañante
    (Dark Lord), orco (Rage Fighter) y bruja con cuervo acompañante
-   (Summoner). Evoluciones en 3 etapas como su mockup: base sin alas →
-   alas medianas y armadura reforzada → alas épicas enormes, armadura
-   ornamentada y arma brillante.
+   (Summoner). **Evoluciones por quest según plantilla OpenMU, SIN alas**
+   (corrección 18-dic 18:13–18:15: las alas son solo un ítem equipable
+   separado, nunca aparecen por evolucionar): Caballero Oscuro, Mago
+   Oscuro, Elfa y Bruja tienen **2 evoluciones** (quest nivel 150 →
+   segunda clase; cadena 380/400 → tercera); Caballero de hielo, Vikingo
+   y Orco nacen como segunda clase y tienen **1 evolución** (380/400 →
+   maestra). Tabla y hoja sin alas **ni armas/escudos** (ítems equipables separados; corrección 18-dic 18:30) en `evoluciones-quest/`. Mago/bruja: ruedo de túnica subido al tobillo con pies/botas visibles en `evoluciones-quest/modelos-corregidos/` (validado offline, integración cliente pendiente).
 5. **Sistema por capas** (corrección del 17-dic 23:38, en sus palabras):
    «deberían estar sin set o alas, deberían tener un set por defecto, o sea
    no sería un set, es la ropa de verdad porque después encima del cuerpo se
    pueden poner ítems como alas escudo espadas etc». Es decir: cuerpo con
    ropa por defecto de clase, y equipo separado equipable encima (set, alas,
-   arma, escudo), como en MU. La evolución es el **tier de equipo y alas**
-   que se gana, no otro cuerpo cerrado.
+   arma, escudo), como en MU. La evolución es el **cambio de clase por
+   quest**; el equipo (incluidas las alas-ítem) se equipa aparte y solo
+   se ve si está puesto.
 6. **Primero que funcione, arte después** (17-dic 23:36, opción a).
 7. **Aspecto final sin cajas, sin pixelart, sin look de Blender**
    (18-dic 00:08 y 00:33): «No quiero cajas, no quiero el final como si fuese
@@ -110,6 +115,12 @@ Todas tomadas entre el 17 y el 18 de diciembre de 2026. Son finales salvo que
     eso. El respaldo guarda **todo lo propio** más parches/overlays y el
     paso a paso para reconstruir cliente y servidor desde sus repos
     originales. Mismo resultado práctico, sin material ajeno en su cuenta.
+15. **Lore y poderes** (18-dic 19:18–19:19): tono **oscuro épico**; **10 poderes
+    por clase** (70 principales + árbol maestro) desbloqueados por evolución;
+    **ultimate solo tras la evolución final**; **reset conserva evolución y
+    lore**, poderes se re-aprenden por nivel/quest. Cada personaje y cada
+    evolución/quest tiene su lore. Docs: `ARQUITECTURA-LORE-Y-PODERES.md`,
+    `PLAN-PODERES.md`. **No producir poderes aún** hasta orden expresa.
 
 Mockups oficiales del usuario (17-dic, en `assets/referencias/` del respaldo):
 grilla de 7 clases × 3 evoluciones con alas crecientes, y plaza medieval
@@ -472,3 +483,32 @@ Resumen; el paso a paso completo está en el `README.md` del respaldo:
 - Si trae un reel o repo nuevo preguntando «¿nos sirve?», investigarlo de
   verdad (qué es, licencia, límites) y dar veredicto con prueba si se
   puede, como se hizo con Sculta.
+
+---
+
+## Addendum 2026-12-18 20:16 — paquete de respaldo actualizado
+
+Plan aprobado 20:15: frente offline respaldo GitHub. Paquete en
+`dripus-repo/` actualizado solo con creación propia (planes, mockups,
+catálogos, audio propio, assets propios, scripts, docs de
+estado/reconstrucción), sin MuMain/Data de Webzen, sin secretos, sin
+BD local, sin logs ni herramientas. Handoff para otra máquina en
+`HANDOFF-RECONSTRUCCION.md`; inventario y verificación automática en
+`MANIFIESTO.md` + `scripts/verificar_respaldo.py`. **No subido a
+GitHub en esta pasada**: la subida por tandas la ejecuta/verifica el
+padre. Cola serial de cliente y frentes offline vigentes:
+`docs/COORDINACION-PLAN-APROBADO.md`.
+
+## Addendum 2026-12-18 23:47 — monstruos híbridos 16+4 cerrados
+
+20/20 referencias, TripoSR local, GLB con rig idle/walk/attack/die,
+hoja validada imagen por imagen y overlay v13 sobre v12 con los 20
+slots Monster. Cliente real serial cargó sin rechazos de modelo
+(4 capturas Capital); primer plano NPC/dragones pendiente por
+contención/OOM de otros frentes, no por modelos. Detalle y defectos
+en `catalogos/monstruos-hibridos/RESULTADO-MONSTRUOS-HIBRIDOS.md`.
+Ampliación a 55 tipos usados + NPC 27/23 roles + poblar más los 8
+mapas: plan en `catalogos/monstruos-hibridos/PLAN-55-TIPOS-Y-POBLACION.md`,
+pendiente hoja mockup 55+23 para juicio del dueño antes de masa.
+Reglas: alas solo ítem equipable (quest no pone alas visibles);
+lobo vikingo mascota exclusiva separada, no en skin ni por defecto.
