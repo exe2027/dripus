@@ -76,12 +76,18 @@ def main() -> int:
     poderes_doc = load_json("poderes-70.json")
     quests_doc = load_json("quests-evolucion.json")
     lore_doc = load_json("lore-mundo.json")
+    dialogos_doc = load_json("dialogos-npcs-lore.json")
+    balance_doc = load_json("balance-poderes-pve-pvp.json")
+    maestro_doc = load_json("arbol-maestro-7-clases.json")
 
     for fname, doc in [
         ("clases-y-evoluciones.json", clases_doc),
         ("poderes-70.json", poderes_doc),
         ("quests-evolucion.json", quests_doc),
         ("lore-mundo.json", lore_doc),
+        ("dialogos-npcs-lore.json", dialogos_doc),
+        ("balance-poderes-pve-pvp.json", balance_doc),
+        ("arbol-maestro-7-clases.json", maestro_doc),
     ]:
         scan_forbidden_terms(doc, fname, errors)
 
@@ -255,7 +261,87 @@ def main() -> int:
         if not item.get("entrega_alas_como_item_en_inventario") or item.get("auto_equipa_alas") is not False or not item.get("bound_to_character"):
             errors.append(f"[quests:{item['clase_id']}] Regla de alas evo1 violada")
 
-    # 5. Verificar presencia de SQL offline
+    # 5. Validar diálogos in-game de los 21 NPCs
+    npcs_todos = set()
+    for n in lore_doc.get("npcs_estirpe_capital", []):
+        for rol in ("mentor", "rival", "cronista"):
+            npcs_todos.add(n[rol]["id"])
+
+    dialogos_clases = dialogos_doc.get("dialogos_por_clase", [])
+    if len(dialogos_clases) != 7:
+        errors.append(f"[dialogos] Deben existir 7 bloques de clase, encontrados={len(dialogos_clases)}")
+    dialogos_npcs_vistos = set()
+    for d in dialogos_clases:
+        cid = d["clase_id"]
+        if cid not in clases_por_id:
+            errors.append(f"[dialogos] clase_id desconocida: '{cid}'")
+            continue
+        for rol in ("mentor", "rival", "cronista"):
+            nid = d[rol]["npc_id"]
+            if nid not in npcs_todos:
+                errors.append(f"[dialogos:{cid}] NPC desconocido: '{nid}'")
+            dialogos_npcs_vistos.add(nid)
+        tiene_2_evo = clases_por_id[cid]["evoluciones_total"] == 2
+        if tiene_2_evo and (not d["mentor"].get("quest_150_inicio") or not d["mentor"].get("quest_150_cierre")):
+            errors.append(f"[dialogos:{cid}] Clase de 2 evoluciones debe tener diálogos de quest 150")
+        if not tiene_2_evo and (d["mentor"].get("quest_150_inicio") is not None or d["mentor"].get("quest_150_cierre") is not None):
+            errors.append(f"[dialogos:{cid}] Clase de 1 evolución NO debe tener diálogos de quest 150")
+        if not d["cronista"].get("dialogo_reset"):
+            errors.append(f"[dialogos:{cid}] Falta diálogo de reset en cronista")
+    if len(dialogos_npcs_vistos) != 21:
+        errors.append(f"[dialogos] Deben cubrirse los 21 NPCs de estirpe, cubiertos={len(dialogos_npcs_vistos)}")
+
+    # 6. Validar tabla de balance PvE/PvP de los 70 poderes
+    balance_rows = balance_doc.get("balance_poderes", [])
+    if len(balance_rows) != 70:
+        errors.append(f"[balance] Deben existir 70 filas de balance, encontradas={len(balance_rows)}")
+    balance_ids = set()
+    for b in balance_rows:
+        pid = b["poder_id"]
+        balance_ids.add(pid)
+        if b["es_area_o_salpicadura"] and b["bloquea_salpicadura_inocentes_sin_ctrl"] is not True:
+            errors.append(f"[balance:{pid}] Poder de área debe bloquear salpicadura accidental a inocentes sin Ctrl")
+        if b["tipo"] == "control" and b["aplica_resistencia_cc_creciente_pvp"] is not True:
+            errors.append(f"[balance:{pid}] Poder de control debe aplicar resistencia creciente de CC en PvP")
+        if b["tier_etapa"] == "ultimate":
+            if b["cooldown_objetivo_seg"] < 15:
+                errors.append(f"[balance:{pid}] Ultimate debe tener cooldown alto (>=15s)")
+            if b["requiere_evolucion_conservada"] is not True:
+                errors.append(f"[balance:{pid}] Ultimate debe exigir evolución conservada tras reset")
+    if balance_ids != poderes_ids:
+        errors.append(f"[balance] IDs de balance no coinciden 1 a 1 con poderes-70.json")
+
+    # 7. Validar árbol maestro (7 clases x 3 ramas = 21 ramas)
+    maestras = maestro_doc.get("clases_maestras", [])
+    if len(maestras) != 7:
+        errors.append(f"[maestro] Deben existir 7 clases maestras, encontradas={len(maestras)}")
+    total_ramas = 0
+    poderes_en_maestro = set()
+    poder_a_clase = {p["id"]: p["clase_id"] for p in poderes}
+    for m in maestras:
+        cid = m["clase_id"]
+        if cid not in clases_por_id:
+            errors.append(f"[maestro] clase_id desconocida: '{cid}'")
+            continue
+        if m["etapa_maestra"] != clases_por_id[cid]["etapa_final"]:
+            errors.append(f"[maestro:{cid}] etapa_maestra='{m['etapa_maestra']}' != etapa_final='{clases_por_id[cid]['etapa_final']}'")
+        ramas = m.get("ramas", [])
+        if len(ramas) != 3:
+            errors.append(f"[maestro:{cid}] Debe tener 3 ramas maestras, encontradas={len(ramas)}")
+        total_ramas += len(ramas)
+        for r in ramas:
+            for pid in r.get("poderes_potenciados", []):
+                if pid not in poder_a_clase or poder_a_clase[pid] != cid:
+                    errors.append(f"[maestro:{cid}:{r['id']}] Poder inválido o de otra clase: '{pid}'")
+                else:
+                    poderes_en_maestro.add(pid)
+    if total_ramas != 21:
+        errors.append(f"[maestro] Total ramas maestras debe ser 21, encontradas={total_ramas}")
+    faltantes_maestro = poderes_ids - poderes_en_maestro
+    if faltantes_maestro:
+        warnings.append(f"[maestro] Poderes sin vínculo directo en nodos clave: {sorted(faltantes_maestro)}")
+
+    # 8. Verificar presencia de SQL offline
     sql_dir = BASE_DIR / "sql"
     for sql_name in [
         "01_respaldo_previo_skills_quests.sql",
@@ -272,8 +358,16 @@ def main() -> int:
     print(f"Poderes principales verificados: {len(poderes)} / 70")
     print(f"Quests 150: {len(q150_list)} / 4 | Cadenas 380/400: {len(q400_list)} / 7")
     print(f"Mapas cerrados: {len(mapas)} / 8 | NPCs de estirpe en Capital: {len(lore_doc.get('npcs_estirpe_capital', [])) * 3} / 21")
+    print(f"Diálogos NPC cubiertos: {len(dialogos_npcs_vistos)} / 21")
+    print(f"Filas de balance PvE/PvP cubiertas: {len(balance_rows)} / 70")
+    print(f"Ramas de árbol maestro: {total_ramas} / 21 | Poderes vinculados: {len(poderes_en_maestro)} / 70")
     print(f"Números de skill marcados para confirmar en código OpenMU (*): {pendientes_confirmacion_num}")
     print(f"Errores: {len(errors)} | Advertencias: {len(warnings)}")
+
+    if warnings:
+        print("\nADVERTENCIAS:")
+        for w in warnings:
+            print(f"  - {w}")
 
     if errors:
         print("\nERRORES ENCONTRADOS:")

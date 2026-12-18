@@ -1,0 +1,209 @@
+{
+  "schema_version": "1.0.0",
+  "proyecto": "DRIPUS",
+  "frente": "gemini/lore-poderes-quests",
+  "fecha": "2026-12-18",
+  "estado_verificacion": {
+    "estructura_y_vinculos_offline": "verificado_por_script",
+    "integracion_masterskilltree_json_cliente": "pendiente_fase_maestra"
+  },
+  "reglas_arbol_maestro": {
+    "conserva_estructura_puntos_plantilla_openmu": true,
+    "requiere_evolucion_final": true,
+    "ramas_por_clase": 3,
+    "total_ramas": 21,
+    "rate_xp_maestra_bd": 50,
+    "reset_conserva_evolucion_para_reacceder": true
+  },
+  "clases_maestras": [
+    {
+      "clase_id": "shadow_knight",
+      "etapa_maestra": "Blade Sovereign",
+      "ramas": [
+        {
+          "id": "sk_tree_oath",
+          "nombre_en": "Oath of Iron",
+          "enfoque": "Defensa, resistencia y supervivencia en frontera",
+          "poderes_potenciados": ["sk_04_swell_of_the_drop", "sk_03_cyclone_guard"],
+          "nodos_clave": ["Iron Vow", "Ruby Vitality", "Unbroken Guard"]
+        },
+        {
+          "id": "sk_tree_blood",
+          "nombre_en": "Crimson Edge",
+          "enfoque": "Daño cuerpo a cuerpo, sangrado y duelos de honor",
+          "poderes_potenciados": ["sk_01_crimson_slash", "sk_05_blood_storm", "sk_06_death_mark"],
+          "nodos_clave": ["Oathbreaker Mark", "Whirling Frontier", "Execution Tempo"]
+        },
+        {
+          "id": "sk_tree_sovereign",
+          "nombre_en": "Sovereign Verdict",
+          "enfoque": "Impacto de área pesada y sentencia final",
+          "poderes_potenciados": ["sk_07_rageful_blow", "sk_08_sovereign_fall", "sk_09_crescent_eclipse", "sk_10_ruby_judgment"],
+          "nodos_clave": ["Heavy Verdict", "Eclipse Arc", "Ruby Judgment Mastery"]
+        }
+      ]
+    },
+    {
+      "clase_id": "dark_sage",
+      "etapa_maestra": "Archmage",
+      "ramas": [
+        {
+          "id": "ds_tree_ward",
+          "nombre_en": "Soul Ward",
+          "enfoque": "Escudo arcano, regeneración de maná y control mental",
+          "poderes_potenciados": ["ds_04_soul_barrier", "ds_03_frost_script"],
+          "nodos_clave": ["Silent Archive", "Soul Barrier Amplification", "Ink of Endurance"]
+        },
+        {
+          "id": "ds_tree_lexicon",
+          "nombre_en": "Forbidden Lexicon",
+          "enfoque": "Hechizos directos, cadenas y velocidad de casteo",
+          "poderes_potenciados": ["ds_01_void_bolt", "ds_02_ember_word", "ds_06_chain_of_names"],
+          "nodos_clave": ["Sharp Syllable", "Echoing Names", "Sunken Focus"]
+        },
+        {
+          "id": "ds_tree_wound",
+          "nombre_en": "Eighth Diagram",
+          "enfoque": "Daño elemental en área y ruptura final",
+          "poderes_potenciados": ["ds_05_soul_nova", "ds_07_hellfire_lecture", "ds_08_starfall_ruin", "ds_09_ice_storm_thesis", "ds_10_eighth_wound"],
+          "nodos_clave": ["Nova Compression", "Starfall Precision", "Eighth Wound Mastery"]
+        }
+      ]
+    },
+    {
+      "clase_id": "elf_huntress",
+      "etapa_maestra": "Elf Queen",
+      "ramas": [
+        {
+          "id": "ef_tree_root",
+          "nombre_en": "Living Root",
+          "enfoque": "Curación, soporte de party y equilibrio defensivo",
+          "poderes_potenciados": ["ef_03_healing_bloom", "ef_04_guardian_blessing", "ef_09_party_healing_grove"],
+          "nodos_clave": ["Deep Sap", "Root Ward", "Sanctuary Grove"]
+        },
+        {
+          "id": "ef_tree_hunt",
+          "nombre_en": "Darkwood Hunt",
+          "enfoque": "Precisión de arco, perforación y control glacial",
+          "poderes_potenciados": ["ef_01_piercing_arrow", "ef_02_triple_bloom_shot", "ef_07_ice_arrow_song"],
+          "nodos_clave": ["Heartwood Draw", "Piercing Line", "Winter Note"]
+        },
+        {
+          "id": "ef_tree_canopy",
+          "nombre_en": "Queen's Song",
+          "enfoque": "Buffs ofensivos, invocación y lluvia de flechas",
+          "poderes_potenciados": ["ef_05_muses_damage", "ef_06_summon_grove_spirit", "ef_08_arrow_rain", "ef_10_queens_canopy"],
+          "nodos_clave": ["Muse Resonance", "Grove Pact", "Queen's Canopy Mastery"]
+        }
+      ]
+    },
+    {
+      "clase_id": "ice_knight",
+      "etapa_maestra": "Frost Duelist",
+      "ramas": [
+        {
+          "id": "ik_tree_glacier",
+          "nombre_en": "Glacier Pulse",
+          "enfoque": "Defensa fría, resistencia y aguante en duelo",
+          "poderes_potenciados": ["ik_06_ice_vein_guard", "ik_05_cyclone_of_peaks"],
+          "nodos_clave": ["Slow Heartbeat", "Rime Plate", "Peak Stance"]
+        },
+        {
+          "id": "ik_tree_duel",
+          "nombre_en": "Frost Blade",
+          "enfoque": "Daño híbrido hielo/acero y presión constante",
+          "poderes_potenciados": ["ik_01_frost_strike", "ik_02_spiral_frost", "ik_03_fire_slash_denied"],
+          "nodos_clave": ["Quenched Flame", "Spiral Edge", "Duelist Tempo"]
+        },
+        {
+          "id": "ik_tree_zero",
+          "nombre_en": "Absolute Zero",
+          "enfoque": "Control de prisiones y tormentas glaciales",
+          "poderes_potenciados": ["ik_04_frozen_prison", "ik_07_glacier_break", "ik_08_earth_prison", "ik_09_gigantic_storm", "ik_10_absolute_zero_oath"],
+          "nodos_clave": ["Shatter Cage", "Glacial Rupture", "Absolute Zero Mastery"]
+        }
+      ]
+    },
+    {
+      "clase_id": "viking",
+      "etapa_maestra": "Wolf Emperor",
+      "ramas": [
+        {
+          "id": "vk_tree_clan",
+          "nombre_en": "Clan Bastion",
+          "enfoque": "Resistencia, mando y buffs defensivos de grupo",
+          "poderes_potenciados": ["vk_09_emperors_iron", "vk_06_stun_roar"],
+          "nodos_clave": ["Iron Fur", "Ashroad Resolve", "Warlord Presence"]
+        },
+        {
+          "id": "vk_tree_axe",
+          "nombre_en": "Ash Forge",
+          "enfoque": "Embestidas, hacha ardiente y daño de ruptura",
+          "poderes_potenciados": ["vk_01_wolf_charge", "vk_02_earthshake_stomp", "vk_04_force_wave", "vk_05_fire_burst_axe"],
+          "nodos_clave": ["Heavy Cleave", "Cinder Wave", "Roadbreaker"]
+        },
+        {
+          "id": "vk_tree_pack",
+          "nombre_en": "Moonless Pack",
+          "enfoque": "Críticos de party, lobos espectrales y asalto total",
+          "poderes_potenciados": ["vk_03_war_howl", "vk_07_pack_hunt", "vk_08_fire_scream", "vk_10_night_of_the_pack"],
+          "nodos_clave": ["Blood Howl", "Spectral Fangs", "Night of the Pack Mastery"]
+        }
+      ]
+    },
+    {
+      "clase_id": "orc_brute",
+      "etapa_maestra": "Fist Tyrant",
+      "ramas": [
+        {
+          "id": "ob_tree_volcano",
+          "nombre_en": "Volcanic Hide",
+          "enfoque": "Vida máxima, temple y resistencia de mina",
+          "poderes_potenciados": ["ob_06_increase_health", "ob_05_ignore_defense"],
+          "nodos_clave": ["Lava Tempered", "Ancestral Bone", "Unbent Spine"]
+        },
+        {
+          "id": "ob_tree_fist",
+          "nombre_en": "Iron Knuckle",
+          "enfoque": "Combos de puño directo y arrastre con cadenas",
+          "poderes_potenciados": ["ob_01_bone_crush", "ob_02_beast_uppercut", "ob_03_chain_drive", "ob_04_dark_side_rush"],
+          "nodos_clave": ["Cracking Impact", "Chain Grip", "Relentless Rush"]
+        },
+        {
+          "id": "ob_tree_tyrant",
+          "nombre_en": "Chainbreaker",
+          "enfoque": "Rugidos en área, cargas y golpe telúrico final",
+          "poderes_potenciados": ["ob_07_rage_roar", "ob_08_dragon_slasher", "ob_09_charge_of_chains", "ob_10_tyrant_slam"],
+          "nodos_clave": ["Mine Echo", "Shattered Shackles", "Tyrant Slam Mastery"]
+        }
+      ]
+    },
+    {
+      "clase_id": "witch",
+      "etapa_maestra": "Void Witch",
+      "ramas": [
+        {
+          "id": "wt_tree_ledger",
+          "nombre_en": "Blood Ledger",
+          "enfoque": "Drenaje, supervivencia y control de deudas",
+          "poderes_potenciados": ["wt_01_raven_curse", "wt_03_sleep_of_ashes", "wt_06_berserker_debt"],
+          "nodos_clave": ["Siphon Interest", "Ashen Slumber", "Balanced Credit"]
+        },
+        {
+          "id": "wt_tree_hex",
+          "nombre_en": "Crimson Hex",
+          "enfoque": "Maldiciones, debuffs y rayos de sangre",
+          "poderes_potenciados": ["wt_02_blood_hex", "wt_04_innovation_hex", "wt_05_chain_lightning_pact", "wt_07_explosion_hex"],
+          "nodos_clave": ["Deep Seal", "Broken Certainty", "Volatile Debt"]
+        },
+        {
+          "id": "wt_tree_void",
+          "nombre_en": "Void Covenant",
+          "enfoque": "Grietas del vacío, corrupción en área y corte final",
+          "poderes_potenciados": ["wt_08_void_rift", "wt_09_pollution_of_names", "wt_10_raven_court"],
+          "nodos_clave": ["Negotiated Rift", "Rotten Names", "Raven Court Mastery"]
+        }
+      ]
+    }
+  ]
+}

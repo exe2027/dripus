@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0.0",
+  "proyecto": "DRIPUS",
+  "frente": "gemini/lore-poderes-quests",
+  "fecha": "2026-12-18",
+  "idioma_dialogos": "es",
+  "tono": "oscuro_epico",
+  "estado_verificacion": {
+    "integridad_y_sin_terminos_mu_offline": "verificado_por_script",
+    "integracion_resx_y_cliente_en_vivo": "pendiente"
+  },
+  "dialogos_por_clase": [
+    {
+      "clase_id": "shadow_knight",
+      "mentor": {
+        "npc_id": "npc_sk_mentor",
+        "nombre": "Capitán Vaelen del Juramento",
+        "saludo_base": "Baja la hoja antes de hablar, guardia. La Gota no pide devoción ciega: pide pulso firme y silencio.",
+        "quest_150_inicio": "Cruza hacia el Volcán Infernal y recupera el Sello de la Frontera Carmesí. Si vuelves sin odio en los ojos, serás Blade Warden.",
+        "quest_150_cierre": "Tu rostro ya conoce la frontera. Toma estas alas ligadas en tu mochila: úsalas solo cuando decidas alzarlas, nunca como adorno de vanidad.",
+        "quest_220_madurez": "El Juramento de Madurez no cambia tu sangre ni tu forma, pero afila tu disciplina. Demuestra que mereces cargar más peso.",
+        "quest_400_inicio": "Desciende a la Mazmorra del Inframundo. Quien regresa con el Fragmento del Juramento Intacto se convierte en Blade Sovereign.",
+        "quest_400_cierre": "Ya no custodias una puerta: eres soberano de tu juramento. Las alas épicas aguardan en tu inventario y tu espada ya puede invocar Ruby Judgment."
+      },
+      "rival": {
+        "npc_id": "npc_sk_rival",
+        "nombre": "Ser Davor el Perjuro",
+        "desafio": "¿Todavía guardas una gota que sangra sola? Véndela o bébela; en duelo veremos si tu juramento detiene mi filo.",
+        "post_evolucion": "Así que sobreviviste a la Mazmorra... Bien. Al menos ahora no me aburrirás cuando crucemos espadas fuera de la Capital."
+      },
+      "cronista": {
+        "npc_id": "npc_sk_cronista",
+        "nombre": "Archivista Kora de la Guardia",
+        "lore_estirpe": "En la primera noche rodeamos la Gota sin tocarla. Por eso nuestro acero es negro: para no competir con su brillo.",
+        "dialogo_reset": "Anoto tu nueva vigilia en los anales. Tu evolución y tu juramento permanecen intactos; vuelve a despertar tus cortes paso a paso."
+      }
+    },
+    {
+      "clase_id": "dark_sage",
+      "mentor": {
+        "npc_id": "npc_ds_mentor",
+        "nombre": "Maestra Olenna de la Tinta",
+        "saludo_base": "No reces ante la Gota, aprendiz. Escúchala: cada pulso es una sílaba que el mundo aún no termina de pronunciar.",
+        "quest_150_inicio": "Baja a la Ciudad Sumergida por el Pergamino del Nombre Invertido. Quien soporta oír su nombre al revés despierta como Soul Sage.",
+        "quest_150_cierre": "Tu mente no se quebró bajo el agua. Guardé las alas de evolución en tu inventario; equiparlas es decisión tuya.",
+        "quest_220_madurez": "Esta prueba no transforma tu cuerpo, sino tu método. La madurez del sabio es saber callar antes de lanzar una frase.",
+        "quest_400_inicio": "Trae el Diagrama de las Ocho Heridas desde lo profundo de la Mazmorra. Solo un Archmage decide qué preguntas están prohibidas.",
+        "quest_400_cierre": "El diagrama está completo en tu memoria. Tus alas épicas descansan en tu mochila y ahora puedes abrir Eighth Wound."
+      },
+      "rival": {
+        "npc_id": "npc_ds_rival",
+        "nombre": "Escriba Malrik el Impaciente",
+        "desafio": "Olenna te enseña cautela porque le teme al punto final. Yo terminaré la frase aunque arda la biblioteca entera.",
+        "post_evolucion": "Te coronaste Archmage para censurarme... Veamos si tus barreras resisten una palabra sin freno."
+      },
+      "cronista": {
+        "npc_id": "npc_ds_cronista",
+        "nombre": "Bibliotecario Soren",
+        "lore_estirpe": "Estudiamos la herida del cielo como gramática. Ocho mapas, ocho cláusulas de una misma sentencia.",
+        "dialogo_reset": "Un nuevo capítulo del mismo volumen. Conservas tu título y tu historia; reescribe tus hechizos con más claridad que antes."
+      }
+    },
+    {
+      "clase_id": "elf_huntress",
+      "mentor": {
+        "npc_id": "npc_ef_mentor",
+        "nombre": "Rastreadora Liriel de la Raíz",
+        "saludo_base": "Pisa suave, hermana. La Selva Oscura recuerda cada nombre que entra sin pedir permiso.",
+        "quest_150_inicio": "Busca la Hoja de la Canción Viva en la Selva Oscura. Cuando el bosque te devuelva tu voz, caminarás como Elf Muse.",
+        "quest_150_cierre": "Tu arco ya no solo caza: inspira. Las alas de evolución están en tu inventario, listas solo cuando elijas portarlas.",
+        "quest_220_madurez": "El juramento de la Capital no cambia tu forma, pero te recuerda que la tregua también es equilibrio.",
+        "quest_400_inicio": "Lleva la Semilla de la Gota Viva de la Selva a la Capital sin que nadie la corrompa. Así nace una Elf Queen.",
+        "quest_400_cierre": "La raíz ya respira bajo la plaza. Toma tus alas épicas en tu mochila; el dosel de Queen's Canopy responde ahora a tu llamado."
+      },
+      "rival": {
+        "npc_id": "npc_ef_rival",
+        "nombre": "Cazadora Vexia Sin Permiso",
+        "desafio": "¿Pedir permiso a los árboles? La selva solo respeta a quien corta primero y pregunta después.",
+        "post_evolucion": "Reina del equilibrio... qué palabra tan dulce para esconder la flecha. Probemos quién tensa más rápido."
+      },
+      "cronista": {
+        "npc_id": "npc_ef_cronista",
+        "nombre": "Cantora Sylra",
+        "lore_estirpe": "Donde cayó la luz sobre el suelo húmedo germinaron árboles con memoria. Nosotras podamos lo que la selva no logra sanar.",
+        "dialogo_reset": "La savia vuelve a la raíz y brota más fuerte. Tu evolución y tus canciones quedan grabadas; despierta tus flechas de nuevo."
+      }
+    },
+    {
+      "clase_id": "ice_knight",
+      "mentor": {
+        "npc_id": "npc_ik_mentor",
+        "nombre": "Duelista Torin del Glaciar",
+        "saludo_base": "Respira despacio. Naciste templado en las Cumbres Heladas; si tu corazón se acelera demasiado, el fragmento se derrite.",
+        "quest_150_inicio": null,
+        "quest_150_cierre": null,
+        "quest_220_madurez": "No necesitas una evolución intermedia para demostrar templanza. Este juramento solo refuerza tu pulso.",
+        "quest_400_inicio": "Sube de las Cumbres Heladas hacia las Islas del Cielo y regresa con la Astilla del Pecho Helado. Rompe tu propio hielo y sobrevive como Frost Duelist.",
+        "quest_400_cierre": "Tu pecho resistió el quiebre sin perder la calma. Tus alas épicas están en tu inventario y Absolute Zero Oath ya obedece tu acero."
+      },
+      "rival": {
+        "npc_id": "npc_ik_rival",
+        "nombre": "Halvor el Corazón Detenido",
+        "desafio": "El mundo sangra porque se mueve demasiado. Congelarlo todo sería misericordia, pero tú prefieres el duelo.",
+        "post_evolucion": "Rompiste tu hielo para seguir latiendo. Al amanecer veremos si ese pulso aguanta el frío real."
+      },
+      "cronista": {
+        "npc_id": "npc_ik_cronista",
+        "nombre": "Vigía Freya de la Escarcha",
+        "lore_estirpe": "Antes de tocar tierra, un fragmento de la Gota quedó atrapado en la nieve eterna. De esa pausa nacieron nuestros duelistas.",
+        "dialogo_reset": "Grabo tu nueva vida en cristal. Tu evolución de Frost Duelist no se borra; templa de nuevo tus técnicas en combate."
+      }
+    },
+    {
+      "clase_id": "viking",
+      "mentor": {
+        "npc_id": "npc_vk_mentor",
+        "nombre": "Jarl Bjorn Colmillo Rojo",
+        "saludo_base": "Siéntate al fuego, hermano. En el Desierto de Ceniza los mapas mienten; solo la manada sabe qué camino sigue abierto.",
+        "quest_150_inicio": null,
+        "quest_150_cierre": null,
+        "quest_220_madurez": "Un guerrero del clan paga sus deudas con trabajo, no con promesas vacías. Cumple este juramento y vuelve más fuerte.",
+        "quest_400_inicio": "Atraviesa el Desierto de Ceniza y las Cumbres en noche sin luna por el Colmillo de la Noche Sin Luna. Si los lobos te reconocen, serás Wolf Emperor.",
+        "quest_400_cierre": "La manada aulló tu nombre. Dejé las alas épicas en tu mochila; recuerda que el lobo y las alas solo aparecen cuando tú los equipas. Ya puedes llamar Night of the Pack."
+      },
+      "rival": {
+        "npc_id": "npc_vk_rival",
+        "nombre": "Ulf el Sin Manada",
+        "desafio": "La manada vuelve blando al guerrero. Yo cazo solo y me quedo con el botín de las rutas.",
+        "post_evolucion": "Emperador de lobos... veremos si tus bestias espectrales te salvan cuando choquemos hacha contra hacha."
+      },
+      "cronista": {
+        "npc_id": "npc_vk_cronista",
+        "nombre": "Escalda Ragna",
+        "lore_estirpe": "Seguimos huellas de lobo entre ceniza y escarcha cuando nadie más se atrevía a cruzar. La soledad es nuestra única derrota.",
+        "dialogo_reset": "Otra saga comienza para el mismo nombre. Tu rango de clan y tu memoria siguen vivos; vuelve a ganarte cada grito de guerra."
+      }
+    },
+    {
+      "clase_id": "orc_brute",
+      "mentor": {
+        "npc_id": "npc_ob_mentor",
+        "nombre": "Forjador Grak Rompecadenas",
+        "saludo_base": "Cierra el puño y mira de frente. Nuestra primera ley es simple: no golpear al que no puede defenderse, salvo en guerra abierta.",
+        "quest_150_inicio": null,
+        "quest_150_cierre": null,
+        "quest_220_madurez": "La fuerza sin control es solo ruido de capataz. Pasa esta prueba de madurez para endurecer tu voluntad.",
+        "quest_400_inicio": "Baja a las minas del Volcán Infernal y arranca el Eslabón Roto del Cráter liberando primero a los tuyos. Así te alzas como Fist Tyrant.",
+        "quest_400_cierre": "Rompiste la cadena sin convertirte en carcelero. Tus alas épicas están guardadas en tu inventario y el suelo ya tiembla ante Tyrant Slam."
+      },
+      "rival": {
+        "npc_id": "npc_ob_rival",
+        "nombre": "Capataz Krag el Cruel",
+        "desafio": "Leyes de honor en un volcán... Qué desperdicio de músculo. El fuerte manda y el débil carga piedra.",
+        "post_evolucion": "Fist Tyrant... bonita cicatriz. Ven al cráter y demuestra si tus puños pesan más que mis cadenas."
+      },
+      "cronista": {
+        "npc_id": "npc_ob_cronista",
+        "nombre": "Anciano Tusk de Ceniza",
+        "lore_estirpe": "La luz de la Gota endureció nuestra piel en la roca hirviendo. Cada marca en los huesos recuerda a quien se levantó tras caer.",
+        "dialogo_reset": "Tallamos otra muesca en el hueso ancestral. No pierdes tu evolución ni tu historia; vuelve a forjar tus golpes desde cero."
+      }
+    },
+    {
+      "clase_id": "witch",
+      "mentor": {
+        "npc_id": "npc_wt_mentor",
+        "nombre": "Dama Morwen del Pacto",
+        "saludo_base": "Nada aquí es gratis, hija de la sombra. Lee bien cada línea antes de cobrar una deuda.",
+        "quest_150_inicio": "Recupera el Pacto de Tinta Viva en la Ciudad Sumergida. Si firmas con tu sangre sin ceder tu nombre, serás Blood Witch.",
+        "quest_150_cierre": "La tinta sigue fresca y tu nombre sigue siendo tuyo. Tus alas de evolución están en tu inventario, nunca atadas a tu espalda por la fuerza.",
+        "quest_220_madurez": "El juramento de la Capital no te transforma, pero equilibra tu balanza frente a las demás estirpes.",
+        "quest_400_inicio": "Desciende a la Mazmorra del Inframundo con el Sello de la Deuda Final. Mira dentro de la Gota y negocia de igual a igual para volver como Void Witch.",
+        "quest_400_cierre": "El vacío aceptó tus términos. Tus alas épicas descansan en tu mochila y el cuervo ya puede convocar a Raven Court."
+      },
+      "rival": {
+        "npc_id": "npc_wt_rival",
+        "nombre": "Cobradura Nera Sin Nombre",
+        "desafio": "¿Para qué conservar un nombre si puedes cambiarlo por poder inmediato? Tu prudencia te hará morir pobre.",
+        "post_evolucion": "Void Witch... lograste negociar sin venderte. Veremos cuánto dura tu saldo cuando crucemos maldiciones."
+      },
+      "cronista": {
+        "npc_id": "npc_wt_cronista",
+        "nombre": "Notaria Vespera",
+        "lore_estirpe": "Escuchamos lo que la Gota escondió bajo tierra. Cada muerto deja una cuenta abierta y nosotras decidimos si cobrar o perdonar.",
+        "dialogo_reset": "Saldo trasladado a una nueva vida. Tu evolución y tus pactos permanecen registrados; vuelve a despertar tus maldiciones por nivel."
+      }
+    }
+  ]
+}
