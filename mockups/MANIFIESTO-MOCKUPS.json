@@ -1,0 +1,318 @@
+{
+  "generado": "2026-12-18",
+  "nota": "Mockups propios Dripus en base64 porque el conector GitHub solo sube texto UTF-8. Reconstruir con reconstruir_mockups.py; verifica SHA256 de cada original.",
+  "archivos": [
+    {
+      "ruta_original": "mockups/mockup-personajes/media-generation-create-a-tall-vertical-charact-0-a6abf030-75fc-4c87-b264-02437c5cdcad.webp",
+      "bytes": 738102,
+      "sha256": "4c2c86ed9cde5b7eedcfa7fa035615ab1cec9e40586ad191f154ef045b5f37b9",
+      "ruta_b64": "mockups/mockup-personajes/media-generation-create-a-tall-vertical-charact-0-a6abf030-75fc-4c87-b264-02437c5cdcad.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockup-lore/media-generation-create-tall-vertical-lore-conc-0-22eecdab-9ba0-4a75-8637-4b7a23a589fe.webp",
+      "bytes": 1351034,
+      "sha256": "5545c4c358cf3395710647baa356dc0efee3c43f6bccc343acc992cfa465f118",
+      "ruta_b64": "mockups/mockup-lore/media-generation-create-tall-vertical-lore-conc-0-22eecdab-9ba0-4a75-8637-4b7a23a589fe.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockup-poderes/media-generation-create-a-tall-vertical-skills-0-334a6f31-cbf1-46d4-819d-7ae97fcd38a4.webp",
+      "bytes": 1422094,
+      "sha256": "1d98901f89966aa6bfe943552ab3d4922a95fad79776c6f15c96cdaf8e47b780",
+      "ruta_b64": "mockups/mockup-poderes/media-generation-create-a-tall-vertical-skills-0-334a6f31-cbf1-46d4-819d-7ae97fcd38a4.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockup-items/mockup-items-corregido-final.webp",
+      "bytes": 623984,
+      "sha256": "74a60bc601fc7ca89dd357c6e45912b795a5fdec9222023223eeaa87d56aeca2",
+      "ruta_b64": "mockups/mockup-items/mockup-items-corregido-final.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockup-viking/mockup-viking-wolf-emperor-final.webp",
+      "bytes": 832298,
+      "sha256": "402bd405a65b3147a8e512f4f2aa16b022b5d141c4b76b5327fd949aaf7b0910",
+      "ruta_b64": "mockups/mockup-viking/mockup-viking-wolf-emperor-final.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockup-sets-15/multicolor/dark-sage-15-sets-multicolor.webp",
+      "bytes": 734194,
+      "sha256": "044c61b3570bfb2b74b410549e4cad0726c7f5e5efb3e5f7204363ef31a32623",
+      "ruta_b64": "mockups/mockup-sets-15/multicolor/dark-sage-15-sets-multicolor.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockup-sets-15/multicolor/elf-huntress-15-sets-multicolor.webp",
+      "bytes": 737622,
+      "sha256": "b9c75de5020fa4caf39fa4fd2a282471bb6f57aa286400231a7a6733353c130c",
+      "ruta_b64": "mockups/mockup-sets-15/multicolor/elf-huntress-15-sets-multicolor.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockup-sets-15/multicolor/ice-knight-15-sets-multicolor.webp",
+      "bytes": 824768,
+      "sha256": "93f05ea72e15f8911af0441885bc869a15c893174bd84fb84bd374257fcf3b2a",
+      "ruta_b64": "mockups/mockup-sets-15/multicolor/ice-knight-15-sets-multicolor.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockup-sets-15/multicolor/orc-brute-15-sets-multicolor.webp",
+      "bytes": 3009312,
+      "sha256": "a52e77b08e3ec28b42c3b90368a23042721860dd2506d015b0e4b97c249d866c",
+      "ruta_b64": "mockups/mockup-sets-15/multicolor/orc-brute-15-sets-multicolor.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockup-sets-15/multicolor/shadow-knight-15-sets-multicolor.webp",
+      "bytes": 738796,
+      "sha256": "d48e055faa59976560ed6c4d3bffeabbc7c00417a1dbbf5ea1214f3b8d1c4c62",
+      "ruta_b64": "mockups/mockup-sets-15/multicolor/shadow-knight-15-sets-multicolor.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockup-sets-15/multicolor/viking-15-sets-multicolor.webp",
+      "bytes": 744188,
+      "sha256": "58586f2847be62f4e51efe333ae94bc1857e24b82e23689bd86b8db15ce87897",
+      "ruta_b64": "mockups/mockup-sets-15/multicolor/viking-15-sets-multicolor.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockup-sets-15/multicolor/witch-15-sets-multicolor.webp",
+      "bytes": 1904170,
+      "sha256": "da3d938a8c1221afe1c188daab1cae5109d95cbc092fd5e31468c9f21def533f",
+      "ruta_b64": "mockups/mockup-sets-15/multicolor/witch-15-sets-multicolor.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockup-sets-15/multicolor/hoja-7-razas-multicolor.jpg",
+      "bytes": 1068264,
+      "sha256": "5d1701c67f65aecc76d2be1a3e5e1ea47d94a6fb078bf2b257ec0df903ddb5b0",
+      "ruta_b64": "mockups/mockup-sets-15/multicolor/hoja-7-razas-multicolor.jpg.b64"
+    },
+    {
+      "ruta_original": "mockups/mockup-sets-15/kits-universales/kit-universal-eclipse-de-la-gota-7-personajes.webp",
+      "bytes": 678658,
+      "sha256": "abc3f849e8ea737357c200e7143db6a5e3c7f15b8b6a33bda3960c42605c5d5f",
+      "ruta_b64": "mockups/mockup-sets-15/kits-universales/kit-universal-eclipse-de-la-gota-7-personajes.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockup-sets-15/kits-universales/kit-universal-despertar-solar-alas-invisibles-7-personajes.webp",
+      "bytes": 1191026,
+      "sha256": "7e8e0acdb80aeab238f22484f7eae1e6906554a70e91f5a9cf3fed60fadae01d",
+      "ruta_b64": "mockups/mockup-sets-15/kits-universales/kit-universal-despertar-solar-alas-invisibles-7-personajes.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockup-sets-15/kits-universales/kit-universal-despertar-solar-alas-invisibles-animado.gif",
+      "bytes": 7054687,
+      "sha256": "50faab120fe60558353e42b085de3d718c4e4d6545b9c3d33d528d9072ec84a7",
+      "ruta_b64": "mockups/mockup-sets-15/kits-universales/kit-universal-despertar-solar-alas-invisibles-animado.gif.b64"
+    },
+    {
+      "ruta_original": "mockups/mockup-sets-15/kits-universales/kit-universal-despertar-solar-7-personajes.webp",
+      "bytes": 1185408,
+      "sha256": "1a0f6759abb4acf75fe0f0356082e13438bb3ce567caffe68cdd91847945e546",
+      "ruta_b64": "mockups/mockup-sets-15/kits-universales/kit-universal-despertar-solar-7-personajes.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockup-sets-15/mejora-0-a-13-excelente.webp",
+      "bytes": 906828,
+      "sha256": "7716c9c883534b3984f675c0adf01d54756e7fefeeb54f88161931847801bcc8",
+      "ruta_b64": "mockups/mockup-sets-15/mejora-0-a-13-excelente.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockup-sets-15/viking-15-sets-plus13.webp",
+      "bytes": 506162,
+      "sha256": "5f9409d0085ab5daf600ba61e0002d42b3cd1ca0acf5a18ad7a43be91842935d",
+      "ruta_b64": "mockups/mockup-sets-15/viking-15-sets-plus13.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockup-sets-15/INDICE.md",
+      "bytes": 5541,
+      "sha256": "5ed8dbb8634e55f1443509faf58899c253685eb6a45e5306d8ed7d835c2403f0",
+      "ruta_b64": "mockups/mockup-sets-15/INDICE.md.b64"
+    },
+    {
+      "ruta_original": "mockups/mockups-completos/01-mapas-eventos-pvp-reset.webp",
+      "bytes": 1794052,
+      "sha256": "7e627c977df46b3d5e39f803a716c0f966bff723f156bcdf15e4c39dfd7325bd",
+      "ruta_b64": "mockups/mockups-completos/01-mapas-eventos-pvp-reset.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockups-completos/03-items-alas-mascotas.webp",
+      "bytes": 1010442,
+      "sha256": "5ad4910b6d4ec77babbcfd796a6216eec222643faf39cddad507737dd7f14d0d",
+      "ruta_b64": "mockups/mockups-completos/03-items-alas-mascotas.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockups-completos/07-items-elf-ice.webp",
+      "bytes": 1148224,
+      "sha256": "bb8b5d0038e7fd1da9c10f1c1773b3a60da97c1841e5f637561d4b118fa5294d",
+      "ruta_b64": "mockups/mockups-completos/07-items-elf-ice.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockups-completos/corregidos/02-monstruos-bosses-npc-corregido.webp",
+      "bytes": 678184,
+      "sha256": "be50554f87d321a15c3f818c204322fde968d188e053c4ee1ec83ad1e8ddd84a",
+      "ruta_b64": "mockups/mockups-completos/corregidos/02-monstruos-bosses-npc-corregido.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockups-completos/corregidos/04-poderes-10-por-clase-corregido.webp",
+      "bytes": 1084394,
+      "sha256": "c0c29ae9dad97a968524aed115798f138fce226b6b9af0e25b9db8d1bee136df",
+      "ruta_b64": "mockups/mockups-completos/corregidos/04-poderes-10-por-clase-corregido.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockups-completos/corregidos/06-items-viking-orc-witch-generales-corregido.webp",
+      "bytes": 869784,
+      "sha256": "a5132d8aa7658e2b78609246bbd1e0dff794c9577cfa6f97ac8c783d8b5fffe5",
+      "ruta_b64": "mockups/mockups-completos/corregidos/06-items-viking-orc-witch-generales-corregido.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockups-completos/INDICE-MOCKUPS.md",
+      "bytes": 5389,
+      "sha256": "231a44b36e4e4b6441cceaf5e3f7af7332e60dd3258feee77231ae2db10e0e14",
+      "ruta_b64": "mockups/mockups-completos/INDICE-MOCKUPS.md.b64"
+    },
+    {
+      "ruta_original": "mockups/identidad/hoja-identidad-dripus.png",
+      "bytes": 2834221,
+      "sha256": "1bc84e3c22053723fc0e6fa95b72e020e9513641aa23bb9ff92a56ac019e0d28",
+      "ruta_b64": "mockups/identidad/hoja-identidad-dripus.png.b64"
+    },
+    {
+      "ruta_original": "mockups/identidad/logo-dripus.png",
+      "bytes": 1153339,
+      "sha256": "41dc87e26830ab208b8fcbd7d32f8177adfef8d132ae109017118714e50dabbc",
+      "ruta_b64": "mockups/identidad/logo-dripus.png.b64"
+    },
+    {
+      "ruta_original": "mockups/identidad/emblema-gota-rubi.png",
+      "bytes": 1159168,
+      "sha256": "8af6adbb02b497ee3b56d4e1c7f5cc7af4b3e474ee47499aafa35256e7b410c7",
+      "ruta_b64": "mockups/identidad/emblema-gota-rubi.png.b64"
+    },
+    {
+      "ruta_original": "mockups/monstruos-referencias/arana_gigante.webp",
+      "bytes": 571492,
+      "sha256": "9d9c0ee0eaf03100fd4cdf762522af9d8017f60d66998568f46a8374e740e8d4",
+      "ruta_b64": "mockups/monstruos-referencias/arana_gigante.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/monstruos-referencias/arquero_esqueleto.webp",
+      "bytes": 421458,
+      "sha256": "966cd6a53e1a0f7e55122d9bfb95fc24589632ae51488bb4e99b80c95ad93ffc",
+      "ruta_b64": "mockups/monstruos-referencias/arquero_esqueleto.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/monstruos-referencias/caballero_esqueleto.webp",
+      "bytes": 648968,
+      "sha256": "dce049ab70b1b8721f1a134faa4839efb4321c6fdf55fce275d8b3754400923b",
+      "ruta_b64": "mockups/monstruos-referencias/caballero_esqueleto.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/monstruos-referencias/dragon_joven.webp",
+      "bytes": 440828,
+      "sha256": "083fd726ef0719f23a3a99051e6ee75c8190e338dd64f15f6604071dd77730a8",
+      "ruta_b64": "mockups/monstruos-referencias/dragon_joven.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/monstruos-referencias/escorpion_gigante.webp",
+      "bytes": 551710,
+      "sha256": "f6a3bd69c750c7f7d9be53efda26603d9a6e1710860f6e30c6754633915d17a5",
+      "ruta_b64": "mockups/monstruos-referencias/escorpion_gigante.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/monstruos-referencias/goblin.webp",
+      "bytes": 396152,
+      "sha256": "0e432ef2887d1a1df6ea45b32e23b56d933f0d9c9887f675730a1e72d48000b2",
+      "ruta_b64": "mockups/monstruos-referencias/goblin.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/monstruos-referencias/golem_lava.webp",
+      "bytes": 652002,
+      "sha256": "281dc846c93a8546516c3b1dcff16f26b714795d10c2e272099cd9310fe64291",
+      "ruta_b64": "mockups/monstruos-referencias/golem_lava.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/monstruos-referencias/golem_piedra.webp",
+      "bytes": 729952,
+      "sha256": "239eb825ea541524387b444f6358d61ef13a64cf2e15158be2e3d3524afffe3e",
+      "ruta_b64": "mockups/monstruos-referencias/golem_piedra.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/monstruos-referencias/guardia.webp",
+      "bytes": 499560,
+      "sha256": "a16a39f5505b29a3ee905e8e87a6e03ad10cda103e5df6d2923753fa91207389",
+      "ruta_b64": "mockups/monstruos-referencias/guardia.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/monstruos-referencias/herrero.webp",
+      "bytes": 506370,
+      "sha256": "c6d8d21bb15353cc5197c579fee7d21482f5fa33b3c61ce3d20902cb58983ea2",
+      "ruta_b64": "mockups/monstruos-referencias/herrero.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/monstruos-referencias/hombre_lobo.webp",
+      "bytes": 461604,
+      "sha256": "1732f684cc915bc1bcedcd243784712e7f3412b8129ac7580d78e565eee31be9",
+      "ruta_b64": "mockups/monstruos-referencias/hombre_lobo.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/monstruos-referencias/mercader.webp",
+      "bytes": 592394,
+      "sha256": "22962256a3040299147766b53d72b0b04f4533968191d2610867f9707983ba6e",
+      "ruta_b64": "mockups/monstruos-referencias/mercader.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/monstruos-referencias/minotauro.webp",
+      "bytes": 513374,
+      "sha256": "e72cf2c61cd52459ee79e3d455096ee43c8d481a7af130474d2a053a7f916bde",
+      "ruta_b64": "mockups/monstruos-referencias/minotauro.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/monstruos-referencias/murcielago_gigante.webp",
+      "bytes": 328512,
+      "sha256": "5dff52ea2ff4555d6837b354727a3080ae804796da0050bd9d61bd0debdb692d",
+      "ruta_b64": "mockups/monstruos-referencias/murcielago_gigante.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/monstruos-referencias/ogro.webp",
+      "bytes": 615156,
+      "sha256": "68f8a10de678cab3fd8d697dc33598ade262fb6bfa28c2abe75812c56056bdf2",
+      "ruta_b64": "mockups/monstruos-referencias/ogro.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/monstruos-referencias/orco_guerrero.webp",
+      "bytes": 539336,
+      "sha256": "a7ffa9223b459b7c4b9e99f1b67adbd70b5d31aec67cabcc6357a09fecbd60d0",
+      "ruta_b64": "mockups/monstruos-referencias/orco_guerrero.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/monstruos-referencias/sacerdote.webp",
+      "bytes": 593854,
+      "sha256": "21ee8570221aeb2e41a70af33d4066e621d9621d8e72c9341f26861166292936",
+      "ruta_b64": "mockups/monstruos-referencias/sacerdote.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/monstruos-referencias/slime.webp",
+      "bytes": 483688,
+      "sha256": "3f102f4738a252fa3eeb935349ddfb8187df7d82d7e45239cc2a36b3985d6ca4",
+      "ruta_b64": "mockups/monstruos-referencias/slime.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/monstruos-referencias/trol.webp",
+      "bytes": 545780,
+      "sha256": "d530352fe0d01654281e2ab6e2fee846d1d543f90b193255c1444c25433b3cb1",
+      "ruta_b64": "mockups/monstruos-referencias/trol.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/monstruos-referencias/vampiro.webp",
+      "bytes": 578678,
+      "sha256": "907e90c6b5ffa1fe5be471e9cb4bdf849f17a354b0989b323b27436a5da32b33",
+      "ruta_b64": "mockups/monstruos-referencias/vampiro.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/referencias/ciudad-plaza-ui.jpg",
+      "bytes": 496657,
+      "sha256": "49a4091a38ac754b805a06ed6e1d753241389e6cf4959f5364451183344ebd7e",
+      "ruta_b64": "mockups/referencias/ciudad-plaza-ui.jpg.b64"
+    },
+    {
+      "ruta_original": "mockups/referencias/personajes-evolucion-alas.jpg",
+      "bytes": 198695,
+      "sha256": "9cb5850142f83729ad996f926eac66092e475a6b8af6d3cce2afe3f713da05cc",
+      "ruta_b64": "mockups/referencias/personajes-evolucion-alas.jpg.b64"
+    }
+  ]
+}
