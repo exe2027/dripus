@@ -1,0 +1,14 @@
+{
+  "generado": "2026-12-19T22:06:28+00:00",
+  "source": "C:\\Users\\2026\\Desktop\\dripus\\MuMain",
+  "dest": "C:\\Users\\2026\\Desktop\\dripus\\respaldo-antes-opencode-20261219\\MuMain",
+  "appdata_source": "C:\\Users\\2026\\AppData\\Roaming\\MuMain",
+  "appdata_dest": "C:\\Users\\2026\\Desktop\\dripus\\respaldo-antes-opencode-20261219\\AppData-MuMain",
+  "archivos": 15240,
+  "archivos_verificados": 15240,
+  "bytes": 4242304182,
+  "errores": [],
+  "sha256_agregado": "e24546796533037c3f4cedf1f6e94c07570a42c9c057940ae9cd7e0bcf1e176a",
+  "segundos": 577.0,
+  "verificado": true
+}
