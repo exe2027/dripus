@@ -327,6 +327,61 @@
       "bytes": 198695,
       "sha256": "9cb5850142f83729ad996f926eac66092e475a6b8af6d3cce2afe3f713da05cc",
       "ruta_b64": "mockups/referencias/personajes-evolucion-alas.jpg.b64"
+    },
+    {
+      "ruta_original": "mockups/mockup-sets-15/multicolor-con-cascos/INDICE.md",
+      "bytes": 2420,
+      "sha256": "41630f67ff1e0fad68e0da32afabed0f512a0a027c2affe48faf43fd5a167e04",
+      "ruta_b64": "mockups/mockup-sets-15/multicolor-con-cascos/INDICE.md.b64"
+    },
+    {
+      "ruta_original": "mockups/mockup-sets-15/multicolor-con-cascos/dark-sage-15-sets-multicolor-con-cascos.webp",
+      "bytes": 412094,
+      "sha256": "0125a257e3b4a701235d4229683bfda322c008fbb8764860273f7142bdd17928",
+      "ruta_b64": "mockups/mockup-sets-15/multicolor-con-cascos/dark-sage-15-sets-multicolor-con-cascos.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockup-sets-15/multicolor-con-cascos/elf-huntress-15-sets-multicolor-con-cascos.webp",
+      "bytes": 423714,
+      "sha256": "7b15ef356febe8d75b7bdfdbfc56831705c99734145796c1755945b64cfed221",
+      "ruta_b64": "mockups/mockup-sets-15/multicolor-con-cascos/elf-huntress-15-sets-multicolor-con-cascos.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockup-sets-15/multicolor-con-cascos/hoja-7-razas-multicolor-con-cascos.jpg",
+      "bytes": 956681,
+      "sha256": "9072bca1ebdee31ecd4c22427821c1af6d709484e42172500a5d7c84ace9d3b8",
+      "ruta_b64": "mockups/mockup-sets-15/multicolor-con-cascos/hoja-7-razas-multicolor-con-cascos.jpg.b64"
+    },
+    {
+      "ruta_original": "mockups/mockup-sets-15/multicolor-con-cascos/ice-knight-15-sets-multicolor-con-cascos.webp",
+      "bytes": 500818,
+      "sha256": "62ac7986df58ae71a2c8d1ce2cd55f10c640cc00a8c39e267df1a4108f6c4a15",
+      "ruta_b64": "mockups/mockup-sets-15/multicolor-con-cascos/ice-knight-15-sets-multicolor-con-cascos.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockup-sets-15/multicolor-con-cascos/orc-brute-15-sets-multicolor-con-cascos.webp",
+      "bytes": 608038,
+      "sha256": "22a77994f01dd72a0a849a2a68fc183501d378fad70f176b9835263b98953639",
+      "ruta_b64": "mockups/mockup-sets-15/multicolor-con-cascos/orc-brute-15-sets-multicolor-con-cascos.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockup-sets-15/multicolor-con-cascos/shadow-knight-15-sets-multicolor-con-cascos.webp",
+      "bytes": 531196,
+      "sha256": "22167c7cddaa56a1d2f853b94b37bfbc9a9033e60c5bc4b69a5f2421c05fd625",
+      "ruta_b64": "mockups/mockup-sets-15/multicolor-con-cascos/shadow-knight-15-sets-multicolor-con-cascos.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockup-sets-15/multicolor-con-cascos/viking-15-sets-multicolor-con-cascos.webp",
+      "bytes": 619756,
+      "sha256": "ddd0c6268f135d5fd5c7b49bfac0ddb9c1dfebb28da8b6588914c7afeee937aa",
+      "ruta_b64": "mockups/mockup-sets-15/multicolor-con-cascos/viking-15-sets-multicolor-con-cascos.webp.b64"
+    },
+    {
+      "ruta_original": "mockups/mockup-sets-15/multicolor-con-cascos/witch-15-sets-multicolor-con-cascos.webp",
+      "bytes": 393122,
+      "sha256": "437d9848fd34f2946bf085467d60c5408b39bb4f50b7cda914fe96987a2dca34",
+      "ruta_b64": "mockups/mockup-sets-15/multicolor-con-cascos/witch-15-sets-multicolor-con-cascos.webp.b64"
     }
-  ]
+  ],
+  "actualizacion": "2026-12-18 noche: multicolor-con-cascos (105/105 con casco, aprobado) reemplaza a multicolor sin cascos como version canonica de sets."
 }

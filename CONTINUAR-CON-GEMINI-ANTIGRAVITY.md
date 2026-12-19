@@ -269,3 +269,16 @@ Para verlos tal cual: `python mockups/reconstruir_mockups.py`
 debe imprimir `OK 52/52`). Detalle en `mockups/README-MOCKUPS.md`.
 Los videos y el paquete completo de 23 partes siguen pendientes de
 subida por navegador. Ramas `gemini/*` no fueron tocadas.
+
+## Actualizacion 2026-12-18 noche 2: sets CON CASCOS (canonicos)
+
+El dueno noto que en las hojas de sets faltaban los cascos (Viking 15/15
+sin casco, Orc/Witch casi todos). La version corregida y aprobada
+(«Ok perfecto», 105/105 figuras con la pieza de cabeza de su set) esta en
+`main` bajo `mockups/mockup-sets-15/multicolor-con-cascos/` (.b64, como
+el resto). REEMPLAZA a `mockups/mockup-sets-15/multicolor/` como version
+canonica/vigente de sets; la sin cascos queda superada, no usarla.
+
+Reconstruir todo: `python mockups/reconstruir_mockups.py` debe imprimir
+ahora `OK 61/61` (52 anteriores + 8 imagenes con cascos + su INDICE.md).
+Ramas `gemini/*` no fueron tocadas.

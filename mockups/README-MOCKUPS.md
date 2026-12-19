@@ -11,7 +11,7 @@ python mockups/reconstruir_mockups.py
 ```
 
 Decodifica cada `.b64` a su imagen original y verifica SHA256 contra
-`MANIFIESTO-MOCKUPS.json` (52 archivos). Si imprime `OK 52/52`,
+`MANIFIESTO-MOCKUPS.json` (61 archivos). Si imprime `OK 61/61`,
 los mockups quedaron identicos a los locales.
 
 ## Contenido
@@ -20,7 +20,11 @@ los mockups quedaron identicos a los locales.
 - `mockup-lore/` mockup lore aprobado, Gota de Rubi y 8 mapas
 - `mockup-poderes/` 10 poderes por clase
 - `mockup-items/` items corregido final; `mockup-viking/` Viking/Wolf Emperor final
-- `mockup-sets-15/multicolor/` 15 sets multicolor por raza (7 razas, aprobados)
+- `mockup-sets-15/multicolor-con-cascos/` VERSION CANONICA de sets: 15 sets
+  multicolor por raza (7 razas) con la pieza de cabeza del set puesta
+  (105/105 con casco; aprobado por el dueno 2026-12-18, «Ok perfecto»).
+- `mockup-sets-15/multicolor/` SUPERADA: misma serie sin cascos (faltaban
+  en Viking 15/15, Orc/Witch casi todos). No usar como vigente.
 - `mockup-sets-15/kits-universales/` Eclipse de la Gota y Despertar Solar
   (alas invisibles + aura + circulo, webp y gif animado; la hoja de armadura
   naranja/azul es variante opcional superada como definicion)
