@@ -84,3 +84,13 @@ En vez de eso:
 2. Entrega **capturas de cerca** de ambos: selección de personaje y caminando en el mundo, donde se lean rostro, manos, pantalón, botas y pies.
 3. Valida imagen por imagen contra el mockup y di qué defectos quedan, sin redondear.
 4. **No repliques a las demás clases hasta el sí del dueño** tras ver esa comparación.
+
+## Regla general (2026-12-18 23:55): reemplazar sobre la plantilla, no empezar de cero
+
+En **todo** Dripus se trabaja reemplazando sobre la plantilla, no empezando de cero: personajes, armas, sets, escudos, alas, joyas, skills/poderes, monstruos, NPC, mapas, eventos, interfaz y audio.
+
+- **Heredar de la plantilla:** mecánica, IDs internos, rig, animación, calce de equipo, tamaños/proporciones, efectos base, tiempos y estructura que ya funciona en cliente.
+- **Reemplazar por identidad Dripus:** textura y, si hace falta, modelo por piezas separadas; nombre visible, lore, colores/materiales, iconos, sonido, textos e interfaz, según los mockups y planes del repo.
+- **Desde cero solo** si la plantilla no sirve para ese frente o rompe una regla cerrada (por ejemplo túnica larga en Dark Sage/Witch, alas/arma pegados, set sin casco). En ese caso justifícalo **antes** en tu informe y en el commit, no después.
+- **No copiar el diseño MU/Webzen** ni subir Data ajena al repo: lo heredado es estructura/mecánica local de prototipo; los assets finales deben ser propios de Dripus.
+- **Validar en cliente real, imagen por imagen**, contra mockup/plan antes de mostrar o dar por listo. **Piloto primero, masa después**: un frente aprobado por el dueño antes de replicarlo a todo el catálogo.
