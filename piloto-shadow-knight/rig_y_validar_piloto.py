@@ -110,77 +110,302 @@ def load_raw_obj_exact(obj_path: Path, name: str, target_dim: float, fit_axis: s
     return obj
 
 
-def apply_projected_ref_texture(obj, input_png: Path, mat_name: str, metallic=0.22, roughness=0.48):
-    """Proyecta ortográficamente la imagen frontal limpia (*_input.png de rembg/TripoSR,
-    donde el foreground ocupa 85% centrado) sobre UVs XZ del personaje/ítem, obteniendo
-    rostro nítido, marcas faciales, costuras y filigrana real.
+def dilate_rgb_over_mask(rgb: np.ndarray, valid_mask: np.ndarray, iters: int = 18) -> np.ndarray:
+    """Rellena píxeles de fondo/halo gris propagando el color RGB de los píxeles
+    válidos más cercanos (8 vecinos), eliminando halo gris en dedos y talones.
     """
-    # Usar bpy.data.images + numpy (sin depender de PIL dentro de Blender)
+    out = rgb.copy()
+    valid = valid_mask.copy()
+    h, w, _ = out.shape
+    shifts = [(-1, 0), (1, 0), (0, -1), (0, 1), (-1, -1), (-1, 1), (1, -1), (1, 1)]
+    for _ in range(iters):
+        if valid.all():
+            break
+        acc = np.zeros_like(out)
+        cnt = np.zeros((h, w), dtype=np.float32)
+        for dy, dx in shifts:
+            src_y0 = max(0, -dy); src_y1 = h - max(0, dy)
+            src_x0 = max(0, -dx); src_x1 = w - max(0, dx)
+            dst_y0 = max(0, dy);  dst_y1 = h - max(0, -dy)
+            dst_x0 = max(0, dx);  dst_x1 = w - max(0, -dx)
+            mv = valid[src_y0:src_y1, src_x0:src_x1]
+            acc[dst_y0:dst_y1, dst_x0:dst_x1][mv] += out[src_y0:src_y1, src_x0:src_x1][mv]
+            cnt[dst_y0:dst_y1, dst_x0:dst_x1][mv] += 1.0
+        fill = (~valid) & (cnt > 0)
+        if not fill.any():
+            break
+        out[fill] = acc[fill] / cnt[fill, None]
+        valid[fill] = True
+    return out
+
+
+def erode_mask_1px(mask: np.ndarray) -> np.ndarray:
+    m = mask.copy()
+    for dy, dx in ((-1, 0), (1, 0), (0, -1), (0, 1)):
+        shifted = np.zeros_like(mask)
+        src_y0 = max(0, -dy); src_y1 = mask.shape[0] - max(0, dy)
+        src_x0 = max(0, -dx); src_x1 = mask.shape[1] - max(0, dx)
+        dst_y0 = max(0, dy);  dst_y1 = mask.shape[0] - max(0, -dy)
+        dst_x0 = max(0, dx);  dst_x1 = mask.shape[1] - max(0, -dx)
+        shifted[dst_y0:dst_y1, dst_x0:dst_x1] = mask[src_y0:src_y1, src_x0:src_x1]
+        m &= shifted
+    return m
+
+
+def _resample_nearest(arr: np.ndarray, out_h: int, out_w: int) -> np.ndarray:
+    sh, sw = arr.shape[:2]
+    ys = np.clip((np.linspace(0, sh - 1, out_h)).astype(np.int32), 0, sh - 1)
+    xs = np.clip((np.linspace(0, sw - 1, out_w)).astype(np.int32), 0, sw - 1)
+    return arr[ys[:, None], xs[None, :]]
+
+
+def _paint_back_half(front_512: np.ndarray, mat_name: str, rng_seed: int = 42) -> np.ndarray:
+    """Construye la mitad trasera (512x1024, coords Blender v=0 abajo, v=1 arriba)
+    conservando contornos exactos de brazos/manos/piernas/botas de la silueta frontal,
+    pero pintando:
+      - Cabello negro/oscuro con mechas en toda la parte trasera de la cabeza y nuca.
+      - Espalda dorsal limpia (placas oscuras, costura de columna, sin rubí ni hebilla frontal).
+      - Cinturón trasero liso y corvas oscuras detrás de las rodillas.
+    """
+    rng = np.random.default_rng(rng_seed)
+    H, W = front_512.shape[0], front_512.shape[1]  # 1024, 512
+    back = front_512.copy()
+
+    # Paleta coherente por evolución
+    if "sovereign" in mat_name:
+        base_dark = np.array([0.095, 0.090, 0.095], dtype=np.float32)
+        plate_mid = np.array([0.165, 0.150, 0.145], dtype=np.float32)
+        trim_col  = np.array([0.62, 0.49, 0.27], dtype=np.float32)
+        hair_dark = np.array([0.055, 0.048, 0.052], dtype=np.float32)
+        hair_hi   = np.array([0.145, 0.125, 0.132], dtype=np.float32)
+        belt_col  = np.array([0.18, 0.13, 0.10], dtype=np.float32)
+    elif "warden" in mat_name:
+        base_dark = np.array([0.115, 0.105, 0.110], dtype=np.float32)
+        plate_mid = np.array([0.21, 0.185, 0.175], dtype=np.float32)
+        trim_col  = np.array([0.46, 0.14, 0.13], dtype=np.float32)
+        hair_dark = np.array([0.065, 0.055, 0.058], dtype=np.float32)
+        hair_hi   = np.array([0.165, 0.138, 0.142], dtype=np.float32)
+        belt_col  = np.array([0.20, 0.13, 0.11], dtype=np.float32)
+    else:
+        base_dark = np.array([0.115, 0.100, 0.095], dtype=np.float32)
+        plate_mid = np.array([0.225, 0.175, 0.145], dtype=np.float32)
+        trim_col  = np.array([0.34, 0.26, 0.20], dtype=np.float32)
+        hair_dark = np.array([0.065, 0.052, 0.048], dtype=np.float32)
+        hair_hi   = np.array([0.165, 0.132, 0.118], dtype=np.float32)
+        belt_col  = np.array([0.21, 0.14, 0.10], dtype=np.float32)
+
+    vv = np.linspace(0.0, 1.0, H, dtype=np.float32)[:, None]  # 0 abajo, 1 arriba
+    uu = np.linspace(0.0, 1.0, W, dtype=np.float32)[None, :]  # 0 izq, 1 der
+    dx = np.abs(uu - 0.5)
+
+    # Ruido fino vertical de tela/cabello/cuero
+    grain_x = rng.normal(0.0, 1.0, (1, W)).astype(np.float32)
+    grain_xy = rng.normal(0.0, 1.0, (H, W)).astype(np.float32)
+    # Suavizar ligeramente en X y Y
+    strand = 0.65 * grain_x + 0.35 * grain_xy
+    strand = np.clip(0.5 + 0.25 * strand + 0.12 * np.sin(uu * 240.0 + vv * 8.0), 0.0, 1.0)
+
+    # 1. Oscurecer ligeramente la base completa para aspecto trasero coherente (manteniendo manos claras)
+    lum = 0.299 * back[:, :, 0] + 0.587 * back[:, :, 1] + 0.114 * back[:, :, 2]
+    is_skin_hand = (vv < 0.56) & (vv > 0.34) & (dx > 0.28) & (back[:, :, 0] > back[:, :, 2] + 0.05) & (lum > 0.20)
+    dark_factor = np.where(is_skin_hand, 0.94, 0.80)[:, :, None]
+    back = np.clip(back * dark_factor, 0.0, 1.0)
+
+    # 2. CABEZA Y NUCA (v > 0.815): cubrir TODO el cráneo trasero y nuca con cabello oscuro texturizado
+    # (el cuello bajo en v in [0.785..0.82] recibe transición sombreada sin rubí ni cara)
+    hair_grad = np.clip((vv - 0.815) / 0.14, 0.0, 1.0)
+    hair_rgb = (
+        hair_dark[None, None, :] * (1.0 - strand[:, :, None] * 0.72)
+        + hair_hi[None, None, :] * (strand[:, :, None] * 0.72)
+    )
+    # Mechas más iluminadas en la coronilla
+    crown = np.exp(-((vv - 0.94) / 0.06) ** 2) * np.exp(-((dx) / 0.14) ** 2)
+    hair_rgb = np.clip(hair_rgb + crown[:, :, None] * 0.075, 0.0, 1.0)
+    hair_mask = np.clip((vv - 0.810) / 0.028, 0.0, 1.0) * np.clip((0.28 - dx) / 0.05, 0.0, 1.0)
+    # Cero piel / cero rubí: forzar 100% cabello desde v >= 0.832 en toda la anchura de la cabeza
+    hair_mask = np.where((vv >= 0.830) & (dx <= 0.24), 1.0, hair_mask)
+    back = back * (1.0 - hair_mask[:, :, None]) + hair_rgb * hair_mask[:, :, None]
+
+    # Nuca / cuello oscuro (elimina barba/mentón/rubí si algo filtró en [0.785..0.828])
+    nape_col = np.array([0.36, 0.25, 0.20], dtype=np.float32) * (0.70 + 0.20 * hair_grad[:, :, None])
+    nape_mask = (
+        np.clip((vv - 0.778) / 0.015, 0.0, 1.0)
+        * np.clip((0.832 - vv) / 0.018, 0.0, 1.0)
+        * np.clip((0.125 - dx) / 0.028, 0.0, 1.0)
+    )
+    back = back * (1.0 - nape_mask[:, :, None]) + nape_col * nape_mask[:, :, None]
+
+    # 3. TORSO TRASERO (v in [0.47..0.785], dx < 0.255): placas dorsales oscuras limpias, costura espinal
+    torso_h = np.clip((vv - 0.48) / 0.28, 0.0, 1.0)
+    # Sombreado anatómico de omóplatos
+    scapula = np.exp(-((vv - 0.695) / 0.065) ** 2) * np.exp(-((dx - 0.105) / 0.065) ** 2)
+    spine_groove = np.exp(-(dx / 0.012) ** 2)
+    quilt = 0.03 * np.sin((vv * 22.0 + dx * 22.0) * math.pi) * np.sin((vv * 22.0 - dx * 22.0) * math.pi)
+    torso_rgb = (
+        base_dark[None, None, :]
+        + (plate_mid - base_dark)[None, None, :] * (0.45 * torso_h + 0.55 * scapula)[:, :, None]
+        + quilt[:, :, None] * 0.45
+    )
+    torso_rgb *= (1.0 - 0.42 * spine_groove[:, :, None])
+    # Costura/ribete dorsal sobrio por evolución (sin rubí ni hebilla frontal!)
+    spine_trim = np.exp(-((dx - 0.015) / 0.005) ** 2) * ((vv > 0.51) & (vv < 0.77))
+    shoulder_yoke = np.exp(-((vv - 0.745 + dx * 0.12) / 0.008) ** 2) * (dx < 0.24)
+    waist_seam = np.exp(-((vv - 0.525) / 0.007) ** 2) * (dx < 0.22)
+    trim_mask = np.clip(0.65 * spine_trim + 0.75 * shoulder_yoke + 0.60 * waist_seam, 0.0, 1.0)
+    torso_rgb = torso_rgb * (1.0 - trim_mask[:, :, None]) + trim_col[None, None, :] * trim_mask[:, :, None]
+    # Cuello de la armadura arriba (v in [0.768..0.790])
+    collar_mask = np.clip((vv - 0.766) / 0.008, 0.0, 1.0) * np.clip((0.795 - vv) / 0.008, 0.0, 1.0) * np.clip((0.15 - dx) / 0.03, 0.0, 1.0)
+    torso_rgb = torso_rgb * (1.0 - collar_mask[:, :, None]) + (plate_mid * 0.78)[None, None, :] * collar_mask[:, :, None]
+
+    # Máscara suave sobre el torso delantero (deja intactas mangas laterales y brazos!)
+    torso_w = np.where(vv > 0.66, 0.24, np.where(vv > 0.55, 0.20, 0.215))
+    torso_mask = (
+        np.clip((vv - 0.485) / 0.025, 0.0, 1.0)
+        * np.clip((0.790 - vv) / 0.020, 0.0, 1.0)
+        * np.clip((torso_w - dx) / 0.032, 0.0, 1.0)
+    )
+    back = back * (1.0 - torso_mask[:, :, None]) + np.clip(torso_rgb, 0.0, 1.0) * torso_mask[:, :, None]
+
+    # 4. CINTURÓN TRASERO LISO (v in [0.468..0.510], sin hebilla frontal!)
+    belt_shade = 0.85 + 0.25 * np.exp(-((vv - 0.489) / 0.012) ** 2)
+    belt_rgb = belt_col[None, None, :] * belt_shade[:, :, None]
+    belt_rivet = np.exp(-((vv - 0.489) / 0.004) ** 2) * (
+        np.exp(-((dx - 0.06) / 0.005) ** 2) + np.exp(-((dx - 0.14) / 0.005) ** 2)
+    )
+    belt_rgb = belt_rgb * (1.0 - 0.7 * belt_rivet[:, :, None]) + trim_col[None, None, :] * (0.7 * belt_rivet[:, :, None])
+    belt_mask = (
+        np.clip((vv - 0.466) / 0.008, 0.0, 1.0)
+        * np.clip((0.512 - vv) / 0.008, 0.0, 1.0)
+        * np.clip((0.205 - dx) / 0.025, 0.0, 1.0)
+    )
+    back = back * (1.0 - belt_mask[:, :, None]) + np.clip(belt_rgb, 0.0, 1.0) * belt_mask[:, :, None]
+
+    # 5. FALDÓN TRASERO DE LA TÚNICA (v in [0.39..0.468]): cuero/placa lisa con abertura central trasera
+    skirt_rgb = base_dark[None, None, :] * 1.06 + (plate_mid - base_dark)[None, None, :] * 0.25 + quilt[:, :, None] * 0.30
+    skirt_slit = np.exp(-(dx / 0.010) ** 2)
+    skirt_hem = np.exp(-((vv - 0.402) / 0.006) ** 2)
+    skirt_rgb *= (1.0 - 0.55 * skirt_slit[:, :, None])
+    skirt_rgb = skirt_rgb * (1.0 - 0.65 * skirt_hem[:, :, None]) + trim_col[None, None, :] * (0.65 * skirt_hem[:, :, None])
+    skirt_mask = (
+        np.clip((vv - 0.392) / 0.016, 0.0, 1.0)
+        * np.clip((0.468 - vv) / 0.012, 0.0, 1.0)
+        * np.clip((0.23 - dx) / 0.030, 0.0, 1.0)
+    )
+    back = back * (1.0 - skirt_mask[:, :, None]) + np.clip(skirt_rgb, 0.0, 1.0) * skirt_mask[:, :, None]
+
+    # 6. SUAVIZAR RODILLERAS EN LA PARTE TRASERA (corvas oscuras en v in [0.18..0.34])
+    knee_mask = (
+        np.clip((vv - 0.17) / 0.035, 0.0, 1.0)
+        * np.clip((0.36 - vv) / 0.035, 0.0, 1.0)
+        * np.clip((0.24 - dx) / 0.04, 0.0, 1.0)
+    )
+    leg_back_rgb = base_dark[None, None, :] * 0.92 + (plate_mid - base_dark)[None, None, :] * 0.15
+    crease = 0.08 * np.exp(-((vv - 0.255) / 0.018) ** 2)
+    leg_back_rgb = leg_back_rgb * (1.0 - crease[:, :, None])
+    back = back * (1.0 - 0.72 * knee_mask[:, :, None]) + leg_back_rgb * (0.72 * knee_mask[:, :, None])
+
+    return np.clip(back, 0.0, 1.0)
+
+
+def apply_projected_ref_texture(obj, input_png: Path, mat_name: str, metallic=0.22, roughness=0.48):
+    """Genera un atlas RGB 1024x1024 limpio sin halo gris (dilatación RGB):
+      - Para evoluciones base: mitad izquierda (U=[0.01,0.49]) = frontal nítido recortado y dilatado;
+        mitad derecha (U=[0.51,0.99]) = espalda coherente con cabello oscuro en nuca y sin pecho espejado.
+      - Para capas equipables: imagen completa dilatada contra halo gris.
+    Guarda además el atlas en out/triposr/<slug>_atlas.png para el exportador nativo BMD v10.
+    """
     im = bpy.data.images.load(str(input_png))
     w_im, h_im = im.size[0], im.size[1]
     pix = np.empty(w_im * h_im * 4, dtype=np.float32)
     im.pixels.foreach_get(pix)
-    # En Blender pixels[0] es la fila inferior (v=0) y pixels[-1] la fila superior (v=1)!
+    # Blender pixels: fila 0 abajo (v=0), fila -1 arriba (v=1)
     rgba = pix.reshape((h_im, w_im, 4))
-    rgb = rgba[:, :, :3]
-    # Fondo es gris neutro ~0.5
-    diff = np.abs(rgb - 0.5).max(axis=-1)
-    ys, xs = np.where(diff > 0.04)
+    rgb = rgba[:, :, :3].copy()
+
+    # Detectar fondo gris neutro rembg (~0.498) y borde halo gris desaturado
+    bg = rgb[0, 0]
+    diff_bg = np.abs(rgb - bg).max(axis=-1)
+    lum = 0.299 * rgb[:, :, 0] + 0.587 * rgb[:, :, 1] + 0.114 * rgb[:, :, 2]
+    sat = rgb.max(axis=-1) - rgb.min(axis=-1)
+    # Foreground estricto: difiere claramente del gris de fondo o tiene color/contraste propio
+    fg_raw = (diff_bg > 0.065) | ((sat > 0.06) & (diff_bg > 0.035))
+    # Quitar 1 px del borde para arrancar la dilatación dentro de color puro (elimina halo en dedos y talones!)
+    fg_clean = erode_mask_1px(fg_raw)
+    ys, xs = np.where(fg_clean)
     if len(xs) > 100:
         px0, px1 = int(xs.min()), int(xs.max())
         py0, py1 = int(ys.min()), int(ys.max())
     else:
         px0, px1, py0, py1 = 0, w_im - 1, 0, h_im - 1
 
-    u_min = px0 / max(w_im - 1, 1)
-    u_max = px1 / max(w_im - 1, 1)
-    # Como ya estamos en coords Blender (v=0 abajo, v=1 arriba), py0 es v_min y py1 es v_max!
-    v_min = py0 / max(h_im - 1, 1)
-    v_max = py1 / max(h_im - 1, 1)
+    # Eliminar píxeles grises atrapados dentro de huecos entre dedos/talones (pegados al valor exacto ~0.498)
+    halo_inner = (sat < 0.045) & (lum > 0.36) & (lum < 0.64) & (diff_bg < 0.11)
+    fg_valid = fg_clean & (~halo_inner)
+    # Dilatar color puro hacia todo el contorno exterior e interior
+    rgb_dil = dilate_rgb_over_mask(rgb, fg_valid, iters=20)
+    # Recortar tight bbox
+    crop = rgb_dil[py0:py1 + 1, px0:px1 + 1]
 
-    crop_path = TEX_DIR / f"{mat_name}_proj.png"
-    im.scale(1024, 1024)
-    im.filepath_raw = str(crop_path)
-    im.file_format = "PNG"
-    im.save()
-    im.name = mat_name
-    im.pack()
-    img = im
+    is_base = "base" in mat_name
+    atlas_w, atlas_h = 1024, 1024
+    if is_base:
+        front_half = _resample_nearest(crop, atlas_h, 512)
+        seed = 101 if "shadow" in mat_name else (202 if "warden" in mat_name else 303)
+        back_half = _paint_back_half(front_half, mat_name, rng_seed=seed)
+        atlas_rgb = np.concatenate([front_half, back_half], axis=1)
+    else:
+        atlas_rgb = _resample_nearest(crop, atlas_h, atlas_w)
+
+    atlas_rgba = np.ones((atlas_h, atlas_w, 4), dtype=np.float32)
+    atlas_rgba[:, :, :3] = np.clip(atlas_rgb, 0.0, 1.0)
+
+    slug = mat_name.replace("tex_", "").replace("_sharp", "")
+    atlas_img = bpy.data.images.new(name=mat_name, width=atlas_w, height=atlas_h, alpha=False)
+    atlas_img.pixels.foreach_set(atlas_rgba.ravel())
+    crop_path = TEX_DIR / f"{mat_name}_atlas.png"
+    atlas_img.filepath_raw = str(crop_path)
+    atlas_img.file_format = "PNG"
+    atlas_img.save()
+    if is_base:
+        raw_atlas_path = RAW_DIR / f"{slug}_atlas.png"
+        atlas_img.filepath_raw = str(raw_atlas_path)
+        atlas_img.save()
+    atlas_img.pack()
+    bpy.data.images.remove(im)
 
     import bmesh
     bm = bmesh.new()
     bm.from_mesh(obj.data)
     bm.faces.ensure_lookup_table()
-    # Recalcular normales hacia afuera (el OBJ raw de TripoSR puede traer winding invertido)
     bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
-    # Calcular bounds REALES desde bm.verts (obj.bound_box puede estar desactualizado tras transform_apply/decimate)
     xs_v = [v.co.x for v in bm.verts]
     zs_v = [v.co.z for v in bm.verts]
     mx0, mx1 = min(xs_v), max(xs_v)
     mz0, mz1 = min(zs_v), max(zs_v)
     sx = max(mx1 - mx0, 1e-5)
     sz = max(mz1 - mz0, 1e-5)
-    is_base = "base" in mat_name
 
     uv_layer = bm.loops.layers.uv.verify()
     for face in bm.faces:
-        # Con normales hacia afuera, la cara mira a -Y y la nuca mira a +Y
-        f_center_z = face.calc_center_median().z
-        is_back_head = is_base and (face.normal.y > 0.35) and (f_center_z > (mz0 + 0.86 * sz))
+        is_back = is_base and (face.normal.y > 0.12)
         for loop in face.loops:
-            if is_back_head:
-                loop[uv_layer].uv = (0.50, max(0.0, min(1.0, v_max - 0.055)))
+            co = loop.vert.co
+            tx = max(0.0, min(1.0, (co.x - mx0) / sx))
+            tz = max(0.0, min(1.0, (co.z - mz0) / sz))
+            v = 0.008 + tz * 0.984
+            if is_base:
+                if is_back:
+                    # En la mitad derecha guardamos misma silueta frontal, así que usamos tx directo
+                    u = 0.508 + tx * 0.484
+                else:
+                    u = 0.008 + tx * 0.484
             else:
-                co = loop.vert.co
-                tx = (co.x - mx0) / sx
-                tz = (co.z - mz0) / sz
-                u = u_min + tx * (u_max - u_min)
-                v = v_min + tz * (v_max - v_min)
-                loop[uv_layer].uv = (max(0.0, min(1.0, u)), max(0.0, min(1.0, v)))
+                u = 0.008 + tx * 0.984
+            loop[uv_layer].uv = (u, v)
     bm.to_mesh(obj.data)
     bm.free()
 
-    print(f"[UV-REAL] {mat_name}: mx=[{mx0:.3f},{mx1:.3f}] mz=[{mz0:.3f},{mz1:.3f}] -> u=[{u_min:.3f},{u_max:.3f}] v=[{v_min:.3f},{v_max:.3f}]", flush=True)
+    print(f"[ATLAS] {mat_name}: bbox=[{px0}:{px1},{py0}:{py1}] mx=[{mx0:.3f},{mx1:.3f}] mz=[{mz0:.3f},{mz1:.3f}] is_base={is_base}", flush=True)
     mat = bpy.data.materials.new(name=f"mat_{mat_name}")
     mat.use_nodes = True
     nt = mat.node_tree
@@ -190,13 +415,12 @@ def apply_projected_ref_texture(obj, input_png: Path, mat_name: str, metallic=0.
     bsdf.inputs["Metallic"].default_value = metallic
     bsdf.inputs["Roughness"].default_value = roughness
     tex_node = nt.nodes.new("ShaderNodeTexImage")
-    tex_node.image = img
+    tex_node.image = atlas_img
     nt.links.new(tex_node.outputs["Color"], bsdf.inputs["Base Color"])
     nt.links.new(bsdf.outputs["BSDF"], out_node.inputs["Surface"])
 
     obj.data.materials.clear()
     obj.data.materials.append(mat)
-    print(f"[PROJ] {mat_name}: u=[{u_min:.3f},{u_max:.3f}] v=[{v_min:.3f},{v_max:.3f}] OK", flush=True)
 
 
 def create_humanoid_armature(name: str, include_wings: bool = False):
@@ -360,8 +584,8 @@ def main():
         ("blade_sovereign_base", 1.92, "z", 20000, 0.30, 0.44),
     ]
     equips = [
-        # Casco visible sobre la cabeza/frente; espada saliendo desde mano derecha; alas amplias sin recortar
-        ("sk_casco_sovereign", 0.44, "z", 8000, 0.62, 0.32, "head", (0.0, -0.025, 1.66), (0, 0, 0), False),
+        # Casco visible sobre la cabeza/frente sin hundirse en el pelo; espada desde mano derecha; alas amplias
+        ("sk_casco_sovereign", 0.50, "z", 8000, 0.62, 0.32, "head", (0.0, -0.012, 1.695), (0, 0, 0), False),
         ("sk_espada_oathbreaker", 1.24, "z", 5000, 0.68, 0.28, "hand.R", (-0.50, -0.07, 0.72), (15, 22, 0), False),
         ("sk_escudo_bastion", 0.72, "z", 6500, 0.65, 0.30, "forearm.L", (0.49, -0.09, 0.76), (0, 0, -14), False),
         ("sk_alas_epicas", 2.45, "x", 12000, 0.34, 0.42, "chest", (0.0, 0.20, 1.02), (0, 0, 0), True),

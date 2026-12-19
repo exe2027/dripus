@@ -241,17 +241,17 @@ def main():
         time.sleep(9.0)
         ImageGrab.grab(bbox=bbox).save(FRAMES_DIR / "05_mundo_inicio.png")
 
-        # FASE 3: Caminar visiblemente en el mundo mediante clics alrededor del centro
+        # FASE 3: Caminar visiblemente por la plaza abierta de Valle de las Quests (134, 127)
         walk_points = [
-            (0.66, 0.50),
-            (0.60, 0.34),
-            (0.34, 0.40),
-            (0.40, 0.66),
-            (0.68, 0.60),
+            (0.66, 0.46),
+            (0.56, 0.66),
+            (0.34, 0.56),
+            (0.40, 0.36),
+            (0.64, 0.48),
         ]
         for idx, (fx, fy) in enumerate(walk_points, 1):
             click_client(bbox, fx, fy)
-            time.sleep(2.4)
+            time.sleep(2.6)
             if idx in (1, 3, 5):
                 ImageGrab.grab(bbox=bbox).save(FRAMES_DIR / f"{5+idx:02d}_caminando_{idx}.png")
 
