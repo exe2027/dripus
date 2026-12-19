@@ -1,0 +1,40 @@
+<rml>
+<head>
+	<title>Warp List</title>
+	<link type="text/rcss" href="base.rcss"/>
+	<link type="text/rcss" href="move_command.rcss"/>
+</head>
+<body>
+	<!-- DRIPUS: fork del documento base. Mismos ids, modelo, filas y eventos que
+	     move_command.rml; solo cambia la composicion visual (cabecera y columnas
+	     en flex dentro del panel escalado) para que los textos espanoles no se
+	     pisen ni se recorten a 1600x900. -->
+	<div id="panel" data-model="move_command">
+		<div id="title">{{title_text}}</div>
+		<div id="head">
+			<span class="col col-strife">{{head_strife}}</span>
+			<span class="col col-map">{{head_map}}</span>
+			<span class="col col-level">{{head_level}}</span>
+			<span class="col col-zen">{{head_zen}}</span>
+		</div>
+		<div id="list_box">
+			<div id="list" class="scroll-pane" data-event-mousescroll="movecommand_wheel">
+				<div class="mc-row" data-for="row : rows"
+				     data-class-can-move="row.can_move"
+				     data-event-click="movecommand_warp(row.index)">
+					<span class="col col-strife">{{row.strife_text}}</span>
+					<span class="col col-map">{{row.map_name}}</span>
+					<span class="col col-level" data-class-unmet="row.level_unmet">{{row.req_level}}</span>
+					<span class="col col-zen" data-class-unmet="row.zen_unmet">{{row.req_zen}}</span>
+					<div class="mc-second-line" data-if="row.req_ml_resets != ''">
+						<span class="col col-level" data-class-unmet="row.ml_resets_unmet">{{row.ml_resets}}</span>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div id="close_bar" data-event-click="movecommand_close">
+			<span id="close_label">{{close_text}}</span>
+		</div>
+	</div>
+</body>
+</rml>

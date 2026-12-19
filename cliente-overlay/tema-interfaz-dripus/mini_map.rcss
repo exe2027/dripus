@@ -6,12 +6,6 @@
    chrome, so the modern theme draws the same picture as the legacy one (same geometry, see
    mini_map.rml and themes/legacy/mini_map.rcss); only the hint takes the modern body font. */
 
-@spritesheet mm-line-sheet { src: "../../../mini_map_ui_line.jpg"; mm-line: 0px 0px 41.7px 8px; }
-@spritesheet mm-corner-sheet { src: "../../../mini_map_ui_corner.tga"; mm-corner: 0px 0px 41.7px 41.7px; }
-@spritesheet mm-hero-sheet { src: "../../../mini_map_ui_cha.tga"; mm-hero: 0px 0px 17.5px 17.5px; }
-@spritesheet mm-npc-sheet { src: "../../../mini_map_ui_npc.tga"; mm-npc: 0px 0px 17.5px 17.5px; }
-@spritesheet mm-portal-sheet { src: "../../../mini_map_ui_portal.tga"; mm-portal: 0px 0px 17.5px 17.5px; }
-@spritesheet mm-close-sheet { src: "../../../mini_map_ui_cancel.tga"; mm-close: 0px 0px 36px 29px; }
 
 body { pointer-events: none; }
 
@@ -62,19 +56,19 @@ body { pointer-events: none; }
 	left: 0;
 	top: 0;
 	transform-origin: left top;
-	decorator: image(mm-npc);
+	decorator: image(art/marcador-npc.tga contain);
 	pointer-events: none;
 }
-.marker.portal { decorator: image(mm-portal); }
+.marker.portal { decorator: image(art/marcador-portal.tga contain); }
 
 /* RenderImage(cha, 325, 230, 12, 12). */
-.hero { position: absolute; left: 325px; top: 230px; width: 12px; height: 12px; decorator: image(mm-hero); }
+.hero { position: absolute; left: 323px; top: 228px; width: 16px; height: 16px; decorator: image(art/marcador-heroe.tga contain); }
 
 /* 35 x 6 tiles: the top row with the texture upside down (v from 1 to 0), the bottom one at
    430 - 6. */
 .edge-top, .edge-bottom { position: absolute; width: 35px; height: 6px; }
-.edge-top { top: 0; decorator: image(mm-line flip-vertical); }
-.edge-bottom { top: 424px; decorator: image(mm-line); }
+.edge-top { top: 0; }
+.edge-bottom { top: 424px; }
 
 /* The side tiles, turned a quarter around their centres by their matrix. */
 .edge-side {
@@ -84,16 +78,15 @@ body { pointer-events: none; }
 	width: 41.7px;
 	height: 8px;
 	transform-origin: left top;
-	decorator: image(mm-line);
 	pointer-events: none;
 }
 
 /* 35 x 35 corners, mirrored by negative texture widths/heights in the original. */
 .corner { position: absolute; width: 35px; height: 35px; }
-.corner-tl { left: 0; top: 0; decorator: image(mm-corner); }
-.corner-tr { left: 605px; top: 0; decorator: image(mm-corner flip-horizontal); }
-.corner-bl { left: 0; top: 395px; decorator: image(mm-corner flip-vertical); }
-.corner-br { left: 605px; top: 395px; decorator: image(mm-corner rotate-180); }
+.corner-tl { left: 0; top: 0; }
+.corner-tr { left: 605px; top: 0; }
+.corner-bl { left: 0; top: 395px; }
+.corner-br { left: 605px; top: 395px; }
 
 /* The original's UpdateMouseEvent() kept the pointer over the top 430 rows to itself. */
 .hit { position: absolute; left: 0; top: 0; width: 640px; height: 430px; pointer-events: auto; }
@@ -105,7 +98,7 @@ body { pointer-events: none; }
 	top: 3px;
 	width: 30px;
 	height: 25px;
-	decorator: image(mm-close);
+	decorator: image(art/cerrar-mapa.tga contain);
 	pointer-events: auto;
 	cursor: pointer;
 }
@@ -155,3 +148,32 @@ body { pointer-events: none; }
 .edges .edge-top:nth-child(23), .edges .edge-bottom:nth-child(23) { left: 770px; }
 .edges .edge-top:nth-child(24), .edges .edge-bottom:nth-child(24) { left: 805px; }
 .edges .edge-top:nth-child(25), .edges .edge-bottom:nth-child(25) { left: 840px; }
+
+
+/* --- DRIPUS: marco de piedra azul con filo dorado para el mapa completo (Tab);
+   se retiran los mosaicos heredados y los marcadores/cerrar usan arte propio. --- */
+.edges, .edge-top, .edge-bottom, .edge-side, .corner { display: none; }
+.dim {
+	box-sizing: border-box;
+	border: 2px #c9a24b;
+	border-top-color: #f0d078;
+	border-left-color: #d6b056;
+	border-right-color: #8a6d2f;
+	border-bottom-color: #5a4620;
+	border-radius: 4px;
+	background-color: rgba(8, 12, 20, 220);
+	box-shadow: inset 0 0 34px rgba(0, 0, 0, 190), inset 0 0 0 1px rgba(255, 238, 190, 45);
+}
+.close {
+	left: 606px; top: 8px; width: 26px; height: 26px;
+	border-radius: 13px;
+	box-shadow: 0 2px 5px rgba(0, 0, 0, 190), 0 0 7px rgba(248, 221, 146, 80);
+}
+.close:hover { box-shadow: 0 0 10px rgba(255, 246, 220, 190), 0 2px 5px rgba(0, 0, 0, 190); }
+.hint {
+	background-color: rgba(10, 14, 22, 240);
+	decorator: linear-gradient(to bottom, #1d2739 0%, #0b1018 100%);
+	border: 1px #c9a24b;
+	border-radius: 4px;
+	box-shadow: 0 3px 9px rgba(0, 0, 0, 190), inset 0 1px 0 rgba(255, 238, 190, 65);
+}

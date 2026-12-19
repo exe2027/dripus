@@ -300,3 +300,119 @@ body {
 	letter-spacing: 6dp;
 	font-effect: outline(1px #000000);
 }
+
+/* --- Pasada de arte contra el mockup (18-dic): panel de piedra con marco
+   dorado ornamentado, logo DRIPUS como imagen propia y botón ENTRAR dorado,
+   como el ancla de login del video concepto. --- */
+@spritesheet dripus-panel-sheet
+{
+	src: art/panel-frame.tga;
+	dripus-panel: 0px 0px 512px 512px;
+	dripus-panel-inner: 64px 64px 384px 384px;
+}
+@spritesheet dripus-btn-sheet
+{
+	src: art/btn-entrar.tga;
+	dripus-btn: 0px 0px 384px 96px;
+	dripus-btn-inner: 48px 28px 288px 40px;
+}
+#panel {
+	width: 252dp;
+	height: 222dp;
+	background-color: transparent;
+	decorator: ninepatch(dripus-panel, dripus-panel-inner);
+	border-width: 0;
+	box-shadow: 0 10dp 34dp rgba(0, 0, 0, 210);
+}
+.login-shell-edge, .login-groove, .login-hero-cap {
+	display: none;
+}
+.login-hero-banner {
+	left: 10dp;
+	right: 10dp;
+	top: 8dp;
+	height: 66dp;
+	background-color: transparent;
+	decorator: none;
+	border-width: 0;
+	box-shadow: none;
+}
+.dripus-logo-img {
+	position: absolute;
+	left: 50%;
+	top: 0;
+	width: 168dp;
+	height: 56dp;
+	margin-left: -84dp;
+	pointer-events: none;
+}
+.label-server {
+	top: 58dp;
+	color: #e8c873;
+}
+.login-content {
+	left: 14dp;
+	right: 14dp;
+	top: 84dp;
+}
+.login-input {
+	border: 1dp #8a6d2f;
+	background-color: rgba(5, 6, 8, 225);
+	box-shadow: inset 0 2dp 6dp rgba(0, 0, 0, 220), inset 0 0 0 1dp rgba(232, 200, 115, 40);
+}
+.label-account, .label-password {
+	color: #d8bd7e;
+}
+.login-footer {
+	left: 14dp;
+	right: 14dp;
+	top: 184dp;
+	border-top-width: 0;
+}
+.login-btn {
+	top: 2dp;
+	height: 24dp;
+	line-height: 24dp;
+}
+.login-btn-ok {
+	left: 34dp;
+	width: 118dp;
+	decorator: ninepatch(dripus-btn, dripus-btn-inner);
+	background-color: transparent;
+	border-width: 0;
+	color: #2a1c05;
+	font-weight: bold;
+	letter-spacing: 2dp;
+}
+.login-btn-ok .login-btn-label {
+	color: #2a1c05;
+	font-size: calc(11dp * var(--text-scale, 1));
+}
+.login-btn-cancel {
+	left: 160dp;
+	width: 58dp;
+	background-color: rgba(16, 19, 26, 230);
+	border: 1dp #8a6d2f;
+	color: #d8bd7e;
+}
+.trust-warning {
+	top: 228dp;
+}
+#dripus-backdrop {
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	pointer-events: none;
+	decorator: image(art/bg-login.tga cover);
+}
+
+/* Corrección login: logo sin deformar, panel legible, sin textos en inglés. */
+#panel { width: 270dp; height: 258dp; }
+.login-hero-banner { height: 98dp; }
+.dripus-logo-img { width: 200dp; height: 90dp; margin-left: -100dp; }
+.label-server { display: none; }
+.login-content { top: 116dp; }
+.login-footer { top: 216dp; }
+.trust-warning { display: none; }

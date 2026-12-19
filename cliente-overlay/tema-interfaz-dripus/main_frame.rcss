@@ -60,6 +60,8 @@
 	width: 100dp; height: 100dp;
 	border: 3dp token(accent-gold);
 	border-radius: 53dp;
+	overflow: hidden;
+	clip: always;
 	background-color: #0a0d12;
 	decorator: radial-gradient(circle at 35% 30%, #2a3446 0%, #10141c 55%, #05070a 100%);
 	box-shadow: 0 4dp 14dp rgba(0, 0, 0, 200), inset 0 0 0 2dp rgba(0, 0, 0, 220),
@@ -110,7 +112,7 @@
 	left: 0;
 	bottom: 0;
 	width: 100%;
-	border-radius: 16dp 16dp 50dp 50dp;
+	border-radius: 50dp;
 }
 /* background-color is the reliable base color; a live-resized gradient decorator alone has
    rendered solid white once, so it's layered on top as an enhancement, not relied on alone. */
@@ -330,3 +332,102 @@
 #pet_skill_row .skill-cell:nth-child(2) { left: 0dp; }
 #pet_skill_row .skill-cell:nth-child(3) { left: 32dp; }
 #pet_skill_row .skill-cell:nth-child(4) { left: 64dp; }
+
+/* --- Pasada de arte contra el mockup: orbes con anillo dorado grueso,
+   brillo y gema (art/orb-frame), barra central piedra/dorado. --- */
+#bar_hp, #bar_mp {
+	border: 5dp #c9a24b;
+	box-shadow: 0 4dp 16dp rgba(0, 0, 0, 220),
+		0 0 0 2dp #5e4718,
+		0 0 18dp rgba(201, 162, 75, 110),
+		inset 0 0 0 2dp rgba(0, 0, 0, 230),
+		inset 0 0 22dp rgba(0, 0, 0, 190);
+}
+.slot-frame {
+	border: 1dp #8a6d2f;
+	box-shadow: inset 0 1dp 0 rgba(232, 200, 115, 110), inset 0 -8dp 12dp rgba(0, 0, 0, 170);
+}
+#item_band_fill, #skill_band_fill {
+	border: 1dp #8a6d2f;
+	border-top: 2dp #c9a24b;
+	decorator: linear-gradient(to bottom, #232b3a 0%, #0c1018 55%, #070a10 100%);
+	box-shadow: inset 0 1dp 0 rgba(240, 208, 128, 80), 0 -2dp 12dp rgba(0, 0, 0, 180);
+}
+#gauge_frame {
+	border-top: 2dp #c9a24b;
+}
+
+
+/* --- DRIPUS interfaz completa: orbes con marco ornamentado propio, ranuras
+   con bisel dorado, barra central de piedra con remates y EXP joya. --- */
+#bar_hp, #bar_mp {
+	width: 102dp; height: 102dp;
+	border: 0;
+	border-radius: 51dp;
+	background-color: #06090f;
+	decorator: radial-gradient(circle at 38% 30%, #1c2638 0%, #0a0e16 60%, #04060a 100%);
+	box-shadow: 0 6dp 18dp rgba(0, 0, 0, 225), 0 0 20dp rgba(0, 0, 0, 150);
+}
+#bar_hp { left: 0dp; top: 0dp; }
+#bar_mp { left: 0dp; top: 0dp; }
+.orb-ornament {
+	position: absolute;
+	left: 0dp;
+	top: 0dp;
+	width: 102dp;
+	height: 102dp;
+	pointer-events: none;
+}
+.orb-ornament-hp { decorator: image(art/orbe-vida.tga contain); }
+.orb-ornament-mp { decorator: image(art/orbe-mana.tga contain); }
+#bar_hp .gauge-fill, #bar_mp .gauge-fill { border-radius: 51dp; }
+.gauge-num {
+	bottom: 44dp;
+	font-size: calc(13dp * var(--text-scale, 1));
+	color: #fff6dc;
+	font-effect: outline(1px #000000);
+}
+#bar_sd, #bar_ag {
+	border: 1dp #c9a24b;
+	background-color: #0b0f16;
+	box-shadow: 0 2dp 5dp rgba(0, 0, 0, 190), inset 0 1dp 0 rgba(255, 238, 190, 70);
+}
+.slot-frame {
+	border: 1dp #8a6d2f;
+	background-color: rgba(10, 14, 22, 225);
+	box-shadow: inset 0 1dp 0 rgba(248, 221, 146, 90), inset 0 -8dp 12dp rgba(0, 0, 0, 175);
+}
+#item_band_fill, #skill_band_fill {
+	border: 1dp #8a6d2f;
+	border-top: 2dp #d6b056;
+	decorator: linear-gradient(to bottom, #2b3549 0%, #141b28 48%, #080b12 100%);
+	box-shadow: inset 0 1dp 0 rgba(255, 238, 190, 80), 0 -2dp 14dp rgba(0, 0, 0, 190), 0 3dp 10dp rgba(0, 0, 0, 150);
+}
+#gauge_frame { border-top: 2dp #c9a24b; box-shadow: 0 -1dp 0 rgba(255, 238, 190, 50); }
+#item_slot_0, #item_slot_1, #item_slot_2, #item_slot_3,
+#skill_slot_0, #skill_slot_1, #skill_slot_2, #skill_slot_3, #skill_slot_4,
+#current_skill_slot {
+	border: 1dp #a5853d;
+	border-radius: 4dp;
+	background-color: rgba(8, 11, 18, 232);
+	box-shadow: inset 0 1dp 0 rgba(255, 238, 190, 75), inset 0 -8dp 12dp rgba(0, 0, 0, 170);
+}
+#item_slots .selected, #skill_slots .selected, .skill-cell.selected {
+	border: 1dp #f0d078;
+	background-color: rgba(240, 208, 120, 40);
+	box-shadow: 0 0 9dp rgba(248, 221, 146, 170), inset 0 0 8dp rgba(248, 221, 146, 80);
+}
+.skill-cell { border: 1dp #a5853d; background-color: rgba(8, 11, 18, 225); }
+#exp_track {
+	border: 1dp #8a6d2f;
+	background-color: #0a0e15;
+	box-shadow: 0 2dp 6dp rgba(0, 0, 0, 180), inset 0 1dp 0 rgba(248, 221, 146, 45);
+	border-radius: 4dp;
+}
+#exp_fill {
+	background-color: #c9a227;
+	decorator: linear-gradient(to bottom, #fff3b0 0%, #e8c04a 45%, #9a6f1c 100%);
+	box-shadow: 0 0 8dp rgba(240, 208, 120, 130);
+}
+.slot-hotkey-label, .skill-hotkey-label { color: #ffe9ae; }
+#gauge_fill_left, #gauge_fill_right { display: none; }

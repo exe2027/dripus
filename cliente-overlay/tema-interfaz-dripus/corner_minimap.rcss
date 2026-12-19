@@ -1,0 +1,94 @@
+/* DRIPUS persistent circular corner minimap (176x176 matching kCornerDiameter). */
+@spritesheet cmm-hero-sheet { src: "../../../mini_map_ui_cha.tga"; cmm-hero: 0px 0px 17.5px 17.5px; }
+@spritesheet cmm-npc-sheet { src: "../../../mini_map_ui_npc.tga"; cmm-npc: 0px 0px 17.5px 17.5px; }
+@spritesheet cmm-portal-sheet { src: "../../../mini_map_ui_portal.tga"; cmm-portal: 0px 0px 17.5px 17.5px; }
+
+body {
+	pointer-events: none;
+}
+
+#corner-minimap-frame {
+	position: fixed;
+	right: 12px;
+	top: 38px;
+	width: 176px;
+	height: 176px;
+	pointer-events: none;
+}
+
+#clip {
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 176px;
+	height: 176px;
+	border-radius: 88px;
+	overflow: hidden;
+	clip: always;
+	background-color: rgba(8, 12, 20, 220);
+	pointer-events: none;
+}
+
+.map {
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 800px;
+	height: 800px;
+	transform-origin: left top;
+	pointer-events: none;
+}
+
+.marker {
+	position: absolute;
+	width: 12px;
+	height: 12px;
+	decorator: image(cmm-npc);
+	pointer-events: none;
+}
+
+.marker.portal {
+	width: 16px;
+	height: 16px;
+	decorator: image(cmm-portal);
+}
+
+.hero {
+	position: absolute;
+	left: 82px;
+	top: 82px;
+	width: 12px;
+	height: 12px;
+	decorator: image(cmm-hero);
+	pointer-events: none;
+}
+
+#ring {
+	position: absolute;
+	left: -3px;
+	top: -3px;
+	width: 182px;
+	height: 182px;
+	border-radius: 91px;
+	border: 3px #c9a24b;
+	box-sizing: border-box;
+	pointer-events: none;
+}
+
+
+/* DRIPUS: anillo ornamentado propio para el minimapa circular de esquina. */
+#ring {
+	left: -9px;
+	top: -9px;
+	width: 194px;
+	height: 194px;
+	border: 0;
+	border-radius: 97px;
+	background-color: transparent;
+	decorator: image(art/minimapa-marco.tga contain);
+	box-shadow: none;
+	z-index: 3;
+}
+#clip {
+	box-shadow: inset 0 0 18px rgba(0, 0, 0, 190), 0 4px 14px rgba(0, 0, 0, 170);
+}

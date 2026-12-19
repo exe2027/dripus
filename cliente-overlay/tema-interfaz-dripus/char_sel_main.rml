@@ -13,7 +13,8 @@
 	     Labels use DejaVu Sans Unicode glyphs (base.rcss's .btn-icon-label) except Create's "+",
 	     which is plain ASCII since DejaVu lacks the reference's fullwidth U+FF0B glyph. -->
 	<div id="panel">
-		<div id="dripus_title">DRIPUS</div>
+		<div id="dripus-marco"></div>
+		<img id="dripus_title_img" src="art/logo-dripus.tga"/>
 		<div id="dripus_subtitle">Elige a tu héroe</div>
 		<div id="deco" class="deco anchor-bottom-right"></div>
 		<div id="info_bar" class="info-bar stretch-x"></div>

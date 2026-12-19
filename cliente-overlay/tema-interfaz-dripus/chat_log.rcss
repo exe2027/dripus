@@ -129,3 +129,14 @@
 	background-color: token(surface-control);
 	color: token(text-primary);
 }
+
+
+/* --- DRIPUS registro de chat: panel de piedra con marco dorado fino --- */
+#chat_backdrop {
+	decorator: linear-gradient(to bottom, rgba(26, 35, 50, 225) 0%, rgba(11, 15, 23, 235) 100%);
+	border: 1dp #8a6d2f;
+	border-top-color: #c9a24b;
+	border-radius: 5dp;
+	box-shadow: 0 4dp 12dp rgba(0, 0, 0, 160), inset 0 1dp 0 rgba(255, 238, 190, 45);
+}
+#resize_handle { background-color: #8a6d2f; }

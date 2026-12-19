@@ -138,3 +138,48 @@
 	background-color: rgba(13, 17, 25, 220);
 }
 .btn-icon-caption { color: token(text-warm); }
+
+/* --- Pasada de arte contra el mockup: marco de salón gótico propio con
+   centro transparente (los personajes 3D se ven dentro), logo DRIPUS como
+   imagen y botones piedra/dorado más grandes. --- */
+#dripus-marco {
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	pointer-events: none;
+	decorator: image(art/marco-seleccion.tga cover);
+}
+#dripus_title_img {
+	position: absolute;
+	left: 50%;
+	top: 4dp;
+	width: 190dp;
+	height: 64dp;
+	margin-left: -95dp;
+	pointer-events: none;
+}
+#dripus_subtitle {
+	top: 70dp;
+	color: #e8c873;
+	letter-spacing: 3dp;
+}
+.btn-icon {
+	border: 2dp #8a6d2f;
+	background-color: rgba(13, 16, 22, 235);
+	box-shadow: inset 0 1dp 0 rgba(232, 200, 115, 90), 0 3dp 10dp rgba(0, 0, 0, 200);
+}
+#btn_connect {
+	border-color: #e8c873;
+	background-color: #3a2a0e;
+}
+.btn-icon-caption {
+	color: #e8c873;
+	font-weight: bold;
+}
+
+/* Corrección: marco nítido estirado completo, centro transparente. */
+#dripus-marco { decorator: image(art/marco-seleccion.tga); }
+#dripus_title_img { width: 240dp; height: 80dp; margin-left: -120dp; top: 10dp; }
+#dripus_subtitle { top: 92dp; font-size: calc(12dp * var(--text-scale, 1)); }

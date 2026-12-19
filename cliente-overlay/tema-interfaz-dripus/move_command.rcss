@@ -1,0 +1,172 @@
+/* DRIPUS theme for CMoveCommandWindow (fork of modern).
+
+   El panel se coloca en unidades de referencia (230x431) y el workspace lo
+   escala con transform: scale(--root-scale). Todo el texto vive dentro de ese
+   mismo espacio (sin counter-scale): las columnas se reparten con flex y los
+   nombres largos en espanol caben en su columna. Mismos ids/clases/eventos que
+   el documento base. */
+
+#panel {
+	position: absolute;
+	transform-origin: left top;
+	width: 230px;
+	height: 431px;
+	box-sizing: border-box;
+	border-radius: 6px;
+	background-color: #0b0f16;
+	decorator: linear-gradient(to bottom, #222b3c 0%, #131a26 40%, #0b0f16 100%);
+	border-width: 2px;
+	border-color: #8a6d2f;
+	border-top-color: #d6b056;
+	border-left-color: #b08d3e;
+	border-right-color: #3a2b12;
+	border-bottom-color: #1d1408;
+	box-shadow: 0 8px 22px rgba(0, 0, 0, 195), 0 2px 6px rgba(0, 0, 0, 225),
+		inset 0 1px 0 rgba(255, 238, 190, 95), inset 0 -2px 6px rgba(0, 0, 0, 200);
+	font-family: "token(font-body)";
+	pointer-events: auto;
+	color: #e8dfc8;
+}
+
+#title {
+	position: absolute;
+	left: 0;
+	right: 0;
+	top: 12px;
+	height: 16px;
+	line-height: 16px;
+	text-align: center;
+	color: #ffe09a;
+	font-weight: bold;
+	font-size: 10.5px;
+	letter-spacing: 0.8px;
+	font-effect: shadow(0px 1px #000000);
+	white-space: nowrap;
+}
+
+#head {
+	position: absolute;
+	left: 8px;
+	right: 10px;
+	top: 36px;
+	height: 14px;
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	border-bottom-width: 1px;
+	border-bottom-color: #4a3b1f;
+	padding-bottom: 3px;
+	color: #c9a24b;
+	font-size: 7.4px;
+	letter-spacing: 0.15px;
+	white-space: nowrap;
+}
+
+#list_box {
+	position: absolute;
+	left: 6px;
+	right: 6px;
+	top: 57px;
+	bottom: 36px;
+	border-radius: 4px;
+	background-color: #0a0e15;
+	border-width: 1px;
+	border-color: #33291a;
+	box-shadow: inset 0 0 12px rgba(0, 0, 0, 175), inset 0 1px 0 rgba(248, 221, 146, 28);
+}
+
+#list {
+	position: absolute;
+	left: 2px;
+	right: 2px;
+	top: 3px;
+	bottom: 3px;
+	overflow: hidden scroll;
+}
+
+.mc-row {
+	position: relative;
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	width: 100%;
+	height: 17px;
+	box-sizing: border-box;
+	color: #8d8265;
+	font-size: 8.2px;
+	white-space: nowrap;
+	pointer-events: auto;
+	cursor: pointer;
+	border-bottom-width: 1px;
+	border-bottom-color: rgba(138, 109, 47, 34);
+}
+.mc-row.can-move { color: #f3ead2; }
+.mc-row.can-move:hover {
+	background-color: #2b3850;
+	color: #fff2c4;
+}
+
+.col {
+	display: block;
+	text-align: center;
+	white-space: nowrap;
+	overflow: hidden;
+}
+.col-strife { width: 15%; }
+.col-map    { width: 41%; }
+.col-level  { width: 20%; }
+.col-zen    { width: 24%; }
+
+.mc-row .col.unmet { color: #c93a22; }
+.mc-row.can-move .col.unmet { color: #f3ead2; }
+
+.mc-second-line {
+	position: absolute;
+	left: 15%;
+	width: 41%;
+	top: 15px;
+	height: 14px;
+	display: flex;
+	flex-direction: row;
+	font-size: 7.4px;
+	color: #c9a24b;
+}
+.mc-second-line .col-level { width: 100%; text-align: left; padding-left: 4px; }
+
+#close_bar {
+	position: absolute;
+	left: 8px;
+	right: 9px;
+	bottom: 7px;
+	height: 20px;
+	border-radius: 4px;
+	background-color: #7a1a10;
+	decorator: linear-gradient(to bottom, #c93a22 0%, #8f1d10 55%, #4a0d06 100%);
+	border-width: 1px;
+	border-color: #c9a24b;
+	box-shadow: inset 0 1px 0 rgba(255, 220, 170, 95), 0 1px 3px rgba(0, 0, 0, 180);
+	pointer-events: auto;
+	cursor: pointer;
+}
+#close_bar:hover {
+	background-color: #a82a1a;
+	decorator: linear-gradient(to bottom, #e2533a 0%, #a82a1a 55%, #5a1108 100%);
+}
+#close_label {
+	display: block;
+	position: absolute;
+	left: 0;
+	right: 0;
+	top: 3px;
+	height: 14px;
+	line-height: 14px;
+	text-align: center;
+	white-space: nowrap;
+	color: #fff2d8;
+	font-weight: bold;
+	font-size: 9.5px;
+	font-effect: shadow(0px 1px #000000);
+	pointer-events: none;
+}
+
+#panel.fill-placement { box-sizing: border-box; }

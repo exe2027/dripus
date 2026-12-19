@@ -97,3 +97,25 @@
 	border-radius: token(radius-sm)px;
 	pointer-events: none;
 }
+
+
+/* --- DRIPUS barra de chat: piedra con filo dorado y botones joya --- */
+#panel {
+	background-color: #101620;
+	decorator: linear-gradient(to bottom, #1d2738 0%, #101620 100%);
+	border: 1dp #8a6d2f;
+	border-top-color: #c9a24b;
+	border-radius: 5dp;
+	box-shadow: 0 4dp 14dp rgba(0, 0, 0, 185), inset 0 1dp 0 rgba(255, 238, 190, 55);
+}
+.cib-btn {
+	background-color: #1b2536;
+	border-radius: 3dp;
+	box-shadow: inset 0 1dp 0 rgba(248, 221, 146, 40);
+}
+.cib-btn:hover { background-color: #8a6d2f; image-color: #fff2c4; }
+.cib-btn.on {
+	background-color: #c9a24b;
+	image-color: #101620;
+	box-shadow: 0 0 6dp rgba(248, 221, 146, 140), inset 0 1dp 0 rgba(255, 246, 220, 120);
+}
