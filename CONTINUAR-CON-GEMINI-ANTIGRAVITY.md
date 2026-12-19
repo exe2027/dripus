@@ -254,3 +254,18 @@ El detalle vivo está en `ESTADO-Y-PLAN.md` (memoria y planificación) y
 en los informes por fase dentro del respaldo. Si algo de este archivo
 contradice una decisión posterior del dueño registrada ahí, manda la
 decisión posterior.
+
+## Actualizacion 2026-12-18 noche: mockups en el repo
+
+Los mockups nuevos estan en `main` bajo `mockups/` como archivos `.b64`
+(el conector GitHub de Muse solo sube texto UTF-8; tandas de ~3 MB,
+una tanda de 7 MB dio HTTP 413). Son 52 imagenes propias: personajes,
+lore, poderes, items, Viking final, sets multicolor 15 por raza, kits
+universales/Despertar Solar (webp+gif), mockups-completos corregidos,
+identidad, 20 monstruos/NPC y referencias del dueno.
+
+Para verlos tal cual: `python mockups/reconstruir_mockups.py`
+(decodifica y verifica SHA256 contra `mockups/MANIFIESTO-MOCKUPS.json`;
+debe imprimir `OK 52/52`). Detalle en `mockups/README-MOCKUPS.md`.
+Los videos y el paquete completo de 23 partes siguen pendientes de
+subida por navegador. Ramas `gemini/*` no fueron tocadas.
