@@ -1,0 +1,3157 @@
+{
+ "universal_kits": [
+  {
+   "id": "kit-universal-01-eclipse-of-the-drop",
+   "name": "Eclipse of the Drop Kit",
+   "kind": "universal_armor_kit",
+   "universal": true,
+   "usable_by": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "level_required": 120,
+   "source": "season event",
+   "palette": [
+    {
+     "role": "primary_metal_or_material",
+     "color": "Navy Blue"
+    },
+    {
+     "role": "secondary_cloth_or_leather",
+     "color": "Burnished Gold"
+    },
+    {
+     "role": "gem_accent",
+     "color": "Turquoise"
+    },
+    {
+     "role": "luminous_trim",
+     "color": "Ruby Red"
+    }
+   ],
+   "materials": [
+    "eclipsed plate and drop crystal"
+   ],
+   "motif": "falling drop over an eclipse",
+   "gem": "Ruby",
+   "lore": "A universal thematic kit of Dripus: falling drop over an eclipse. Any character who meets the level can wear it; the same item passes between characters, adapted only in body fit, never redesigned per race.",
+   "stats": {
+    "total_defense": 284,
+    "total_magic_defense": 142,
+    "hp_bonus": 92,
+    "primary_stat_bonus": 10
+   },
+   "requirements": {
+    "level": 120,
+    "class_restriction": "Any"
+   },
+   "body_fits": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "pieces": [
+    "kit-universal-01-eclipse-of-the-drop-helm",
+    "kit-universal-01-eclipse-of-the-drop-chest",
+    "kit-universal-01-eclipse-of-the-drop-pauldrons",
+    "kit-universal-01-eclipse-of-the-drop-gloves",
+    "kit-universal-01-eclipse-of-the-drop-pants",
+    "kit-universal-01-eclipse-of-the-drop-boots"
+   ],
+   "separated_items": true,
+   "quality_floor": "rich_heroic_never_poor",
+   "coordinated_weapon_forms": {
+    "Shadow Knight": "Eclipse of the Drop Blade",
+    "Dark Sage": "Eclipse of the Drop Staff",
+    "Elf Huntress": "Eclipse of the Drop Bow",
+    "Ice Knight": "Eclipse of the Drop Blade",
+    "Viking": "Eclipse of the Drop Axe",
+    "Orc Brute": "Eclipse of the Drop Jagged Blade",
+    "Witch": "Eclipse of the Drop Staff"
+   },
+   "coordinated_shield_for": [
+    "Shadow Knight",
+    "Ice Knight",
+    "Viking"
+   ],
+   "coordinated_wings": "Eclipse of the Drop Wings (separate item)",
+   "transformation": {
+    "full_set": "Motif runes light on chest, pauldrons and weapon; central gem activates.",
+    "plus9": "The armor itself glows animated; energy runs through seams and plates.",
+    "plus13_excellent": "Maximum material glow, edge sparks, brief trail; excellent keeps its green reading.",
+    "unequip": "Removing a key piece turns the awakening off; each piece keeps its own +n/options."
+   },
+   "piece_defs": [
+    {
+     "id": "kit-universal-01-eclipse-of-the-drop-helm",
+     "name": "Eclipse of the Drop Helm",
+     "slot": "helm",
+     "stats": {
+      "defense": 45
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-01-eclipse-of-the-drop-chest",
+     "name": "Eclipse of the Drop Chestplate",
+     "slot": "chest",
+     "stats": {
+      "defense": 85
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-01-eclipse-of-the-drop-pauldrons",
+     "name": "Eclipse of the Drop Pauldrons",
+     "slot": "pauldrons",
+     "stats": {
+      "defense": 40
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-01-eclipse-of-the-drop-gloves",
+     "name": "Eclipse of the Drop Gloves",
+     "slot": "gloves",
+     "stats": {
+      "defense": 34
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-01-eclipse-of-the-drop-pants",
+     "name": "Eclipse of the Drop Pants",
+     "slot": "pants",
+     "stats": {
+      "defense": 51
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-01-eclipse-of-the-drop-boots",
+     "name": "Eclipse of the Drop Boots",
+     "slot": "boots",
+     "stats": {
+      "defense": 28
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    }
+   ]
+  },
+  {
+   "id": "kit-universal-02-ashen-oath",
+   "name": "Ashen Oath Kit",
+   "kind": "universal_armor_kit",
+   "universal": true,
+   "usable_by": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "level_required": 80,
+   "source": "long quest",
+   "palette": [
+    {
+     "role": "primary_metal_or_material",
+     "color": "Polished Silver"
+    },
+    {
+     "role": "secondary_cloth_or_leather",
+     "color": "Ash Grey"
+    },
+    {
+     "role": "gem_accent",
+     "color": "Crimson Red"
+    },
+    {
+     "role": "luminous_trim",
+     "color": "Royal Blue"
+    }
+   ],
+   "materials": [
+    "ash-inlaid silver plate"
+   ],
+   "motif": "oath knot in ash",
+   "gem": "Sapphire",
+   "lore": "A universal thematic kit of Dripus: oath knot in ash. Any character who meets the level can wear it; the same item passes between characters, adapted only in body fit, never redesigned per race.",
+   "stats": {
+    "total_defense": 200,
+    "total_magic_defense": 100,
+    "hp_bonus": 68,
+    "primary_stat_bonus": 8
+   },
+   "requirements": {
+    "level": 80,
+    "class_restriction": "Any"
+   },
+   "body_fits": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "pieces": [
+    "kit-universal-02-ashen-oath-helm",
+    "kit-universal-02-ashen-oath-chest",
+    "kit-universal-02-ashen-oath-pauldrons",
+    "kit-universal-02-ashen-oath-gloves",
+    "kit-universal-02-ashen-oath-pants",
+    "kit-universal-02-ashen-oath-boots"
+   ],
+   "separated_items": true,
+   "quality_floor": "rich_heroic_never_poor",
+   "coordinated_weapon_forms": {
+    "Shadow Knight": "Ashen Oath Blade",
+    "Dark Sage": "Ashen Oath Staff",
+    "Elf Huntress": "Ashen Oath Bow",
+    "Ice Knight": "Ashen Oath Blade",
+    "Viking": "Ashen Oath Axe",
+    "Orc Brute": "Ashen Oath Jagged Blade",
+    "Witch": "Ashen Oath Staff"
+   },
+   "coordinated_shield_for": [
+    "Shadow Knight",
+    "Ice Knight",
+    "Viking"
+   ],
+   "coordinated_wings": "Ashen Oath Wings (separate item)",
+   "transformation": {
+    "full_set": "Motif runes light on chest, pauldrons and weapon; central gem activates.",
+    "plus9": "The armor itself glows animated; energy runs through seams and plates.",
+    "plus13_excellent": "Maximum material glow, edge sparks, brief trail; excellent keeps its green reading.",
+    "unequip": "Removing a key piece turns the awakening off; each piece keeps its own +n/options."
+   },
+   "piece_defs": [
+    {
+     "id": "kit-universal-02-ashen-oath-helm",
+     "name": "Ashen Oath Helm",
+     "slot": "helm",
+     "stats": {
+      "defense": 32
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-02-ashen-oath-chest",
+     "name": "Ashen Oath Chestplate",
+     "slot": "chest",
+     "stats": {
+      "defense": 60
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-02-ashen-oath-pauldrons",
+     "name": "Ashen Oath Pauldrons",
+     "slot": "pauldrons",
+     "stats": {
+      "defense": 28
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-02-ashen-oath-gloves",
+     "name": "Ashen Oath Gloves",
+     "slot": "gloves",
+     "stats": {
+      "defense": 24
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-02-ashen-oath-pants",
+     "name": "Ashen Oath Pants",
+     "slot": "pants",
+     "stats": {
+      "defense": 36
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-02-ashen-oath-boots",
+     "name": "Ashen Oath Boots",
+     "slot": "boots",
+     "stats": {
+      "defense": 20
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    }
+   ]
+  },
+  {
+   "id": "kit-universal-03-drop-dragon",
+   "name": "Drop Dragon Kit",
+   "kind": "universal_armor_kit",
+   "universal": true,
+   "usable_by": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "level_required": 180,
+   "source": "world boss",
+   "palette": [
+    {
+     "role": "primary_metal_or_material",
+     "color": "Emerald Green"
+    },
+    {
+     "role": "secondary_cloth_or_leather",
+     "color": "Antique Bronze"
+    },
+    {
+     "role": "gem_accent",
+     "color": "Ruby Red"
+    },
+    {
+     "role": "luminous_trim",
+     "color": "Obsidian Black"
+    }
+   ],
+   "materials": [
+    "dragon scale and bronze"
+   ],
+   "motif": "coiled drop dragon",
+   "gem": "Ruby",
+   "lore": "A universal thematic kit of Dripus: coiled drop dragon. Any character who meets the level can wear it; the same item passes between characters, adapted only in body fit, never redesigned per race.",
+   "stats": {
+    "total_defense": 410,
+    "total_magic_defense": 205,
+    "hp_bonus": 128,
+    "primary_stat_bonus": 13
+   },
+   "requirements": {
+    "level": 180,
+    "class_restriction": "Any"
+   },
+   "body_fits": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "pieces": [
+    "kit-universal-03-drop-dragon-helm",
+    "kit-universal-03-drop-dragon-chest",
+    "kit-universal-03-drop-dragon-pauldrons",
+    "kit-universal-03-drop-dragon-gloves",
+    "kit-universal-03-drop-dragon-pants",
+    "kit-universal-03-drop-dragon-boots"
+   ],
+   "separated_items": true,
+   "quality_floor": "rich_heroic_never_poor",
+   "coordinated_weapon_forms": {
+    "Shadow Knight": "Drop Dragon Blade",
+    "Dark Sage": "Drop Dragon Staff",
+    "Elf Huntress": "Drop Dragon Bow",
+    "Ice Knight": "Drop Dragon Blade",
+    "Viking": "Drop Dragon Axe",
+    "Orc Brute": "Drop Dragon Jagged Blade",
+    "Witch": "Drop Dragon Staff"
+   },
+   "coordinated_shield_for": [
+    "Shadow Knight",
+    "Ice Knight",
+    "Viking"
+   ],
+   "coordinated_wings": "Drop Dragon Wings (separate item)",
+   "transformation": {
+    "full_set": "Motif runes light on chest, pauldrons and weapon; central gem activates.",
+    "plus9": "The armor itself glows animated; energy runs through seams and plates.",
+    "plus13_excellent": "Maximum material glow, edge sparks, brief trail; excellent keeps its green reading.",
+    "unequip": "Removing a key piece turns the awakening off; each piece keeps its own +n/options."
+   },
+   "piece_defs": [
+    {
+     "id": "kit-universal-03-drop-dragon-helm",
+     "name": "Drop Dragon Helm",
+     "slot": "helm",
+     "stats": {
+      "defense": 66
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-03-drop-dragon-chest",
+     "name": "Drop Dragon Chestplate",
+     "slot": "chest",
+     "stats": {
+      "defense": 123
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-03-drop-dragon-pauldrons",
+     "name": "Drop Dragon Pauldrons",
+     "slot": "pauldrons",
+     "stats": {
+      "defense": 57
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-03-drop-dragon-gloves",
+     "name": "Drop Dragon Gloves",
+     "slot": "gloves",
+     "stats": {
+      "defense": 49
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-03-drop-dragon-pants",
+     "name": "Drop Dragon Pants",
+     "slot": "pants",
+     "stats": {
+      "defense": 74
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-03-drop-dragon-boots",
+     "name": "Drop Dragon Boots",
+     "slot": "boots",
+     "stats": {
+      "defense": 41
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    }
+   ]
+  },
+  {
+   "id": "kit-universal-04-void-ink",
+   "name": "Void Ink Kit",
+   "kind": "universal_armor_kit",
+   "universal": true,
+   "usable_by": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "level_required": 150,
+   "source": "dungeon boss",
+   "palette": [
+    {
+     "role": "primary_metal_or_material",
+     "color": "Violet"
+    },
+    {
+     "role": "secondary_cloth_or_leather",
+     "color": "Turquoise"
+    },
+    {
+     "role": "gem_accent",
+     "color": "Polished Silver"
+    },
+    {
+     "role": "luminous_trim",
+     "color": "Magenta"
+    }
+   ],
+   "materials": [
+    "void crystal and inked cloth"
+   ],
+   "motif": "ink swirl and watching eye",
+   "gem": "Amethyst",
+   "lore": "A universal thematic kit of Dripus: ink swirl and watching eye. Any character who meets the level can wear it; the same item passes between characters, adapted only in body fit, never redesigned per race.",
+   "stats": {
+    "total_defense": 346,
+    "total_magic_defense": 173,
+    "hp_bonus": 110,
+    "primary_stat_bonus": 12
+   },
+   "requirements": {
+    "level": 150,
+    "class_restriction": "Any"
+   },
+   "body_fits": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "pieces": [
+    "kit-universal-04-void-ink-helm",
+    "kit-universal-04-void-ink-chest",
+    "kit-universal-04-void-ink-pauldrons",
+    "kit-universal-04-void-ink-gloves",
+    "kit-universal-04-void-ink-pants",
+    "kit-universal-04-void-ink-boots"
+   ],
+   "separated_items": true,
+   "quality_floor": "rich_heroic_never_poor",
+   "coordinated_weapon_forms": {
+    "Shadow Knight": "Void Ink Blade",
+    "Dark Sage": "Void Ink Staff",
+    "Elf Huntress": "Void Ink Bow",
+    "Ice Knight": "Void Ink Blade",
+    "Viking": "Void Ink Axe",
+    "Orc Brute": "Void Ink Jagged Blade",
+    "Witch": "Void Ink Staff"
+   },
+   "coordinated_shield_for": [
+    "Shadow Knight",
+    "Ice Knight",
+    "Viking"
+   ],
+   "coordinated_wings": "Void Ink Wings (separate item)",
+   "transformation": {
+    "full_set": "Motif runes light on chest, pauldrons and weapon; central gem activates.",
+    "plus9": "The armor itself glows animated; energy runs through seams and plates.",
+    "plus13_excellent": "Maximum material glow, edge sparks, brief trail; excellent keeps its green reading.",
+    "unequip": "Removing a key piece turns the awakening off; each piece keeps its own +n/options."
+   },
+   "piece_defs": [
+    {
+     "id": "kit-universal-04-void-ink-helm",
+     "name": "Void Ink Helm",
+     "slot": "helm",
+     "stats": {
+      "defense": 55
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-04-void-ink-chest",
+     "name": "Void Ink Chestplate",
+     "slot": "chest",
+     "stats": {
+      "defense": 104
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-04-void-ink-pauldrons",
+     "name": "Void Ink Pauldrons",
+     "slot": "pauldrons",
+     "stats": {
+      "defense": 48
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-04-void-ink-gloves",
+     "name": "Void Ink Gloves",
+     "slot": "gloves",
+     "stats": {
+      "defense": 42
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-04-void-ink-pants",
+     "name": "Void Ink Pants",
+     "slot": "pants",
+     "stats": {
+      "defense": 62
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-04-void-ink-boots",
+     "name": "Void Ink Boots",
+     "slot": "boots",
+     "stats": {
+      "defense": 35
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    }
+   ]
+  },
+  {
+   "id": "kit-universal-05-dead-library",
+   "name": "Dead Library Kit",
+   "kind": "universal_armor_kit",
+   "universal": true,
+   "usable_by": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "level_required": 100,
+   "source": "long quest",
+   "palette": [
+    {
+     "role": "primary_metal_or_material",
+     "color": "Obsidian Black"
+    },
+    {
+     "role": "secondary_cloth_or_leather",
+     "color": "Parchment Cream"
+    },
+    {
+     "role": "gem_accent",
+     "color": "Burnished Gold"
+    },
+    {
+     "role": "luminous_trim",
+     "color": "Emerald Green"
+    }
+   ],
+   "materials": [
+    "tooled leather and gold clasps"
+   ],
+   "motif": "closed book and key",
+   "gem": "Emerald",
+   "lore": "A universal thematic kit of Dripus: closed book and key. Any character who meets the level can wear it; the same item passes between characters, adapted only in body fit, never redesigned per race.",
+   "stats": {
+    "total_defense": 242,
+    "total_magic_defense": 121,
+    "hp_bonus": 80,
+    "primary_stat_bonus": 9
+   },
+   "requirements": {
+    "level": 100,
+    "class_restriction": "Any"
+   },
+   "body_fits": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "pieces": [
+    "kit-universal-05-dead-library-helm",
+    "kit-universal-05-dead-library-chest",
+    "kit-universal-05-dead-library-pauldrons",
+    "kit-universal-05-dead-library-gloves",
+    "kit-universal-05-dead-library-pants",
+    "kit-universal-05-dead-library-boots"
+   ],
+   "separated_items": true,
+   "quality_floor": "rich_heroic_never_poor",
+   "coordinated_weapon_forms": {
+    "Shadow Knight": "Dead Library Blade",
+    "Dark Sage": "Dead Library Staff",
+    "Elf Huntress": "Dead Library Bow",
+    "Ice Knight": "Dead Library Blade",
+    "Viking": "Dead Library Axe",
+    "Orc Brute": "Dead Library Jagged Blade",
+    "Witch": "Dead Library Staff"
+   },
+   "coordinated_shield_for": [
+    "Shadow Knight",
+    "Ice Knight",
+    "Viking"
+   ],
+   "coordinated_wings": "Dead Library Wings (separate item)",
+   "transformation": {
+    "full_set": "Motif runes light on chest, pauldrons and weapon; central gem activates.",
+    "plus9": "The armor itself glows animated; energy runs through seams and plates.",
+    "plus13_excellent": "Maximum material glow, edge sparks, brief trail; excellent keeps its green reading.",
+    "unequip": "Removing a key piece turns the awakening off; each piece keeps its own +n/options."
+   },
+   "piece_defs": [
+    {
+     "id": "kit-universal-05-dead-library-helm",
+     "name": "Dead Library Helm",
+     "slot": "helm",
+     "stats": {
+      "defense": 39
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-05-dead-library-chest",
+     "name": "Dead Library Chestplate",
+     "slot": "chest",
+     "stats": {
+      "defense": 73
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-05-dead-library-pauldrons",
+     "name": "Dead Library Pauldrons",
+     "slot": "pauldrons",
+     "stats": {
+      "defense": 34
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-05-dead-library-gloves",
+     "name": "Dead Library Gloves",
+     "slot": "gloves",
+     "stats": {
+      "defense": 29
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-05-dead-library-pants",
+     "name": "Dead Library Pants",
+     "slot": "pants",
+     "stats": {
+      "defense": 44
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-05-dead-library-boots",
+     "name": "Dead Library Boots",
+     "slot": "boots",
+     "stats": {
+      "defense": 24
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    }
+   ]
+  },
+  {
+   "id": "kit-universal-06-eye-of-the-first-sentence",
+   "name": "Eye of the First Sentence Kit",
+   "kind": "universal_armor_kit",
+   "universal": true,
+   "usable_by": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "level_required": 220,
+   "source": "final quest chain",
+   "palette": [
+    {
+     "role": "primary_metal_or_material",
+     "color": "Royal Blue"
+    },
+    {
+     "role": "secondary_cloth_or_leather",
+     "color": "Pearl White"
+    },
+    {
+     "role": "gem_accent",
+     "color": "Violet"
+    },
+    {
+     "role": "luminous_trim",
+     "color": "Burnished Gold"
+    }
+   ],
+   "materials": [
+    "silver script plate"
+   ],
+   "motif": "open eye over a written line",
+   "gem": "Moonstone",
+   "lore": "A universal thematic kit of Dripus: open eye over a written line. Any character who meets the level can wear it; the same item passes between characters, adapted only in body fit, never redesigned per race.",
+   "stats": {
+    "total_defense": 494,
+    "total_magic_defense": 247,
+    "hp_bonus": 152,
+    "primary_stat_bonus": 15
+   },
+   "requirements": {
+    "level": 220,
+    "class_restriction": "Any"
+   },
+   "body_fits": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "pieces": [
+    "kit-universal-06-eye-of-the-first-sentence-helm",
+    "kit-universal-06-eye-of-the-first-sentence-chest",
+    "kit-universal-06-eye-of-the-first-sentence-pauldrons",
+    "kit-universal-06-eye-of-the-first-sentence-gloves",
+    "kit-universal-06-eye-of-the-first-sentence-pants",
+    "kit-universal-06-eye-of-the-first-sentence-boots"
+   ],
+   "separated_items": true,
+   "quality_floor": "rich_heroic_never_poor",
+   "coordinated_weapon_forms": {
+    "Shadow Knight": "Eye of the First Sentence Blade",
+    "Dark Sage": "Eye of the First Sentence Staff",
+    "Elf Huntress": "Eye of the First Sentence Bow",
+    "Ice Knight": "Eye of the First Sentence Blade",
+    "Viking": "Eye of the First Sentence Axe",
+    "Orc Brute": "Eye of the First Sentence Jagged Blade",
+    "Witch": "Eye of the First Sentence Staff"
+   },
+   "coordinated_shield_for": [
+    "Shadow Knight",
+    "Ice Knight",
+    "Viking"
+   ],
+   "coordinated_wings": "Eye of the First Sentence Wings (separate item)",
+   "transformation": {
+    "full_set": "Motif runes light on chest, pauldrons and weapon; central gem activates.",
+    "plus9": "The armor itself glows animated; energy runs through seams and plates.",
+    "plus13_excellent": "Maximum material glow, edge sparks, brief trail; excellent keeps its green reading.",
+    "unequip": "Removing a key piece turns the awakening off; each piece keeps its own +n/options."
+   },
+   "piece_defs": [
+    {
+     "id": "kit-universal-06-eye-of-the-first-sentence-helm",
+     "name": "Eye of the First Sentence Helm",
+     "slot": "helm",
+     "stats": {
+      "defense": 79
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-06-eye-of-the-first-sentence-chest",
+     "name": "Eye of the First Sentence Chestplate",
+     "slot": "chest",
+     "stats": {
+      "defense": 148
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-06-eye-of-the-first-sentence-pauldrons",
+     "name": "Eye of the First Sentence Pauldrons",
+     "slot": "pauldrons",
+     "stats": {
+      "defense": 69
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-06-eye-of-the-first-sentence-gloves",
+     "name": "Eye of the First Sentence Gloves",
+     "slot": "gloves",
+     "stats": {
+      "defense": 59
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-06-eye-of-the-first-sentence-pants",
+     "name": "Eye of the First Sentence Pants",
+     "slot": "pants",
+     "stats": {
+      "defense": 89
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-06-eye-of-the-first-sentence-boots",
+     "name": "Eye of the First Sentence Boots",
+     "slot": "boots",
+     "stats": {
+      "defense": 49
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    }
+   ]
+  },
+  {
+   "id": "kit-universal-07-autumn-court",
+   "name": "Autumn Court Kit",
+   "kind": "universal_armor_kit",
+   "universal": true,
+   "usable_by": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "level_required": 60,
+   "source": "season event",
+   "palette": [
+    {
+     "role": "primary_metal_or_material",
+     "color": "Autumn Orange"
+    },
+    {
+     "role": "secondary_cloth_or_leather",
+     "color": "Crimson Red"
+    },
+    {
+     "role": "gem_accent",
+     "color": "Forest Green"
+    },
+    {
+     "role": "luminous_trim",
+     "color": "Antique Bronze"
+    }
+   ],
+   "materials": [
+    "leaf enamel and bronze"
+   ],
+   "motif": "autumn leaf crown",
+   "gem": "Amber",
+   "lore": "A universal thematic kit of Dripus: autumn leaf crown. Any character who meets the level can wear it; the same item passes between characters, adapted only in body fit, never redesigned per race.",
+   "stats": {
+    "total_defense": 158,
+    "total_magic_defense": 79,
+    "hp_bonus": 56,
+    "primary_stat_bonus": 7
+   },
+   "requirements": {
+    "level": 60,
+    "class_restriction": "Any"
+   },
+   "body_fits": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "pieces": [
+    "kit-universal-07-autumn-court-helm",
+    "kit-universal-07-autumn-court-chest",
+    "kit-universal-07-autumn-court-pauldrons",
+    "kit-universal-07-autumn-court-gloves",
+    "kit-universal-07-autumn-court-pants",
+    "kit-universal-07-autumn-court-boots"
+   ],
+   "separated_items": true,
+   "quality_floor": "rich_heroic_never_poor",
+   "coordinated_weapon_forms": {
+    "Shadow Knight": "Autumn Court Blade",
+    "Dark Sage": "Autumn Court Staff",
+    "Elf Huntress": "Autumn Court Bow",
+    "Ice Knight": "Autumn Court Blade",
+    "Viking": "Autumn Court Axe",
+    "Orc Brute": "Autumn Court Jagged Blade",
+    "Witch": "Autumn Court Staff"
+   },
+   "coordinated_shield_for": [
+    "Shadow Knight",
+    "Ice Knight",
+    "Viking"
+   ],
+   "coordinated_wings": "Autumn Court Wings (separate item)",
+   "transformation": {
+    "full_set": "Motif runes light on chest, pauldrons and weapon; central gem activates.",
+    "plus9": "The armor itself glows animated; energy runs through seams and plates.",
+    "plus13_excellent": "Maximum material glow, edge sparks, brief trail; excellent keeps its green reading.",
+    "unequip": "Removing a key piece turns the awakening off; each piece keeps its own +n/options."
+   },
+   "piece_defs": [
+    {
+     "id": "kit-universal-07-autumn-court-helm",
+     "name": "Autumn Court Helm",
+     "slot": "helm",
+     "stats": {
+      "defense": 25
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-07-autumn-court-chest",
+     "name": "Autumn Court Chestplate",
+     "slot": "chest",
+     "stats": {
+      "defense": 47
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-07-autumn-court-pauldrons",
+     "name": "Autumn Court Pauldrons",
+     "slot": "pauldrons",
+     "stats": {
+      "defense": 22
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-07-autumn-court-gloves",
+     "name": "Autumn Court Gloves",
+     "slot": "gloves",
+     "stats": {
+      "defense": 19
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-07-autumn-court-pants",
+     "name": "Autumn Court Pants",
+     "slot": "pants",
+     "stats": {
+      "defense": 28
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-07-autumn-court-boots",
+     "name": "Autumn Court Boots",
+     "slot": "boots",
+     "stats": {
+      "defense": 16
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    }
+   ]
+  },
+  {
+   "id": "kit-universal-08-coral-moon",
+   "name": "Coral Moon Kit",
+   "kind": "universal_armor_kit",
+   "universal": true,
+   "usable_by": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "level_required": 90,
+   "source": "sunken city boss",
+   "palette": [
+    {
+     "role": "primary_metal_or_material",
+     "color": "Turquoise"
+    },
+    {
+     "role": "secondary_cloth_or_leather",
+     "color": "Coral Pink"
+    },
+    {
+     "role": "gem_accent",
+     "color": "Polished Silver"
+    },
+    {
+     "role": "luminous_trim",
+     "color": "Rose Pink"
+    }
+   ],
+   "materials": [
+    "coral and moon silver"
+   ],
+   "motif": "coral crescent moon",
+   "gem": "Moonstone",
+   "lore": "A universal thematic kit of Dripus: coral crescent moon. Any character who meets the level can wear it; the same item passes between characters, adapted only in body fit, never redesigned per race.",
+   "stats": {
+    "total_defense": 220,
+    "total_magic_defense": 110,
+    "hp_bonus": 74,
+    "primary_stat_bonus": 8
+   },
+   "requirements": {
+    "level": 90,
+    "class_restriction": "Any"
+   },
+   "body_fits": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "pieces": [
+    "kit-universal-08-coral-moon-helm",
+    "kit-universal-08-coral-moon-chest",
+    "kit-universal-08-coral-moon-pauldrons",
+    "kit-universal-08-coral-moon-gloves",
+    "kit-universal-08-coral-moon-pants",
+    "kit-universal-08-coral-moon-boots"
+   ],
+   "separated_items": true,
+   "quality_floor": "rich_heroic_never_poor",
+   "coordinated_weapon_forms": {
+    "Shadow Knight": "Coral Moon Blade",
+    "Dark Sage": "Coral Moon Staff",
+    "Elf Huntress": "Coral Moon Bow",
+    "Ice Knight": "Coral Moon Blade",
+    "Viking": "Coral Moon Axe",
+    "Orc Brute": "Coral Moon Jagged Blade",
+    "Witch": "Coral Moon Staff"
+   },
+   "coordinated_shield_for": [
+    "Shadow Knight",
+    "Ice Knight",
+    "Viking"
+   ],
+   "coordinated_wings": "Coral Moon Wings (separate item)",
+   "transformation": {
+    "full_set": "Motif runes light on chest, pauldrons and weapon; central gem activates.",
+    "plus9": "The armor itself glows animated; energy runs through seams and plates.",
+    "plus13_excellent": "Maximum material glow, edge sparks, brief trail; excellent keeps its green reading.",
+    "unequip": "Removing a key piece turns the awakening off; each piece keeps its own +n/options."
+   },
+   "piece_defs": [
+    {
+     "id": "kit-universal-08-coral-moon-helm",
+     "name": "Coral Moon Helm",
+     "slot": "helm",
+     "stats": {
+      "defense": 35
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-08-coral-moon-chest",
+     "name": "Coral Moon Chestplate",
+     "slot": "chest",
+     "stats": {
+      "defense": 66
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-08-coral-moon-pauldrons",
+     "name": "Coral Moon Pauldrons",
+     "slot": "pauldrons",
+     "stats": {
+      "defense": 31
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-08-coral-moon-gloves",
+     "name": "Coral Moon Gloves",
+     "slot": "gloves",
+     "stats": {
+      "defense": 26
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-08-coral-moon-pants",
+     "name": "Coral Moon Pants",
+     "slot": "pants",
+     "stats": {
+      "defense": 40
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-08-coral-moon-boots",
+     "name": "Coral Moon Boots",
+     "slot": "boots",
+     "stats": {
+      "defense": 22
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    }
+   ]
+  },
+  {
+   "id": "kit-universal-09-celestial-root",
+   "name": "Celestial Root Kit",
+   "kind": "universal_armor_kit",
+   "universal": true,
+   "usable_by": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "level_required": 160,
+   "source": "sky islands event",
+   "palette": [
+    {
+     "role": "primary_metal_or_material",
+     "color": "Sky Blue"
+    },
+    {
+     "role": "secondary_cloth_or_leather",
+     "color": "Mithril Silver"
+    },
+    {
+     "role": "gem_accent",
+     "color": "Forest Green"
+    },
+    {
+     "role": "luminous_trim",
+     "color": "Burnished Gold"
+    }
+   ],
+   "materials": [
+    "living wood and mithril"
+   ],
+   "motif": "root reaching to a star",
+   "gem": "Emerald",
+   "lore": "A universal thematic kit of Dripus: root reaching to a star. Any character who meets the level can wear it; the same item passes between characters, adapted only in body fit, never redesigned per race.",
+   "stats": {
+    "total_defense": 368,
+    "total_magic_defense": 184,
+    "hp_bonus": 116,
+    "primary_stat_bonus": 12
+   },
+   "requirements": {
+    "level": 160,
+    "class_restriction": "Any"
+   },
+   "body_fits": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "pieces": [
+    "kit-universal-09-celestial-root-helm",
+    "kit-universal-09-celestial-root-chest",
+    "kit-universal-09-celestial-root-pauldrons",
+    "kit-universal-09-celestial-root-gloves",
+    "kit-universal-09-celestial-root-pants",
+    "kit-universal-09-celestial-root-boots"
+   ],
+   "separated_items": true,
+   "quality_floor": "rich_heroic_never_poor",
+   "coordinated_weapon_forms": {
+    "Shadow Knight": "Celestial Root Blade",
+    "Dark Sage": "Celestial Root Staff",
+    "Elf Huntress": "Celestial Root Bow",
+    "Ice Knight": "Celestial Root Blade",
+    "Viking": "Celestial Root Axe",
+    "Orc Brute": "Celestial Root Jagged Blade",
+    "Witch": "Celestial Root Staff"
+   },
+   "coordinated_shield_for": [
+    "Shadow Knight",
+    "Ice Knight",
+    "Viking"
+   ],
+   "coordinated_wings": "Celestial Root Wings (separate item)",
+   "transformation": {
+    "full_set": "Motif runes light on chest, pauldrons and weapon; central gem activates.",
+    "plus9": "The armor itself glows animated; energy runs through seams and plates.",
+    "plus13_excellent": "Maximum material glow, edge sparks, brief trail; excellent keeps its green reading.",
+    "unequip": "Removing a key piece turns the awakening off; each piece keeps its own +n/options."
+   },
+   "piece_defs": [
+    {
+     "id": "kit-universal-09-celestial-root-helm",
+     "name": "Celestial Root Helm",
+     "slot": "helm",
+     "stats": {
+      "defense": 59
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-09-celestial-root-chest",
+     "name": "Celestial Root Chestplate",
+     "slot": "chest",
+     "stats": {
+      "defense": 110
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-09-celestial-root-pauldrons",
+     "name": "Celestial Root Pauldrons",
+     "slot": "pauldrons",
+     "stats": {
+      "defense": 52
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-09-celestial-root-gloves",
+     "name": "Celestial Root Gloves",
+     "slot": "gloves",
+     "stats": {
+      "defense": 44
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-09-celestial-root-pants",
+     "name": "Celestial Root Pants",
+     "slot": "pants",
+     "stats": {
+      "defense": 66
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-09-celestial-root-boots",
+     "name": "Celestial Root Boots",
+     "slot": "boots",
+     "stats": {
+      "defense": 37
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    }
+   ]
+  },
+  {
+   "id": "kit-universal-10-shattered-aurora",
+   "name": "Shattered Aurora Kit",
+   "kind": "universal_armor_kit",
+   "universal": true,
+   "usable_by": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "level_required": 200,
+   "source": "winter event",
+   "palette": [
+    {
+     "role": "primary_metal_or_material",
+     "color": "Glacier Cyan"
+    },
+    {
+     "role": "secondary_cloth_or_leather",
+     "color": "Violet"
+    },
+    {
+     "role": "gem_accent",
+     "color": "Aurora Green"
+    },
+    {
+     "role": "luminous_trim",
+     "color": "Polished Silver"
+    }
+   ],
+   "materials": [
+    "aurora glass shards"
+   ],
+   "motif": "broken aurora ribbons",
+   "gem": "Ice Sapphire",
+   "lore": "A universal thematic kit of Dripus: broken aurora ribbons. Any character who meets the level can wear it; the same item passes between characters, adapted only in body fit, never redesigned per race.",
+   "stats": {
+    "total_defense": 452,
+    "total_magic_defense": 226,
+    "hp_bonus": 140,
+    "primary_stat_bonus": 14
+   },
+   "requirements": {
+    "level": 200,
+    "class_restriction": "Any"
+   },
+   "body_fits": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "pieces": [
+    "kit-universal-10-shattered-aurora-helm",
+    "kit-universal-10-shattered-aurora-chest",
+    "kit-universal-10-shattered-aurora-pauldrons",
+    "kit-universal-10-shattered-aurora-gloves",
+    "kit-universal-10-shattered-aurora-pants",
+    "kit-universal-10-shattered-aurora-boots"
+   ],
+   "separated_items": true,
+   "quality_floor": "rich_heroic_never_poor",
+   "coordinated_weapon_forms": {
+    "Shadow Knight": "Shattered Aurora Blade",
+    "Dark Sage": "Shattered Aurora Staff",
+    "Elf Huntress": "Shattered Aurora Bow",
+    "Ice Knight": "Shattered Aurora Blade",
+    "Viking": "Shattered Aurora Axe",
+    "Orc Brute": "Shattered Aurora Jagged Blade",
+    "Witch": "Shattered Aurora Staff"
+   },
+   "coordinated_shield_for": [
+    "Shadow Knight",
+    "Ice Knight",
+    "Viking"
+   ],
+   "coordinated_wings": "Shattered Aurora Wings (separate item)",
+   "transformation": {
+    "full_set": "Motif runes light on chest, pauldrons and weapon; central gem activates.",
+    "plus9": "The armor itself glows animated; energy runs through seams and plates.",
+    "plus13_excellent": "Maximum material glow, edge sparks, brief trail; excellent keeps its green reading.",
+    "unequip": "Removing a key piece turns the awakening off; each piece keeps its own +n/options."
+   },
+   "piece_defs": [
+    {
+     "id": "kit-universal-10-shattered-aurora-helm",
+     "name": "Shattered Aurora Helm",
+     "slot": "helm",
+     "stats": {
+      "defense": 72
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-10-shattered-aurora-chest",
+     "name": "Shattered Aurora Chestplate",
+     "slot": "chest",
+     "stats": {
+      "defense": 136
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-10-shattered-aurora-pauldrons",
+     "name": "Shattered Aurora Pauldrons",
+     "slot": "pauldrons",
+     "stats": {
+      "defense": 63
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-10-shattered-aurora-gloves",
+     "name": "Shattered Aurora Gloves",
+     "slot": "gloves",
+     "stats": {
+      "defense": 54
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-10-shattered-aurora-pants",
+     "name": "Shattered Aurora Pants",
+     "slot": "pants",
+     "stats": {
+      "defense": 81
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-10-shattered-aurora-boots",
+     "name": "Shattered Aurora Boots",
+     "slot": "boots",
+     "stats": {
+      "defense": 45
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    }
+   ]
+  },
+  {
+   "id": "kit-universal-11-glacier-volcano",
+   "name": "Glacier Volcano Kit",
+   "kind": "universal_armor_kit",
+   "universal": true,
+   "usable_by": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "level_required": 240,
+   "source": "volcano boss",
+   "palette": [
+    {
+     "role": "primary_metal_or_material",
+     "color": "Ice White"
+    },
+    {
+     "role": "secondary_cloth_or_leather",
+     "color": "Teal"
+    },
+    {
+     "role": "gem_accent",
+     "color": "Magma Orange"
+    },
+    {
+     "role": "luminous_trim",
+     "color": "Obsidian Black"
+    }
+   ],
+   "materials": [
+    "glacier crystal and magma glass"
+   ],
+   "motif": "ice peak over a magma core",
+   "gem": "Magma Garnet",
+   "lore": "A universal thematic kit of Dripus: ice peak over a magma core. Any character who meets the level can wear it; the same item passes between characters, adapted only in body fit, never redesigned per race.",
+   "stats": {
+    "total_defense": 536,
+    "total_magic_defense": 268,
+    "hp_bonus": 164,
+    "primary_stat_bonus": 16
+   },
+   "requirements": {
+    "level": 240,
+    "class_restriction": "Any"
+   },
+   "body_fits": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "pieces": [
+    "kit-universal-11-glacier-volcano-helm",
+    "kit-universal-11-glacier-volcano-chest",
+    "kit-universal-11-glacier-volcano-pauldrons",
+    "kit-universal-11-glacier-volcano-gloves",
+    "kit-universal-11-glacier-volcano-pants",
+    "kit-universal-11-glacier-volcano-boots"
+   ],
+   "separated_items": true,
+   "quality_floor": "rich_heroic_never_poor",
+   "coordinated_weapon_forms": {
+    "Shadow Knight": "Glacier Volcano Blade",
+    "Dark Sage": "Glacier Volcano Staff",
+    "Elf Huntress": "Glacier Volcano Bow",
+    "Ice Knight": "Glacier Volcano Blade",
+    "Viking": "Glacier Volcano Axe",
+    "Orc Brute": "Glacier Volcano Jagged Blade",
+    "Witch": "Glacier Volcano Staff"
+   },
+   "coordinated_shield_for": [
+    "Shadow Knight",
+    "Ice Knight",
+    "Viking"
+   ],
+   "coordinated_wings": "Glacier Volcano Wings (separate item)",
+   "transformation": {
+    "full_set": "Motif runes light on chest, pauldrons and weapon; central gem activates.",
+    "plus9": "The armor itself glows animated; energy runs through seams and plates.",
+    "plus13_excellent": "Maximum material glow, edge sparks, brief trail; excellent keeps its green reading.",
+    "unequip": "Removing a key piece turns the awakening off; each piece keeps its own +n/options."
+   },
+   "piece_defs": [
+    {
+     "id": "kit-universal-11-glacier-volcano-helm",
+     "name": "Glacier Volcano Helm",
+     "slot": "helm",
+     "stats": {
+      "defense": 86
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-11-glacier-volcano-chest",
+     "name": "Glacier Volcano Chestplate",
+     "slot": "chest",
+     "stats": {
+      "defense": 161
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-11-glacier-volcano-pauldrons",
+     "name": "Glacier Volcano Pauldrons",
+     "slot": "pauldrons",
+     "stats": {
+      "defense": 75
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-11-glacier-volcano-gloves",
+     "name": "Glacier Volcano Gloves",
+     "slot": "gloves",
+     "stats": {
+      "defense": 64
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-11-glacier-volcano-pants",
+     "name": "Glacier Volcano Pants",
+     "slot": "pants",
+     "stats": {
+      "defense": 96
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-11-glacier-volcano-boots",
+     "name": "Glacier Volcano Boots",
+     "slot": "boots",
+     "stats": {
+      "defense": 54
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    }
+   ]
+  },
+  {
+   "id": "kit-universal-12-sapphire-throne",
+   "name": "Sapphire Throne Kit",
+   "kind": "universal_armor_kit",
+   "universal": true,
+   "usable_by": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "level_required": 260,
+   "source": "arena season",
+   "palette": [
+    {
+     "role": "primary_metal_or_material",
+     "color": "Deep Sapphire Blue"
+    },
+    {
+     "role": "secondary_cloth_or_leather",
+     "color": "Pearl White"
+    },
+    {
+     "role": "gem_accent",
+     "color": "Burnished Gold"
+    },
+    {
+     "role": "luminous_trim",
+     "color": "Cyan"
+    }
+   ],
+   "materials": [
+    "sapphire crystal and gold"
+   ],
+   "motif": "throne gem in a crown",
+   "gem": "Sapphire",
+   "lore": "A universal thematic kit of Dripus: throne gem in a crown. Any character who meets the level can wear it; the same item passes between characters, adapted only in body fit, never redesigned per race.",
+   "stats": {
+    "total_defense": 578,
+    "total_magic_defense": 289,
+    "hp_bonus": 176,
+    "primary_stat_bonus": 17
+   },
+   "requirements": {
+    "level": 260,
+    "class_restriction": "Any"
+   },
+   "body_fits": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "pieces": [
+    "kit-universal-12-sapphire-throne-helm",
+    "kit-universal-12-sapphire-throne-chest",
+    "kit-universal-12-sapphire-throne-pauldrons",
+    "kit-universal-12-sapphire-throne-gloves",
+    "kit-universal-12-sapphire-throne-pants",
+    "kit-universal-12-sapphire-throne-boots"
+   ],
+   "separated_items": true,
+   "quality_floor": "rich_heroic_never_poor",
+   "coordinated_weapon_forms": {
+    "Shadow Knight": "Sapphire Throne Blade",
+    "Dark Sage": "Sapphire Throne Staff",
+    "Elf Huntress": "Sapphire Throne Bow",
+    "Ice Knight": "Sapphire Throne Blade",
+    "Viking": "Sapphire Throne Axe",
+    "Orc Brute": "Sapphire Throne Jagged Blade",
+    "Witch": "Sapphire Throne Staff"
+   },
+   "coordinated_shield_for": [
+    "Shadow Knight",
+    "Ice Knight",
+    "Viking"
+   ],
+   "coordinated_wings": "Sapphire Throne Wings (separate item)",
+   "transformation": {
+    "full_set": "Motif runes light on chest, pauldrons and weapon; central gem activates.",
+    "plus9": "The armor itself glows animated; energy runs through seams and plates.",
+    "plus13_excellent": "Maximum material glow, edge sparks, brief trail; excellent keeps its green reading.",
+    "unequip": "Removing a key piece turns the awakening off; each piece keeps its own +n/options."
+   },
+   "piece_defs": [
+    {
+     "id": "kit-universal-12-sapphire-throne-helm",
+     "name": "Sapphire Throne Helm",
+     "slot": "helm",
+     "stats": {
+      "defense": 92
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-12-sapphire-throne-chest",
+     "name": "Sapphire Throne Chestplate",
+     "slot": "chest",
+     "stats": {
+      "defense": 173
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-12-sapphire-throne-pauldrons",
+     "name": "Sapphire Throne Pauldrons",
+     "slot": "pauldrons",
+     "stats": {
+      "defense": 81
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-12-sapphire-throne-gloves",
+     "name": "Sapphire Throne Gloves",
+     "slot": "gloves",
+     "stats": {
+      "defense": 69
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-12-sapphire-throne-pants",
+     "name": "Sapphire Throne Pants",
+     "slot": "pants",
+     "stats": {
+      "defense": 104
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-12-sapphire-throne-boots",
+     "name": "Sapphire Throne Boots",
+     "slot": "boots",
+     "stats": {
+      "defense": 58
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    }
+   ]
+  },
+  {
+   "id": "kit-universal-13-storm-pack",
+   "name": "Storm Pack Kit",
+   "kind": "universal_armor_kit",
+   "universal": true,
+   "usable_by": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "level_required": 110,
+   "source": "storm event",
+   "palette": [
+    {
+     "role": "primary_metal_or_material",
+     "color": "Brown Fur"
+    },
+    {
+     "role": "secondary_cloth_or_leather",
+     "color": "Storm Grey"
+    },
+    {
+     "role": "gem_accent",
+     "color": "Turquoise"
+    },
+    {
+     "role": "luminous_trim",
+     "color": "Antique Bronze"
+    }
+   ],
+   "materials": [
+    "rich fur and storm iron"
+   ],
+   "motif": "pack paw in a storm ring",
+   "gem": "Turquoise",
+   "lore": "A universal thematic kit of Dripus: pack paw in a storm ring. Any character who meets the level can wear it; the same item passes between characters, adapted only in body fit, never redesigned per race.",
+   "stats": {
+    "total_defense": 262,
+    "total_magic_defense": 131,
+    "hp_bonus": 86,
+    "primary_stat_bonus": 10
+   },
+   "requirements": {
+    "level": 110,
+    "class_restriction": "Any"
+   },
+   "body_fits": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "pieces": [
+    "kit-universal-13-storm-pack-helm",
+    "kit-universal-13-storm-pack-chest",
+    "kit-universal-13-storm-pack-pauldrons",
+    "kit-universal-13-storm-pack-gloves",
+    "kit-universal-13-storm-pack-pants",
+    "kit-universal-13-storm-pack-boots"
+   ],
+   "separated_items": true,
+   "quality_floor": "rich_heroic_never_poor",
+   "coordinated_weapon_forms": {
+    "Shadow Knight": "Storm Pack Blade",
+    "Dark Sage": "Storm Pack Staff",
+    "Elf Huntress": "Storm Pack Bow",
+    "Ice Knight": "Storm Pack Blade",
+    "Viking": "Storm Pack Axe",
+    "Orc Brute": "Storm Pack Jagged Blade",
+    "Witch": "Storm Pack Staff"
+   },
+   "coordinated_shield_for": [
+    "Shadow Knight",
+    "Ice Knight",
+    "Viking"
+   ],
+   "coordinated_wings": "Storm Pack Wings (separate item)",
+   "transformation": {
+    "full_set": "Motif runes light on chest, pauldrons and weapon; central gem activates.",
+    "plus9": "The armor itself glows animated; energy runs through seams and plates.",
+    "plus13_excellent": "Maximum material glow, edge sparks, brief trail; excellent keeps its green reading.",
+    "unequip": "Removing a key piece turns the awakening off; each piece keeps its own +n/options."
+   },
+   "piece_defs": [
+    {
+     "id": "kit-universal-13-storm-pack-helm",
+     "name": "Storm Pack Helm",
+     "slot": "helm",
+     "stats": {
+      "defense": 42
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-13-storm-pack-chest",
+     "name": "Storm Pack Chestplate",
+     "slot": "chest",
+     "stats": {
+      "defense": 79
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-13-storm-pack-pauldrons",
+     "name": "Storm Pack Pauldrons",
+     "slot": "pauldrons",
+     "stats": {
+      "defense": 37
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-13-storm-pack-gloves",
+     "name": "Storm Pack Gloves",
+     "slot": "gloves",
+     "stats": {
+      "defense": 31
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-13-storm-pack-pants",
+     "name": "Storm Pack Pants",
+     "slot": "pants",
+     "stats": {
+      "defense": 47
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-13-storm-pack-boots",
+     "name": "Storm Pack Boots",
+     "slot": "boots",
+     "stats": {
+      "defense": 26
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    }
+   ]
+  },
+  {
+   "id": "kit-universal-14-northern-standard",
+   "name": "Northern Standard Kit",
+   "kind": "universal_armor_kit",
+   "universal": true,
+   "usable_by": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "level_required": 70,
+   "source": "guild event",
+   "palette": [
+    {
+     "role": "primary_metal_or_material",
+     "color": "Crimson Red"
+    },
+    {
+     "role": "secondary_cloth_or_leather",
+     "color": "Pearl White"
+    },
+    {
+     "role": "gem_accent",
+     "color": "Clan Iron Grey"
+    },
+    {
+     "role": "luminous_trim",
+     "color": "Royal Blue"
+    }
+   ],
+   "materials": [
+    "standard cloth and clan iron"
+   ],
+   "motif": "raised northern banner",
+   "gem": "Amber",
+   "lore": "A universal thematic kit of Dripus: raised northern banner. Any character who meets the level can wear it; the same item passes between characters, adapted only in body fit, never redesigned per race.",
+   "stats": {
+    "total_defense": 178,
+    "total_magic_defense": 89,
+    "hp_bonus": 62,
+    "primary_stat_bonus": 8
+   },
+   "requirements": {
+    "level": 70,
+    "class_restriction": "Any"
+   },
+   "body_fits": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "pieces": [
+    "kit-universal-14-northern-standard-helm",
+    "kit-universal-14-northern-standard-chest",
+    "kit-universal-14-northern-standard-pauldrons",
+    "kit-universal-14-northern-standard-gloves",
+    "kit-universal-14-northern-standard-pants",
+    "kit-universal-14-northern-standard-boots"
+   ],
+   "separated_items": true,
+   "quality_floor": "rich_heroic_never_poor",
+   "coordinated_weapon_forms": {
+    "Shadow Knight": "Northern Standard Blade",
+    "Dark Sage": "Northern Standard Staff",
+    "Elf Huntress": "Northern Standard Bow",
+    "Ice Knight": "Northern Standard Blade",
+    "Viking": "Northern Standard Axe",
+    "Orc Brute": "Northern Standard Jagged Blade",
+    "Witch": "Northern Standard Staff"
+   },
+   "coordinated_shield_for": [
+    "Shadow Knight",
+    "Ice Knight",
+    "Viking"
+   ],
+   "coordinated_wings": "Northern Standard Wings (separate item)",
+   "transformation": {
+    "full_set": "Motif runes light on chest, pauldrons and weapon; central gem activates.",
+    "plus9": "The armor itself glows animated; energy runs through seams and plates.",
+    "plus13_excellent": "Maximum material glow, edge sparks, brief trail; excellent keeps its green reading.",
+    "unequip": "Removing a key piece turns the awakening off; each piece keeps its own +n/options."
+   },
+   "piece_defs": [
+    {
+     "id": "kit-universal-14-northern-standard-helm",
+     "name": "Northern Standard Helm",
+     "slot": "helm",
+     "stats": {
+      "defense": 28
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-14-northern-standard-chest",
+     "name": "Northern Standard Chestplate",
+     "slot": "chest",
+     "stats": {
+      "defense": 53
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-14-northern-standard-pauldrons",
+     "name": "Northern Standard Pauldrons",
+     "slot": "pauldrons",
+     "stats": {
+      "defense": 25
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-14-northern-standard-gloves",
+     "name": "Northern Standard Gloves",
+     "slot": "gloves",
+     "stats": {
+      "defense": 21
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-14-northern-standard-pants",
+     "name": "Northern Standard Pants",
+     "slot": "pants",
+     "stats": {
+      "defense": 32
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-14-northern-standard-boots",
+     "name": "Northern Standard Boots",
+     "slot": "boots",
+     "stats": {
+      "defense": 18
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    }
+   ]
+  },
+  {
+   "id": "kit-universal-15-amber-wolf",
+   "name": "Amber Wolf Kit",
+   "kind": "universal_armor_kit",
+   "universal": true,
+   "usable_by": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "level_required": 140,
+   "source": "world boss",
+   "palette": [
+    {
+     "role": "primary_metal_or_material",
+     "color": "Amber Gold"
+    },
+    {
+     "role": "secondary_cloth_or_leather",
+     "color": "Brown Fur"
+    },
+    {
+     "role": "gem_accent",
+     "color": "Forest Green"
+    },
+    {
+     "role": "luminous_trim",
+     "color": "Burnished Gold"
+    }
+   ],
+   "materials": [
+    "amber and carved bone"
+   ],
+   "motif": "engraved wolf head (motif only)",
+   "gem": "Amber",
+   "lore": "A universal thematic kit of Dripus: engraved wolf head (motif only). Any character who meets the level can wear it; the same item passes between characters, adapted only in body fit, never redesigned per race.",
+   "stats": {
+    "total_defense": 326,
+    "total_magic_defense": 163,
+    "hp_bonus": 104,
+    "primary_stat_bonus": 11
+   },
+   "requirements": {
+    "level": 140,
+    "class_restriction": "Any"
+   },
+   "body_fits": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "pieces": [
+    "kit-universal-15-amber-wolf-helm",
+    "kit-universal-15-amber-wolf-chest",
+    "kit-universal-15-amber-wolf-pauldrons",
+    "kit-universal-15-amber-wolf-gloves",
+    "kit-universal-15-amber-wolf-pants",
+    "kit-universal-15-amber-wolf-boots"
+   ],
+   "separated_items": true,
+   "quality_floor": "rich_heroic_never_poor",
+   "coordinated_weapon_forms": {
+    "Shadow Knight": "Amber Wolf Blade",
+    "Dark Sage": "Amber Wolf Staff",
+    "Elf Huntress": "Amber Wolf Bow",
+    "Ice Knight": "Amber Wolf Blade",
+    "Viking": "Amber Wolf Axe",
+    "Orc Brute": "Amber Wolf Jagged Blade",
+    "Witch": "Amber Wolf Staff"
+   },
+   "coordinated_shield_for": [
+    "Shadow Knight",
+    "Ice Knight",
+    "Viking"
+   ],
+   "coordinated_wings": "Amber Wolf Wings (separate item)",
+   "transformation": {
+    "full_set": "Motif runes light on chest, pauldrons and weapon; central gem activates.",
+    "plus9": "The armor itself glows animated; energy runs through seams and plates.",
+    "plus13_excellent": "Maximum material glow, edge sparks, brief trail; excellent keeps its green reading.",
+    "unequip": "Removing a key piece turns the awakening off; each piece keeps its own +n/options."
+   },
+   "piece_defs": [
+    {
+     "id": "kit-universal-15-amber-wolf-helm",
+     "name": "Amber Wolf Helm",
+     "slot": "helm",
+     "stats": {
+      "defense": 52
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-15-amber-wolf-chest",
+     "name": "Amber Wolf Chestplate",
+     "slot": "chest",
+     "stats": {
+      "defense": 98
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-15-amber-wolf-pauldrons",
+     "name": "Amber Wolf Pauldrons",
+     "slot": "pauldrons",
+     "stats": {
+      "defense": 46
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-15-amber-wolf-gloves",
+     "name": "Amber Wolf Gloves",
+     "slot": "gloves",
+     "stats": {
+      "defense": 39
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-15-amber-wolf-pants",
+     "name": "Amber Wolf Pants",
+     "slot": "pants",
+     "stats": {
+      "defense": 59
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-15-amber-wolf-boots",
+     "name": "Amber Wolf Boots",
+     "slot": "boots",
+     "stats": {
+      "defense": 33
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    }
+   ]
+  },
+  {
+   "id": "kit-universal-16-magma-chain",
+   "name": "Magma Chain Kit",
+   "kind": "universal_armor_kit",
+   "universal": true,
+   "usable_by": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "level_required": 190,
+   "source": "dungeon boss",
+   "palette": [
+    {
+     "role": "primary_metal_or_material",
+     "color": "Obsidian Black"
+    },
+    {
+     "role": "secondary_cloth_or_leather",
+     "color": "Magma Orange"
+    },
+    {
+     "role": "gem_accent",
+     "color": "Bone White"
+    },
+    {
+     "role": "luminous_trim",
+     "color": "Burnished Gold"
+    }
+   ],
+   "materials": [
+    "magma glass and gold chain"
+   ],
+   "motif": "broken magma chain",
+   "gem": "Magma Garnet",
+   "lore": "A universal thematic kit of Dripus: broken magma chain. Any character who meets the level can wear it; the same item passes between characters, adapted only in body fit, never redesigned per race.",
+   "stats": {
+    "total_defense": 430,
+    "total_magic_defense": 215,
+    "hp_bonus": 134,
+    "primary_stat_bonus": 14
+   },
+   "requirements": {
+    "level": 190,
+    "class_restriction": "Any"
+   },
+   "body_fits": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "pieces": [
+    "kit-universal-16-magma-chain-helm",
+    "kit-universal-16-magma-chain-chest",
+    "kit-universal-16-magma-chain-pauldrons",
+    "kit-universal-16-magma-chain-gloves",
+    "kit-universal-16-magma-chain-pants",
+    "kit-universal-16-magma-chain-boots"
+   ],
+   "separated_items": true,
+   "quality_floor": "rich_heroic_never_poor",
+   "coordinated_weapon_forms": {
+    "Shadow Knight": "Magma Chain Blade",
+    "Dark Sage": "Magma Chain Staff",
+    "Elf Huntress": "Magma Chain Bow",
+    "Ice Knight": "Magma Chain Blade",
+    "Viking": "Magma Chain Axe",
+    "Orc Brute": "Magma Chain Jagged Blade",
+    "Witch": "Magma Chain Staff"
+   },
+   "coordinated_shield_for": [
+    "Shadow Knight",
+    "Ice Knight",
+    "Viking"
+   ],
+   "coordinated_wings": "Magma Chain Wings (separate item)",
+   "transformation": {
+    "full_set": "Motif runes light on chest, pauldrons and weapon; central gem activates.",
+    "plus9": "The armor itself glows animated; energy runs through seams and plates.",
+    "plus13_excellent": "Maximum material glow, edge sparks, brief trail; excellent keeps its green reading.",
+    "unequip": "Removing a key piece turns the awakening off; each piece keeps its own +n/options."
+   },
+   "piece_defs": [
+    {
+     "id": "kit-universal-16-magma-chain-helm",
+     "name": "Magma Chain Helm",
+     "slot": "helm",
+     "stats": {
+      "defense": 69
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-16-magma-chain-chest",
+     "name": "Magma Chain Chestplate",
+     "slot": "chest",
+     "stats": {
+      "defense": 129
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-16-magma-chain-pauldrons",
+     "name": "Magma Chain Pauldrons",
+     "slot": "pauldrons",
+     "stats": {
+      "defense": 60
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-16-magma-chain-gloves",
+     "name": "Magma Chain Gloves",
+     "slot": "gloves",
+     "stats": {
+      "defense": 52
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-16-magma-chain-pants",
+     "name": "Magma Chain Pants",
+     "slot": "pants",
+     "stats": {
+      "defense": 77
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-16-magma-chain-boots",
+     "name": "Magma Chain Boots",
+     "slot": "boots",
+     "stats": {
+      "defense": 43
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    }
+   ]
+  },
+  {
+   "id": "kit-universal-17-turquoise-trophy",
+   "name": "Turquoise Trophy Kit",
+   "kind": "universal_armor_kit",
+   "universal": true,
+   "usable_by": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "level_required": 130,
+   "source": "arena season",
+   "palette": [
+    {
+     "role": "primary_metal_or_material",
+     "color": "Turquoise"
+    },
+    {
+     "role": "secondary_cloth_or_leather",
+     "color": "Bone White"
+    },
+    {
+     "role": "gem_accent",
+     "color": "Ruby Red"
+    },
+    {
+     "role": "luminous_trim",
+     "color": "Antique Bronze"
+    }
+   ],
+   "materials": [
+    "turquoise stone and bone"
+   ],
+   "motif": "trophy tusks around a gem",
+   "gem": "Turquoise",
+   "lore": "A universal thematic kit of Dripus: trophy tusks around a gem. Any character who meets the level can wear it; the same item passes between characters, adapted only in body fit, never redesigned per race.",
+   "stats": {
+    "total_defense": 304,
+    "total_magic_defense": 152,
+    "hp_bonus": 98,
+    "primary_stat_bonus": 10
+   },
+   "requirements": {
+    "level": 130,
+    "class_restriction": "Any"
+   },
+   "body_fits": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "pieces": [
+    "kit-universal-17-turquoise-trophy-helm",
+    "kit-universal-17-turquoise-trophy-chest",
+    "kit-universal-17-turquoise-trophy-pauldrons",
+    "kit-universal-17-turquoise-trophy-gloves",
+    "kit-universal-17-turquoise-trophy-pants",
+    "kit-universal-17-turquoise-trophy-boots"
+   ],
+   "separated_items": true,
+   "quality_floor": "rich_heroic_never_poor",
+   "coordinated_weapon_forms": {
+    "Shadow Knight": "Turquoise Trophy Blade",
+    "Dark Sage": "Turquoise Trophy Staff",
+    "Elf Huntress": "Turquoise Trophy Bow",
+    "Ice Knight": "Turquoise Trophy Blade",
+    "Viking": "Turquoise Trophy Axe",
+    "Orc Brute": "Turquoise Trophy Jagged Blade",
+    "Witch": "Turquoise Trophy Staff"
+   },
+   "coordinated_shield_for": [
+    "Shadow Knight",
+    "Ice Knight",
+    "Viking"
+   ],
+   "coordinated_wings": "Turquoise Trophy Wings (separate item)",
+   "transformation": {
+    "full_set": "Motif runes light on chest, pauldrons and weapon; central gem activates.",
+    "plus9": "The armor itself glows animated; energy runs through seams and plates.",
+    "plus13_excellent": "Maximum material glow, edge sparks, brief trail; excellent keeps its green reading.",
+    "unequip": "Removing a key piece turns the awakening off; each piece keeps its own +n/options."
+   },
+   "piece_defs": [
+    {
+     "id": "kit-universal-17-turquoise-trophy-helm",
+     "name": "Turquoise Trophy Helm",
+     "slot": "helm",
+     "stats": {
+      "defense": 49
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-17-turquoise-trophy-chest",
+     "name": "Turquoise Trophy Chestplate",
+     "slot": "chest",
+     "stats": {
+      "defense": 91
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-17-turquoise-trophy-pauldrons",
+     "name": "Turquoise Trophy Pauldrons",
+     "slot": "pauldrons",
+     "stats": {
+      "defense": 43
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-17-turquoise-trophy-gloves",
+     "name": "Turquoise Trophy Gloves",
+     "slot": "gloves",
+     "stats": {
+      "defense": 36
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-17-turquoise-trophy-pants",
+     "name": "Turquoise Trophy Pants",
+     "slot": "pants",
+     "stats": {
+      "defense": 55
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-17-turquoise-trophy-boots",
+     "name": "Turquoise Trophy Boots",
+     "slot": "boots",
+     "stats": {
+      "defense": 30
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    }
+   ]
+  },
+  {
+   "id": "kit-universal-18-violet-riot",
+   "name": "Violet Riot Kit",
+   "kind": "universal_armor_kit",
+   "universal": true,
+   "usable_by": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "level_required": 85,
+   "source": "riot event",
+   "palette": [
+    {
+     "role": "primary_metal_or_material",
+     "color": "Violet"
+    },
+    {
+     "role": "secondary_cloth_or_leather",
+     "color": "Emerald Green"
+    },
+    {
+     "role": "gem_accent",
+     "color": "Rough Iron Grey"
+    },
+    {
+     "role": "luminous_trim",
+     "color": "Autumn Orange"
+    }
+   ],
+   "materials": [
+    "war paint and rough iron"
+   ],
+   "motif": "raised fist in a violet ring",
+   "gem": "Amethyst",
+   "lore": "A universal thematic kit of Dripus: raised fist in a violet ring. Any character who meets the level can wear it; the same item passes between characters, adapted only in body fit, never redesigned per race.",
+   "stats": {
+    "total_defense": 210,
+    "total_magic_defense": 105,
+    "hp_bonus": 71,
+    "primary_stat_bonus": 8
+   },
+   "requirements": {
+    "level": 85,
+    "class_restriction": "Any"
+   },
+   "body_fits": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "pieces": [
+    "kit-universal-18-violet-riot-helm",
+    "kit-universal-18-violet-riot-chest",
+    "kit-universal-18-violet-riot-pauldrons",
+    "kit-universal-18-violet-riot-gloves",
+    "kit-universal-18-violet-riot-pants",
+    "kit-universal-18-violet-riot-boots"
+   ],
+   "separated_items": true,
+   "quality_floor": "rich_heroic_never_poor",
+   "coordinated_weapon_forms": {
+    "Shadow Knight": "Violet Riot Blade",
+    "Dark Sage": "Violet Riot Staff",
+    "Elf Huntress": "Violet Riot Bow",
+    "Ice Knight": "Violet Riot Blade",
+    "Viking": "Violet Riot Axe",
+    "Orc Brute": "Violet Riot Jagged Blade",
+    "Witch": "Violet Riot Staff"
+   },
+   "coordinated_shield_for": [
+    "Shadow Knight",
+    "Ice Knight",
+    "Viking"
+   ],
+   "coordinated_wings": "Violet Riot Wings (separate item)",
+   "transformation": {
+    "full_set": "Motif runes light on chest, pauldrons and weapon; central gem activates.",
+    "plus9": "The armor itself glows animated; energy runs through seams and plates.",
+    "plus13_excellent": "Maximum material glow, edge sparks, brief trail; excellent keeps its green reading.",
+    "unequip": "Removing a key piece turns the awakening off; each piece keeps its own +n/options."
+   },
+   "piece_defs": [
+    {
+     "id": "kit-universal-18-violet-riot-helm",
+     "name": "Violet Riot Helm",
+     "slot": "helm",
+     "stats": {
+      "defense": 34
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-18-violet-riot-chest",
+     "name": "Violet Riot Chestplate",
+     "slot": "chest",
+     "stats": {
+      "defense": 63
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-18-violet-riot-pauldrons",
+     "name": "Violet Riot Pauldrons",
+     "slot": "pauldrons",
+     "stats": {
+      "defense": 29
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-18-violet-riot-gloves",
+     "name": "Violet Riot Gloves",
+     "slot": "gloves",
+     "stats": {
+      "defense": 25
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-18-violet-riot-pants",
+     "name": "Violet Riot Pants",
+     "slot": "pants",
+     "stats": {
+      "defense": 38
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-18-violet-riot-boots",
+     "name": "Violet Riot Boots",
+     "slot": "boots",
+     "stats": {
+      "defense": 21
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    }
+   ]
+  },
+  {
+   "id": "kit-universal-19-midnight-court",
+   "name": "Midnight Court Kit",
+   "kind": "universal_armor_kit",
+   "universal": true,
+   "usable_by": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "level_required": 170,
+   "source": "season event",
+   "palette": [
+    {
+     "role": "primary_metal_or_material",
+     "color": "Midnight Violet"
+    },
+    {
+     "role": "secondary_cloth_or_leather",
+     "color": "Turquoise"
+    },
+    {
+     "role": "gem_accent",
+     "color": "Moon Silver"
+    },
+    {
+     "role": "luminous_trim",
+     "color": "Rose Pink"
+    }
+   ],
+   "materials": [
+    "velvet and moon silver"
+   ],
+   "motif": "midnight crescent court seal",
+   "gem": "Moonstone",
+   "lore": "A universal thematic kit of Dripus: midnight crescent court seal. Any character who meets the level can wear it; the same item passes between characters, adapted only in body fit, never redesigned per race.",
+   "stats": {
+    "total_defense": 388,
+    "total_magic_defense": 194,
+    "hp_bonus": 122,
+    "primary_stat_bonus": 12
+   },
+   "requirements": {
+    "level": 170,
+    "class_restriction": "Any"
+   },
+   "body_fits": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "pieces": [
+    "kit-universal-19-midnight-court-helm",
+    "kit-universal-19-midnight-court-chest",
+    "kit-universal-19-midnight-court-pauldrons",
+    "kit-universal-19-midnight-court-gloves",
+    "kit-universal-19-midnight-court-pants",
+    "kit-universal-19-midnight-court-boots"
+   ],
+   "separated_items": true,
+   "quality_floor": "rich_heroic_never_poor",
+   "coordinated_weapon_forms": {
+    "Shadow Knight": "Midnight Court Blade",
+    "Dark Sage": "Midnight Court Staff",
+    "Elf Huntress": "Midnight Court Bow",
+    "Ice Knight": "Midnight Court Blade",
+    "Viking": "Midnight Court Axe",
+    "Orc Brute": "Midnight Court Jagged Blade",
+    "Witch": "Midnight Court Staff"
+   },
+   "coordinated_shield_for": [
+    "Shadow Knight",
+    "Ice Knight",
+    "Viking"
+   ],
+   "coordinated_wings": "Midnight Court Wings (separate item)",
+   "transformation": {
+    "full_set": "Motif runes light on chest, pauldrons and weapon; central gem activates.",
+    "plus9": "The armor itself glows animated; energy runs through seams and plates.",
+    "plus13_excellent": "Maximum material glow, edge sparks, brief trail; excellent keeps its green reading.",
+    "unequip": "Removing a key piece turns the awakening off; each piece keeps its own +n/options."
+   },
+   "piece_defs": [
+    {
+     "id": "kit-universal-19-midnight-court-helm",
+     "name": "Midnight Court Helm",
+     "slot": "helm",
+     "stats": {
+      "defense": 62
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-19-midnight-court-chest",
+     "name": "Midnight Court Chestplate",
+     "slot": "chest",
+     "stats": {
+      "defense": 116
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-19-midnight-court-pauldrons",
+     "name": "Midnight Court Pauldrons",
+     "slot": "pauldrons",
+     "stats": {
+      "defense": 54
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-19-midnight-court-gloves",
+     "name": "Midnight Court Gloves",
+     "slot": "gloves",
+     "stats": {
+      "defense": 47
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-19-midnight-court-pants",
+     "name": "Midnight Court Pants",
+     "slot": "pants",
+     "stats": {
+      "defense": 70
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-19-midnight-court-boots",
+     "name": "Midnight Court Boots",
+     "slot": "boots",
+     "stats": {
+      "defense": 39
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    }
+   ]
+  },
+  {
+   "id": "kit-universal-20-crimson-debt",
+   "name": "Crimson Debt Kit",
+   "kind": "universal_armor_kit",
+   "universal": true,
+   "usable_by": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "level_required": 210,
+   "source": "long quest",
+   "palette": [
+    {
+     "role": "primary_metal_or_material",
+     "color": "Obsidian Black"
+    },
+    {
+     "role": "secondary_cloth_or_leather",
+     "color": "Crimson Red"
+    },
+    {
+     "role": "gem_accent",
+     "color": "Burnished Gold"
+    },
+    {
+     "role": "luminous_trim",
+     "color": "Pearl White"
+    }
+   ],
+   "materials": [
+    "velvet and gold seals"
+   ],
+   "motif": "debt seal in crimson wax",
+   "gem": "Ruby",
+   "lore": "A universal thematic kit of Dripus: debt seal in crimson wax. Any character who meets the level can wear it; the same item passes between characters, adapted only in body fit, never redesigned per race.",
+   "stats": {
+    "total_defense": 472,
+    "total_magic_defense": 236,
+    "hp_bonus": 146,
+    "primary_stat_bonus": 14
+   },
+   "requirements": {
+    "level": 210,
+    "class_restriction": "Any"
+   },
+   "body_fits": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "pieces": [
+    "kit-universal-20-crimson-debt-helm",
+    "kit-universal-20-crimson-debt-chest",
+    "kit-universal-20-crimson-debt-pauldrons",
+    "kit-universal-20-crimson-debt-gloves",
+    "kit-universal-20-crimson-debt-pants",
+    "kit-universal-20-crimson-debt-boots"
+   ],
+   "separated_items": true,
+   "quality_floor": "rich_heroic_never_poor",
+   "coordinated_weapon_forms": {
+    "Shadow Knight": "Crimson Debt Blade",
+    "Dark Sage": "Crimson Debt Staff",
+    "Elf Huntress": "Crimson Debt Bow",
+    "Ice Knight": "Crimson Debt Blade",
+    "Viking": "Crimson Debt Axe",
+    "Orc Brute": "Crimson Debt Jagged Blade",
+    "Witch": "Crimson Debt Staff"
+   },
+   "coordinated_shield_for": [
+    "Shadow Knight",
+    "Ice Knight",
+    "Viking"
+   ],
+   "coordinated_wings": "Crimson Debt Wings (separate item)",
+   "transformation": {
+    "full_set": "Motif runes light on chest, pauldrons and weapon; central gem activates.",
+    "plus9": "The armor itself glows animated; energy runs through seams and plates.",
+    "plus13_excellent": "Maximum material glow, edge sparks, brief trail; excellent keeps its green reading.",
+    "unequip": "Removing a key piece turns the awakening off; each piece keeps its own +n/options."
+   },
+   "piece_defs": [
+    {
+     "id": "kit-universal-20-crimson-debt-helm",
+     "name": "Crimson Debt Helm",
+     "slot": "helm",
+     "stats": {
+      "defense": 76
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-20-crimson-debt-chest",
+     "name": "Crimson Debt Chestplate",
+     "slot": "chest",
+     "stats": {
+      "defense": 142
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-20-crimson-debt-pauldrons",
+     "name": "Crimson Debt Pauldrons",
+     "slot": "pauldrons",
+     "stats": {
+      "defense": 66
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-20-crimson-debt-gloves",
+     "name": "Crimson Debt Gloves",
+     "slot": "gloves",
+     "stats": {
+      "defense": 57
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-20-crimson-debt-pants",
+     "name": "Crimson Debt Pants",
+     "slot": "pants",
+     "stats": {
+      "defense": 85
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    },
+    {
+     "id": "kit-universal-20-crimson-debt-boots",
+     "name": "Crimson Debt Boots",
+     "slot": "boots",
+     "stats": {
+      "defense": 47
+     },
+     "separated_item": true,
+     "attached_to_body": false
+    }
+   ]
+  },
+  {
+   "id": "kit-universal-21-solar-awakening",
+   "name": "Solar Awakening",
+   "kind": "invisible_wings_aura",
+   "universal": true,
+   "usable_by": [
+    "Shadow Knight",
+    "Dark Sage",
+    "Elf Huntress",
+    "Ice Knight",
+    "Viking",
+    "Orc Brute",
+    "Witch"
+   ],
+   "level_required": 220,
+   "source": "awakening quest chain / season event",
+   "palette": [
+    {
+     "role": "aura_primary",
+     "color": "Solar Blue"
+    },
+    {
+     "role": "aura_secondary",
+     "color": "Radiant Gold"
+    },
+    {
+     "role": "circle",
+     "color": "Turquoise Light"
+    },
+    {
+     "role": "gem_accent",
+     "color": "Pearl White"
+    }
+   ],
+   "materials": [
+    "dynamic aura (particles/shader)",
+    "luminous ground circle",
+    "no wing mesh"
+   ],
+   "motif": "invisible wings: dynamic blue/gold aura + luminous circle under the feet",
+   "gem": "Solar Pearl",
+   "lore": "An invisible-wings item: no feathers are seen. Equipping it wakes a blue and gold aura around the body and a luminous circle under the feet, and the hair rises golden. It combines with any race set or kit; unequipping restores normal hair and removes aura and circle.",
+   "stats": {
+    "defense": 60,
+    "damage_increase_percent": 21,
+    "damage_absorption_percent": 16
+   },
+   "requirements": {
+    "level": 220,
+    "class_restriction": "Any"
+   },
+   "slot": "wings",
+   "armor_pieces": 0,
+   "pieces": [],
+   "single_item": true,
+   "invisible_wings": true,
+   "visible_wing_mesh": false,
+   "aura": "dynamic blue/gold aura around the body",
+   "ground_circle": "luminous circle under the feet",
+   "transformation": {
+    "equip": "Hair turns golden and rises in spikes (Viking beard too; Orc keeps green skin and tusks with a golden crest; Elf/Witch long golden hair); aura and circle ignite.",
+    "unequip": "Hair returns to normal; aura and circle disappear.",
+    "plus9": "Aura and circle glow animated with more intensity; equipped armor keeps its own +9 glow.",
+    "plus13_excellent": "Maximum aura; excellent keeps its green reading without covering the palette."
+   },
+   "color_variants": [
+    {
+     "variant": "Blue",
+     "aura_color": "Solar Blue",
+     "stats_identical": true
+    },
+    {
+     "variant": "Gold",
+     "aura_color": "Radiant Gold",
+     "stats_identical": true
+    },
+    {
+     "variant": "Violet",
+     "aura_color": "Violet",
+     "stats_identical": true
+    },
+    {
+     "variant": "Crimson",
+     "aura_color": "Crimson Red",
+     "stats_identical": true
+    }
+   ],
+   "optional_coordinated_armor": "An orange/blue/gold thematic armor may exist as a separate kit; it is not this item nor a requirement.",
+   "separated_items": true,
+   "attached_to_body": false,
+   "quality_floor": "rich_heroic_never_poor"
+  }
+ ],
+ "reserve_theme_not_in_count": "Emerald Moon (reserve; 21 kits include Solar Awakening)"
+}

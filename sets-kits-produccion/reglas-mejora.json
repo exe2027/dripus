@@ -1,0 +1,154 @@
+{
+ "levels": [
+  {
+   "plus": 0,
+   "stat_multiplier": 1.0,
+   "jewel": null,
+   "risk_band": "none",
+   "armor_glow": "none, metallic reflection only",
+   "glow_from_plus9": false
+  },
+  {
+   "plus": 1,
+   "stat_multiplier": 1.07,
+   "jewel": "Dawn Jewel",
+   "risk_band": "safe/moderate",
+   "armor_glow": "none, metallic reflection only",
+   "glow_from_plus9": false
+  },
+  {
+   "plus": 2,
+   "stat_multiplier": 1.14,
+   "jewel": "Dawn Jewel",
+   "risk_band": "safe/moderate",
+   "armor_glow": "none, metallic reflection only",
+   "glow_from_plus9": false
+  },
+  {
+   "plus": 3,
+   "stat_multiplier": 1.21,
+   "jewel": "Dawn Jewel",
+   "risk_band": "safe/moderate",
+   "armor_glow": "none, metallic reflection only",
+   "glow_from_plus9": false
+  },
+  {
+   "plus": 4,
+   "stat_multiplier": 1.28,
+   "jewel": "Dawn Jewel",
+   "risk_band": "safe/moderate",
+   "armor_glow": "none, metallic reflection only",
+   "glow_from_plus9": false
+  },
+  {
+   "plus": 5,
+   "stat_multiplier": 1.35,
+   "jewel": "Dawn Jewel",
+   "risk_band": "safe/moderate",
+   "armor_glow": "none, metallic reflection only",
+   "glow_from_plus9": false
+  },
+  {
+   "plus": 6,
+   "stat_multiplier": 1.42,
+   "jewel": "Dawn Jewel",
+   "risk_band": "safe/moderate",
+   "armor_glow": "none, metallic reflection only",
+   "glow_from_plus9": false
+  },
+  {
+   "plus": 7,
+   "stat_multiplier": 1.49,
+   "jewel": "Ember Jewel",
+   "risk_band": "risky",
+   "armor_glow": "faint edge glints",
+   "glow_from_plus9": false
+  },
+  {
+   "plus": 8,
+   "stat_multiplier": 1.56,
+   "jewel": "Ember Jewel",
+   "risk_band": "risky",
+   "armor_glow": "faint edge glints",
+   "glow_from_plus9": false
+  },
+  {
+   "plus": 9,
+   "stat_multiplier": 1.63,
+   "jewel": "Ember Jewel",
+   "risk_band": "risky",
+   "armor_glow": "armor itself bright and animated, light sweeping the plates",
+   "glow_from_plus9": true
+  },
+  {
+   "plus": 10,
+   "stat_multiplier": 1.712,
+   "jewel": "Eclipse Jewel",
+   "risk_band": "high risk",
+   "armor_glow": "armor itself bright and animated, light sweeping the plates",
+   "glow_from_plus9": true
+  },
+  {
+   "plus": 11,
+   "stat_multiplier": 1.818,
+   "jewel": "Eclipse Jewel",
+   "risk_band": "high risk",
+   "armor_glow": "intense animated glow, colors of the set preserved",
+   "glow_from_plus9": true
+  },
+  {
+   "plus": 12,
+   "stat_multiplier": 1.948,
+   "jewel": "Eclipse Jewel",
+   "risk_band": "high risk",
+   "armor_glow": "intense animated glow, colors of the set preserved",
+   "glow_from_plus9": true
+  },
+  {
+   "plus": 13,
+   "stat_multiplier": 2.102,
+   "jewel": "Eclipse Jewel",
+   "risk_band": "high risk",
+   "armor_glow": "maximum glow, pieces near-incandescent, set colors preserved",
+   "glow_from_plus9": true
+  }
+ ],
+ "excellent": {
+  "options_count": "1-6",
+  "mark": "emerald-green runes/aura on model and icon at any +n",
+  "armor_options": [
+   "defense +10%",
+   "damage reflection 5%",
+   "max HP +4%",
+   "max mana +4%",
+   "damage absorption +4%",
+   "HP regeneration +8%"
+  ],
+  "weapon_options": [
+   "damage +2%",
+   "critical damage +20%",
+   "excellent damage rate +10%",
+   "attack speed +7",
+   "HP recovery on kill",
+   "mana recovery on kill"
+  ],
+  "note": "Excellent is a variant of the item; its green reading never covers the set/kit palette."
+ },
+ "additional_options": {
+  "jewel": "Prism Jewel",
+  "steps": [
+   4,
+   8,
+   12,
+   16
+  ],
+  "effect": "damage/defense/HP/mana according to item type, in steps"
+ },
+ "rules": [
+  "+0 to +13 per piece/item, never on the character body.",
+  "From +9 the equipped armor itself glows animated; no external aura or ground ring is added by the upgrade.",
+  "Glow belongs to the equipped item and disappears on unequip; skin and hair never glow.",
+  "Failure risk bands are configurable on the server; final rates are not invented here (balance pending).",
+  "Pilot Shadow Knight must prove +0/+6/+9/+13 normal and excellent in the real client before mass production."
+ ]
+}

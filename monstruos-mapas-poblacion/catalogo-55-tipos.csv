@@ -1,0 +1,56 @@
+slot_openmu,nombre_dripus,arquetipo_hibrido,rol,mapas,nivel_min,nivel_max,zonas,cantidad_total,lore
+Larva,Larva de la Pradera Baja,slime (variante),comun,Valle de las Quests — Capital,3,3,1,17,Gusano palido de las praderas del sur; primer bocado del valle.
+Spider,Araña del Bosque Viejo,arana_gigante,comun,Valle de las Quests — Capital,8,8,1,14,Teje entre los pinos del noroeste y cobra en veneno.
+Hound,Sabueso de las Colinas,hombre_lobo (cuadrupedo),comun,Valle de las Quests — Capital,12,12,2,24,Perro de guerra asilvestrado de las colinas del noreste.
+BudgeDragon,Dragón Joven de la Ribera,dragon_joven,comun,Valle de las Quests — Capital,16,16,1,12,Cria de dragon que caza en la ribera; aun no vuela lejos.
+SkeletonWarrior,Guerrero Esqueleto de las Ruinas,caballero_esqueleto,comun,Mazmorra del Inframundo + Valle de las Quests — Capital,22,255,3,43,Soldado de la primera guerra que no acepto el descanso.
+HellSpider,Araña de la Cueva Honda,arana_gigante (variante oscura),comun,Valle de las Quests — Capital,28,28,1,12,La cueva del oeste es su despensa; entra quien quiere.
+PoisonBull,Toro del Lago Podrido,minotauro (cuadrupedo),comun,Valle de las Quests — Capital,34,34,1,10,Bebe del lago sureste y su aliento pudre la hierba.
+Gorgon,Sibila de Piedra del Valle,propia (boss),boss,Valle de las Quests — Capital,40,40,1,1,Su mirada dejo estatuas en la esquina sureste; la Capital paga por su cabeza.
+Yeti,Yeti del Valle Blanco,trol (variante peluda),comun,Cumbres Heladas,45,45,1,17,Dueno del valle de entrada; baja cuando huele fogatas.
+EliteYeti,Yeti de la Guardia de Pinos,trol (variante elite),elite,Cumbres Heladas,60,112,2,26,"Veterano de la manada, con cicatrices de hacha y de invierno."
+IceMonster,Gólem de Hielo del Lago,golem_piedra (variante hielo),comun,Cumbres Heladas,70,70,2,24,Bloque del lago congelado que aprendio a caminar.
+Assassin,Asesino del Paso Blanco,vampiro (humanoide encapuchado),comun,Cumbres Heladas,80,80,1,14,Cobra peaje en el paso central y no acepta monedas.
+Vepar,Cantor del Arrecife Hundido,vampiro (variante acuatica),comun,Ciudad Sumergida,85,85,1,17,Su canto guia barcos... hacia el arrecife.
+Hommerd,Bruto de la Ladera,ogro (variante),comun,Cumbres Heladas,92,92,2,24,Masa de musculo y piel de foca que defiende la ladera este.
+LizardWarrior,Guerrero Lagarto de las Ruinas,orco_guerrero (variante escamosa),comun,Ciudad Sumergida,100,100,1,14,"Infanteria de la ciudad ahogada, aun en formacion."
+IceQueen,Reina del Velo Blanco,propia (boss),boss,Cumbres Heladas,105,120,2,11,Soberana de la grieta y la cima; su corte es de hielo y hueso.
+LizardKing,Rey Lagarto de la Plaza Ahogada,minotauro (variante escamosa),elite,Ciudad Sumergida,115,115,2,24,Se sienta en la plaza sumergida como si la ciudad siguiera viva.
+ForestMonster,Bestia de la Canopia,trol (variante musgosa),comun,Selva Oscura,125,125,1,17,"La selva con patas: musgo, garra y paciencia."
+Hydra,Hidra del Canal Norte,propia,elite,Ciudad Sumergida,128,128,1,10,Cada cabeza cortada deja dos deudas en el canal.
+Tantallos,Centinela del Templo Sumergido,caballero_esqueleto (variante coral),comun,Ciudad Sumergida,138,138,2,22,Guardia de coral y bronce del templo del este.
+Hunter,Cazador de la Ribera Oscura,orco_guerrero (variante cazador),comun,Selva Oscura,140,140,1,14,Pone trampas en la ribera y caza a quien las esquiva.
+Zaikan,Devorador de la Trinchera,propia,elite,Ciudad Sumergida,148,148,1,10,Lo que vive en la trinchera profunda no sube: espera.
+ForestOrc,Orco de la Selva Negra,orco_guerrero,comun,Selva Oscura,155,155,2,27,Clan de la canopia central; tambores antes que flechas.
+ChainScorpion,Escorpión de Cadenas de Ceniza,escorpion_gigante,comun,Desierto de Ceniza,155,155,1,17,Arrastra cadenas de los caravaneros que no llegaron.
+Bahamut,Leviatán de la Ciudad Ahogada,propia (boss),boss,Ciudad Sumergida,160,160,1,1,La bestia que hundio la ciudad duerme en su plaza norte.
+DeathTree,Arbol de los Ahorcados,propia,elite,Selva Oscura,170,170,1,12,"En el pantano, las ramas bajan solas a buscar cuellos."
+BeetleMonster,Escarabajo de Guerra del Oasis,propia,comun,Desierto de Ceniza,170,170,1,14,Caparazon como escudo de asedio alrededor del oasis.
+Werewolf,Hombre Lobo de las Ruinas del Rio,hombre_lobo,comun,Selva Oscura,182,182,2,22,La luna de la selva lo llama por su nombre viejo.
+EliteGoblin,Goblin Veterano de las Dunas,goblin (variante elite),elite,Desierto de Ceniza,185,185,2,27,Saqueador de dunas con botin de tres caravanas encima.
+Alquamos,Vigia Alado de la Isla Baja,murcielago_gigante (variante),comun,Islas del Cielo,185,185,1,14,Primer saludo de las islas: garras antes que palabras.
+DeathSpirit,Espíritu del Templo Verde,vampiro (variante espectral),comun,Selva Oscura,192,192,1,12,"Sacerdote del templo norte, muerto y todavia de guardia."
+Erohim,Padre de la Canopia Negra,propia (boss),boss,Selva Oscura,200,200,1,1,"El templo de la colina es su cuerpo; la selva, su sotana."
+DeathCow,Toro Muerto de las Dunas,minotauro (variante no-muerta),comun,Desierto de Ceniza,200,200,1,14,Reseco y furioso: la duna central es su corral.
+Valkyrie,Valquiria de la Isla Oeste,humanoide alado (variante sacerdote),comun,Islas del Cielo,205,205,1,14,Cobra el peaje del cielo en la isla del oeste.
+FireGolem,Gólem de Fuego de la Llanura,golem_lava,comun,Volcán Infernal,205,205,1,17,Piedra y brasa caminando la llanura de ceniza.
+Cyclops,Cíclope del Canon Rojo,ogro (variante ciclope),elite,Desierto de Ceniza,218,218,2,22,"Un ojo, un garrote y el canon entero de peaje."
+SilverValkyrie,Valquiria de Plata,humanoide alado (variante elite),elite,Islas del Cielo,220,220,2,24,Armadura de plata viva; la isla este es su ducado.
+BurningLavaGiant,Gigante de Lava Viva,golem_lava (escala mayor),elite,Volcán Infernal,222,222,1,12,Se levanta del rio de lava cuando el suelo tiembla.
+DeathGorgon,Sibila Muerta de las Ruinas,vampiro (variante serpiente),elite,Desierto de Ceniza,235,235,1,12,"Hermana muerta de la del valle; su mirada ya no petrifica, pudre."
+HellHound,Sabueso del Rio de Lava,hombre_lobo (variante ignea),comun,Volcán Infernal,238,238,2,27,"Manada de la ladera oeste, con el pelaje en brasas."
+BeamKnight,Caballero del Rayo Celeste,caballero_esqueleto (variante luminosa),comun,Islas del Cielo,240,240,1,14,Armadura que bebe luz de tormenta en la isla central.
+Balrog,Señor Ígneo de las Ruinas de Ceniza,propia (boss),boss,Desierto de Ceniza,250,250,1,1,Demonio de fuego que tomo las ruinas del norte como trono.
+Balram,Bruto de la Ladera Ígnea,ogro (variante ignea),comun,Volcán Infernal,255,255,1,14,Defiende la ladera este a garrotazos de basalto.
+DeathBeamKnight,Caballero del Rayo Muerto,caballero_esqueleto (variante oscura),elite,Islas del Cielo,258,258,2,22,"El mismo juramento, podrido: isla noroeste."
+DarkPhoenix,Fénix de la Noche Alta,propia (boss),boss,Islas del Cielo,270,280,2,11,Arde en negro sobre el santuario norte; sus crias guardan la isla noreste.
+SkeletonArcher,Arquero Esqueleto de las Salas Bajas,arquero_esqueleto,comun,Mazmorra del Inframundo,270,270,1,19,Dispara desde la oscuridad de las salas bajas.
+Soram,Duelista de la Arena Ígnea,caballero_esqueleto (variante duelista),comun,Volcán Infernal,275,275,2,24,Campeon menor de la arena; busca quien lo jubile.
+Ghost,Fantasma de la Cripta,vampiro (variante espectral),comun,Mazmorra del Inframundo,288,288,2,27,No recuerda su nombre; recuerda el tuyo si te quedas.
+Persona,Máscara del Cráter,propia,elite,Volcán Infernal,295,295,1,12,Una mascara sin rostro al borde del crater; mira sin ojos.
+CursedWizard,Mago Maldito de la Cripta Este,sacerdote (variante oscura),comun,Mazmorra del Inframundo,305,305,1,17,Estudio la muerte hasta que la muerte lo aprobo.
+Balgass,Tirano de la Arena Ígnea,propia (boss),boss,Volcán Infernal,320,320,1,1,El dueno de la arena y de la ladera: todo el volcan le paga tributo.
+EliteSkeleton,Esqueleto de la Guardia Elite,caballero_esqueleto (variante elite),elite,Mazmorra del Inframundo,325,325,2,29,La guardia personal de los reyes sin nombre.
+DeathKnight,Caballero de la Muerte de la Cámara Sellada,caballero_esqueleto (variante mayor),elite,Mazmorra del Inframundo,348,348,1,14,"Juramento roto, camara sellada, espada despierta."
+Shadow,Sombra de la Antesala,vampiro (variante sombra),elite,Mazmorra del Inframundo,368,368,1,14,La antesala del pozo se oscurece cuando ella respira.
+Kundun,Soberano del Pozo Final,propia (boss final),boss,Mazmorra del Inframundo,400,400,1,1,"El fin de la progresion: tras el, el reset y otra vuelta mas fuerte."
