@@ -36,5 +36,21 @@ Sigue la orden vigente de `INSTRUCCIONES-PARA-GEMINI.md` (2026-12-18 23:52 y 23:
 4. **En `sel_repintado_full.png` el cursor quedó sobre el logo DRIPUS** (no tapa al personaje, solo detalle menor de captura).
 5. **Solo `test0Dk` (Shadow Knight base) fue repintado en este piloto.** Las otras 6 clases y evoluciones (`Blade Warden`, `Blade Sovereign`, `Dark Sage`, `Elf Huntress`, `Ice Knight`, `Viking`, `Orc Brute`, `Witch`) **no se tocaron todavía**, respetando `INSTRUCCIONES-PARA-GEMINI.md`.
 
-## 4. Qué NO se subió al repo
-- Nada de `MuMain/`, `OpenMU/`, `tools/` (incluyendo `tools/backup_hq_skins/` y `tools/bmd_debug/ref_layout_local.png`), binarios `.exe`, assets de Webzen ni secretos.
+## 5. V3 Alta Definición (PBR-baked relief) — respuesta al juicio de Sebastián
+
+Juicio recibido: *"le gustó cómo quedó, pero quiere mayor definición... placas con bordes definidos, remaches, correas, pliegues de tela, musculatura sombreada, rostro y pelo con más definición, guantes y botas marcados — nada de superficies planas ni borrosas."*
+
+- **Cambios en `repintar_sk_hq.py` (V3):** motor de relieve PBR-baked (`shade_with_heightmap` con heightmap `1024×1024` → normales tangentes → luz clave cálida + rim fría + AO de grietas + edge-wear metálico).
+  - Pecho/espalda: cota de malla en uniones, lames pectorales y dorsales articulados, correas cruzadas con doble costura pespunteada, remaches 3D, Gota de Rubí facetada y biselada.
+  - Hombrera/mangas: 3 capas escalonadas, musculatura sombreada de deltoides/bíceps bajo cuero acolchado con diamantes en relieve, bandas de acero y remaches.
+  - Guantes/manos: brazales articulados, doble correa con remaches, protectores de nudillos, manos vacías con tendones y dedos separados sin halo gris.
+  - Pantalón: escarcelas remachadas, pliegues profundos de tela, sombreado muscular de muslos, correas de muslera y rodilleras multicapa.
+  - Botas: cresta central brillante en espinillera, 3 correas pespunteadas con hebillas 3D, puntera de acero biselada con desgaste y suela estriada gruesa.
+  - Rostro/cabello: cejas firmes separadas, ojos con iris/pupila/brillo, barba corta texturizada (folículos), cuello muscular y mechones individuales de cabello (sin cicatriz duplicada simétricamente).
+- **Textura V3:** `out/dripus_sk_hq_1024.png` → `skin_hq_class02.OZJ` (`383 KB`, `1024×1024`, 24B hdr OK).
+- **Láminas Antes (V2) vs Después (V3) en cliente real (`1280×720`, `UseS6PlayerModels=0`, solo HQ):**
+  - `out/comparacion_sk_v2_vs_v3_seleccion.png`: **PASA claro** — salto enorme de definición en coraza, cota de malla, hombrera, correas, mangas, rodilleras y botas; manos vacías legibles.
+  - `out/comparacion_sk_v2_vs_v3_mundo.png` y `out/sk_v3_frente_y_espalda_mundo.png`: **PASA claro** — frente y espalda con relieve metálico nítido, botas y manos legibles sobre los adoquines oscuros.
+  - `out/mundo_v3_abierto.png`: inventario abierto confirma **0 ítems equipados** (alas/arma en la mochila, nada pegado al cuerpo).
+- **Defectos menores honestos que siguen en V3:** en `mundo_v3_abierto.png` se coló un texto temporal de chat (`vvvvbbv`) al perder/recuperar foco durante la captura automática; todavía salen `lorencia`, `ZEN`, `caballero oscuro`, `MU Online` y `Webzen` del binario precompilado (se resuelven en el siguiente frente `gemini/paquete-muse-mapas-loc` al aplicar `paquete-muse/` y recompilar `Main.exe`).
+
