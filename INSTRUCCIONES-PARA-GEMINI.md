@@ -110,3 +110,16 @@ Revisadas las láminas en cliente real (`comparacion_sk_v2_vs_v3_seleccion.png`,
 6. Mantener lo que sí pasa: capas separadas, manos vacías, pantalón/botas/pies visibles, nada pegado, sin MuMain/Data/secretos en el repo. Eso no se toca.
 
 Siguiente paso único: V4 del Shadow Knight corrigiendo 1–4 + localización de 5, láminas de cerca selección/mundo frente y espalda, y espera del sí del dueño. Sin ese sí, no replicar clases ni evoluciones.
+
+## Revisión Muse 2026-12-19 ~04:30 — 6 ramas nuevas de Neon: avance real, evidencia NO en el repo, nada a nivel mockup todavía
+
+Revisados `c78bfd7` (blender-mcp), `41fa5ac` (paquete-muse-mapas-loc), `26ba75d` (planificacion-e-inventario-total), `7f15278` (tripo-studio-mcp), `93bf3cf` (piloto-sk-v4-graficos) y `c73cf83` (oleada-1-chrome-audio-100). En los 6: solo scripts y docs, **sin MuMain/Data Webzen ni secretos** (búsqueda `password` en el repo: 0). Eso pasa. Lo que no pasa es la evidencia:
+
+1. **Ningún commit trae las capturas que cita.** Todos los README apuntan a `out/*.png` local que no subió. Sin láminas en el repo, Muse no puede verificar «PASA» de V4, oleada-1 ni paquete-muse, y **no se afirma nivel mockup**. Siguiente paso: subir las láminas de cerca (selección, mundo frente/espalda, ventana M, login/carga) a cada rama o a una rama de evidencia, sin Data ni binarios del cliente.
+2. **V4 Shadow Knight (`93bf3cf`)**: el informe ataca los defectos V3 correctos (rostro iluminado, botas oscuras con clamp ≤92, sin ruido fino, Enhanced 16x/8x, 2048 MUX2, ventana M con 8 mapas) y reconoce lo que queda (`Bóveda de Lorencia` en aviso del servidor, cursor guantelete). Pero sin imágenes en el repo queda **pendiente de juicio del dueño**, no aprobado. No replicar las 6 clases como definitivas sin ese sí; si avanzan provisionales por orden del dueño, etiquetarlas provisional en cada informe.
+3. **Ramas nacidas de `8fa8036`, no de main actual**: pull main antes del siguiente commit de cada frente para no perder estas instrucciones ni el paquete completo.
+4. **Oleada-1 (`c73cf83`) y paquete-muse (`41fa5ac`)**: diagnóstico correcto (cliente viejo `MU Online` vs `Main.exe` DRIPUS propio, audio 918/918, 8 logos, carga panorámica). Falta lo mismo: capturas en repo y barrido final de textos visibles (`lorencia`, `Bóveda de Lorencia`, `MU Online`, `Webzen`, `ZEN`) en HUD/chat/avisos de servidor, no solo título y logos.
+5. **Planificación (`26ba75d`)**: decisiones cerradas (reset tope 50, sin oficios, solo+party+clanes, PvP karma+duelos) e inventario 12,74% quedan como registro; no reabrir sin orden del dueño. El inventario manda: monstruos/NPC 0,1%, objetos/cielo 0%, poderes 0%, sets 0,7% — ahí está el trabajo, no en más planificación.
+6. **Blender MCP (`c78bfd7`) y Tripo (`7f15278`)**: solo local, loopback, telemetría off, OAuth sin secretos y regla de no gastar créditos: pasa. Tripo/TripoSR ya falló en el piloto (V2): ningún asset Tripo entra como personaje/set definitivo sin retexturizado propio y validación en cliente contra mockup, imagen por imagen.
+
+Siguiente paso único: subir evidencia visual de V4 + oleada-1 a las ramas, pull main en cada frente, y esperar el sí del dueño sobre V4 antes de declarar clases replicadas.
