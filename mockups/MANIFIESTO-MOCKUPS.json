@@ -54,7 +54,11 @@
       "ruta_original": "mockups/mockup-sets-15/multicolor/orc-brute-15-sets-multicolor.webp",
       "bytes": 3009312,
       "sha256": "a52e77b08e3ec28b42c3b90368a23042721860dd2506d015b0e4b97c249d866c",
-      "ruta_b64": "mockups/mockup-sets-15/multicolor/orc-brute-15-sets-multicolor.webp.b64"
+      "ruta_b64": "mockups/mockup-sets-15/multicolor/orc-brute-15-sets-multicolor.webp.b64",
+      "ruta_b64_partes": [
+        "mockups/mockup-sets-15/multicolor/orc-brute-15-sets-multicolor.webp.b64.part-00",
+        "mockups/mockup-sets-15/multicolor/orc-brute-15-sets-multicolor.webp.b64.part-01"
+      ]
     },
     {
       "ruta_original": "mockups/mockup-sets-15/multicolor/shadow-knight-15-sets-multicolor.webp",
@@ -96,7 +100,13 @@
       "ruta_original": "mockups/mockup-sets-15/kits-universales/kit-universal-despertar-solar-alas-invisibles-animado.gif",
       "bytes": 7054687,
       "sha256": "50faab120fe60558353e42b085de3d718c4e4d6545b9c3d33d528d9072ec84a7",
-      "ruta_b64": "mockups/mockup-sets-15/kits-universales/kit-universal-despertar-solar-alas-invisibles-animado.gif.b64"
+      "ruta_b64": "mockups/mockup-sets-15/kits-universales/kit-universal-despertar-solar-alas-invisibles-animado.gif.b64",
+      "ruta_b64_partes": [
+        "mockups/mockup-sets-15/kits-universales/kit-universal-despertar-solar-alas-invisibles-animado.gif.b64.part-00",
+        "mockups/mockup-sets-15/kits-universales/kit-universal-despertar-solar-alas-invisibles-animado.gif.b64.part-01",
+        "mockups/mockup-sets-15/kits-universales/kit-universal-despertar-solar-alas-invisibles-animado.gif.b64.part-02",
+        "mockups/mockup-sets-15/kits-universales/kit-universal-despertar-solar-alas-invisibles-animado.gif.b64.part-03"
+      ]
     },
     {
       "ruta_original": "mockups/mockup-sets-15/kits-universales/kit-universal-despertar-solar-7-personajes.webp",
@@ -168,7 +178,11 @@
       "ruta_original": "mockups/identidad/hoja-identidad-dripus.png",
       "bytes": 2834221,
       "sha256": "1bc84e3c22053723fc0e6fa95b72e020e9513641aa23bb9ff92a56ac019e0d28",
-      "ruta_b64": "mockups/identidad/hoja-identidad-dripus.png.b64"
+      "ruta_b64": "mockups/identidad/hoja-identidad-dripus.png.b64",
+      "ruta_b64_partes": [
+        "mockups/identidad/hoja-identidad-dripus.png.b64.part-00",
+        "mockups/identidad/hoja-identidad-dripus.png.b64.part-01"
+      ]
     },
     {
       "ruta_original": "mockups/identidad/logo-dripus.png",
