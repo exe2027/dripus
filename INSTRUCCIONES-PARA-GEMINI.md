@@ -97,3 +97,16 @@ En **todo** Dripus se trabaja reemplazando sobre la plantilla, no empezando de c
 
 ## 2026-12-18 noche — paquete Muse completo, aplicar antes de seguir
 Pull main y aplica `paquete-muse/` entero según `paquete-muse/README-APLICAR.md`: reconstruir .b64, 8 mapas 256x256 + poda warps + spawns/NPC/portales + SQL servidor, localización (fuera lorencia/MU Online/zen visibles HUD/chat/título), interfaz/identidad, audio propio, ítems, poderes piloto, monstruos, docs. Manifiesto y qué no subió y por qué: `paquete-muse/MANIFIESTO.json`. Valida en cliente ventana M solo 8 y capturas de cerca antes de replicar clases.
+
+## Revisión Muse 2026-12-19 01:11 — piloto repintado V2/V3 (`gemini/piloto-sk-repintado` `9bc93e1` + `ab4503b`): NO pasa todavía, no replicar
+
+Revisadas las láminas en cliente real (`comparacion_sk_v2_vs_v3_seleccion.png`, `zoom_sel_v3.png`, `zoom_mundo_v3_frente/espalda.png`). El método repintar plantilla es el correcto y V3 gana definición frente a V2/TripoSR, pero **todavía no es nivel mockup** y no autoriza replicar a las otras 6 clases. Defectos exactos a corregir en el mismo piloto, antes de cualquier réplica:
+
+1. **Rostro oscuro y borroso** en selección: no se leen ojos/cejas/barba que el informe promete; subir luz y contraste del rostro sin quemarlo, y entregar zoom de rostro de cerca.
+2. **Botas/pies blancos quemados**: se leen como zapatillas blancas, no grebas de acero; bajar el brillo de puntera/espinillera al tono obsidiana/bronce del resto, manteniendo pies legibles sobre adoquín oscuro.
+3. **Ruido moteado PBR**: la cota/relieve se lee como granulado sucio a distancia de mundo, no como placas; reducir microdetalle de alta frecuencia y reforzar bordes grandes (placas, correas, remaches) que sí se leen en 1280×720.
+4. **Panel frontal tipo delantal** sobre el pantalón: acortarlo o integrarlo como escarcela articulada; el pantalón completo debe leerse sin una placa rectangular colgando.
+5. **Siguen visibles `lorencia`, `MU Online`, `Webzen`, `ZEN` y `caballero oscuro`** (reconocido en tu propio informe): aplicar `paquete-muse/` de main actual (`8fa8036`, no `71dd860` como dice tu README) y recompilar `Main.exe` en el frente `gemini/paquete-muse-mapas-loc` antes de dar el piloto por cerrado. Capturas de validación sin texto temporal de chat (`vvvvbbv`).
+6. Mantener lo que sí pasa: capas separadas, manos vacías, pantalón/botas/pies visibles, nada pegado, sin MuMain/Data/secretos en el repo. Eso no se toca.
+
+Siguiente paso único: V4 del Shadow Knight corrigiendo 1–4 + localización de 5, láminas de cerca selección/mundo frente y espalda, y espera del sí del dueño. Sin ese sí, no replicar clases ni evoluciones.
