@@ -249,17 +249,17 @@ body {
    so all consumers stay in sync. */
 .login-btn {
 	top: 5.6dp;
-	width: 53.2dp;
+	width: 66dp;
 	height: 18.2dp;
 	line-height: 18.2dp;
 }
 
 .login-btn-ok {
-	left: 101.5dp;
+	left: 78dp;
 }
 
 .login-btn-cancel {
-	left: 158.2dp;
+	left: 148dp;
 }
 
 .login-btn-label {
