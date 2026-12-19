@@ -51,3 +51,36 @@ Reglas que no se negocian:
 - Trabaja en ramas `gemini/<frente>`, **sin tocar `main`**.
 - Sube **un commit por frente** y reporta qué pasa y qué no, sin redondear.
 - **No subas MuMain, Data de Webzen ni secretos** al repo, ni siquiera privado. Solo creación propia, overlay, scripts e instrucciones.
+
+## Actualización 2026-12-18 23:52 — método preferido de personajes: repintar la plantilla
+
+Orden del dueño. El método preferido para los personajes ya **no** es generar una malla nueva con TripoSR: esa malla pierde pies y manos y se ve café/barrosa en el cliente.
+
+En vez de eso:
+
+1. **Usa el cuerpo, el rig y la animación de la clase plantilla** que ya calza en tamaño y proporciones.
+2. **Edita y repinta las imágenes/texturas que cubren el cuerpo** (rostro, pelo, ropa base) y las **piezas separadas** (casco, pecho, hombreras, guantes, pantalón, botas, arma, escudo, alas) con identidad propia según los mockups aprobados.
+3. **No copies el diseño MU**: la plantilla aporta estructura, rig y animación; el aspecto visible es DRIPUS según mockup.
+
+### Mapeo por tamaño (plantilla → Dripus)
+
+- Rage Fighter → **Orc Brute** (el bruto grande)
+- Dark Lord → **Viking** (alto)
+- Dark Knight → **Shadow Knight**
+- Dark Wizard → **Dark Sage**
+- Fairy Elf → **Elf Huntress**
+- Magic Gladiator → **Ice Knight**
+- Summoner → **Witch**
+
+### Reglas que se mantienen
+
+- Identidad propia por textura, rostro, pelo, ropa y piezas, según los mockups.
+- **Capas separadas, nada pegado**: sin alas, arma, escudo, set ni mascota fusionados al cuerpo; ítems solo equipados.
+- **Pantalón y botas visibles**, pies legibles; Dark Sage y Witch **sin túnica larga**.
+
+### Piloto de comparación, antes de replicar
+
+1. Haz el **Shadow Knight repintado** sobre su plantilla y compáralo en el cliente real contra el Shadow Knight TripoSR actual.
+2. Entrega **capturas de cerca** de ambos: selección de personaje y caminando en el mundo, donde se lean rostro, manos, pantalón, botas y pies.
+3. Valida imagen por imagen contra el mockup y di qué defectos quedan, sin redondear.
+4. **No repliques a las demás clases hasta el sí del dueño** tras ver esa comparación.
