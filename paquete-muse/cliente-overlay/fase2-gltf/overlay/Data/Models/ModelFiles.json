@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "models": [
+    {
+      "model": "MODEL_STONE_GOLEM",
+      "file": "Monster/GolemPiedraDripus.glb",
+      "actions": {
+        "0": { "clip": "idle" },
+        "1": { "clip": "idle" },
+        "2": { "clip": "walk" },
+        "3": { "clip": "attack" },
+        "4": { "clip": "attack" },
+        "5": { "clip": "idle" },
+        "6": { "clip": "die" }
+      }
+    }
+  ]
+}

@@ -94,3 +94,6 @@ En **todo** Dripus se trabaja reemplazando sobre la plantilla, no empezando de c
 - **Desde cero solo** si la plantilla no sirve para ese frente o rompe una regla cerrada (por ejemplo túnica larga en Dark Sage/Witch, alas/arma pegados, set sin casco). En ese caso justifícalo **antes** en tu informe y en el commit, no después.
 - **No copiar el diseño MU/Webzen** ni subir Data ajena al repo: lo heredado es estructura/mecánica local de prototipo; los assets finales deben ser propios de Dripus.
 - **Validar en cliente real, imagen por imagen**, contra mockup/plan antes de mostrar o dar por listo. **Piloto primero, masa después**: un frente aprobado por el dueño antes de replicarlo a todo el catálogo.
+
+## 2026-12-18 noche — paquete Muse completo, aplicar antes de seguir
+Pull main y aplica `paquete-muse/` entero según `paquete-muse/README-APLICAR.md`: reconstruir .b64, 8 mapas 256x256 + poda warps + spawns/NPC/portales + SQL servidor, localización (fuera lorencia/MU Online/zen visibles HUD/chat/título), interfaz/identidad, audio propio, ítems, poderes piloto, monstruos, docs. Manifiesto y qué no subió y por qué: `paquete-muse/MANIFIESTO.json`. Valida en cliente ventana M solo 8 y capturas de cerca antes de replicar clases.

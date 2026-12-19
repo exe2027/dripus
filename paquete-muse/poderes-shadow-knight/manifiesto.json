@@ -1,0 +1,287 @@
+{
+  "class": "Shadow Knight -> Blade Warden -> Blade Sovereign",
+  "pilot": "Dripus poderes, frente A (datos/iconos/efectos/sonido)",
+  "source": "ARQUITECTURA-LORE-Y-PODERES.md §4.1 + PLAN-PODERES.md; template numbers verified in MuMain/src/bin/Data/Skills/Skills.json",
+  "powers": [
+    {
+      "number": 23,
+      "name_en": "Crimson Slash",
+      "description_en": "The cut of the oath. A single crimson stroke that reminds the oath-breaker what the guard swore the first night.",
+      "type": "Direct damage",
+      "stage": "Base (Shadow Knight)",
+      "template_name_now": "Azote",
+      "effect_family": "slash_arc",
+      "icon": {
+        "file": "iconos/023-crimson-slash.png",
+        "size": "256x256",
+        "atlas": "skill1",
+        "column": 6,
+        "row": 2,
+        "cell_px": "20x28",
+        "note": "cell = current HUD rule (SkillIconAtlas.cpp); 344 via MasterSkills magicIcon 44"
+      },
+      "effect_texture": {
+        "file": "efectos/slash_arc.png",
+        "size": "256x256 RGBA"
+      },
+      "sound": {
+        "file": "sonidos/023-crimson-slash.wav",
+        "seconds": 0.53,
+        "proposed_id": "SOUND_DRIPUS_SK_23",
+        "format": "WAV 44.1kHz 16-bit mono, local synthesis"
+      }
+    },
+    {
+      "number": 19,
+      "name_en": "Falling Oath",
+      "description_en": "Punishment from above. The blade drops like a sentence read aloud, and the ground answers.",
+      "type": "Damage / falling strike",
+      "stage": "Base (Shadow Knight)",
+      "template_name_now": "Azote descendente",
+      "effect_family": "falling_blade",
+      "icon": {
+        "file": "iconos/019-falling-oath.png",
+        "size": "256x256",
+        "atlas": "skill1",
+        "column": 2,
+        "row": 2,
+        "cell_px": "20x28",
+        "note": "cell = current HUD rule (SkillIconAtlas.cpp); 344 via MasterSkills magicIcon 44"
+      },
+      "effect_texture": {
+        "file": "efectos/falling_blade.png",
+        "size": "256x256 RGBA"
+      },
+      "sound": {
+        "file": "sonidos/019-falling-oath.wav",
+        "seconds": 0.97,
+        "proposed_id": "SOUND_DRIPUS_SK_19",
+        "format": "WAV 44.1kHz 16-bit mono, local synthesis"
+      }
+    },
+    {
+      "number": 22,
+      "name_en": "Cyclone Guard",
+      "description_en": "None shall cross his circle. The guard turns, and the doorway he swore to hold turns with him.",
+      "type": "Short area",
+      "stage": "Base (Shadow Knight)",
+      "template_name_now": "Ciclón",
+      "effect_family": "cyclone_ring",
+      "icon": {
+        "file": "iconos/022-cyclone-guard.png",
+        "size": "256x256",
+        "atlas": "skill1",
+        "column": 5,
+        "row": 2,
+        "cell_px": "20x28",
+        "note": "cell = current HUD rule (SkillIconAtlas.cpp); 344 via MasterSkills magicIcon 44"
+      },
+      "effect_texture": {
+        "file": "efectos/cyclone_ring.png",
+        "size": "256x256 RGBA"
+      },
+      "sound": {
+        "file": "sonidos/022-cyclone-guard.wav",
+        "seconds": 0.9,
+        "proposed_id": "SOUND_DRIPUS_SK_22",
+        "format": "WAV 44.1kHz 16-bit mono, local synthesis"
+      }
+    },
+    {
+      "number": 48,
+      "name_en": "Swell of the Drop",
+      "description_en": "The Drop lends him its pulse. For a while his heart beats with borrowed ruby light.",
+      "type": "Life buff",
+      "stage": "Base (Shadow Knight)",
+      "template_name_now": "Aumentar Vida",
+      "effect_family": "buff_pulse",
+      "icon": {
+        "file": "iconos/048-swell-of-the-drop.png",
+        "size": "256x256",
+        "atlas": "skill1",
+        "column": 7,
+        "row": 5,
+        "cell_px": "20x28",
+        "note": "cell = current HUD rule (SkillIconAtlas.cpp); 344 via MasterSkills magicIcon 44"
+      },
+      "effect_texture": {
+        "file": "efectos/buff_pulse.png",
+        "size": "256x256 RGBA"
+      },
+      "sound": {
+        "file": "sonidos/048-swell-of-the-drop.wav",
+        "seconds": 1.1,
+        "proposed_id": "SOUND_DRIPUS_SK_48",
+        "format": "WAV 44.1kHz 16-bit mono, local synthesis"
+      }
+    },
+    {
+      "number": 41,
+      "name_en": "Blood Storm",
+      "description_en": "The border whirlwind. Where the Warden stands, the frontier itself begins to bleed.",
+      "type": "Area",
+      "stage": "Blade Warden (quest 150)",
+      "template_name_now": "Azote Tornado",
+      "effect_family": "blood_vortex",
+      "icon": {
+        "file": "iconos/041-blood-storm.png",
+        "size": "256x256",
+        "atlas": "skill1",
+        "column": 0,
+        "row": 5,
+        "cell_px": "20x28",
+        "note": "cell = current HUD rule (SkillIconAtlas.cpp); 344 via MasterSkills magicIcon 44"
+      },
+      "effect_texture": {
+        "file": "efectos/blood_vortex.png",
+        "size": "256x256 RGBA"
+      },
+      "sound": {
+        "file": "sonidos/041-blood-storm.wav",
+        "seconds": 1.1,
+        "proposed_id": "SOUND_DRIPUS_SK_41",
+        "format": "WAV 44.1kHz 16-bit mono, local synthesis"
+      }
+    },
+    {
+      "number": 43,
+      "name_en": "Death Mark",
+      "description_en": "He marks the one who broke the oath. The mark is a promise: the guard always collects.",
+      "type": "Thrust / mark",
+      "stage": "Blade Warden (quest 150)",
+      "template_name_now": "Puñalada de la Muerte",
+      "effect_family": "mark_sigil",
+      "icon": {
+        "file": "iconos/043-death-mark.png",
+        "size": "256x256",
+        "atlas": "skill1",
+        "column": 2,
+        "row": 5,
+        "cell_px": "20x28",
+        "note": "cell = current HUD rule (SkillIconAtlas.cpp); 344 via MasterSkills magicIcon 44"
+      },
+      "effect_texture": {
+        "file": "efectos/mark_sigil.png",
+        "size": "256x256 RGBA"
+      },
+      "sound": {
+        "file": "sonidos/043-death-mark.wav",
+        "seconds": 0.96,
+        "proposed_id": "SOUND_DRIPUS_SK_43",
+        "format": "WAV 44.1kHz 16-bit mono, local synthesis"
+      }
+    },
+    {
+      "number": 42,
+      "name_en": "Rageful Blow",
+      "description_en": "Contained wrath, released. Years of silence split the earth in a single blow.",
+      "type": "Heavy area",
+      "stage": "Blade Warden (quest 150)",
+      "template_name_now": "Golpe Furioso",
+      "effect_family": "ground_crack",
+      "icon": {
+        "file": "iconos/042-rageful-blow.png",
+        "size": "256x256",
+        "atlas": "skill1",
+        "column": 1,
+        "row": 5,
+        "cell_px": "20x28",
+        "note": "cell = current HUD rule (SkillIconAtlas.cpp); 344 via MasterSkills magicIcon 44"
+      },
+      "effect_texture": {
+        "file": "efectos/ground_crack.png",
+        "size": "256x256 RGBA"
+      },
+      "sound": {
+        "file": "sonidos/042-rageful-blow.wav",
+        "seconds": 0.9,
+        "proposed_id": "SOUND_DRIPUS_SK_42",
+        "format": "WAV 44.1kHz 16-bit mono, local synthesis"
+      }
+    },
+    {
+      "number": 232,
+      "name_en": "Sovereign Fall",
+      "description_en": "A blade falls as a verdict. The Sovereign does not ask permission of heaven or earth.",
+      "type": "Area / minor ultimate",
+      "stage": "Blade Sovereign (380/400)",
+      "template_name_now": "Ataque de Destrucción",
+      "effect_family": "falling_blade",
+      "icon": {
+        "file": "iconos/232-sovereign-fall.png",
+        "size": "256x256",
+        "atlas": "skill2",
+        "column": 7,
+        "row": 2,
+        "cell_px": "20x28",
+        "note": "cell = current HUD rule (SkillIconAtlas.cpp); 344 via MasterSkills magicIcon 44"
+      },
+      "effect_texture": {
+        "file": "efectos/falling_blade.png",
+        "size": "256x256 RGBA"
+      },
+      "sound": {
+        "file": "sonidos/232-sovereign-fall.wav",
+        "seconds": 1.58,
+        "proposed_id": "SOUND_DRIPUS_SK_232",
+        "format": "WAV 44.1kHz 16-bit mono, local synthesis"
+      }
+    },
+    {
+      "number": 44,
+      "name_en": "Crescent Eclipse",
+      "description_en": "A red eclipse over the field. For one heartbeat, the moon itself keeps his oath.",
+      "type": "Moon area",
+      "stage": "Blade Sovereign (380/400)",
+      "template_name_now": "Azote de Medialuna",
+      "effect_family": "crescent_wave",
+      "icon": {
+        "file": "iconos/044-crescent-eclipse.png",
+        "size": "256x256",
+        "atlas": "skill1",
+        "column": 3,
+        "row": 5,
+        "cell_px": "20x28",
+        "note": "cell = current HUD rule (SkillIconAtlas.cpp); 344 via MasterSkills magicIcon 44"
+      },
+      "effect_texture": {
+        "file": "efectos/crescent_wave.png",
+        "size": "256x256 RGBA"
+      },
+      "sound": {
+        "file": "sonidos/044-crescent-eclipse.wav",
+        "seconds": 0.8,
+        "proposed_id": "SOUND_DRIPUS_SK_44",
+        "format": "WAV 44.1kHz 16-bit mono, local synthesis"
+      }
+    },
+    {
+      "number": 344,
+      "name_en": "Ruby Judgment",
+      "description_en": "The Drop judges through his sword. What was guarded in silence is finally spoken in fire.",
+      "type": "Ultimate",
+      "stage": "Ultimate (Blade Sovereign, master)",
+      "template_name_now": "Blood Storm (master, magicIcon 44)",
+      "effect_family": "ruby_burst",
+      "icon": {
+        "file": "iconos/344-ruby-judgment.png",
+        "size": "256x256",
+        "atlas": "master",
+        "column": 19,
+        "row": 1,
+        "cell_px": "20x28",
+        "note": "cell = current HUD rule (SkillIconAtlas.cpp); 344 via MasterSkills magicIcon 44"
+      },
+      "effect_texture": {
+        "file": "efectos/ruby_burst.png",
+        "size": "256x256 RGBA"
+      },
+      "sound": {
+        "file": "sonidos/344-ruby-judgment.wav",
+        "seconds": 1.85,
+        "proposed_id": "SOUND_DRIPUS_SK_344",
+        "format": "WAV 44.1kHz 16-bit mono, local synthesis"
+      }
+    }
+  ]
+}

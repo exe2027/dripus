@@ -1,0 +1,157 @@
+{
+  "01-valle-quests-capital": {
+    "map_id": 0,
+    "world": 1,
+    "caminable_pct": 92.6,
+    "safezone_tiles": 4916,
+    "bloqueado_tiles": 4856,
+    "objetos": 1554,
+    "objetos_plantilla": 2870,
+    "tiles_paso_tallados": 46,
+    "slots_usados": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "02-cumbres-heladas": {
+    "map_id": 2,
+    "world": 3,
+    "caminable_pct": 71.1,
+    "safezone_tiles": 1941,
+    "bloqueado_tiles": 18928,
+    "objetos": 1505,
+    "objetos_plantilla": 2237,
+    "tiles_paso_tallados": 25,
+    "slots_usados": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      8
+    ]
+  },
+  "03-ciudad-sumergida": {
+    "map_id": 7,
+    "world": 8,
+    "caminable_pct": 89.7,
+    "safezone_tiles": 0,
+    "bloqueado_tiles": 6753,
+    "objetos": 2400,
+    "objetos_plantilla": 5215,
+    "tiles_paso_tallados": 68,
+    "slots_usados": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "04-selva-oscura": {
+    "map_id": 33,
+    "world": 34,
+    "caminable_pct": 90.1,
+    "safezone_tiles": 1369,
+    "bloqueado_tiles": 6517,
+    "objetos": 2400,
+    "objetos_plantilla": 3752,
+    "tiles_paso_tallados": 98,
+    "slots_usados": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ]
+  },
+  "05-desierto-ceniza": {
+    "map_id": 8,
+    "world": 9,
+    "caminable_pct": 87.7,
+    "safezone_tiles": 1649,
+    "bloqueado_tiles": 8084,
+    "objetos": 2400,
+    "objetos_plantilla": 3381,
+    "tiles_paso_tallados": 30,
+    "slots_usados": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ]
+  },
+  "06-islas-del-cielo": {
+    "map_id": 10,
+    "world": 11,
+    "caminable_pct": 43.1,
+    "safezone_tiles": 1245,
+    "bloqueado_tiles": 37272,
+    "objetos": 268,
+    "objetos_plantilla": 670,
+    "tiles_paso_tallados": 138,
+    "slots_usados": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "07-volcan-infernal": {
+    "map_id": 38,
+    "world": 39,
+    "caminable_pct": 87.5,
+    "safezone_tiles": 1617,
+    "bloqueado_tiles": 8213,
+    "objetos": 1671,
+    "objetos_plantilla": 2014,
+    "tiles_paso_tallados": 89,
+    "slots_usados": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+    ]
+  },
+  "08-mazmorra-inframundo": {
+    "map_id": 1,
+    "world": 2,
+    "caminable_pct": 41.7,
+    "safezone_tiles": 1084,
+    "bloqueado_tiles": 38187,
+    "objetos": 1648,
+    "objetos_plantilla": 4488,
+    "tiles_paso_tallados": 205,
+    "slots_usados": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  }
+}

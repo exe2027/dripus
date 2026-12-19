@@ -1,0 +1,50 @@
+{
+ "01-valle-quests-capital": {
+  "map_id": 0,
+  "objetivos": 20,
+  "inalcanzables": [],
+  "caminable_alcanzable_pct": 100.0
+ },
+ "02-cumbres-heladas": {
+  "map_id": 2,
+  "objetivos": 15,
+  "inalcanzables": [],
+  "caminable_alcanzable_pct": 99.7
+ },
+ "03-ciudad-sumergida": {
+  "map_id": 7,
+  "objetivos": 11,
+  "inalcanzables": [],
+  "caminable_alcanzable_pct": 100.0
+ },
+ "04-selva-oscura": {
+  "map_id": 33,
+  "objetivos": 13,
+  "inalcanzables": [],
+  "caminable_alcanzable_pct": 100.0
+ },
+ "05-desierto-ceniza": {
+  "map_id": 8,
+  "objetivos": 13,
+  "inalcanzables": [],
+  "caminable_alcanzable_pct": 100.0
+ },
+ "06-islas-del-cielo": {
+  "map_id": 10,
+  "objetivos": 11,
+  "inalcanzables": [],
+  "caminable_alcanzable_pct": 100.0
+ },
+ "07-volcan-infernal": {
+  "map_id": 38,
+  "objetivos": 12,
+  "inalcanzables": [],
+  "caminable_alcanzable_pct": 99.8
+ },
+ "08-mazmorra-inframundo": {
+  "map_id": 1,
+  "objetivos": 11,
+  "inalcanzables": [],
+  "caminable_alcanzable_pct": 100.0
+ }
+}
