@@ -30,3 +30,18 @@ capturas nunca subieron al repo. No rehacer desde cero ni mergear ramas `gemini/
 5. Recién después: completar solo lo que falta (inventario, stats, barra, hotbar, chat,
    ventanas, nombres/textos Dripus) con imágenes de Muse sobre el tema RmlUi,
    captura antes/después por pantalla y juicio del dueño.
+
+## Juicio del dueño sobre las capturas (2026-12-19 19:04)
+Sebastián vio las 4 capturas rescatadas y dictaminó:
+- Selección de héroe: "Igual al mu" — NO aceptada.
+- HUD en mundo: "La interfaz básica, el mapa es vago" — NO aceptada; el minimapa
+  también queda rechazado por vago.
+- Carga y login: sin juicio todavía.
+Conclusión: lo de Neon no se rescata como interfaz terminada; sirve solo como
+referencia de qué existe. La interfaz se rehace completa sobre el mockup objetivo.
+
+## Modo de trabajo decidido (2026-12-19 19:03)
+Sebastián eligió seguir con DeepSeek gratis en OpenCode, con tareas acotadas:
+una pantalla o frente chico por vez, evidencia en repo (captura cliente real +
+commit/push) y reporte corto al terminar cada tarea antes de seguir con la siguiente.
+Nada de frentes gigantes en una sola corrida.
