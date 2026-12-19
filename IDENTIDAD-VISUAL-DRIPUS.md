@@ -118,6 +118,27 @@ Si una pieza parece de otro juego (brillante, limpia, anime, sci-fi, MU clásico
 7. Monstruos/NPC/jefes, efectos/poderes, textos completos.
 8. Los otros 7 mapas con el molde validado; inventario 100% y pasada final pantalla por pantalla.
 
+## 6.1 Ajustes tras revisión goldfish (2026-12-19)
+- **Piloto de montaje de interfaz primero**: una sola pantalla (barra inferior) montada y capturada
+  antes/después valida formato, tamaño, filtrado y rendimiento antes de replicar el resto.
+  Igual que el piloto orco valida las máscaras. Sin pilotos aprobados no hay masa.
+- **Imagen vs código**: cada frente se marca en el inventario como solo-imagen o requiere-código
+  (fondo animado, partículas, cursores por acción, tooltip, mapa grande). Lo que exige código lo
+  programa OpenCode en tareas acotadas o se reduce a imagen fija si se atasca.
+- **Tamaños con límite**: 2× por defecto; 4× solo si el piloto demuestra que el cliente lo acepta
+  sin perder rendimiento (captura + fluidez en el PC de Sebastián). Si no, se queda en 2× definido.
+- **Idioma en pantalla**: interfaz y textos en español; nombres de clase/mapa propios de Dripus
+  se quedan como están cerrados (Shadow Knight, Orc Brute, Cinderhaven) por ser nombres propios.
+- **Color de set vs rareza**: el set manda en el cuerpo; la rareza manda en borde de slot, nombre
+  y brillo de loot. No compiten porque viven en capas distintas.
+- **Checklist medible por pantalla**: paleta correcta, tipografía, rareza consistente, definición
+  cerca/lejos, cero texto de plantilla, cero objetos flotando/atrasados, captura antes/después.
+  «Se reconoce Dripus» se juzga contra esa lista, no a ojo suelto.
+- **Alcance con conteo**: el inventario del Frente 0 da el número real por categoría antes de
+  comprometer plazos; el orden se ajusta a ese conteo y al rendimiento medido de la primera tanda.
+- **Respaldo probado** antes de montar cada tanda y material derivado: imágenes propias y evidencia
+  al repo; patrones originales de plantilla solo locales.
+
 ## 7. Criterios de aceptación (qué es «quedó bien»)
 - En captura real se reconoce Dripus sin leer el nombre: paleta, marcos, orbes, plaza y personaje
   hablan el mismo idioma visual. Nada recuerda a MU a primera vista.
