@@ -1,0 +1,7336 @@
+{
+ "efectos": {
+  "Data/Sound/BLOW_OF_DESTRUCTION.wav": {
+   "id": "SOUND_SKILL_BLOWOFDESTRUCTION",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/BattleCastle/RanAmbi1.wav": {
+   "id": "SOUND_BC_AMBIENT_BATTLE1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-generico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/BattleCastle/RanAmbi2.wav": {
+   "id": "SOUND_BC_AMBIENT_BATTLE2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-generico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/BattleCastle/RanAmbi3.wav": {
+   "id": "SOUND_BC_AMBIENT_BATTLE3",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-generico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/BattleCastle/RanAmbi4.wav": {
+   "id": "SOUND_BC_AMBIENT_BATTLE4",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-generico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/BattleCastle/RanAmbi5.wav": {
+   "id": "SOUND_BC_AMBIENT_BATTLE5",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-generico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/BattleCastle/aSiegeAmbi.wav": {
+   "id": "SOUND_BC_AMBIENT",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-generico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/BattleCastle/mBowMercAttack.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.38
+  },
+  "Data/Sound/BattleCastle/mBowMercDeath.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.49
+  },
+  "Data/Sound/BattleCastle/mGMercAttack.wav": {
+   "id": "SOUND_BC_GUARDIAN_ATTACK",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.06
+  },
+  "Data/Sound/BattleCastle/mSpearMercAttack.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.11
+  },
+  "Data/Sound/BattleCastle/mSpearMercDeath.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.04
+  },
+  "Data/Sound/BattleCastle/oCDoorDis.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "puerta",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/BattleCastle/oCDoorMove.wav": {
+   "id": "SOUND_BC_GATE_OPEN",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "puerta",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/BattleCastle/oGuardStoneDis.wav": {
+   "id": "SOUND_BC_GUARD_STONE_DIS",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "generico",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/BattleCastle/oProtectionDis.wav": {
+   "id": "SOUND_BC_SHIELD_SPACE_DIS",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "escudo",
+   "duracion_s": 0.5
+  },
+  "Data/Sound/BattleCastle/oSWFire.wav": {
+   "id": "SOUND_BC_CATAPULT_ATTACK",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.24
+  },
+  "Data/Sound/BattleCastle/oSWHit.wav": {
+   "id": "SOUND_BC_WALL_HIT",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "impacto",
+   "duracion_s": 0.4
+  },
+  "Data/Sound/BattleCastle/oSWHitG.wav": {
+   "id": "SOUND_BC_CATAPULT_HIT",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "impacto",
+   "duracion_s": 0.4
+  },
+  "Data/Sound/BattleCastle/sCColdAttack.wav": {
+   "id": "SOUND_BCS_ONE_FLASH",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.32
+  },
+  "Data/Sound/BattleCastle/sCDarkAssist.wav": {
+   "id": "SOUND_BCS_BRAND_OF_SKILL",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/BattleCastle/sCDarkAttack.wav": {
+   "id": "SOUND_BCS_SPACE_SPLIT",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/BattleCastle/sCFireArrow.wav": {
+   "id": "SOUND_BCS_DEEP_IMPACT",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "flecha",
+   "duracion_s": 0.5
+  },
+  "Data/Sound/BattleCastle/sCHaveyBlow.wav": {
+   "id": "SOUND_BCS_RUSH",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.12
+  },
+  "Data/Sound/BattleCastle/sCMW.wav": {
+   "id": "SOUND_BCS_DEATH_CANON",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.3
+  },
+  "Data/Sound/BattleCastle/sCShockWave.wav": {
+   "id": "SOUND_BCS_JAVELIN",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/BattleCastle/sDMagicCancel.wav": {
+   "id": "SOUND_BMS_MAGIC_REMOVAL",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/BattleCastle/sDStun.wav": {
+   "id": "SOUND_BMS_STUN",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/BattleCastle/sDStunCancel.wav": {
+   "id": "SOUND_BMS_VISIBLE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/BattleCastle/sDSwellMana.wav": {
+   "id": "SOUND_BMS_MANA",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-curar",
+   "duracion_s": 1.5
+  },
+  "Data/Sound/BattleCastle/sDTrans.wav": {
+   "id": "SOUND_BMS_INVISIBLE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/Berserker.wav": {
+   "id": "SOUND_SKILL_BERSERKER",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/DSpirit_Missile.wav": {
+   "id": "SOUND_DSPIRIT_MISSILE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "flecha",
+   "duracion_s": 0.5
+  },
+  "Data/Sound/DSpirit_Rush.wav": {
+   "id": "SOUND_DSPIRIT_RUSH",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.24
+  },
+  "Data/Sound/DSpirit_Shout.wav": {
+   "id": "SOUND_DSPIRIT_SHOUT",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.12
+  },
+  "Data/Sound/Darklord_firescream.wav": {
+   "id": "SOUND_FIRE_SCREAM",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "grito",
+   "duracion_s": 0.9
+  },
+  "Data/Sound/Doppelganger/Angerbutcher_attack.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.84
+  },
+  "Data/Sound/Doppelganger/Angerbutcher_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.32
+  },
+  "Data/Sound/Doppelganger/Butcher_attack.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.07
+  },
+  "Data/Sound/Doppelganger/Butcher_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.26
+  },
+  "Data/Sound/Doppelganger/Doppelganger_attack.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.81
+  },
+  "Data/Sound/Doppelganger/Doppelganger_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.29
+  },
+  "Data/Sound/Doppelganger/Lugard.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "generico",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/Doppelganger/treasurebox_open.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "generico",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/Jewel_Sound.wav": {
+   "id": "SOUND_JEWEL02",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "item",
+   "duracion_s": 0.3
+  },
+  "Data/Sound/Karutan/BoneScorpion_attack.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.14
+  },
+  "Data/Sound/Karutan/BoneScorpion_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.02
+  },
+  "Data/Sound/Karutan/BoneScorpion_hit.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "impacto",
+   "duracion_s": 0.4
+  },
+  "Data/Sound/Karutan/Condra_attack.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.87
+  },
+  "Data/Sound/Karutan/Condra_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.03
+  },
+  "Data/Sound/Karutan/Condra_move1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.16
+  },
+  "Data/Sound/Karutan/Condra_move2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.24
+  },
+  "Data/Sound/Karutan/Crypos_attack_1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.22
+  },
+  "Data/Sound/Karutan/Crypos_attack_2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.27
+  },
+  "Data/Sound/Karutan/Crypos_move1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.83
+  },
+  "Data/Sound/Karutan/Crypos_move2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.21
+  },
+  "Data/Sound/Karutan/Crypta_attack.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.32
+  },
+  "Data/Sound/Karutan/Crypta_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.43
+  },
+  "Data/Sound/Karutan/Crypta_move1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.15
+  },
+  "Data/Sound/Karutan/Crypta_move2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.24
+  },
+  "Data/Sound/Karutan/Goloch_attack.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.82
+  },
+  "Data/Sound/Karutan/Goloch_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.09
+  },
+  "Data/Sound/Karutan/Goloch_move1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.91
+  },
+  "Data/Sound/Karutan/Goloch_move2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.97
+  },
+  "Data/Sound/Karutan/Kardamahal_entrance_env.wav": {
+   "id": "SOUND_KARUTAN_KARDAMAHAL_ENV",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "generico",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/Karutan/Karutan_desert_env.wav": {
+   "id": "SOUND_KARUTAN_DESERT_ENV",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-desierto",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/Karutan/Karutan_insect_env.wav": {
+   "id": "SOUND_KARUTAN_INSECT_ENV",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "generico",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/Karutan/NarCondra_attack.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.11
+  },
+  "Data/Sound/Karutan/Orcus_attack_1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.98
+  },
+  "Data/Sound/Karutan/Orcus_attack_2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.92
+  },
+  "Data/Sound/Karutan/Orcus_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.19
+  },
+  "Data/Sound/Karutan/Orcus_move1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.0
+  },
+  "Data/Sound/Karutan/Orcus_move2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.0
+  },
+  "Data/Sound/Karutan/ToxyChainScorpion_attack.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.31
+  },
+  "Data/Sound/Karutan/ToxyChainScorpion_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.23
+  },
+  "Data/Sound/Karutan/ToxyChainScorpion_hit.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "impacto",
+   "duracion_s": 0.4
+  },
+  "Data/Sound/Ragefighter/Rage_Buff_1.wav": {
+   "id": "SOUND_RAGESKILL_BUFF_1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-curar",
+   "duracion_s": 1.5
+  },
+  "Data/Sound/Ragefighter/Rage_Buff_2.wav": {
+   "id": "SOUND_RAGESKILL_BUFF_2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-curar",
+   "duracion_s": 1.5
+  },
+  "Data/Sound/Ragefighter/Rage_Darkside.wav": {
+   "id": "SOUND_RAGESKILL_DARKSIDE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/Ragefighter/Rage_Darkside_Att.wav": {
+   "id": "SOUND_RAGESKILL_DARKSIDE_ATTACK",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.97
+  },
+  "Data/Sound/Ragefighter/Rage_Dragonkick.wav": {
+   "id": "SOUND_RAGESKILL_DRAGONKICK",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/Ragefighter/Rage_Dragonkick_Att.wav": {
+   "id": "SOUND_RAGESKILL_DRAGONKICK_ATTACK",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.09
+  },
+  "Data/Sound/Ragefighter/Rage_Dragonlower.wav": {
+   "id": "SOUND_RAGESKILL_DRAGONLOWER",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/Ragefighter/Rage_Dragonlower_Att.wav": {
+   "id": "SOUND_RAGESKILL_DRAGONLOWER_ATTACK",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.31
+  },
+  "Data/Sound/Ragefighter/Rage_Giantswing.wav": {
+   "id": "SOUND_RAGESKILL_GIANTSWING",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "barrido-arma",
+   "duracion_s": 0.47
+  },
+  "Data/Sound/Ragefighter/Rage_Giantswing_Att.wav": {
+   "id": "SOUND_RAGESKILL_GIANTSWING_ATTACK",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "barrido-arma",
+   "duracion_s": 0.41
+  },
+  "Data/Sound/Ragefighter/Rage_Stamp.wav": {
+   "id": "SOUND_RAGESKILL_STAMP",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/Ragefighter/Rage_Stamp_Att.wav": {
+   "id": "SOUND_RAGESKILL_STAMP_ATTACK",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.83
+  },
+  "Data/Sound/Ragefighter/Rage_Thrust.wav": {
+   "id": "SOUND_RAGESKILL_THRUST",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/Ragefighter/Rage_Thrust_Att.wav": {
+   "id": "SOUND_RAGESKILL_THRUST_ATTACK",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/Rargle.wav": {
+   "id": "SOUND_SUMMOM_RARGLE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "generico",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/SE_Ch_summoner_innovation.wav": {
+   "id": "SOUND_SKILL_ENERVATION",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "explosion",
+   "duracion_s": 1.6
+  },
+  "Data/Sound/SE_Ch_summoner_skill01_lightningof.wav": {
+   "id": "SOUND_SUMMON_SKILL_LIGHTORB",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-rayo",
+   "duracion_s": 0.9
+  },
+  "Data/Sound/SE_Ch_summoner_skill02_ssonze.wav": {
+   "id": "SOUND_SUMMON_SKILL_THORNS",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/SE_Ch_summoner_skill03_sleep.wav": {
+   "id": "SOUND_SUMMON_SKILL_SLEEP",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/SE_Ch_summoner_skill04_blind.wav": {
+   "id": "SOUND_SUMMON_SKILL_BLIND",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/SE_Ch_summoner_skill05_explosion01.wav": {
+   "id": "SOUND_SUMMON_SAHAMUTT",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "explosion",
+   "duracion_s": 1.6
+  },
+  "Data/Sound/SE_Ch_summoner_skill05_explosion03.wav": {
+   "id": "SOUND_SUMMON_EXPLOSION",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "explosion",
+   "duracion_s": 1.6
+  },
+  "Data/Sound/SE_Ch_summoner_skill06_requiem01.wav": {
+   "id": "SOUND_SUMMON_NEIL",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/SE_Ch_summoner_skill06_requiem02.wav": {
+   "id": "SOUND_SUMMON_REQUIEM",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/SE_Ch_summoner_skill07_lifedrain.wav": {
+   "id": "SOUND_SKILL_DRAIN_LIFE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-lluvia",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/SE_Ch_summoner_skill08_chainlightning.wav": {
+   "id": "SOUND_SKILL_CHAIN_LIGHTNING",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-rayo",
+   "duracion_s": 0.9
+  },
+  "Data/Sound/SE_Ch_summoner_weakness.wav": {
+   "id": "SOUND_SKILL_WEAKNESS",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/SE_Ev_rabbit_Explosion.wav": {
+   "id": "SOUND_MOONRABBIT_EXPLOSION",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "explosion",
+   "duracion_s": 1.6
+  },
+  "Data/Sound/SE_Ev_rabbit_damage.wav": {
+   "id": "SOUND_MOONRABBIT_DAMAGE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.26
+  },
+  "Data/Sound/SE_Ev_rabbit_death.wav": {
+   "id": "SOUND_MOONRABBIT_DEAD",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.27
+  },
+  "Data/Sound/SE_Ev_rabbit_walk.wav": {
+   "id": "SOUND_MOONRABBIT_WALK",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "pasos-tierra",
+   "duracion_s": 0.6
+  },
+  "Data/Sound/SwellofMagicPower.wav": {
+   "id": "SOUND_SKILL_SWELL_OF_MAGICPOWER",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-curar",
+   "duracion_s": 1.5
+  },
+  "Data/Sound/UmbMon_Damage01.wav": {
+   "id": "SOUND_UMBRELLA_MONSTER_DAMAGE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/UmbMon_Dead.wav": {
+   "id": "SOUND_UMBRELLA_MONSTER_DEAD",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/UmbMon_Walk01.wav": {
+   "id": "SOUND_UMBRELLA_MONSTER_WALK1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "pasos-tierra",
+   "duracion_s": 0.6
+  },
+  "Data/Sound/UmbMon_Walk02.wav": {
+   "id": "SOUND_UMBRELLA_MONSTER_WALK2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "pasos-tierra",
+   "duracion_s": 0.6
+  },
+  "Data/Sound/a.wav": {
+   "id": "",
+   "fuentes": [
+    "codigo"
+   ],
+   "categoria": "ambiente-generico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/aBat.wav": {
+   "id": "SOUND_BAT01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "murcielago",
+   "duracion_s": 0.8
+  },
+  "Data/Sound/aBird1.wav": {
+   "id": "SOUND_BIRD01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "pajaro",
+   "duracion_s": 0.9
+  },
+  "Data/Sound/aBird2.wav": {
+   "id": "SOUND_BIRD02",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "pajaro",
+   "duracion_s": 0.9
+  },
+  "Data/Sound/aCastleDoor.wav": {
+   "id": "SOUND_DOOR02",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "puerta",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/aChaos.wav": {
+   "id": "SOUND_CHAOS_ENVIR",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/aChaosEnd.wav": {
+   "id": "SOUND_CHAOS_END",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/aDoor.wav": {
+   "id": "SOUND_DOOR01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "puerta",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/aDungeon.wav": {
+   "id": "SOUND_DUNGEON01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-mazmorra",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/aForest.wav": {
+   "id": "SOUND_FOREST01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-bosque",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/aGrate.wav": {
+   "id": "SOUND_TRAP01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "puerta",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/aHeaven.wav": {
+   "id": "SOUND_HEAVEN01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-bosque",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/aKalima.wav": {
+   "id": "SOUND_KALIMA_AMBIENT",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-generico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/aKalima01.wav": {
+   "id": "SOUND_KALIMA_AMBIENT2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-generico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/aKalima02.wav": {
+   "id": "SOUND_KALIMA_AMBIENT3",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-generico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/aKalimaStone.wav": {
+   "id": "SOUND_KALIMA_FALLING_STONE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-generico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/aKalimaWaterFall.wav": {
+   "id": "",
+   "fuentes": [
+    "Maps/ObjectSounds.json",
+    "codigo"
+   ],
+   "categoria": "ambiente-agua",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/aMouse.wav": {
+   "id": "SOUND_RAT01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "rata",
+   "duracion_s": 0.7
+  },
+  "Data/Sound/aRain.wav": {
+   "id": "SOUND_RAIN01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-lluvia",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/aThunder01.wav": {
+   "id": "SOUND_THUNDERS01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "trueno",
+   "duracion_s": 2.6
+  },
+  "Data/Sound/aThunder02.wav": {
+   "id": "SOUND_THUNDERS02",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "trueno",
+   "duracion_s": 2.6
+  },
+  "Data/Sound/aThunder03.wav": {
+   "id": "SOUND_THUNDERS03",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "trueno",
+   "duracion_s": 2.6
+  },
+  "Data/Sound/aTower.wav": {
+   "id": "SOUND_TOWER01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-viento",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/aWater.wav": {
+   "id": "SOUND_WATER01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-agua",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/aWind.wav": {
+   "id": "SOUND_WIND01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-viento",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/a쿤둔.wav": {
+   "id": "",
+   "fuentes": [
+    "codigo"
+   ],
+   "categoria": "ambiente-generico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/blood1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "generico",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/blood_attack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/blood_attack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.34
+  },
+  "Data/Sound/blood_die.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.05
+  },
+  "Data/Sound/caotic.wav": {
+   "id": "SOUND_SKILL_CAOTIC",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/cherryblossom/Eve_CherryBlossoms01.wav": {
+   "id": "SOUND_CHERRYBLOSSOM_EFFECT0",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "efecto-generico",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/cherryblossom/Eve_CherryBlossoms02.wav": {
+   "id": "SOUND_CHERRYBLOSSOM_EFFECT1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "efecto-generico",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/death1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.03
+  },
+  "Data/Sound/death_attack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.44
+  },
+  "Data/Sound/death_die.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.36
+  },
+  "Data/Sound/desert.wav": {
+   "id": "SOUND_DESERT01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-desierto",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/eBlastPoison_1.wav": {
+   "id": "SOUND_DEATH_POISON1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-veneno",
+   "duracion_s": 1.3
+  },
+  "Data/Sound/eBlastPoison_2.wav": {
+   "id": "SOUND_DEATH_POISON2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-veneno",
+   "duracion_s": 1.3
+  },
+  "Data/Sound/eBloodAttack.wav": {
+   "id": "SOUND_BLOODATTACK",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 0.88
+  },
+  "Data/Sound/eBow.wav": {
+   "id": "SOUND_BOW01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "arco",
+   "duracion_s": 0.35
+  },
+  "Data/Sound/eBreak.wav": {
+   "id": "SOUND_BREAK01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "romper",
+   "duracion_s": 0.45
+  },
+  "Data/Sound/eCombo.wav": {
+   "id": "SOUND_COMBO",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "efecto-generico",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/eCrossbow.wav": {
+   "id": "SOUND_CROSSBOW01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "arco",
+   "duracion_s": 0.35
+  },
+  "Data/Sound/eCrow.wav": {
+   "id": "SOUND_CROW",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "efecto-generico",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/eDownGate.wav": {
+   "id": "SOUND_DOWN_GATE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "puerta",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/eElec1.wav": {
+   "id": "SOUND_CHAOS_THUNDER01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-electrico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/eElec2.wav": {
+   "id": "SOUND_CHAOS_THUNDER02",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-electrico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/eExplosion.wav": {
+   "id": "SOUND_EXPLOTION01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "explosion",
+   "duracion_s": 1.6
+  },
+  "Data/Sound/eFirebust.wav": {
+   "id": "SOUND_ATTACK_FIRE_BUST",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.3
+  },
+  "Data/Sound/eFirebustBoom.wav": {
+   "id": "SOUND_ATTACK_FIRE_BUST_EXP",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.07
+  },
+  "Data/Sound/eFirecracker1.wav": {
+   "id": "SOUND_FIRECRACKER1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-fuego",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/eFirecracker2.wav": {
+   "id": "SOUND_FIRECRACKER2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-fuego",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/eGem.wav": {
+   "id": "SOUND_JEWEL01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "item",
+   "duracion_s": 0.3
+  },
+  "Data/Sound/eGreatPoison.wav": {
+   "id": "SOUND_GREAT_POISON",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-veneno",
+   "duracion_s": 1.3
+  },
+  "Data/Sound/eGreatShield.wav": {
+   "id": "SOUND_GREAT_SHIELD",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "escudo",
+   "duracion_s": 0.5
+  },
+  "Data/Sound/eHellFire2_1.wav": {
+   "id": "SOUND_NUKE1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "explosion",
+   "duracion_s": 1.6
+  },
+  "Data/Sound/eHellFire2_2.wav": {
+   "id": "SOUND_NUKE2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "explosion",
+   "duracion_s": 1.6
+  },
+  "Data/Sound/eHitCristal.wav": {
+   "id": "SOUND_HIT_CRISTAL",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "impacto",
+   "duracion_s": 0.4
+  },
+  "Data/Sound/eHitGate.wav": {
+   "id": "SOUND_HIT_GATE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "puerta",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/eHitGate2.wav": {
+   "id": "SOUND_HIT_GATE2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "puerta",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/eIceArrow.wav": {
+   "id": "SOUND_ICEARROW",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "flecha",
+   "duracion_s": 0.5
+  },
+  "Data/Sound/eMedal.wav": {
+   "id": "SOUND_MEDAL",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "item",
+   "duracion_s": 0.3
+  },
+  "Data/Sound/eMeleeHit1.wav": {
+   "id": "SOUND_ATTACK_MELEE_HIT1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "impacto",
+   "duracion_s": 0.4
+  },
+  "Data/Sound/eMeleeHit2.wav": {
+   "id": "SOUND_ATTACK_MELEE_HIT2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "impacto",
+   "duracion_s": 0.4
+  },
+  "Data/Sound/eMeleeHit3.wav": {
+   "id": "SOUND_ATTACK_MELEE_HIT3",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "impacto",
+   "duracion_s": 0.4
+  },
+  "Data/Sound/eMeleeHit4.wav": {
+   "id": "SOUND_ATTACK_MELEE_HIT4",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "impacto",
+   "duracion_s": 0.4
+  },
+  "Data/Sound/eMeleeHit5.wav": {
+   "id": "SOUND_ATTACK_MELEE_HIT5",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "impacto",
+   "duracion_s": 0.4
+  },
+  "Data/Sound/eMeteorite.wav": {
+   "id": "SOUND_METEORITE01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "explosion",
+   "duracion_s": 1.6
+  },
+  "Data/Sound/eMissileHit1.wav": {
+   "id": "SOUND_ATTACK_MISSILE_HIT1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "flecha",
+   "duracion_s": 0.5
+  },
+  "Data/Sound/eMissileHit2.wav": {
+   "id": "SOUND_ATTACK_MISSILE_HIT2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "flecha",
+   "duracion_s": 0.5
+  },
+  "Data/Sound/eMissileHit3.wav": {
+   "id": "SOUND_ATTACK_MISSILE_HIT3",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "flecha",
+   "duracion_s": 0.5
+  },
+  "Data/Sound/eMissileHit4.wav": {
+   "id": "SOUND_ATTACK_MISSILE_HIT4",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "flecha",
+   "duracion_s": 0.5
+  },
+  "Data/Sound/eMix.wav": {
+   "id": "SOUND_MIX01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "efecto-generico",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/eMonsterBoom1.wav": {
+   "id": "SOUND_CHAOS_MOB_BOOM01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/eMonsterBoom2.wav": {
+   "id": "SOUND_CHAOS_MOB_BOOM02",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/ePhoenixExp.wav": {
+   "id": "SOUND_PHOENIXEXP",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-fuego",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/ePhoenixFire.wav": {
+   "id": "",
+   "fuentes": [
+    "codigo"
+   ],
+   "categoria": "magia-fuego",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/ePiercing.wav": {
+   "id": "SOUND_PIERCING",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "efecto-generico",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/eRageBlow_1.wav": {
+   "id": "SOUND_FURY_STRIKE1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/eRageBlow_2.wav": {
+   "id": "SOUND_FURY_STRIKE2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/eRageBlow_3.wav": {
+   "id": "SOUND_FURY_STRIKE3",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/eRaidShoot.wav": {
+   "id": "SOUND_RAIDSHOOT",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "efecto-generico",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/eRidingSpear.wav": {
+   "id": "SOUND_RIDINGSPEAR",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "efecto-generico",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/eSkull.wav": {
+   "id": "SOUND_SKILL_SKULL",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/eSoulBarrier.wav": {
+   "id": "SOUND_SOULBARRIER",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-curar",
+   "duracion_s": 1.5
+  },
+  "Data/Sound/eSuddenIce_1.wav": {
+   "id": "SOUND_SUDDEN_ICE1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-hielo",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/eSuddenIce_2.wav": {
+   "id": "SOUND_SUDDEN_ICE2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-hielo",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/eSummon.wav": {
+   "id": "SOUND_PART_TELEPORT",
+   "fuentes": [
+    "SoundFiles.json",
+    "codigo"
+   ],
+   "categoria": "magia-teletransporte",
+   "duracion_s": 1.0
+  },
+  "Data/Sound/eSwellLife.wav": {
+   "id": "SOUND_SWELLLIFE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-curar",
+   "duracion_s": 1.5
+  },
+  "Data/Sound/eSwingLightSword.wav": {
+   "id": "SOUND_BRANDISH_SWORD03",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "barrido-arma",
+   "duracion_s": 0.47
+  },
+  "Data/Sound/eSwingWeapon1.wav": {
+   "id": "SOUND_BRANDISH_SWORD01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "barrido-arma",
+   "duracion_s": 0.41
+  },
+  "Data/Sound/eSwingWeapon2.wav": {
+   "id": "SOUND_BRANDISH_SWORD02",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "barrido-arma",
+   "duracion_s": 0.42
+  },
+  "Data/Sound/eTelekinesis.wav": {
+   "id": "SOUND_TELEKINESIS",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-teletransporte",
+   "duracion_s": 1.0
+  },
+  "Data/Sound/eThunder.wav": {
+   "id": "SOUND_THUNDER01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "trueno",
+   "duracion_s": 2.6
+  },
+  "Data/Sound/eWallFall.wav": {
+   "id": "SOUND_CHAOS_FALLING_STONE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/e유성.wav": {
+   "id": "",
+   "fuentes": [
+    "codigo"
+   ],
+   "categoria": "efecto-generico",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/flame_strike.wav": {
+   "id": "SOUND_SKILL_FLAME_STRIKE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-fuego",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/gigantic_storm.wav": {
+   "id": "SOUND_SKILL_GIGANTIC_STORM",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-rayo",
+   "duracion_s": 0.9
+  },
+  "Data/Sound/iBloodCastle.wav": {
+   "id": "SOUND_BLOODCASTLE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ui-clic",
+   "duracion_s": 0.11
+  },
+  "Data/Sound/iButtonClick.wav": {
+   "id": "SOUND_CLICK01",
+   "fuentes": [
+    "SoundFiles.json",
+    "codigo"
+   ],
+   "categoria": "ui-clic",
+   "duracion_s": 0.11
+  },
+  "Data/Sound/iButtonError.wav": {
+   "id": "SOUND_ERROR01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ui-error",
+   "duracion_s": 0.32
+  },
+  "Data/Sound/iButtonMove.wav": {
+   "id": "SOUND_MENU01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ui-ventana",
+   "duracion_s": 0.45
+  },
+  "Data/Sound/iChaosCastle.wav": {
+   "id": "SOUND_CHAOSCASTLE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/iCreateWindow.wav": {
+   "id": "SOUND_INTERFACE01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-viento",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/iDuelStart.wav": {
+   "id": "SOUND_START_DUEL",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ui-clic",
+   "duracion_s": 0.11
+  },
+  "Data/Sound/iDuelWindow.wav": {
+   "id": "SOUND_OPEN_DUELWINDOW",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-viento",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/iEvent3min.wav": {
+   "id": "SOUND_RING_EVENT_READY",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ui-clic",
+   "duracion_s": 0.11
+  },
+  "Data/Sound/iEventEnd.wav": {
+   "id": "SOUND_RING_EVENT_END",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ui-clic",
+   "duracion_s": 0.11
+  },
+  "Data/Sound/iEventStart.wav": {
+   "id": "SOUND_RING_EVENT_START",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ui-clic",
+   "duracion_s": 0.11
+  },
+  "Data/Sound/iFLogInAlert.wav": {
+   "id": "SOUND_FRIEND_LOGIN_ALERT",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ui-alerta",
+   "duracion_s": 0.7
+  },
+  "Data/Sound/iFMSGAlert.wav": {
+   "id": "SOUND_FRIEND_CHAT_ALERT",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ui-alerta",
+   "duracion_s": 0.7
+  },
+  "Data/Sound/iFMailAlert.wav": {
+   "id": "SOUND_FRIEND_MAIL_ALERT",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ui-alerta",
+   "duracion_s": 0.7
+  },
+  "Data/Sound/iRepair.wav": {
+   "id": "SOUND_REPAIR",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "reparar",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/iTitle.wav": {
+   "id": "SOUND_TITLE01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "campana",
+   "duracion_s": 2.4
+  },
+  "Data/Sound/iWhisper.wav": {
+   "id": "SOUND_WHISPER",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ui-susurro",
+   "duracion_s": 0.8
+  },
+  "Data/Sound/infinityArrow.wav": {
+   "id": "SOUND_INFINITYARROW",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "flecha",
+   "duracion_s": 0.5
+  },
+  "Data/Sound/iron1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "ui-clic",
+   "duracion_s": 0.11
+  },
+  "Data/Sound/iron_attack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/jaikan1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "generico",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/jaikan2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "generico",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/jaikan_attack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.88
+  },
+  "Data/Sound/jaikan_attack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.91
+  },
+  "Data/Sound/jaikan_die.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.15
+  },
+  "Data/Sound/kundunitem.wav": {
+   "id": "SOUND_KUNDUN_ITEM_SOUND",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "item",
+   "duracion_s": 0.3
+  },
+  "Data/Sound/lightning_shock.wav": {
+   "id": "SOUND_SKILL_LIGHTNING_SHOCK",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-rayo",
+   "duracion_s": 0.9
+  },
+  "Data/Sound/mAlquamosAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.03
+  },
+  "Data/Sound/mAlquamosDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.01
+  },
+  "Data/Sound/mArgon1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.24
+  },
+  "Data/Sound/mArgon2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.25
+  },
+  "Data/Sound/mArgonAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.39
+  },
+  "Data/Sound/mArgonAttack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.01
+  },
+  "Data/Sound/mArgonDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.25
+  },
+  "Data/Sound/mAssassin1.wav": {
+   "id": "SOUND_ASSASSIN",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.03
+  },
+  "Data/Sound/mAssassinAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.37
+  },
+  "Data/Sound/mAssassinAttack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.25
+  },
+  "Data/Sound/mAssassinDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.18
+  },
+  "Data/Sound/mBSoldierAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.13
+  },
+  "Data/Sound/mBSoldierAttack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/mBSoldierDeath.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.48
+  },
+  "Data/Sound/mBSoldierIdle1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.25
+  },
+  "Data/Sound/mBSoldierIdle2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.14
+  },
+  "Data/Sound/mBahamut1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.16
+  },
+  "Data/Sound/mBali1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.83
+  },
+  "Data/Sound/mBali2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.07
+  },
+  "Data/Sound/mBaliAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.12
+  },
+  "Data/Sound/mBaliAttack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.16
+  },
+  "Data/Sound/mBalrog1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.15
+  },
+  "Data/Sound/mBalrog2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.18
+  },
+  "Data/Sound/mBalrogDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.39
+  },
+  "Data/Sound/mBeetle1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.11
+  },
+  "Data/Sound/mBeetleAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 0.8
+  },
+  "Data/Sound/mBeetleDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.32
+  },
+  "Data/Sound/mBepar1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.11
+  },
+  "Data/Sound/mBepar2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.19
+  },
+  "Data/Sound/mBlackSkullAttack.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.31
+  },
+  "Data/Sound/mBlackSkullDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.38
+  },
+  "Data/Sound/mBone1.wav": {
+   "id": "SOUND_BONE1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.89
+  },
+  "Data/Sound/mBone2.wav": {
+   "id": "SOUND_BONE2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.84
+  },
+  "Data/Sound/mBudge1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.39
+  },
+  "Data/Sound/mBudgeAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.3
+  },
+  "Data/Sound/mBudgeDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.17
+  },
+  "Data/Sound/mBull1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json",
+    "codigo"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.97
+  },
+  "Data/Sound/mBull2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.86
+  },
+  "Data/Sound/mBullAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.08
+  },
+  "Data/Sound/mBullAttack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.36
+  },
+  "Data/Sound/mBullDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.33
+  },
+  "Data/Sound/mCursedKing1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/mCursedKing2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/mCursedKingDie1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/mDAngelAttack.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 0.91
+  },
+  "Data/Sound/mDAngelDeath.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.42
+  },
+  "Data/Sound/mDAngelIdle.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.81
+  },
+  "Data/Sound/mDarkKnight1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/mDarkKnight2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/mDarkKnightAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/mDarkKnightAttack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/mDarkKnightDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/mDeathBubble.wav": {
+   "id": "SOUND_DEATH_BUBBLE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.05
+  },
+  "Data/Sound/mDrakan1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.35
+  },
+  "Data/Sound/mDrakanAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 0.9
+  },
+  "Data/Sound/mDrakanDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.16
+  },
+  "Data/Sound/mDsAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 0.97
+  },
+  "Data/Sound/mDsAttack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.34
+  },
+  "Data/Sound/mDsDeath.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.31
+  },
+  "Data/Sound/mDsIdle1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.9
+  },
+  "Data/Sound/mDsIdle2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.39
+  },
+  "Data/Sound/mEsisAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.13
+  },
+  "Data/Sound/mEsisAttack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/mEsisDeath.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.37
+  },
+  "Data/Sound/mEsisIdle.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/mGhaintOrgerDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.08
+  },
+  "Data/Sound/mGhost1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.38
+  },
+  "Data/Sound/mGhost2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.12
+  },
+  "Data/Sound/mGhostAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.31
+  },
+  "Data/Sound/mGhostAttack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 0.88
+  },
+  "Data/Sound/mGhostDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.38
+  },
+  "Data/Sound/mGiant1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.21
+  },
+  "Data/Sound/mGiant2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.18
+  },
+  "Data/Sound/mGiantAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.23
+  },
+  "Data/Sound/mGiantAttack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.14
+  },
+  "Data/Sound/mGiantDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.16
+  },
+  "Data/Sound/mGoblin1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/mGoblin2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.94
+  },
+  "Data/Sound/mGoblinAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.12
+  },
+  "Data/Sound/mGoblinAttack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 0.88
+  },
+  "Data/Sound/mGoblinDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.06
+  },
+  "Data/Sound/mGolem1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.35
+  },
+  "Data/Sound/mGolem2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.35
+  },
+  "Data/Sound/mGolemAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 0.8
+  },
+  "Data/Sound/mGolemAttack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 0.96
+  },
+  "Data/Sound/mGolemDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.05
+  },
+  "Data/Sound/mGorgon1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.21
+  },
+  "Data/Sound/mGorgon2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.85
+  },
+  "Data/Sound/mGorgonAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.38
+  },
+  "Data/Sound/mGorgonAttack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 0.97
+  },
+  "Data/Sound/mGorgonDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.29
+  },
+  "Data/Sound/mHellSpider1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/mHellSpiderAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/mHellSpiderDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/mHomord1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.11
+  },
+  "Data/Sound/mHomord2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.36
+  },
+  "Data/Sound/mHomordAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 0.94
+  },
+  "Data/Sound/mHomordDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.26
+  },
+  "Data/Sound/mHound1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.09
+  },
+  "Data/Sound/mHound2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.35
+  },
+  "Data/Sound/mHoundAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.3
+  },
+  "Data/Sound/mHoundAttack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 0.9
+  },
+  "Data/Sound/mHoundDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.03
+  },
+  "Data/Sound/mHunter1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.81
+  },
+  "Data/Sound/mHunter2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.05
+  },
+  "Data/Sound/mHunterAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.32
+  },
+  "Data/Sound/mHunterAttack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 0.93
+  },
+  "Data/Sound/mHunterDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.11
+  },
+  "Data/Sound/mHydra1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.16
+  },
+  "Data/Sound/mHydraAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 0.82
+  },
+  "Data/Sound/mIceMonster1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-hielo",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/mIceMonster2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-hielo",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/mIceMonsterDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-hielo",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/mIceQueen1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-hielo",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/mIceQueen2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-hielo",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/mIceQueenAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-hielo",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/mIceQueenAttack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-hielo",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/mIceQueenDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-hielo",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/mKundunAmbient1.wav": {
+   "id": "SOUND_KUNDUN_AMBIENT1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-generico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/mKundunAmbient2.wav": {
+   "id": "SOUND_KUNDUN_AMBIENT2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-generico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/mKundunAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.11
+  },
+  "Data/Sound/mKundunAttack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.21
+  },
+  "Data/Sound/mKundunDestory.wav": {
+   "id": "SOUND_KUNDUN_DESTROY",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.03
+  },
+  "Data/Sound/mKundunIdle.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.18
+  },
+  "Data/Sound/mKundunRoar.wav": {
+   "id": "SOUND_KUNDUN_ROAR",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.82
+  },
+  "Data/Sound/mKundunShudder.wav": {
+   "id": "SOUND_KUNDUN_SHUDDER",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/mKundunSight.wav": {
+   "id": "SOUND_KUNDUN_SIGHT",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.33
+  },
+  "Data/Sound/mLarva1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.9
+  },
+  "Data/Sound/mLarva2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.92
+  },
+  "Data/Sound/mLizardKing1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.87
+  },
+  "Data/Sound/mLizardKing2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.92
+  },
+  "Data/Sound/mLsAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.3
+  },
+  "Data/Sound/mLsAttack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.07
+  },
+  "Data/Sound/mLsDeath.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.25
+  },
+  "Data/Sound/mLsIdle1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.04
+  },
+  "Data/Sound/mLsIdle2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.21
+  },
+  "Data/Sound/mLvAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.16
+  },
+  "Data/Sound/mLvAttack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.35
+  },
+  "Data/Sound/mLvDeath.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/mLvIdle1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.86
+  },
+  "Data/Sound/mLvIdle2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.89
+  },
+  "Data/Sound/mMagicSkull.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/mMegaCrust1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.06
+  },
+  "Data/Sound/mMegaCrustAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.39
+  },
+  "Data/Sound/mMegaCrustDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.46
+  },
+  "Data/Sound/mMolt1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.12
+  },
+  "Data/Sound/mMoltAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.37
+  },
+  "Data/Sound/mMoltDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.27
+  },
+  "Data/Sound/mNecronAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.14
+  },
+  "Data/Sound/mNecronAttack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 0.97
+  },
+  "Data/Sound/mNecronDeath.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.5
+  },
+  "Data/Sound/mNecronIdle1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.87
+  },
+  "Data/Sound/mNecronIdle2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.83
+  },
+  "Data/Sound/mOgre1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.81
+  },
+  "Data/Sound/mOgre2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.34
+  },
+  "Data/Sound/mOgreAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 0.99
+  },
+  "Data/Sound/mOgreAttack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 0.92
+  },
+  "Data/Sound/mOgreDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.08
+  },
+  "Data/Sound/mOrcArcherAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 0.88
+  },
+  "Data/Sound/mOrcCapAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.21
+  },
+  "Data/Sound/mPhantom1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.32
+  },
+  "Data/Sound/mPhantomAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 0.86
+  },
+  "Data/Sound/mPhantomDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.49
+  },
+  "Data/Sound/mPhoenix1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-fuego",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/mPhoenix2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-fuego",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/mPhoenixAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-fuego",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/mRainner1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "ambiente-lluvia",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/mRainnerAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "ambiente-lluvia",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/mRainnerDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "ambiente-lluvia",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/mRedSkull.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.07
+  },
+  "Data/Sound/mRedSkullAttack.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/mRedSkullDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.49
+  },
+  "Data/Sound/mSatanAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 0.85
+  },
+  "Data/Sound/mScorpion1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.89
+  },
+  "Data/Sound/mScorpion2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.92
+  },
+  "Data/Sound/mScorpionAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.27
+  },
+  "Data/Sound/mScorpionAttack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 0.81
+  },
+  "Data/Sound/mScorpionDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.17
+  },
+  "Data/Sound/mShadow1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/mShadow2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.88
+  },
+  "Data/Sound/mShadowAttack1.wav": {
+   "id": "SOUND_MONSTER_SHADOWATTACK2",
+   "fuentes": [
+    "Monsters/Sounds.json",
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 0.81
+  },
+  "Data/Sound/mShadowAttack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.03
+  },
+  "Data/Sound/mShadowDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.3
+  },
+  "Data/Sound/mSpider1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.04
+  },
+  "Data/Sound/mSvAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.04
+  },
+  "Data/Sound/mSvAttack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.34
+  },
+  "Data/Sound/mSvDeath.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.05
+  },
+  "Data/Sound/mSvIdle1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.31
+  },
+  "Data/Sound/mSvIdle2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.13
+  },
+  "Data/Sound/mValkyrie1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.94
+  },
+  "Data/Sound/mValkyrieDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.3
+  },
+  "Data/Sound/mWizard1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.07
+  },
+  "Data/Sound/mWizard2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.16
+  },
+  "Data/Sound/mWizardAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 0.82
+  },
+  "Data/Sound/mWizardAttack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.16
+  },
+  "Data/Sound/mWizardDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.18
+  },
+  "Data/Sound/mWoodMon1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.3
+  },
+  "Data/Sound/mWoodMon2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.33
+  },
+  "Data/Sound/mWoodMonAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.09
+  },
+  "Data/Sound/mWoodMonAttack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.37
+  },
+  "Data/Sound/mWoodMonDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.13
+  },
+  "Data/Sound/mWorm1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.12
+  },
+  "Data/Sound/mWorm2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.99
+  },
+  "Data/Sound/mWormDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.41
+  },
+  "Data/Sound/mYeti1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/mYeti2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.28
+  },
+  "Data/Sound/mYetiAttack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.03
+  },
+  "Data/Sound/mYetiDie.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.19
+  },
+  "Data/Sound/multi_shot.wav": {
+   "id": "SOUND_SKILL_MULTI_SHOT",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/mutant1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.39
+  },
+  "Data/Sound/mutant2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.08
+  },
+  "Data/Sound/mutant_attack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.83
+  },
+  "Data/Sound/m히드라공격1.wav": {
+   "id": "",
+   "fuentes": [
+    "codigo"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.83
+  },
+  "Data/Sound/nBlackSmith.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json",
+    "codigo"
+   ],
+   "categoria": "reparar",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/nHarp.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "npc",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/nMalonSkillMaster.wav": {
+   "id": "SOUND_CHANGE_UP",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "fanfarria",
+   "duracion_s": 2.6
+  },
+  "Data/Sound/nMix.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "npc",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/newyeardie.wav": {
+   "id": "SOUND_NEWYEARSDAY_DIE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.05
+  },
+  "Data/Sound/pDarkDeath.wav": {
+   "id": "SOUND_DARKLORD_DEAD",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.28
+  },
+  "Data/Sound/pDarkPain.wav": {
+   "id": "SOUND_DARKLORD_PAIN",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.41
+  },
+  "Data/Sound/pDrink.wav": {
+   "id": "SOUND_DRINK01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "beber",
+   "duracion_s": 1.3
+  },
+  "Data/Sound/pDropItem.wav": {
+   "id": "SOUND_DROP_ITEM01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "item",
+   "duracion_s": 0.3
+  },
+  "Data/Sound/pDropMoney.wav": {
+   "id": "SOUND_DROP_GOLD01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "moneda",
+   "duracion_s": 0.9
+  },
+  "Data/Sound/pEatApple.wav": {
+   "id": "SOUND_EAT_APPLE01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "comer",
+   "duracion_s": 1.0
+  },
+  "Data/Sound/pEnergy.wav": {
+   "id": "SOUND_GET_ENERGY",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-curar",
+   "duracion_s": 1.5
+  },
+  "Data/Sound/pFemaleScream1.wav": {
+   "id": "SOUND_FEMALE_SCREAM01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "grito",
+   "duracion_s": 0.96
+  },
+  "Data/Sound/pFemaleScream2.wav": {
+   "id": "SOUND_FEMALE_SCREAM02",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "grito",
+   "duracion_s": 0.74
+  },
+  "Data/Sound/pGetItem.wav": {
+   "id": "SOUND_GET_ITEM01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "item",
+   "duracion_s": 0.3
+  },
+  "Data/Sound/pHeartBeat.wav": {
+   "id": "SOUND_HEART",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "corazon",
+   "duracion_s": 1.6
+  },
+  "Data/Sound/pHorseStep1.wav": {
+   "id": "SOUND_RUN_DARK_HORSE_1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "caballo",
+   "duracion_s": 1.6
+  },
+  "Data/Sound/pHorseStep2.wav": {
+   "id": "SOUND_RUN_DARK_HORSE_2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "caballo",
+   "duracion_s": 1.6
+  },
+  "Data/Sound/pHorseStep3.wav": {
+   "id": "SOUND_RUN_DARK_HORSE_3",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "caballo",
+   "duracion_s": 1.6
+  },
+  "Data/Sound/pLevelUp.wav": {
+   "id": "SOUND_LEVEL_UP",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "fanfarria",
+   "duracion_s": 2.6
+  },
+  "Data/Sound/pMaleDie.wav": {
+   "id": "SOUND_HUMAN_SCREAM04",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "grito",
+   "duracion_s": 0.95
+  },
+  "Data/Sound/pMaleScream.wav": {
+   "id": "SOUND_CHAOS_FALLING",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "grito",
+   "duracion_s": 0.83
+  },
+  "Data/Sound/pMaleScream1.wav": {
+   "id": "SOUND_HUMAN_SCREAM01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "grito",
+   "duracion_s": 0.81
+  },
+  "Data/Sound/pMaleScream2.wav": {
+   "id": "SOUND_HUMAN_SCREAM02",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "grito",
+   "duracion_s": 0.8
+  },
+  "Data/Sound/pMaleScream3.wav": {
+   "id": "SOUND_HUMAN_SCREAM03",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "grito",
+   "duracion_s": 0.95
+  },
+  "Data/Sound/pSwim.wav": {
+   "id": "SOUND_HUMAN_WALK_SWIM",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "pasos-agua",
+   "duracion_s": 0.6
+  },
+  "Data/Sound/pW_run-01.wav": {
+   "id": "SOUND_FENRIR_RUN_1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "caballo",
+   "duracion_s": 1.6
+  },
+  "Data/Sound/pW_run-02.wav": {
+   "id": "SOUND_FENRIR_RUN_2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "caballo",
+   "duracion_s": 1.6
+  },
+  "Data/Sound/pW_run-03.wav": {
+   "id": "SOUND_FENRIR_RUN_3",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "caballo",
+   "duracion_s": 1.6
+  },
+  "Data/Sound/pW_step-01.wav": {
+   "id": "SOUND_FENRIR_WALK_1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "caballo",
+   "duracion_s": 1.6
+  },
+  "Data/Sound/pW_step-02.wav": {
+   "id": "SOUND_FENRIR_WALK_2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "caballo",
+   "duracion_s": 1.6
+  },
+  "Data/Sound/pWalk(Grass).wav": {
+   "id": "SOUND_HUMAN_WALK_GRASS",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "pasos-hierba",
+   "duracion_s": 0.6
+  },
+  "Data/Sound/pWalk(Snow).wav": {
+   "id": "SOUND_HUMAN_WALK_SNOW",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "pasos-nieve",
+   "duracion_s": 0.6
+  },
+  "Data/Sound/pWalk(Soil).wav": {
+   "id": "SOUND_HUMAN_WALK_GROUND",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "pasos-tierra",
+   "duracion_s": 0.6
+  },
+  "Data/Sound/pWdeath.wav": {
+   "id": "SOUND_FENRIR_DEATH",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.43
+  },
+  "Data/Sound/pWidle1.wav": {
+   "id": "SOUND_FENRIR_IDLE_1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.18
+  },
+  "Data/Sound/pWidle2.wav": {
+   "id": "SOUND_FENRIR_IDLE_2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.97
+  },
+  "Data/Sound/pWpain1.wav": {
+   "id": "SOUND_FENRIR_DAMAGE_1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.05
+  },
+  "Data/Sound/pWpain2.wav": {
+   "id": "SOUND_FENRIR_DAMAGE_2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.23
+  },
+  "Data/Sound/pWskill.wav": {
+   "id": "SOUND_FENRIR_SKILL",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/p기합.wav": {
+   "id": "",
+   "fuentes": [
+    "codigo"
+   ],
+   "categoria": "jugador-generico",
+   "duracion_s": 0.4
+  },
+  "Data/Sound/recover.wav": {
+   "id": "SOUND_SKILL_RECOVER",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/sAquaFlash.wav": {
+   "id": "SOUND_FLASH",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/sDarkCritical.wav": {
+   "id": "SOUND_CRITICAL",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/sDarkEarthQuake.wav": {
+   "id": "SOUND_EARTH_QUAKE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/sDarkElecSpike.wav": {
+   "id": "SOUND_ELEC_STRIKE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-electrico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/sDarkElecSpikeReady.wav": {
+   "id": "SOUND_ELEC_STRIKE_READY",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-electrico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/sDarkSpear.wav": {
+   "id": "SOUND_ATTACK_SPEAR",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/sEvil.wav": {
+   "id": "SOUND_EVIL",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/sFlame.wav": {
+   "id": "SOUND_FLAME",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-fuego",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/sHellFire.wav": {
+   "id": "SOUND_HELLFIRE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-fuego",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/sIce.wav": {
+   "id": "SOUND_ICE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-hielo",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/sKnightDefense.wav": {
+   "id": "SOUND_SKILL_DEFENSE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/sKnightSkill1.wav": {
+   "id": "SOUND_SKILL_SWORD1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/sKnightSkill2.wav": {
+   "id": "SOUND_SKILL_SWORD2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/sKnightSkill3.wav": {
+   "id": "SOUND_SKILL_SWORD3",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/sKnightSkill4.wav": {
+   "id": "SOUND_SKILL_SWORD4",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/sMagic.wav": {
+   "id": "SOUND_MAGIC",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/sTornado.wav": {
+   "id": "SOUND_STORM",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-rayo",
+   "duracion_s": 0.9
+  },
+  "Data/Sound/shieldclash.wav": {
+   "id": "SOUND_SHIELDCLASH",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "escudo",
+   "duracion_s": 0.5
+  },
+  "Data/Sound/w31/aW31.wav": {
+   "id": "SOUND_BC_HUNTINGGROUND_AMBIENT",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-generico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/w31/mAWattack1.wav": {
+   "id": "SOUND_BC_AXEWARRIOR_ATTACK1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.87
+  },
+  "Data/Sound/w31/mAWattack2.wav": {
+   "id": "SOUND_BC_AXEWARRIOR_ATTACK2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.23
+  },
+  "Data/Sound/w31/mAWdeath.wav": {
+   "id": "SOUND_BC_AXEWARRIOR_DIE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.45
+  },
+  "Data/Sound/w31/mAWidle1.wav": {
+   "id": "SOUND_BC_AXEWARRIOR_MOVE1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.91
+  },
+  "Data/Sound/w31/mAWidle2.wav": {
+   "id": "SOUND_BC_AXEWARRIOR_MOVE2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.0
+  },
+  "Data/Sound/w31/mELOattack1.wav": {
+   "id": "SOUND_BC_EROHIM_ATTACK1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.33
+  },
+  "Data/Sound/w31/mELOattack2.wav": {
+   "id": "SOUND_BC_EROHIM_ATTACK2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.95
+  },
+  "Data/Sound/w31/mELOdeath.wav": {
+   "id": "SOUND_BC_EROHIM_DIE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.02
+  },
+  "Data/Sound/w31/mELOeff1.wav": {
+   "id": "SOUND_BC_EROHIM_ATTACK3",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.31
+  },
+  "Data/Sound/w31/mELOidle1.wav": {
+   "id": "SOUND_BC_EROHIM_ENTER",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.98
+  },
+  "Data/Sound/w31/mFGattack1.wav": {
+   "id": "SOUND_BC_FIREGOLEM_ATTACK1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.35
+  },
+  "Data/Sound/w31/mFGattack2.wav": {
+   "id": "SOUND_BC_FIREGOLEM_ATTACK2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.15
+  },
+  "Data/Sound/w31/mFGdeath.wav": {
+   "id": "SOUND_BC_FIREGOLEM_DIE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.35
+  },
+  "Data/Sound/w31/mFGidle1.wav": {
+   "id": "SOUND_BC_FIREGOLEM_MOVE1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.94
+  },
+  "Data/Sound/w31/mFGidle2.wav": {
+   "id": "SOUND_BC_FIREGOLEM_MOVE2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.35
+  },
+  "Data/Sound/w31/mLWattack1.wav": {
+   "id": "SOUND_BC_LIZARDWARRIOR_ATTACK1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.93
+  },
+  "Data/Sound/w31/mLWattack2.wav": {
+   "id": "SOUND_BC_LIZARDWARRIOR_ATTACK2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.03
+  },
+  "Data/Sound/w31/mLWdeath.wav": {
+   "id": "SOUND_BC_LIZARDWARRIOR_DIE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.12
+  },
+  "Data/Sound/w31/mLWidle1.wav": {
+   "id": "SOUND_BC_LIZARDWARRIOR_MOVE1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.89
+  },
+  "Data/Sound/w31/mLWidle2.wav": {
+   "id": "SOUND_BC_LIZARDWARRIOR_MOVE2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.07
+  },
+  "Data/Sound/w31/mPGattack1.wav": {
+   "id": "SOUND_BC_POISONGOLEM_ATTACK1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.14
+  },
+  "Data/Sound/w31/mPGattack2.wav": {
+   "id": "SOUND_BC_POISONGOLEM_ATTACK2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.37
+  },
+  "Data/Sound/w31/mPGdeath.wav": {
+   "id": "SOUND_BC_POISONGOLEM_DIE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.13
+  },
+  "Data/Sound/w31/mPGeff1.wav": {
+   "id": "SOUND_BC_POISONGOLEM_ATTACK3",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.34
+  },
+  "Data/Sound/w31/mPGidle1.wav": {
+   "id": "SOUND_BC_POISONGOLEM_MOVE1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.15
+  },
+  "Data/Sound/w31/mPGidle2.wav": {
+   "id": "SOUND_BC_POISONGOLEM_MOVE2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.04
+  },
+  "Data/Sound/w31/mQBattack1.wav": {
+   "id": "SOUND_BC_QUEENBEE_ATTACK1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.01
+  },
+  "Data/Sound/w31/mQBattack2.wav": {
+   "id": "SOUND_BC_QUEENBEE_ATTACK2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.07
+  },
+  "Data/Sound/w31/mQBdeath.wav": {
+   "id": "SOUND_BC_QUEENBEE_DIE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.08
+  },
+  "Data/Sound/w31/mQBidle1.wav": {
+   "id": "SOUND_BC_QUEENBEE_MOVE1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.09
+  },
+  "Data/Sound/w31/mQBidle2.wav": {
+   "id": "SOUND_BC_QUEENBEE_MOVE2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.89
+  },
+  "Data/Sound/w34/aida_ambi.wav": {
+   "id": "SOUND_AIDA_AMBIENT",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-generico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/w34/bg_attack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.33
+  },
+  "Data/Sound/w34/bg_attack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.94
+  },
+  "Data/Sound/w34/bg_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.43
+  },
+  "Data/Sound/w34/bg_idle1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.32
+  },
+  "Data/Sound/w34/bg_idle2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.31
+  },
+  "Data/Sound/w34/dr_attack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.12
+  },
+  "Data/Sound/w34/dr_attack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.37
+  },
+  "Data/Sound/w34/dr_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.05
+  },
+  "Data/Sound/w34/dr_idle01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.93
+  },
+  "Data/Sound/w34/dr_idle2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.01
+  },
+  "Data/Sound/w34/dt_attack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.23
+  },
+  "Data/Sound/w34/dt_attack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.98
+  },
+  "Data/Sound/w34/dt_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.31
+  },
+  "Data/Sound/w34/dt_idle1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json",
+    "codigo"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.85
+  },
+  "Data/Sound/w34/dt_idle2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.18
+  },
+  "Data/Sound/w34/fo_attack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.16
+  },
+  "Data/Sound/w34/fo_attack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.32
+  },
+  "Data/Sound/w34/fo_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.13
+  },
+  "Data/Sound/w34/fo_idle1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.95
+  },
+  "Data/Sound/w34/fo_idle2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.92
+  },
+  "Data/Sound/w34/hm_attack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.98
+  },
+  "Data/Sound/w34/hm_bloodywind.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "ambiente-viento",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/w34/hm_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.36
+  },
+  "Data/Sound/w34/hm_firelay.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-fuego",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/w34/hm_idle1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.81
+  },
+  "Data/Sound/w34/hm_idle2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.34
+  },
+  "Data/Sound/w34/wq_attack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.16
+  },
+  "Data/Sound/w34/wq_attack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.16
+  },
+  "Data/Sound/w34/wq_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.26
+  },
+  "Data/Sound/w34/wq_idle1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.33
+  },
+  "Data/Sound/w34/wq_idle2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.14
+  },
+  "Data/Sound/w35/CW_lose.wav": {
+   "id": "SOUND_CRY1ST_FAILED",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.21
+  },
+  "Data/Sound/w35/CW_win.wav": {
+   "id": "SOUND_CRY1ST_SUCCESS",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.32
+  },
+  "Data/Sound/w35/balga_at1.wav": {
+   "id": "SOUND_CRY1ST_BALGAS_ATTACK1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.09
+  },
+  "Data/Sound/w35/balga_at2.wav": {
+   "id": "SOUND_CRY1ST_BALGAS_ATTACK2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.87
+  },
+  "Data/Sound/w35/balga_death.wav": {
+   "id": "SOUND_CRY1ST_BALGAS_DIE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/w35/balga_idle1.wav": {
+   "id": "SOUND_CRY1ST_BALGAS_MOVE1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.37
+  },
+  "Data/Sound/w35/balga_idle2.wav": {
+   "id": "SOUND_CRY1ST_BALGAS_MOVE2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.82
+  },
+  "Data/Sound/w35/balga_skill1.wav": {
+   "id": "SOUND_CRY1ST_BALGAS_SKILL1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/w35/balga_skill2.wav": {
+   "id": "SOUND_CRY1ST_BALGAS_SKILL2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/w35/balram_attack1.wav": {
+   "id": "SOUND_CRY1ST_BALRAM_ATTACK1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.94
+  },
+  "Data/Sound/w35/balram_attack2.wav": {
+   "id": "SOUND_CRY1ST_BALRAM_ATTACK2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.85
+  },
+  "Data/Sound/w35/balram_death.wav": {
+   "id": "SOUND_CRY1ST_BALRAM_DIE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.37
+  },
+  "Data/Sound/w35/balram_idle1.wav": {
+   "id": "SOUND_CRY1ST_BALRAM_MOVE1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/w35/balram_idle2.wav": {
+   "id": "SOUND_CRY1ST_BALRAM_MOVE2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.83
+  },
+  "Data/Sound/w35/crywolf_ambi.wav": {
+   "id": "SOUND_CRY1ST_AMBIENT",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-generico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/w35/darkelf_at1.wav": {
+   "id": "SOUND_CRY1ST_DARKELF_ATTACK1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.18
+  },
+  "Data/Sound/w35/darkelf_at2.wav": {
+   "id": "SOUND_CRY1ST_DARKELF_ATTACK2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.96
+  },
+  "Data/Sound/w35/darkelf_death.wav": {
+   "id": "SOUND_CRY1ST_DARKELF_DIE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.07
+  },
+  "Data/Sound/w35/darkelf_idle1.wav": {
+   "id": "SOUND_CRY1ST_DARKELF_MOVE1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/w35/darkelf_idle2.wav": {
+   "id": "SOUND_CRY1ST_DARKELF_MOVE2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.94
+  },
+  "Data/Sound/w35/darkelf_skill1.wav": {
+   "id": "SOUND_CRY1ST_DARKELF_SKILL1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/w35/darkelf_skill2.wav": {
+   "id": "SOUND_CRY1ST_DARKELF_SKILL2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/w35/dths_at1.wav": {
+   "id": "SOUND_CRY1ST_DEATHSPIRIT_ATTACK1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.45
+  },
+  "Data/Sound/w35/dths_at2.wav": {
+   "id": "SOUND_CRY1ST_DEATHSPIRIT_ATTACK2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.08
+  },
+  "Data/Sound/w35/dths_deat.wav": {
+   "id": "SOUND_CRY1ST_DEATHSPIRIT_DIE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.03
+  },
+  "Data/Sound/w35/dths_idle1.wav": {
+   "id": "SOUND_CRY1ST_DEATHSPIRIT_MOVE1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.37
+  },
+  "Data/Sound/w35/dths_idle2.wav": {
+   "id": "SOUND_CRY1ST_DEATHSPIRIT_MOVE2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.46
+  },
+  "Data/Sound/w35/soram_attack1.wav": {
+   "id": "SOUND_CRY1ST_SORAM_ATTACK1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.85
+  },
+  "Data/Sound/w35/soram_attack2.wav": {
+   "id": "SOUND_CRY1ST_SORAM_ATTACK2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.16
+  },
+  "Data/Sound/w35/soram_death.wav": {
+   "id": "SOUND_CRY1ST_SORAM_DIE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.08
+  },
+  "Data/Sound/w35/soram_idle1.wav": {
+   "id": "SOUND_CRY1ST_SORAM_MOVE1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.34
+  },
+  "Data/Sound/w35/soram_idle2.wav": {
+   "id": "SOUND_CRY1ST_SORAM_MOVE2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.39
+  },
+  "Data/Sound/w35/spawn_single.wav": {
+   "id": "SOUND_CRY1ST_SUMMON",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/w35/tanker_attack.wav": {
+   "id": "SOUND_CRY1ST_TANKER_ATTACK1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.02
+  },
+  "Data/Sound/w35/tanker_death.wav": {
+   "id": "SOUND_CRY1ST_TANKER_DIE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.16
+  },
+  "Data/Sound/w35/ww_attack1.wav": {
+   "id": "SOUND_CRY1ST_WWOLF_ATTACK1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.28
+  },
+  "Data/Sound/w35/ww_attack2.wav": {
+   "id": "SOUND_CRY1ST_WWOLF_ATTACK2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.12
+  },
+  "Data/Sound/w35/ww_death.wav": {
+   "id": "SOUND_CRY1ST_WWOLF_DIE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.32
+  },
+  "Data/Sound/w35/ww_idle1.wav": {
+   "id": "SOUND_CRY1ST_WWOLF_MOVE1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.16
+  },
+  "Data/Sound/w35/ww_idle2.wav": {
+   "id": "SOUND_CRY1ST_WWOLF_MOVE2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.28
+  },
+  "Data/Sound/w35/ww_s1_attack1.wav": {
+   "id": "SOUND_CRY1ST_SCOUT1_ATTACK1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.29
+  },
+  "Data/Sound/w35/ww_s1_attack2.wav": {
+   "id": "SOUND_CRY1ST_SCOUT1_ATTACK2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.37
+  },
+  "Data/Sound/w35/ww_s1_death.wav": {
+   "id": "SOUND_CRY1ST_SCOUT1_DIE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.22
+  },
+  "Data/Sound/w35/ww_s1_idle1.wav": {
+   "id": "SOUND_CRY1ST_SCOUT1_MOVE1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.01
+  },
+  "Data/Sound/w35/ww_s1_idle2.wav": {
+   "id": "SOUND_CRY1ST_SCOUT1_MOVE2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.96
+  },
+  "Data/Sound/w35/ww_s2_attack1.wav": {
+   "id": "SOUND_CRY1ST_SCOUT2_ATTACK1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.28
+  },
+  "Data/Sound/w35/ww_s2_attack2.wav": {
+   "id": "SOUND_CRY1ST_SCOUT2_ATTACK2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.32
+  },
+  "Data/Sound/w35/ww_s2_death.wav": {
+   "id": "SOUND_CRY1ST_SCOUT2_DIE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.06
+  },
+  "Data/Sound/w35/ww_s2_idle1.wav": {
+   "id": "SOUND_CRY1ST_SCOUT2_MOVE1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.02
+  },
+  "Data/Sound/w35/ww_s2_idle2.wav": {
+   "id": "SOUND_CRY1ST_SCOUT2_MOVE2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.27
+  },
+  "Data/Sound/w35/ww_s3_attack1.wav": {
+   "id": "SOUND_CRY1ST_SCOUT3_ATTACK1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.12
+  },
+  "Data/Sound/w35/ww_s3_attack2.wav": {
+   "id": "SOUND_CRY1ST_SCOUT3_ATTACK2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.22
+  },
+  "Data/Sound/w35/ww_s3_death.wav": {
+   "id": "SOUND_CRY1ST_SCOUT3_DIE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.45
+  },
+  "Data/Sound/w35/ww_s3_idle1.wav": {
+   "id": "SOUND_CRY1ST_SCOUT3_MOVE1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.84
+  },
+  "Data/Sound/w35/ww_s3_idle2.wav": {
+   "id": "SOUND_CRY1ST_SCOUT3_MOVE2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.13
+  },
+  "Data/Sound/w37/ber_attack-01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.13
+  },
+  "Data/Sound/w37/ber_attack-02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.95
+  },
+  "Data/Sound/w37/ber_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.32
+  },
+  "Data/Sound/w37/ber_idle-01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/w37/ber_idle-02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.94
+  },
+  "Data/Sound/w37/blade_attack-01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.36
+  },
+  "Data/Sound/w37/blade_attack-02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.22
+  },
+  "Data/Sound/w37/blade_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.08
+  },
+  "Data/Sound/w37/blade_idle-01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.03
+  },
+  "Data/Sound/w37/blade_idle-02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.24
+  },
+  "Data/Sound/w37/geno_attack-01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.03
+  },
+  "Data/Sound/w37/geno_attack-02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.29
+  },
+  "Data/Sound/w37/geno_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/w37/geno_idle-01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/w37/geno_idle-02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.16
+  },
+  "Data/Sound/w37/gigan_attack-01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/w37/gigan_attack-02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.06
+  },
+  "Data/Sound/w37/gigan_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.22
+  },
+  "Data/Sound/w37/gigan_idle-01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.8
+  },
+  "Data/Sound/w37/ir_attack-01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.05
+  },
+  "Data/Sound/w37/ir_attack-02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.32
+  },
+  "Data/Sound/w37/ir_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.02
+  },
+  "Data/Sound/w37/ir_idle-01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.97
+  },
+  "Data/Sound/w37/ir_idle-02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.25
+  },
+  "Data/Sound/w37/kan_ruin_elec.wav": {
+   "id": "",
+   "fuentes": [
+    "Maps/ObjectSounds.json"
+   ],
+   "categoria": "ambiente-electrico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/w37/kan_ruin_global.wav": {
+   "id": "",
+   "fuentes": [
+    "Maps/ObjectSounds.json"
+   ],
+   "categoria": "ambiente-mecanico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/w37/kan_ruin_plant.wav": {
+   "id": "",
+   "fuentes": [
+    "Maps/ObjectSounds.json"
+   ],
+   "categoria": "ambiente-mecanico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/w37/kan_ruin_waterfall.wav": {
+   "id": "",
+   "fuentes": [
+    "Maps/ObjectSounds.json"
+   ],
+   "categoria": "ambiente-agua",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/w37/kan_ruin_wheel.wav": {
+   "id": "",
+   "fuentes": [
+    "Maps/ObjectSounds.json"
+   ],
+   "categoria": "ambiente-mecanico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/w37/kenta_attack-01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.86
+  },
+  "Data/Sound/w37/kenta_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.16
+  },
+  "Data/Sound/w37/kenta_idle-01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.92
+  },
+  "Data/Sound/w37/kenta_idle-02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.13
+  },
+  "Data/Sound/w37/kenta_skill-01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/w37/sati_attack-01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.96
+  },
+  "Data/Sound/w37/sati_attack-02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.35
+  },
+  "Data/Sound/w37/sati_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/w37/sati_idle-01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.3
+  },
+  "Data/Sound/w37/sati_idle-02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.35
+  },
+  "Data/Sound/w37/swolf_attack-01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.83
+  },
+  "Data/Sound/w37/swolf_attack-02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.99
+  },
+  "Data/Sound/w37/swolf_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.37
+  },
+  "Data/Sound/w37/swolf_idle-01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.86
+  },
+  "Data/Sound/w37/swolf_idle-02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.32
+  },
+  "Data/Sound/w38/dred_attack-01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.03
+  },
+  "Data/Sound/w38/dred_attack-02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.04
+  },
+  "Data/Sound/w38/dred_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.09
+  },
+  "Data/Sound/w38/dred_idle-01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.32
+  },
+  "Data/Sound/w38/dred_idle-02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.88
+  },
+  "Data/Sound/w38/kan_relic_gear.wav": {
+   "id": "",
+   "fuentes": [
+    "Maps/ObjectSounds.json"
+   ],
+   "categoria": "ambiente-mecanico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/w38/kan_relic_global.wav": {
+   "id": "",
+   "fuentes": [
+    "Maps/ObjectSounds.json"
+   ],
+   "categoria": "ambiente-mecanico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/w38/kan_relic_hole.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "ambiente-mecanico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/w38/kan_relic_incubator.wav": {
+   "id": "",
+   "fuentes": [
+    "Maps/ObjectSounds.json"
+   ],
+   "categoria": "ambiente-mecanico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/w38/perso_attack-01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.05
+  },
+  "Data/Sound/w38/perso_attack-02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.95
+  },
+  "Data/Sound/w38/perso_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.12
+  },
+  "Data/Sound/w38/perso_idle-01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.29
+  },
+  "Data/Sound/w38/perso_idle-02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.22
+  },
+  "Data/Sound/w38/twin_attack-01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.81
+  },
+  "Data/Sound/w38/twin_attack-02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.32
+  },
+  "Data/Sound/w38/twin_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.3
+  },
+  "Data/Sound/w38/twin_idle-01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.15
+  },
+  "Data/Sound/w38/twin_idle-02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.34
+  },
+  "Data/Sound/w39/kan_boss_crystal.wav": {
+   "id": "SOUND_KANTURU_3RD_MAP_SOUND01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.89
+  },
+  "Data/Sound/w39/kan_boss_disfield.wav": {
+   "id": "SOUND_KANTURU_3RD_MAP_SOUND02",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "generico",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/w39/kan_boss_field.wav": {
+   "id": "SOUND_KANTURU_3RD_MAP_SOUND03",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "generico",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/w39/kan_boss_gear.wav": {
+   "id": "SOUND_KANTURU_3RD_MAP_SOUND04",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-mecanico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/w39/kan_boss_global.wav": {
+   "id": "SOUND_KANTURU_3RD_AMBIENT",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-mecanico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/w39/kan_boss_incubator.wav": {
+   "id": "SOUND_KANTURU_3RD_MAP_SOUND05",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "generico",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/w39/maya_death.wav": {
+   "id": "SOUND_KANTURU_3RD_MAYA_END",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.34
+  },
+  "Data/Sound/w39/maya_hand_attack-01.wav": {
+   "id": "SOUND_KANTURU_3RD_MAYAHAND_ATTACK1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.12
+  },
+  "Data/Sound/w39/maya_hand_attack-02.wav": {
+   "id": "SOUND_KANTURU_3RD_MAYAHAND_ATTACK2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.21
+  },
+  "Data/Sound/w39/maya_intro.wav": {
+   "id": "SOUND_KANTURU_3RD_MAYA_INTRO",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.14
+  },
+  "Data/Sound/w39/maya_storm.wav": {
+   "id": "SOUND_KANTURU_3RD_MAYA_STORM",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-rayo",
+   "duracion_s": 0.9
+  },
+  "Data/Sound/w39/nightmare_attack-01.wav": {
+   "id": "SOUND_KANTURU_3RD_NIGHTMARE_ATT1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.8
+  },
+  "Data/Sound/w39/nightmare_death.wav": {
+   "id": "SOUND_KANTURU_3RD_NIGHTMARE_DIE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.03
+  },
+  "Data/Sound/w39/nightmare_idle-01.wav": {
+   "id": "SOUND_KANTURU_3RD_NIGHTMARE_IDLE1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.22
+  },
+  "Data/Sound/w39/nightmare_idle-02.wav": {
+   "id": "SOUND_KANTURU_3RD_NIGHTMARE_IDLE2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.18
+  },
+  "Data/Sound/w39/nightmare_intro.wav": {
+   "id": "SOUND_KANTURU_3RD_NIGHTMARE_INTRO",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "npc",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/w39/nightmare_skill-01.wav": {
+   "id": "SOUND_KANTURU_3RD_NIGHTMARE_ATT2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/w39/nightmare_skill-02.wav": {
+   "id": "SOUND_KANTURU_3RD_NIGHTMARE_ATT3",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/w39/nightmare_skill-03.wav": {
+   "id": "SOUND_KANTURU_3RD_NIGHTMARE_ATT4",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/w39/nightmare_tele.wav": {
+   "id": "SOUND_KANTURU_3RD_NIGHTMARE_TELE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "npc",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/w42/cage01.wav": {
+   "id": "SOUND_3RD_CHANGE_UP_BG_CAGE1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "fanfarria",
+   "duracion_s": 2.6
+  },
+  "Data/Sound/w42/cage02.wav": {
+   "id": "SOUND_3RD_CHANGE_UP_BG_CAGE2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "fanfarria",
+   "duracion_s": 2.6
+  },
+  "Data/Sound/w42/firepillar.wav": {
+   "id": "SOUND_3RD_CHANGE_UP_BG_FIREPILLAR",
+   "fuentes": [
+    "Monsters/Sounds.json",
+    "SoundFiles.json"
+   ],
+   "categoria": "fanfarria",
+   "duracion_s": 2.6
+  },
+  "Data/Sound/w42/volcano.wav": {
+   "id": "SOUND_3RD_CHANGE_UP_BG_VOLCANO",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "fanfarria",
+   "duracion_s": 2.6
+  },
+  "Data/Sound/w47/cursedtemple_Attack01.wav": {
+   "id": "SOUND_CURSEDTEMPLE_MONSTER2_ATTACK",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.33
+  },
+  "Data/Sound/w47/cursedtemple_damage01.wav": {
+   "id": "SOUND_CURSEDTEMPLE_MONSTER1_DAMAGE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.42
+  },
+  "Data/Sound/w47/cursedtemple_damage02.wav": {
+   "id": "SOUND_CURSEDTEMPLE_MONSTER2_DAMAGE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.07
+  },
+  "Data/Sound/w47/cursedtemple_death01.wav": {
+   "id": "SOUND_CURSEDTEMPLE_MONSTER1_DEATH",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.04
+  },
+  "Data/Sound/w47/cursedtemple_death02.wav": {
+   "id": "SOUND_CURSEDTEMPLE_MONSTER2_DEATH",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.02
+  },
+  "Data/Sound/w47/cursedtemple_end01.wav": {
+   "id": "SOUND_CURSEDTEMPLE_GAMESYSTEM5",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/w47/cursedtemple_holy01.wav": {
+   "id": "SOUND_CURSEDTEMPLE_GAMESYSTEM3",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/w47/cursedtemple_idle01.wav": {
+   "id": "SOUND_CURSEDTEMPLE_MONSTER1_IDLE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.89
+  },
+  "Data/Sound/w47/cursedtemple_idle02.wav": {
+   "id": "SOUND_CURSEDTEMPLE_MONSTER2_IDLE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.23
+  },
+  "Data/Sound/w47/cursedtemple_move01.wav": {
+   "id": "SOUND_CURSEDTEMPLE_MONSTER_MOVE",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.28
+  },
+  "Data/Sound/w47/cursedtemple_score01.wav": {
+   "id": "SOUND_CURSEDTEMPLE_GAMESYSTEM4",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/w47/cursedtemple_start01.wav": {
+   "id": "SOUND_CURSEDTEMPLE_GAMESYSTEM1",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/w47/cursedtemple_statue01.wav": {
+   "id": "SOUND_CURSEDTEMPLE_GAMESYSTEM2",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-oscura",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/w52/SE_Amb_enteratlance01.wav": {
+   "id": "SOUND_ELBELAND_ENTERATLANCE01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/w52/SE_Amb_ravine01.wav": {
+   "id": "SOUND_ELBELAND_RAVINE01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/w52/SE_Mon_beastwoo_attack01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.83
+  },
+  "Data/Sound/w52/SE_Mon_beastwoo_death01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.04
+  },
+  "Data/Sound/w52/SE_Mon_beastwoo_move01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.04
+  },
+  "Data/Sound/w52/SE_Mon_beastwooleader_attack01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.81
+  },
+  "Data/Sound/w52/SE_Mon_beastwooleader_move01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.08
+  },
+  "Data/Sound/w52/SE_Mon_butterflypollution_death01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.23
+  },
+  "Data/Sound/w52/SE_Mon_butterflypollution_move01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.94
+  },
+  "Data/Sound/w52/SE_Mon_curserich_attack01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.36
+  },
+  "Data/Sound/w52/SE_Mon_curserich_death01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/w52/SE_Mon_curserich_move01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/w52/SE_Mon_rabbitstrange_attack01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.16
+  },
+  "Data/Sound/w52/SE_Mon_rabbitstrange_death01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.03
+  },
+  "Data/Sound/w52/SE_Mon_rabbitugly_attack01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.04
+  },
+  "Data/Sound/w52/SE_Mon_rabbitugly_breath01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/w52/SE_Mon_rabbitugly_death01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.24
+  },
+  "Data/Sound/w52/SE_Mon_totemgolem_attack01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.9
+  },
+  "Data/Sound/w52/SE_Mon_totemgolem_attack02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.92
+  },
+  "Data/Sound/w52/SE_Mon_totemgolem_death01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.37
+  },
+  "Data/Sound/w52/SE_Mon_totemgolem_move01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.19
+  },
+  "Data/Sound/w52/SE_Mon_totemgolem_move02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.08
+  },
+  "Data/Sound/w52/SE_Mon_wolfhuman_attack01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.12
+  },
+  "Data/Sound/w52/SE_Mon_wolfhuman_death01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.13
+  },
+  "Data/Sound/w52/SE_Mon_wolfhuman_move02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.16
+  },
+  "Data/Sound/w52/SE_Obj_enterdevias01.wav": {
+   "id": "SOUND_ELBELAND_ENTERDEVIAS01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-generico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/w52/SE_Obj_villageprotection01.wav": {
+   "id": "SOUND_ELBELAND_VILLAGEPROTECTION01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-generico",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/w52/SE_Obj_waterfallsmall01.wav": {
+   "id": "SOUND_ELBELAND_WATERFALLSMALL01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-agua",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/w52/SE_Obj_watersmall01.wav": {
+   "id": "SOUND_ELBELAND_WATERSMALL01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-agua",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/w52/SE_Obj_waterway01.wav": {
+   "id": "SOUND_ELBELAND_WATERWAY01",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-agua",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/w57/Naipin-Attack.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.19
+  },
+  "Data/Sound/w57/Naipin-Blaze.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "npc",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/w57/Naipin-Death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.36
+  },
+  "Data/Sound/w57/Naipin-Ghost.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "npc",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/w57/Naipin-Thunder.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "trueno",
+   "duracion_s": 2.6
+  },
+  "Data/Sound/w57/Sapi-Attack.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 0.86
+  },
+  "Data/Sound/w57/Sapi-Attack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 0.93
+  },
+  "Data/Sound/w57/Sapi-Death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/w57/Shadow-Death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.13
+  },
+  "Data/Sound/w57/ShadowKnight-Attack.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.25
+  },
+  "Data/Sound/w57/ShadowPawn-Attack.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 0.81
+  },
+  "Data/Sound/w57/ShadowRook-Attack.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-ataque",
+   "duracion_s": 1.05
+  },
+  "Data/Sound/w58w59/Coolertin_attack.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.28
+  },
+  "Data/Sound/w58w59/Coolertin_move.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.04
+  },
+  "Data/Sound/w58w59/GiantMammoth_attack.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.83
+  },
+  "Data/Sound/w58w59/GiantMammoth_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.01
+  },
+  "Data/Sound/w58w59/GiantMammoth_move.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/w58w59/IceGiant_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.06
+  },
+  "Data/Sound/w58w59/IceGiant_move.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.34
+  },
+  "Data/Sound/w58w59/IceWalker_attack.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "pasos-tierra",
+   "duracion_s": 0.6
+  },
+  "Data/Sound/w58w59/IceWalker_move.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "pasos-tierra",
+   "duracion_s": 0.6
+  },
+  "Data/Sound/w58w59/IronKnight_attack.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.93
+  },
+  "Data/Sound/w58w59/IronKnight_move.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.82
+  },
+  "Data/Sound/w58w59/Selupan_attack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.89
+  },
+  "Data/Sound/w58w59/Selupan_attack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.37
+  },
+  "Data/Sound/w58w59/Selupan_cure.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-curar",
+   "duracion_s": 1.5
+  },
+  "Data/Sound/w58w59/Selupan_rage.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/w58w59/Selupan_word1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/w58w59/Selupan_word2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/w58w59/Selupan_word3.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/w58w59/Selupan_word4.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/w64/AshesButcher_attack.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.16
+  },
+  "Data/Sound/w64/AshesButcher_damage01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.37
+  },
+  "Data/Sound/w64/AshesButcher_damage02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.31
+  },
+  "Data/Sound/w64/AshesButcher_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.24
+  },
+  "Data/Sound/w64/AshesButcher_move01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.33
+  },
+  "Data/Sound/w64/AshesButcher_move02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.33
+  },
+  "Data/Sound/w64/BloodAssassin_attack.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.96
+  },
+  "Data/Sound/w64/BloodAssassin_damage01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.38
+  },
+  "Data/Sound/w64/BloodAssassin_damage02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.23
+  },
+  "Data/Sound/w64/BloodAssassin_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.49
+  },
+  "Data/Sound/w64/BloodAssassin_move01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.93
+  },
+  "Data/Sound/w64/BloodAssassin_move02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.27
+  },
+  "Data/Sound/w64/BurningLavaGolem_attack01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.13
+  },
+  "Data/Sound/w64/BurningLavaGolem_attack02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/w64/BurningLavaGolem_damage01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.09
+  },
+  "Data/Sound/w64/BurningLavaGolem_damage02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.39
+  },
+  "Data/Sound/w64/BurningLavaGolem_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.08
+  },
+  "Data/Sound/w64/BurningLavaGolem_move01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.03
+  },
+  "Data/Sound/w64/BurningLavaGolem_move02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.24
+  },
+  "Data/Sound/w64/GatekeeperTitus.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "puerta",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/w64/RaisedGladiator_attack.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.32
+  },
+  "Data/Sound/w64/RaisedGladiator_damage01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.09
+  },
+  "Data/Sound/w64/RaisedGladiator_damage02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.23
+  },
+  "Data/Sound/w64/RaisedGladiator_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.43
+  },
+  "Data/Sound/w64/RaisedGladiator_move01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.83
+  },
+  "Data/Sound/w64/RaisedGladiator_move02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.0
+  },
+  "Data/Sound/w64/ZombieWarrior_attack.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.87
+  },
+  "Data/Sound/w64/ZombieWarrior_damage01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.0
+  },
+  "Data/Sound/w64/ZombieWarrior_damage02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.09
+  },
+  "Data/Sound/w64/ZombieWarrior_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.48
+  },
+  "Data/Sound/w64/ZombieWarrior_move01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.03
+  },
+  "Data/Sound/w64/ZombieWarrior_move02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.19
+  },
+  "Data/Sound/w69w70w71w72/1Deasuler_attack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.02
+  },
+  "Data/Sound/w69w70w71w72/1Deasuler_attack3.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.01
+  },
+  "Data/Sound/w69w70w71w72/2Vermont_attack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.06
+  },
+  "Data/Sound/w69w70w71w72/2Vermont_attack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.81
+  },
+  "Data/Sound/w69w70w71w72/2Vermont_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/w69w70w71w72/3Cato_attack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.4
+  },
+  "Data/Sound/w69w70w71w72/3Cato_move.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.18
+  },
+  "Data/Sound/w69w70w71w72/4Gallia_attack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.33
+  },
+  "Data/Sound/w69w70w71w72/AssassinMaster_Death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.21
+  },
+  "Data/Sound/w69w70w71w72/CavalryLeader_attack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.15
+  },
+  "Data/Sound/w69w70w71w72/CavalryLeader_attack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.22
+  },
+  "Data/Sound/w69w70w71w72/CavalryLeader_move01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.29
+  },
+  "Data/Sound/w69w70w71w72/CavalryLeader_move02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.01
+  },
+  "Data/Sound/w69w70w71w72/CombatMaster_attack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.81
+  },
+  "Data/Sound/w69w70w71w72/CombatMaster_attack2.wav": {
+   "id": "SOUND_RAGESKILL_PHOENIXSHOT",
+   "fuentes": [
+    "Monsters/Sounds.json",
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.95
+  },
+  "Data/Sound/w69w70w71w72/CombatMaster_attack3.wav": {
+   "id": "SOUND_RAGESKILL_PHOENIXSHOT_ATTACK",
+   "fuentes": [
+    "Monsters/Sounds.json",
+    "SoundFiles.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.89
+  },
+  "Data/Sound/w69w70w71w72/Ercanne_attack3.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.03
+  },
+  "Data/Sound/w69w70w71w72/GaionKalein_move.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.06
+  },
+  "Data/Sound/w69w70w71w72/GaionKalein_rage.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/w69w70w71w72/GrandWizard_death.wav": {
+   "id": "SOUND_EMPIREGUARDIAN_DEFENDER_ATTACK02",
+   "fuentes": [
+    "Monsters/Sounds.json",
+    "SoundFiles.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/w69w70w71w72/ImperialGuardianFort_in.wav": {
+   "id": "SOUND_EMPIREGUARDIAN_INDOOR_SOUND",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "puerta",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/w69w70w71w72/ImperialGuardianFort_out1.wav": {
+   "id": "SOUND_EMPIREGUARDIAN_WEATHER_RAIN",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ambiente-lluvia",
+   "duracion_s": 7.2
+  },
+  "Data/Sound/w69w70w71w72/ImperialGuardianFort_out2.wav": {
+   "id": "SOUND_EMPIREGUARDIAN_WEATHER_FOG",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "ui-clic",
+   "duracion_s": 0.11
+  },
+  "Data/Sound/w69w70w71w72/ImperialGuardianFort_out3.wav": {
+   "id": "SOUND_EMPIREGUARDIAN_WEATHER_STORM",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-rayo",
+   "duracion_s": 0.9
+  },
+  "Data/Sound/w69w70w71w72/Jelint_attack1.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.01
+  },
+  "Data/Sound/w69w70w71w72/Jelint_attack3.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.17
+  },
+  "Data/Sound/w69w70w71w72/Jelint_death.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.34
+  },
+  "Data/Sound/w69w70w71w72/Jelint_move01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.02
+  },
+  "Data/Sound/w69w70w71w72/Jelint_move02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.89
+  },
+  "Data/Sound/w69w70w71w72/Jelint_rage.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/w69w70w71w72/Priest_stay.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "jugador-generico",
+   "duracion_s": 0.4
+  },
+  "Data/Sound/w69w70w71w72/QuaterMaster_attack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.95
+  },
+  "Data/Sound/w69w70w71w72/Raymond_attack2.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.3
+  },
+  "Data/Sound/w69w70w71w72/Raymond_rage.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "magia-generica",
+   "duracion_s": 1.1
+  },
+  "Data/Sound/xmas/Christmas_Fireworks01.wav": {
+   "id": "SOUND_XMAS_FIRECRACKER",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "magia-fuego",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/xmas/DarkSanta_Attack01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.86
+  },
+  "Data/Sound/xmas/DarkSanta_Damage01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.13
+  },
+  "Data/Sound/xmas/DarkSanta_Damage02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.04
+  },
+  "Data/Sound/xmas/DarkSanta_Death01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "muerte",
+   "duracion_s": 1.37
+  },
+  "Data/Sound/xmas/DarkSanta_Idle01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/xmas/DarkSanta_Idle02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "monstruo-grunido",
+   "duracion_s": 0.99
+  },
+  "Data/Sound/xmas/DarkSanta_Walk01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "pasos-tierra",
+   "duracion_s": 0.6
+  },
+  "Data/Sound/xmas/DarkSanta_Walk02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "pasos-tierra",
+   "duracion_s": 0.6
+  },
+  "Data/Sound/xmas/SnowMan_Attack01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "pasos-nieve",
+   "duracion_s": 0.6
+  },
+  "Data/Sound/xmas/SnowMan_Attack02.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "pasos-nieve",
+   "duracion_s": 0.6
+  },
+  "Data/Sound/xmas/SnowMan_Damage01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "pasos-nieve",
+   "duracion_s": 0.6
+  },
+  "Data/Sound/xmas/SnowMan_Death01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "pasos-nieve",
+   "duracion_s": 0.6
+  },
+  "Data/Sound/xmas/SnowMan_Walk01.wav": {
+   "id": "",
+   "fuentes": [
+    "Monsters/Sounds.json"
+   ],
+   "categoria": "pasos-nieve",
+   "duracion_s": 0.6
+  },
+  "Data/Sound/xmasjumpsanta.wav": {
+   "id": "SOUND_XMAS_JUMP_SANTA",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "generico",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/xmasjumpsasum.wav": {
+   "id": "SOUND_XMAS_JUMP_DEER",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "generico",
+   "duracion_s": 1.2
+  },
+  "Data/Sound/xmasjumpsnowman.wav": {
+   "id": "SOUND_XMAS_JUMP_SNOWMAN",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "pasos-nieve",
+   "duracion_s": 0.6
+  },
+  "Data/Sound/xmasturn.wav": {
+   "id": "SOUND_XMAS_TURN",
+   "fuentes": [
+    "SoundFiles.json"
+   ],
+   "categoria": "generico",
+   "duracion_s": 1.2
+  }
+ },
+ "musica": {
+  "Data/music/Aida.mp3": {
+   "constantes": [
+    "MUSIC_BC_ADIA"
+   ],
+   "descripcion": "Selva Oscura"
+  },
+  "Data/music/BalgasBarrack.mp3": {
+   "constantes": [
+    "MUSIC_BALGAS_BARRACK"
+   ],
+   "descripcion": "Cuartel de Balgass"
+  },
+  "Data/music/BalgasRefuge.mp3": {
+   "constantes": [
+    "MUSIC_BALGAS_REFUGE"
+   ],
+   "descripcion": "Refugio de Balgass"
+  },
+  "Data/music/Church.mp3": {
+   "constantes": [
+    "MUSIC_CHURCH"
+   ],
+   "descripcion": "Templo de la Capital"
+  },
+  "Data/music/Devias.mp3": {
+   "constantes": [
+    "MUSIC_DEVIAS"
+   ],
+   "descripcion": "Cumbres Heladas"
+  },
+  "Data/music/DuelArena.mp3": {
+   "constantes": [
+    "MUSIC_DUEL_ARENA"
+   ],
+   "descripcion": "Arena de duelos"
+  },
+  "Data/music/Dungeon.mp3": {
+   "constantes": [
+    "MUSIC_DUNGEON"
+   ],
+   "descripcion": "Mazmorra del Inframundo"
+  },
+  "Data/music/ImperialGuardianFort.mp3": {
+   "constantes": [
+    "MUSIC_EMPIREGUARDIAN1",
+    "MUSIC_EMPIREGUARDIAN2",
+    "MUSIC_EMPIREGUARDIAN3",
+    "MUSIC_EMPIREGUARDIAN4"
+   ],
+   "descripcion": "Fortaleza imperial"
+  },
+  "Data/music/KanturuMayaBattle.mp3": {
+   "constantes": [
+    "MUSIC_KANTURU_MAYA_BATTLE"
+   ],
+   "descripcion": "Jefe del volcan"
+  },
+  "Data/music/KanturuNightmareBattle.mp3": {
+   "constantes": [
+    "MUSIC_KANTURU_NIGHTMARE_BATTLE"
+   ],
+   "descripcion": "Pesadilla del volcan"
+  },
+  "Data/music/KanturuTower.mp3": {
+   "constantes": [
+    "MUSIC_KANTURU_TOWER"
+   ],
+   "descripcion": "Torre del volcan"
+  },
+  "Data/music/Karutan_A.mp3": {
+   "constantes": [
+    "MUSIC_KARUTAN1"
+   ],
+   "descripcion": "Ruinas del desierto A"
+  },
+  "Data/music/Karutan_B.mp3": {
+   "constantes": [
+    "MUSIC_KARUTAN2"
+   ],
+   "descripcion": "Ruinas del desierto B"
+  },
+  "Data/music/Mutheme.mp3": {
+   "constantes": [
+    "MUSIC_MUTHEME"
+   ],
+   "descripcion": "Tema de ingreso aprobado por el usuario (18-dic)"
+  },
+  "Data/music/Noria.mp3": {
+   "constantes": [
+    "MUSIC_NORIA"
+   ],
+   "descripcion": "Bosque del Valle de las Quests"
+  },
+  "Data/music/PK_Field.mp3": {
+   "constantes": [
+    "MUSIC_PKFIELD"
+   ],
+   "descripcion": "Campo de batalla"
+  },
+  "Data/music/Pub.mp3": {
+   "constantes": [
+    "MUSIC_PUB"
+   ],
+   "descripcion": "Taberna de la Capital"
+  },
+  "Data/music/Raklion.mp3": {
+   "constantes": [
+    "MUSIC_RAKLION"
+   ],
+   "descripcion": "Guarida helada"
+  },
+  "Data/music/Raklion_Hatchery.mp3": {
+   "constantes": [
+    "MUSIC_RAKLION_BOSS"
+   ],
+   "descripcion": "Jefe helado"
+  },
+  "Data/music/Santa_Village.mp3": {
+   "constantes": [
+    "MUSIC_SANTA_TOWN"
+   ],
+   "descripcion": "Aldea festiva"
+  },
+  "Data/music/SwampOfCalmness.mp3": {
+   "constantes": [
+    "MUSIC_SWAMP_OF_QUIET"
+   ],
+   "descripcion": "Pantano de la Selva Oscura"
+  },
+  "Data/music/atlans.mp3": {
+   "constantes": [
+    "MUSIC_ATLANS"
+   ],
+   "descripcion": "Ciudad Sumergida"
+  },
+  "Data/music/castle.mp3": {
+   "constantes": [
+    "MUSIC_CASTLE_PEACE"
+   ],
+   "descripcion": "Castillo en paz"
+  },
+  "Data/music/charge.mp3": {
+   "constantes": [
+    "MUSIC_CASTLE_BATTLE_START"
+   ],
+   "descripcion": "Asalto al castillo"
+  },
+  "Data/music/crywolf1st.mp3": {
+   "constantes": [
+    "MUSIC_BC_CRYWOLF_1ST"
+   ],
+   "descripcion": "Fortaleza del lobo"
+  },
+  "Data/music/crywolf_back-03.ogg": {
+   "constantes": [
+    "MUSIC_CRYWOLF_BACK"
+   ],
+   "descripcion": "Retirada"
+  },
+  "Data/music/crywolf_before-01.ogg": {
+   "constantes": [
+    "MUSIC_CRYWOLF_BEFORE"
+   ],
+   "descripcion": "Antes del asalto"
+  },
+  "Data/music/crywolf_ready-02.ogg": {
+   "constantes": [
+    "MUSIC_CRYWOLF_READY"
+   ],
+   "descripcion": "Fortaleza lista"
+  },
+  "Data/music/cursedtempleplay.mp3": {
+   "constantes": [
+    "MUSIC_CURSEDTEMPLE_GAME"
+   ],
+   "descripcion": "Templo maldito, juego"
+  },
+  "Data/music/cursedtemplewait.mp3": {
+   "constantes": [
+    "MUSIC_CURSEDTEMPLE_WAIT"
+   ],
+   "descripcion": "Templo maldito, espera"
+  },
+  "Data/music/elbeland.mp3": {
+   "constantes": [
+    "MUSIC_ELBELAND"
+   ],
+   "descripcion": "Pradera elfica"
+  },
+  "Data/music/huntingground.mp3": {
+   "constantes": [
+    "MUSIC_BC_HUNTINGGROUND"
+   ],
+   "descripcion": "Coto de caza"
+  },
+  "Data/music/iDoppelganger.mp3": {
+   "constantes": [
+    "MUSIC_DOPPELGANGER",
+    "MUSIC_UNITEDMARKETPLACE"
+   ],
+   "descripcion": "Evento del doble"
+  },
+  "Data/music/icarus.mp3": {
+   "constantes": [
+    "MUSIC_ICARUS"
+   ],
+   "descripcion": "Islas del Cielo"
+  },
+  "Data/music/kalima.mp3": {
+   "constantes": [
+    "MUSIC_KALIMA"
+   ],
+   "descripcion": "Templo sellado"
+  },
+  "Data/music/kanturu_1st.mp3": {
+   "constantes": [
+    "MUSIC_KANTURU_1ST"
+   ],
+   "descripcion": "Volcan Infernal, ruinas"
+  },
+  "Data/music/kanturu_2nd.mp3": {
+   "constantes": [
+    "MUSIC_KANTURU_2ND"
+   ],
+   "descripcion": "Volcan Infernal, nucleo"
+  },
+  "Data/music/lastend.mp3": {
+   "constantes": [
+    "MUSIC_CASTLE_BATTLE_ING"
+   ],
+   "descripcion": "Batalla final del castillo"
+  },
+  "Data/music/login_theme.mp3": {
+   "constantes": [
+    "MUSIC_LOGIN_THEME"
+   ],
+   "descripcion": "Tema de ingreso aprobado por el usuario (18-dic)"
+  },
+  "Data/music/lost_tower_a.mp3": {
+   "constantes": [
+    "MUSIC_LOSTTOWER_A"
+   ],
+   "descripcion": "Torre de la Mazmorra"
+  },
+  "Data/music/lost_tower_b.mp3": {
+   "constantes": [
+    "MUSIC_LOSTTOWER_B"
+   ],
+   "descripcion": "Torre profunda"
+  },
+  "Data/music/main_theme.mp3": {
+   "constantes": [
+    "MUSIC_MAIN_THEME"
+   ],
+   "descripcion": "Tema de plaza aprobado por el usuario (18-dic)"
+  },
+  "Data/music/tarkan.mp3": {
+   "constantes": [
+    "MUSIC_TARKAN"
+   ],
+   "descripcion": "Desierto de Ceniza"
+  }
+ },
+ "categorias": {
+  "magia-generica": 44,
+  "ambiente-generico": 19,
+  "monstruo-ataque": 72,
+  "muerte": 147,
+  "monstruo-grunido": 323,
+  "puerta": 10,
+  "generico": 15,
+  "escudo": 3,
+  "impacto": 10,
+  "magia-oscura": 37,
+  "flecha": 8,
+  "magia-curar": 8,
+  "grito": 8,
+  "item": 6,
+  "ambiente-desierto": 2,
+  "barrido-arma": 5,
+  "explosion": 8,
+  "magia-rayo": 7,
+  "ambiente-lluvia": 6,
+  "pasos-tierra": 8,
+  "murcielago": 1,
+  "pajaro": 2,
+  "ambiente-mazmorra": 1,
+  "ambiente-bosque": 2,
+  "ambiente-agua": 6,
+  "rata": 1,
+  "trueno": 5,
+  "ambiente-viento": 5,
+  "efecto-generico": 9,
+  "magia-veneno": 3,
+  "arco": 2,
+  "romper": 1,
+  "ambiente-electrico": 5,
+  "magia-fuego": 12,
+  "magia-hielo": 11,
+  "magia-teletransporte": 2,
+  "ui-clic": 8,
+  "ui-error": 1,
+  "ui-ventana": 1,
+  "ui-alerta": 3,
+  "reparar": 2,
+  "campana": 1,
+  "ui-susurro": 1,
+  "npc": 6,
+  "fanfarria": 6,
+  "beber": 1,
+  "moneda": 1,
+  "comer": 1,
+  "corazon": 1,
+  "caballo": 8,
+  "pasos-agua": 1,
+  "pasos-hierba": 1,
+  "pasos-nieve": 7,
+  "jugador-generico": 2,
+  "ambiente-mecanico": 9
+ }
+}
