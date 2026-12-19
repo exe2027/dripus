@@ -25,6 +25,18 @@ Meta: entrar al juego y que **nada se vea ni se escuche MU**. Identidad Dripus c
    Las ramas `gemini/*` anteriores partieron de `8fa8036`, no de main: no repetir eso.
 8. Solo local. Nada público ni hosting sin sí expreso del dueño.
 
+## Prioridad inmediata del dueño (2026-12-19 tarde): interfaz completa bien hecha
+Sebastián pidió hacer ahora la interfaz completa porque se ve básica y mal: inventario, stats,
+barra inferior de vida/maná, minimapa, chat, hotbar, ventanas. Norte visual: mockup generado por Muse
+el 2026-12-19 (orco en Cinderhaven con panel de stats a la izquierda, inventario a la derecha, orbes
+vida/maná y hotbar abajo, minimapa circular) sobre el kit Classic Dark Fantasy aprobado.
+Implementación: tema RmlUi del cliente (cliente-overlay/tema-interfaz-dripus) + imágenes de Muse para
+marcos/paneles/iconos; cada pantalla capturada en cliente real para juicio del dueño.
+Además, el dueño autorizó instalar Flow MCP (GTAI-1/flow-mcp, revisado por Muse en commit 58487db:
+sin endpoints de exfiltración, solo Google/Hugging Face, perfil Chrome dedicado, login a mano, 3 dependencias,
+sin postinstall; Windows sin probar por el autor) conectado a OpenCode, para el volumen de imágenes del
+PLAN-IMAGENES-DRIPUS.md. Tandas máximo 50, tope diario registrado, detener si Google avisa.
+
 ## Orden de ejecución
 
 ### Frente 0 — Inventario total con porcentaje (antes de pintar nada)
