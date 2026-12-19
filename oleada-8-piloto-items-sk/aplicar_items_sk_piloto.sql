@@ -1,0 +1,125 @@
+﻿BEGIN;
+CREATE TABLE IF NOT EXISTS config."ItemDefinition_backup_sk_pilot" AS
+SELECT "Id", "Group", "Number", "Name" FROM config."ItemDefinition";
+UPDATE config."ItemDefinition" SET "Name" = 'Oathbound Blade||es=Oathbound Blade' WHERE "Group" = 0 AND "Number" = 1;
+UPDATE config."ItemDefinition" SET "Name" = 'Iron Vigil Blade||es=Iron Vigil Blade' WHERE "Group" = 0 AND "Number" = 3;
+UPDATE config."ItemDefinition" SET "Name" = 'Crimson March Blade||es=Crimson March Blade' WHERE "Group" = 0 AND "Number" = 6;
+UPDATE config."ItemDefinition" SET "Name" = 'Frontier Warden Blade||es=Frontier Warden Blade' WHERE "Group" = 0 AND "Number" = 7;
+UPDATE config."ItemDefinition" SET "Name" = 'Dragonhide Guard Blade||es=Dragonhide Guard Blade' WHERE "Group" = 0 AND "Number" = 9;
+UPDATE config."ItemDefinition" SET "Name" = 'Bloodsworn Blade||es=Bloodsworn Blade' WHERE "Group" = 0 AND "Number" = 10;
+UPDATE config."ItemDefinition" SET "Name" = 'Sovereign Herald Blade||es=Sovereign Herald Blade' WHERE "Group" = 0 AND "Number" = 12;
+UPDATE config."ItemDefinition" SET "Name" = 'Night Bastion Blade||es=Night Bastion Blade' WHERE "Group" = 0 AND "Number" = 13;
+UPDATE config."ItemDefinition" SET "Name" = 'Crownless King Blade||es=Crownless King Blade' WHERE "Group" = 0 AND "Number" = 14;
+UPDATE config."ItemDefinition" SET "Name" = 'Ruby Vanguard Blade||es=Ruby Vanguard Blade' WHERE "Group" = 0 AND "Number" = 15;
+UPDATE config."ItemDefinition" SET "Name" = 'Throne of Ash Blade||es=Throne of Ash Blade' WHERE "Group" = 0 AND "Number" = 16;
+UPDATE config."ItemDefinition" SET "Name" = 'Eclipse Guard Blade||es=Eclipse Guard Blade' WHERE "Group" = 0 AND "Number" = 17;
+UPDATE config."ItemDefinition" SET "Name" = 'Ruby Sovereign Blade||es=Ruby Sovereign Blade' WHERE "Group" = 0 AND "Number" = 20;
+UPDATE config."ItemDefinition" SET "Name" = 'Eternal Oath Blade||es=Eternal Oath Blade' WHERE "Group" = 0 AND "Number" = 22;
+UPDATE config."ItemDefinition" SET "Name" = 'Dropfall Sovereign Blade||es=Dropfall Sovereign Blade' WHERE "Group" = 0 AND "Number" = 24;
+UPDATE config."ItemDefinition" SET "Name" = 'Oathbound Shield||es=Oathbound Shield' WHERE "Group" = 6 AND "Number" = 0;
+UPDATE config."ItemDefinition" SET "Name" = 'Crimson March Shield||es=Crimson March Shield' WHERE "Group" = 6 AND "Number" = 1;
+UPDATE config."ItemDefinition" SET "Name" = 'Frontier Warden Shield||es=Frontier Warden Shield' WHERE "Group" = 6 AND "Number" = 2;
+UPDATE config."ItemDefinition" SET "Name" = 'Iron Vigil Shield||es=Iron Vigil Shield' WHERE "Group" = 6 AND "Number" = 4;
+UPDATE config."ItemDefinition" SET "Name" = 'Sovereign Herald Shield||es=Sovereign Herald Shield' WHERE "Group" = 6 AND "Number" = 5;
+UPDATE config."ItemDefinition" SET "Name" = 'Dragonhide Guard Shield||es=Dragonhide Guard Shield' WHERE "Group" = 6 AND "Number" = 6;
+UPDATE config."ItemDefinition" SET "Name" = 'Ruby Vanguard Shield||es=Ruby Vanguard Shield' WHERE "Group" = 6 AND "Number" = 7;
+UPDATE config."ItemDefinition" SET "Name" = 'Crownless King Shield||es=Crownless King Shield' WHERE "Group" = 6 AND "Number" = 8;
+UPDATE config."ItemDefinition" SET "Name" = 'Night Bastion Shield||es=Night Bastion Shield' WHERE "Group" = 6 AND "Number" = 9;
+UPDATE config."ItemDefinition" SET "Name" = 'Bloodsworn Shield||es=Bloodsworn Shield' WHERE "Group" = 6 AND "Number" = 10;
+UPDATE config."ItemDefinition" SET "Name" = 'Throne of Ash Shield||es=Throne of Ash Shield' WHERE "Group" = 6 AND "Number" = 11;
+UPDATE config."ItemDefinition" SET "Name" = 'Eclipse Guard Shield||es=Eclipse Guard Shield' WHERE "Group" = 6 AND "Number" = 12;
+UPDATE config."ItemDefinition" SET "Name" = 'Dropfall Sovereign Shield||es=Dropfall Sovereign Shield' WHERE "Group" = 6 AND "Number" = 13;
+UPDATE config."ItemDefinition" SET "Name" = 'Eternal Oath Shield||es=Eternal Oath Shield' WHERE "Group" = 6 AND "Number" = 17;
+UPDATE config."ItemDefinition" SET "Name" = 'Ruby Sovereign Shield||es=Ruby Sovereign Shield' WHERE "Group" = 6 AND "Number" = 18;
+UPDATE config."ItemDefinition" SET "Name" = 'Iron Vigil Helm||es=Iron Vigil Helm' WHERE "Group" = 7 AND "Number" = 0;
+UPDATE config."ItemDefinition" SET "Name" = 'Night Bastion Helm||es=Night Bastion Helm' WHERE "Group" = 7 AND "Number" = 1;
+UPDATE config."ItemDefinition" SET "Name" = 'Oathbound Helm||es=Oathbound Helm' WHERE "Group" = 7 AND "Number" = 5;
+UPDATE config."ItemDefinition" SET "Name" = 'Crimson March Helm||es=Crimson March Helm' WHERE "Group" = 7 AND "Number" = 6;
+UPDATE config."ItemDefinition" SET "Name" = 'Dragonhide Guard Helm||es=Dragonhide Guard Helm' WHERE "Group" = 7 AND "Number" = 8;
+UPDATE config."ItemDefinition" SET "Name" = 'Bloodsworn Helm||es=Bloodsworn Helm' WHERE "Group" = 7 AND "Number" = 9;
+UPDATE config."ItemDefinition" SET "Name" = 'Crownless King Helm||es=Crownless King Helm' WHERE "Group" = 7 AND "Number" = 16;
+UPDATE config."ItemDefinition" SET "Name" = 'Throne of Ash Helm||es=Throne of Ash Helm' WHERE "Group" = 7 AND "Number" = 17;
+UPDATE config."ItemDefinition" SET "Name" = 'Eclipse Guard Helm||es=Eclipse Guard Helm' WHERE "Group" = 7 AND "Number" = 21;
+UPDATE config."ItemDefinition" SET "Name" = 'Eternal Oath Helm||es=Eternal Oath Helm' WHERE "Group" = 7 AND "Number" = 29;
+UPDATE config."ItemDefinition" SET "Name" = 'Sovereign Herald Helm||es=Sovereign Herald Helm' WHERE "Group" = 7 AND "Number" = 34;
+UPDATE config."ItemDefinition" SET "Name" = 'Ruby Sovereign Helm||es=Ruby Sovereign Helm' WHERE "Group" = 7 AND "Number" = 45;
+UPDATE config."ItemDefinition" SET "Name" = 'Dropfall Sovereign Helm||es=Dropfall Sovereign Helm' WHERE "Group" = 7 AND "Number" = 46;
+UPDATE config."ItemDefinition" SET "Name" = 'Frontier Warden Helm||es=Frontier Warden Helm' WHERE "Group" = 7 AND "Number" = 62;
+UPDATE config."ItemDefinition" SET "Name" = 'Ruby Vanguard Helm||es=Ruby Vanguard Helm' WHERE "Group" = 7 AND "Number" = 67;
+UPDATE config."ItemDefinition" SET "Name" = 'Iron Vigil Armor||es=Iron Vigil Armor' WHERE "Group" = 8 AND "Number" = 0;
+UPDATE config."ItemDefinition" SET "Name" = 'Night Bastion Armor||es=Night Bastion Armor' WHERE "Group" = 8 AND "Number" = 1;
+UPDATE config."ItemDefinition" SET "Name" = 'Oathbound Armor||es=Oathbound Armor' WHERE "Group" = 8 AND "Number" = 5;
+UPDATE config."ItemDefinition" SET "Name" = 'Crimson March Armor||es=Crimson March Armor' WHERE "Group" = 8 AND "Number" = 6;
+UPDATE config."ItemDefinition" SET "Name" = 'Dragonhide Guard Armor||es=Dragonhide Guard Armor' WHERE "Group" = 8 AND "Number" = 8;
+UPDATE config."ItemDefinition" SET "Name" = 'Bloodsworn Armor||es=Bloodsworn Armor' WHERE "Group" = 8 AND "Number" = 9;
+UPDATE config."ItemDefinition" SET "Name" = 'Crownless King Armor||es=Crownless King Armor' WHERE "Group" = 8 AND "Number" = 16;
+UPDATE config."ItemDefinition" SET "Name" = 'Throne of Ash Armor||es=Throne of Ash Armor' WHERE "Group" = 8 AND "Number" = 17;
+UPDATE config."ItemDefinition" SET "Name" = 'Eclipse Guard Armor||es=Eclipse Guard Armor' WHERE "Group" = 8 AND "Number" = 21;
+UPDATE config."ItemDefinition" SET "Name" = 'Eternal Oath Armor||es=Eternal Oath Armor' WHERE "Group" = 8 AND "Number" = 29;
+UPDATE config."ItemDefinition" SET "Name" = 'Sovereign Herald Armor||es=Sovereign Herald Armor' WHERE "Group" = 8 AND "Number" = 34;
+UPDATE config."ItemDefinition" SET "Name" = 'Ruby Sovereign Armor||es=Ruby Sovereign Armor' WHERE "Group" = 8 AND "Number" = 45;
+UPDATE config."ItemDefinition" SET "Name" = 'Dropfall Sovereign Armor||es=Dropfall Sovereign Armor' WHERE "Group" = 8 AND "Number" = 46;
+UPDATE config."ItemDefinition" SET "Name" = 'Frontier Warden Armor||es=Frontier Warden Armor' WHERE "Group" = 8 AND "Number" = 62;
+UPDATE config."ItemDefinition" SET "Name" = 'Ruby Vanguard Armor||es=Ruby Vanguard Armor' WHERE "Group" = 8 AND "Number" = 67;
+UPDATE config."ItemDefinition" SET "Name" = 'Iron Vigil Pants||es=Iron Vigil Pants' WHERE "Group" = 9 AND "Number" = 0;
+UPDATE config."ItemDefinition" SET "Name" = 'Night Bastion Pants||es=Night Bastion Pants' WHERE "Group" = 9 AND "Number" = 1;
+UPDATE config."ItemDefinition" SET "Name" = 'Oathbound Pants||es=Oathbound Pants' WHERE "Group" = 9 AND "Number" = 5;
+UPDATE config."ItemDefinition" SET "Name" = 'Crimson March Pants||es=Crimson March Pants' WHERE "Group" = 9 AND "Number" = 6;
+UPDATE config."ItemDefinition" SET "Name" = 'Dragonhide Guard Pants||es=Dragonhide Guard Pants' WHERE "Group" = 9 AND "Number" = 8;
+UPDATE config."ItemDefinition" SET "Name" = 'Bloodsworn Pants||es=Bloodsworn Pants' WHERE "Group" = 9 AND "Number" = 9;
+UPDATE config."ItemDefinition" SET "Name" = 'Crownless King Pants||es=Crownless King Pants' WHERE "Group" = 9 AND "Number" = 16;
+UPDATE config."ItemDefinition" SET "Name" = 'Throne of Ash Pants||es=Throne of Ash Pants' WHERE "Group" = 9 AND "Number" = 17;
+UPDATE config."ItemDefinition" SET "Name" = 'Eclipse Guard Pants||es=Eclipse Guard Pants' WHERE "Group" = 9 AND "Number" = 21;
+UPDATE config."ItemDefinition" SET "Name" = 'Eternal Oath Pants||es=Eternal Oath Pants' WHERE "Group" = 9 AND "Number" = 29;
+UPDATE config."ItemDefinition" SET "Name" = 'Sovereign Herald Pants||es=Sovereign Herald Pants' WHERE "Group" = 9 AND "Number" = 34;
+UPDATE config."ItemDefinition" SET "Name" = 'Ruby Sovereign Pants||es=Ruby Sovereign Pants' WHERE "Group" = 9 AND "Number" = 45;
+UPDATE config."ItemDefinition" SET "Name" = 'Dropfall Sovereign Pants||es=Dropfall Sovereign Pants' WHERE "Group" = 9 AND "Number" = 46;
+UPDATE config."ItemDefinition" SET "Name" = 'Frontier Warden Pants||es=Frontier Warden Pants' WHERE "Group" = 9 AND "Number" = 62;
+UPDATE config."ItemDefinition" SET "Name" = 'Ruby Vanguard Pants||es=Ruby Vanguard Pants' WHERE "Group" = 9 AND "Number" = 67;
+UPDATE config."ItemDefinition" SET "Name" = 'Iron Vigil Gloves||es=Iron Vigil Gloves' WHERE "Group" = 10 AND "Number" = 0;
+UPDATE config."ItemDefinition" SET "Name" = 'Night Bastion Gloves||es=Night Bastion Gloves' WHERE "Group" = 10 AND "Number" = 1;
+UPDATE config."ItemDefinition" SET "Name" = 'Oathbound Gloves||es=Oathbound Gloves' WHERE "Group" = 10 AND "Number" = 5;
+UPDATE config."ItemDefinition" SET "Name" = 'Crimson March Gloves||es=Crimson March Gloves' WHERE "Group" = 10 AND "Number" = 6;
+UPDATE config."ItemDefinition" SET "Name" = 'Dragonhide Guard Gloves||es=Dragonhide Guard Gloves' WHERE "Group" = 10 AND "Number" = 8;
+UPDATE config."ItemDefinition" SET "Name" = 'Bloodsworn Gloves||es=Bloodsworn Gloves' WHERE "Group" = 10 AND "Number" = 9;
+UPDATE config."ItemDefinition" SET "Name" = 'Crownless King Gloves||es=Crownless King Gloves' WHERE "Group" = 10 AND "Number" = 16;
+UPDATE config."ItemDefinition" SET "Name" = 'Throne of Ash Gloves||es=Throne of Ash Gloves' WHERE "Group" = 10 AND "Number" = 17;
+UPDATE config."ItemDefinition" SET "Name" = 'Eclipse Guard Gloves||es=Eclipse Guard Gloves' WHERE "Group" = 10 AND "Number" = 21;
+UPDATE config."ItemDefinition" SET "Name" = 'Eternal Oath Gloves||es=Eternal Oath Gloves' WHERE "Group" = 10 AND "Number" = 29;
+UPDATE config."ItemDefinition" SET "Name" = 'Sovereign Herald Gloves||es=Sovereign Herald Gloves' WHERE "Group" = 10 AND "Number" = 34;
+UPDATE config."ItemDefinition" SET "Name" = 'Ruby Sovereign Gloves||es=Ruby Sovereign Gloves' WHERE "Group" = 10 AND "Number" = 45;
+UPDATE config."ItemDefinition" SET "Name" = 'Dropfall Sovereign Gloves||es=Dropfall Sovereign Gloves' WHERE "Group" = 10 AND "Number" = 46;
+UPDATE config."ItemDefinition" SET "Name" = 'Frontier Warden Gloves||es=Frontier Warden Gloves' WHERE "Group" = 10 AND "Number" = 62;
+UPDATE config."ItemDefinition" SET "Name" = 'Ruby Vanguard Gloves||es=Ruby Vanguard Gloves' WHERE "Group" = 10 AND "Number" = 67;
+UPDATE config."ItemDefinition" SET "Name" = 'Iron Vigil Boots||es=Iron Vigil Boots' WHERE "Group" = 11 AND "Number" = 0;
+UPDATE config."ItemDefinition" SET "Name" = 'Night Bastion Boots||es=Night Bastion Boots' WHERE "Group" = 11 AND "Number" = 1;
+UPDATE config."ItemDefinition" SET "Name" = 'Oathbound Boots||es=Oathbound Boots' WHERE "Group" = 11 AND "Number" = 5;
+UPDATE config."ItemDefinition" SET "Name" = 'Crimson March Boots||es=Crimson March Boots' WHERE "Group" = 11 AND "Number" = 6;
+UPDATE config."ItemDefinition" SET "Name" = 'Dragonhide Guard Boots||es=Dragonhide Guard Boots' WHERE "Group" = 11 AND "Number" = 8;
+UPDATE config."ItemDefinition" SET "Name" = 'Bloodsworn Boots||es=Bloodsworn Boots' WHERE "Group" = 11 AND "Number" = 9;
+UPDATE config."ItemDefinition" SET "Name" = 'Crownless King Boots||es=Crownless King Boots' WHERE "Group" = 11 AND "Number" = 16;
+UPDATE config."ItemDefinition" SET "Name" = 'Throne of Ash Boots||es=Throne of Ash Boots' WHERE "Group" = 11 AND "Number" = 17;
+UPDATE config."ItemDefinition" SET "Name" = 'Eclipse Guard Boots||es=Eclipse Guard Boots' WHERE "Group" = 11 AND "Number" = 21;
+UPDATE config."ItemDefinition" SET "Name" = 'Eternal Oath Boots||es=Eternal Oath Boots' WHERE "Group" = 11 AND "Number" = 29;
+UPDATE config."ItemDefinition" SET "Name" = 'Sovereign Herald Boots||es=Sovereign Herald Boots' WHERE "Group" = 11 AND "Number" = 34;
+UPDATE config."ItemDefinition" SET "Name" = 'Ruby Sovereign Boots||es=Ruby Sovereign Boots' WHERE "Group" = 11 AND "Number" = 45;
+UPDATE config."ItemDefinition" SET "Name" = 'Dropfall Sovereign Boots||es=Dropfall Sovereign Boots' WHERE "Group" = 11 AND "Number" = 46;
+UPDATE config."ItemDefinition" SET "Name" = 'Frontier Warden Boots||es=Frontier Warden Boots' WHERE "Group" = 11 AND "Number" = 62;
+UPDATE config."ItemDefinition" SET "Name" = 'Ruby Vanguard Boots||es=Ruby Vanguard Boots' WHERE "Group" = 11 AND "Number" = 67;
+UPDATE config."ItemDefinition" SET "Name" = 'Dragon Wings||es=Dragon Wings' WHERE "Group" = 12 AND "Number" = 2;
+UPDATE config."ItemDefinition" SET "Name" = 'Greater Dragon Wings||es=Greater Dragon Wings' WHERE "Group" = 12 AND "Number" = 5;
+UPDATE config."ItemDefinition" SET "Name" = 'Eternal Dragon Wings||es=Eternal Dragon Wings' WHERE "Group" = 12 AND "Number" = 36;
+UPDATE config."ItemDefinition" SET "Name" = 'Sovereign Dragon Wings||es=Sovereign Dragon Wings' WHERE "Group" = 12 AND "Number" = 49;
+UPDATE config."ItemDefinition" SET "Name" = 'Lesser Dragon Wings||es=Lesser Dragon Wings' WHERE "Group" = 12 AND "Number" = 134;
+
+INSERT INTO config."ItemDefinitionCharacterClass" ("ItemDefinitionId", "CharacterClassId")
+SELECT d."Id", cc."Id"
+FROM config."ItemDefinition" d, config."CharacterClass" cc
+WHERE ((d."Group" = 6 AND d."Number" = 18) OR (d."Group" = 12 AND d."Number" = 49))
+  AND cc."Number" IN (4, 6, 7)
+  AND NOT EXISTS (
+    SELECT 1 FROM config."ItemDefinitionCharacterClass" x
+    WHERE x."ItemDefinitionId" = d."Id" AND x."CharacterClassId" = cc."Id"
+  );
+COMMIT;
+
