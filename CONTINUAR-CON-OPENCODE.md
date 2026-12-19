@@ -40,6 +40,13 @@ Sin inventario no se declara ningún porcentaje de avance.
 - Integrar al cliente, capturar selección + mundo, cerca y lejos, frente y espalda.
 - **Compuerta**: juicio visual de Sebastián. Si pasa, el molde se replica; si no, se corrige el molde, no se replica.
 
+### Decisión provisional del dueño (2026-12-19): Vikingo y Orco comparten cuerpo
+Por tamaño, Viking (Dark Lord) y Orc Brute (Rage Fighter) pueden usar el mismo cuerpo 3D voluminoso de la plantilla,
+diferenciados solo por las imágenes encima: piel, cara, pelo/barba vs mohawk/colmillos pintados, ropa y paleta.
+Ventaja: un solo patrón de máscaras y sets compartidos entre ambas clases. Verificar en cliente: compatibilidad de
+animaciones de cada clase sobre ese cuerpo, escala y que a distancia de juego se distingan sin dudar.
+Si se ven gemelos, se separan cuerpos; el juicio es del dueño sobre captura comparativa lado a lado.
+
 ### Frente 2 — Las 7 clases y evoluciones
 Mismo molde: Shadow Knight, Dark Sage, Elf Huntress, Ice Knight, Viking, Orc Brute, Witch + evoluciones.
 Identidad en cuerpo base; sets por piezas encima.
