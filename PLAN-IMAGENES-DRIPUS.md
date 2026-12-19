@@ -53,6 +53,26 @@ en el juego completo, sin nada visible de MU. Complementa `CONTINUAR-CON-OPENCOD
 7. **Mapas y objetos** (Flow + Muse arte clave): tiles, edificios, props de los 8 mapas.
 8. **Efectos y poderes** (Flow/Muse): iconos y texturas de efectos de los 10 poderes por clase + maestro.
 
+## Ajustes tras revisión goldfish (2026-12-19)
+- **Lo más incierto es el repintado exacto sobre el patrón**: por eso el piloto orco valida costuras/ojos antes de
+  cualquier volumen. Si el repintado desplaza piezas, se corrige el método (guías, recortes por zona) antes de seguir.
+- **Flow MCP no se instala a ciegas**: revisión de código y de cómo guarda la sesión, y decisión explícita de
+  Sebastián de asumir el riesgo sobre su cuenta personal AI Pro. Sin ese sí, el volumen lo hace Muse y Flow manual.
+- **Tanda moderada definida**: máximo 50 imágenes por tanda Flow y tope diario registrado en el inventario;
+  pausas entre tandas. Si Google avisa, se detiene Flow MCP de inmediato.
+- **Rendimiento medido, no prometido**: la primera tanda de volumen mide imágenes útiles/día y tasa de corrección;
+  recién con ese número se estiman plazos del resto. La cifra de 525 máscaras es inventario estimado, no compromiso.
+- **Frontera héroe/volumen**: héroe = caras, piel, ropa base, sets altos, arte de entrada, interfaz principal y
+  bosses (Muse). Volumen = variantes de color/nivel, monstruos comunes, NPC, iconos, tiles y efectos (Flow).
+  Ante duda, lo juzga Sebastián sobre captura comparativa.
+- **Validación de costuras antes de integrar**: OpenCode monta cada máscara en vista previa sobre el modelo
+  (o captura en cliente de prueba) y Muse revisa cara/costuras antes de tocar el cliente jugable.
+- **Deriva de estilo entre motores**: toda tanda Flow se compara contra la pieza héroe Muse de su categoría;
+  si el estilo diverge, esa categoría pasa a Muse.
+- **Material derivado**: las máscaras repintadas propias y la evidencia pueden ir al repo; los patrones originales
+  de la plantilla y cualquier Data quedan solo locales.
+- **Respaldo probado**: antes de la primera integración se prueba restaurar el cliente desde el respaldo.
+
 ## Reglas
 - Nada de recoloreo por rampa como final. Toda imagen nace repintada sobre el patrón real o como arte nuevo aprobado.
 - Capas separadas: cuerpo con identidad, set por piezas, alas/arma/escudo/mascota como ítem aparte.
