@@ -1,0 +1,2018 @@
+{
+ "archivos": [
+  {
+   "path": "README-APLICAR.md",
+   "bytes": 1370,
+   "sha256": "89a27895b439bd93a32ddcedbc5091146ff009aa036c575b39b0be3ded0309d5"
+  },
+  {
+   "path": "audio/README.md",
+   "bytes": 5890,
+   "sha256": "540317ca743e727e8ffb82f0cec90c5f9ac426e26260be83512547e869ad5960"
+  },
+  {
+   "path": "audio/REEMPLAZO-AUDIO.md",
+   "bytes": 9289,
+   "sha256": "dc19562ac03fb71ffb5f820a0e84d99f50ecfb2e3c658045d52b1decf889de41"
+  },
+  {
+   "path": "audio/manifiesto-reemplazo.json",
+   "bytes": 153435,
+   "sha256": "58a974c3d7ab753e57f66a5a05d92037a353a95059e4914f7bb3ef496d986926"
+  },
+  {
+   "path": "audio/musica/tema-ingreso.mp3.b64",
+   "bytes": 1708676,
+   "sha256": "0122a531dc7615fbd54be219f3877f71b74919f6e878e92ef2facf606b2e63f3"
+  },
+  {
+   "path": "audio/musica/tema-plaza.mp3.b64",
+   "bytes": 1602516,
+   "sha256": "e9d85d62e94d99210f7ad5cbdf71cc526d0f854a17786233c007d1ce411e7f8a"
+  },
+  {
+   "path": "audio/scripts/generar_audio.py",
+   "bytes": 17861,
+   "sha256": "2788ad702ef2e843acad7ff4607ee45bcf0a7509acd7088c6c876677e0e86754"
+  },
+  {
+   "path": "audio/scripts/generar_reemplazo.py",
+   "bytes": 36935,
+   "sha256": "7eb0753f365690daac34bdc31329b447c13edd5b6e5b686aba69294e6b4f557e"
+  },
+  {
+   "path": "audio/scripts/instalar_reemplazo.sh",
+   "bytes": 1181,
+   "sha256": "7e5ef9c28be864f23a0bcc3c308514f30bc61c0ec5e509cafc6f1246cd8e5fa5"
+  },
+  {
+   "path": "audio/scripts/verificar_reemplazo.py",
+   "bytes": 3164,
+   "sha256": "381f85e81f805bb7ef47e888b0934935be5bc364dd6245239920ccef492af291"
+  },
+  {
+   "path": "audio/sfx/abrir-ventana-inventario.wav.b64",
+   "bytes": 211740,
+   "sha256": "5510d39bde15c764d5f2a680e75585aaeb012dfe895214cd05cdf6ef34d46f9b"
+  },
+  {
+   "path": "audio/sfx/aleteo-alas.wav.b64",
+   "bytes": 376380,
+   "sha256": "0f7aebb2e877bedc7b4966383328effc846d07c94eb1087471f03d5fea8c1ef3"
+  },
+  {
+   "path": "audio/sfx/beber-pocion.wav.b64",
+   "bytes": 376380,
+   "sha256": "97caa3da4817d12574a92217218fd7993626a02dbe81f679957be80ea79aff0a"
+  },
+  {
+   "path": "audio/sfx/clic-interfaz.wav.b64",
+   "bytes": 28284,
+   "sha256": "4eedc934e24d957f193eabb9057e321dfe563d14b9ec584a58912857c3d3b6c3"
+  },
+  {
+   "path": "audio/sfx/desenvainar-espada.wav.b64",
+   "bytes": 282300,
+   "sha256": "5c1b4ceb6e78557f9a0fb7556e7dec6fbc02357e57393cc6af0013c2493fee3d"
+  },
+  {
+   "path": "audio/sfx/entrar-confirmar.wav.b64",
+   "bytes": 329336,
+   "sha256": "a76886aded5380933f4ee3bf2a048105c9af6539d26b20125ccfdb7275640cc9"
+  },
+  {
+   "path": "audio/sfx/fragua-loop.wav.b64",
+   "bytes": 940860,
+   "sha256": "83fddc9c05c4f5ba0a4e2de2e9e93802672a60479272f0fbf0f23b5b0dcea98b"
+  },
+  {
+   "path": "audio/sfx/fuente-loop.wav.b64",
+   "bytes": 940860,
+   "sha256": "320f4e9bbaefd9aab2a9dd0463f12d5387807dbbc49b8efc38ff531f14f8cbbb"
+  },
+  {
+   "path": "audio/sfx/moneda-oro.wav.b64",
+   "bytes": 235260,
+   "sha256": "5b01e9af15aa80ccda7f1898bb576ad0b11662e8db2b5399ee54ed43aa80253a"
+  },
+  {
+   "path": "audio/sfx/pasos-piedra.wav.b64",
+   "bytes": 564540,
+   "sha256": "53d816a7b28eb67ea97717bdfddab6348e6e321e7b43d67c77765548aa94ba0a"
+  },
+  {
+   "path": "audio/sfx/seleccionar-personaje.wav.b64",
+   "bytes": 423420,
+   "sha256": "4fdafffebe96a73c21878073d7772dffcdc773e9dd929d8a693e4421d01a48ca"
+  },
+  {
+   "path": "audio/sfx/subir-nivel-evolucion.wav.b64",
+   "bytes": 752700,
+   "sha256": "fa9c924b7a7db54b7543ab4d0c09a33b19e11c2d6ff6df5a6ab88c49e6903ffb"
+  },
+  {
+   "path": "cliente-codigo/INVENTARIO-CAMBIOS-CLIENTE.md",
+   "bytes": 3994,
+   "sha256": "10dfb2d0e64f8c829892dbe8b0b374c27520b5757616c10edbf27535fcb60019"
+  },
+  {
+   "path": "cliente-codigo/parche-dripus-cliente.patch",
+   "bytes": 47571,
+   "sha256": "f4b0d74cc6989efa276f89486884781d7740ba5c6595943b4ab5940ac8988d1c"
+  },
+  {
+   "path": "cliente-overlay/aplicar_identidad_v2.py",
+   "bytes": 1327,
+   "sha256": "39ac9a6c17cca76f175ad82dac432abc16cc0c011e5f0df52334590e244eccea"
+  },
+  {
+   "path": "cliente-overlay/fase2-gltf/overlay/Data/Models/ModelFiles.json",
+   "bytes": 399,
+   "sha256": "b61417bf60b35e5f724bc3674db77b5acdba2b755ecb57d9c095f1a2a86fd626"
+  },
+  {
+   "path": "cliente-overlay/fase2-gltf/overlay/Data/Monster/GolemPiedraDripus.glb.b64",
+   "bytes": 348184,
+   "sha256": "7810ea85f63fc34f60442eb8168e20af837ed86bf7ffdb3a25ac19a2a1b2dcc0"
+  },
+  {
+   "path": "cliente-overlay/fase2-gltf/scripts/adapt_glb.py",
+   "bytes": 11680,
+   "sha256": "933601604f71ddeb9f4be5a48ff00cf96fe64d7d6b8f711e316ad8cabbf4ca35"
+  },
+  {
+   "path": "cliente-overlay/fase2-gltf/scripts/bmd.py",
+   "bytes": 2027,
+   "sha256": "33965cd9cdcb849de1d132e8d1947b17d41ba2c07af72b3c4a2836cec7a82dfc"
+  },
+  {
+   "path": "cliente-overlay/fase2-gltf/scripts/ctrl.py",
+   "bytes": 443,
+   "sha256": "972fc654cd5fc1fccbbaaa694ded2d55da6ec03b2c13f4983f5df034e48952db"
+  },
+  {
+   "path": "cliente-overlay/fase2-gltf/scripts/validar_glb.py",
+   "bytes": 2079,
+   "sha256": "70b5cc8887eae56574a496884ac055f437ae9b422da7fd2f9e54f331f8ecadc5"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/README.md",
+   "bytes": 4593,
+   "sha256": "9cf20cc3704b3119fdb1925f82a5564590c5e48f9aa41c024695549c7d568af3"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/art/bg-login.OZT.b64.part00",
+   "bytes": 2600000,
+   "sha256": "2c93c9dcc00fa7fe2b69688e37a39599f5ae1ee62dfef205a707d2aa80ddd86c"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/art/bg-login.OZT.b64.part01",
+   "bytes": 545792,
+   "sha256": "98ff3b8bcc3a420ed253910efdad640798eb50708fac228a156cf40f4f306559"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/art/bg-login.png.b64",
+   "bytes": 1680944,
+   "sha256": "a52283507ce4a3471bb30362392752a82858e493e8fe8d4c68ab31820adc707a"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/art/bg-seleccion.OZT.b64.part00",
+   "bytes": 2600000,
+   "sha256": "2c93c9dcc00fa7fe2b69688e37a39599f5ae1ee62dfef205a707d2aa80ddd86c"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/art/bg-seleccion.OZT.b64.part01",
+   "bytes": 545792,
+   "sha256": "98ff3b8bcc3a420ed253910efdad640798eb50708fac228a156cf40f4f306559"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/art/bg-seleccion.png.b64",
+   "bytes": 1680944,
+   "sha256": "a52283507ce4a3471bb30362392752a82858e493e8fe8d4c68ab31820adc707a"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/art/btn-entrar.OZT.b64",
+   "bytes": 196672,
+   "sha256": "ed7a8338669f02ce82f3b0f3217ee292d6d57f165166b8140070cc55785e7a72"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/art/emblema-gota.OZT.b64",
+   "bytes": 1398168,
+   "sha256": "283e6e1783c793b682bcb395f22d09adbe221b77879e1f61ebedf35b9b8da188"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/art/generar_arte.py",
+   "bytes": 7689,
+   "sha256": "3be15c7ba516b1250000e9bddbed07e0a9b3808a85ee5a38aa7484449ae31caa"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/art/logo-dripus.OZT.b64",
+   "bytes": 1378200,
+   "sha256": "3ca43dab23a1b64b0e1a25cdfc2c6f958486274edcf57d763e90104ad169fcd2"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/art/marco-seleccion.OZT.b64.part00",
+   "bytes": 2600000,
+   "sha256": "514a742a2db70429ca5dc3c78870b02d807cbab3e52584661da36658861cbe1f"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/art/marco-seleccion.OZT.b64.part01",
+   "bytes": 545792,
+   "sha256": "440c3147e8363bbc1f152769204714b1fc39b32a9cfeb13e0d7ea31649aa6a82"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/art/marco-seleccion.png.b64",
+   "bytes": 6716,
+   "sha256": "563162e7b70edd130f69a6b0be8950a11ac49ed947b053b9e827ac4717a72327"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/art/orb-frame.OZT.b64",
+   "bytes": 349592,
+   "sha256": "6e1c60139e425e3891a3b87dfbfa1abb123f51e22397b92dc393628a1ad7cf30"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/art/panel-frame.OZT.b64",
+   "bytes": 1398168,
+   "sha256": "71fbe38e051a77b48a89457d7344ed19371d0a5af675cbb159fdd06f15b39972"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/char_sel_main.rcss",
+   "bytes": 5625,
+   "sha256": "33499f6ec13e6aad80066dc580863cbd6c0c3bce56ab319dd07207e33f6ca7e5"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/char_sel_main.rml",
+   "bytes": 2665,
+   "sha256": "00813382feac99a30e2464f6f218084d149bc87337b714b2aede78fc010cba3d"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/chat_input.rcss",
+   "bytes": 3769,
+   "sha256": "51c5be5603f73d6a39343ac02a17b49b76a8d35d4471c6a5e36ee7bfe9886d8c"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/chat_log.rcss",
+   "bytes": 5960,
+   "sha256": "12eb852ec9e9999a5e3447372887bef827ef56ed991daece87f5dcaef7fa9e91"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/login.rcss",
+   "bytes": 11995,
+   "sha256": "ca92d56d38ca7ab48994662a604359c75de1f6da462e45d0c7f9a7f7df427826"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/login.rml",
+   "bytes": 4588,
+   "sha256": "6cd0bab1455094d2f64c56f291e1831b75048fea63933fd8f0faf54c6d5bc7ea"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/login_main.rcss",
+   "bytes": 337,
+   "sha256": "d568669ba8576450c573c3b174d661afc734e6f0010e14f343a0c108c8faf729"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/login_scene.rcss",
+   "bytes": 700,
+   "sha256": "a61f5ca78cea90478bde0bc8735d7c73e7e9f819eac4c3c13916787313b927e6"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/login_scene.rml",
+   "bytes": 1924,
+   "sha256": "8af0e34ab9a4595a3c4f35b94ba15caff809cfd618f8984392a47035f3659bce"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/main_frame.rcss",
+   "bytes": 15375,
+   "sha256": "b4c83cc99c084aaa86d959311e0066b37c181b4821f1f066b0bb638adb87b3f1"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/mini_map.rcss",
+   "bytes": 6680,
+   "sha256": "4de29a73243975f3e6c7c7394581d15606c026514164184ef087e3c7ce3ac570"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/server_select.rcss",
+   "bytes": 8398,
+   "sha256": "68bf7a91d00e1a19270b7f1a7634aeb35d4638a13a47c1f6aceb9ae83547d686"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/server_select.rml",
+   "bytes": 3769,
+   "sha256": "d3e60e4de0cb88b3488b50fb293d6a6d71a7da4e6bec2eef61546cab1ff824f3"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/theme.ini",
+   "bytes": 317,
+   "sha256": "6cbd915f37f4be9009cdb24a9aeafd8d2adfd821cd91e55a1fcaf771a1e8edb6"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/tokens.ini",
+   "bytes": 1970,
+   "sha256": "98ddf94e2aee6433598c5317cf84b1643045a06ee364753c6145bd56efea80e5"
+  },
+  {
+   "path": "cliente-overlay/tema-interfaz-dripus/workspace.rcss",
+   "bytes": 5018,
+   "sha256": "ac1618d73fdb2e993a4e069a79d18921f5730a3639c3b05ba4ed5da7114f8ff8"
+  },
+  {
+   "path": "docs/ARQUITECTURA-LORE-Y-PODERES.md",
+   "bytes": 23530,
+   "sha256": "7a10203678c33e9fef14e4f4103497ea781f6482325391fa38e8bcfac6917516"
+  },
+  {
+   "path": "docs/ARQUITECTURA-Y-PLAN-CLIENTE.md",
+   "bytes": 34610,
+   "sha256": "a92641baecf553ffeefe1f94111c79f7c21190a787917b5f2c995e828bccc6df"
+  },
+  {
+   "path": "docs/AUDITORIA-Y-LLUVIA-DE-IDEAS.md",
+   "bytes": 19632,
+   "sha256": "b1abf422820977cb47bd55ab2397a0e85408eaa547f527a948ecba82dd112a67"
+  },
+  {
+   "path": "docs/CONTINUACION.md",
+   "bytes": 3499,
+   "sha256": "a6aed916a43970af4593daf838dbb35947744523694fe0074447a5f55da9e853"
+  },
+  {
+   "path": "docs/COORDINACION-PLAN-APROBADO.md",
+   "bytes": 2503,
+   "sha256": "fee0c39ee476de2a888adb034b220b3aad3755588216436c792757a8bb34abd9"
+  },
+  {
+   "path": "docs/DIRECCION-DE-ARTE.md",
+   "bytes": 5833,
+   "sha256": "689700cbb5225633a34c617354992cbe2c607d04a2cd5968bb4acbfa547ae8e0"
+  },
+  {
+   "path": "docs/ESTADO-Y-PLAN.md",
+   "bytes": 29769,
+   "sha256": "7bcbbb7d6a715a0909d4d4c8ea9696e25c42745dd098c73890630d3e6e91228a"
+  },
+  {
+   "path": "docs/FASE0-RESULTADO.md",
+   "bytes": 4759,
+   "sha256": "667771e30441742d3807e358e34255bf1dd603e70bcde63f1d415e33dfd4e9c0"
+  },
+  {
+   "path": "docs/FASE2-RESULTADO.md",
+   "bytes": 7519,
+   "sha256": "38a4cbcdee29fcccab5428b7d44bda339dd99363469aff2a56146b0fa09e8a95"
+  },
+  {
+   "path": "docs/FASE2B-RESULTADO.md",
+   "bytes": 4518,
+   "sha256": "dfd58f2960301ef6e8d998e8f6ab6b31ef23682c2adc4d5f1414d39f87069604"
+  },
+  {
+   "path": "docs/FASE3-RESULTADO.md",
+   "bytes": 5104,
+   "sha256": "d8f66b272955e0a99d3a566fdf960b86ba6c4fe7256c32a8e794a0b875b916dc"
+  },
+  {
+   "path": "docs/GUIA-DOCKER-DESKTOP-PC.md",
+   "bytes": 3319,
+   "sha256": "990e0588b522786634f607372ea743f049d1e66f3ece3b181f52b8f45ee865e2"
+  },
+  {
+   "path": "docs/IDENTIDAD-DRIPUS.md",
+   "bytes": 10730,
+   "sha256": "3e9b5af4322833135bb695ee645017e61f7f6314bde154bf7e205dae9bee8bcf"
+  },
+  {
+   "path": "docs/INTERFAZ-CORRECCIONES.md",
+   "bytes": 7013,
+   "sha256": "e60fe4e0cf4500455af6a016194b301bae8e5879483422dbb39ff98f997d82f3"
+  },
+  {
+   "path": "docs/PLAN-ITEMS-DRIPUS.md",
+   "bytes": 15773,
+   "sha256": "b974f18c8e5d65057cd7a860aeaed6dda314e625acc263aafbfffe8c27b1d3d0"
+  },
+  {
+   "path": "docs/PLAN-PERSONAJES-DEFINITIVOS.md",
+   "bytes": 13626,
+   "sha256": "c385f0068fc82850322b8fcf94dcf6c5e9869490fb5ef0582acf1de9bd4a9923"
+  },
+  {
+   "path": "docs/PLAN-PODERES.md",
+   "bytes": 14182,
+   "sha256": "1ee0c4c7b62bc9a36b8d41509c51161043eea673b21cff30ea8891dc3ac18901"
+  },
+  {
+   "path": "docs/PLAN-SETS-UNICOS.md",
+   "bytes": 20112,
+   "sha256": "9c41a6ee0261e114e29e4c75b6805da9f1154f7bea30043fd89f3e78dcf725e9"
+  },
+  {
+   "path": "docs/REGLAS-JUEGO.md",
+   "bytes": 6016,
+   "sha256": "c9244bccb573cc8bc09596e417444452be3189cdf669fc5de2897acaea61595a"
+  },
+  {
+   "path": "items/CATALOGO-ITEMS.md",
+   "bytes": 11829,
+   "sha256": "3d5adeca80c74a22b470829e19b98b9bcdcacb088a4c0959b7487798e9d6948f"
+  },
+  {
+   "path": "items/iconos/amuleto_luna.png.b64",
+   "bytes": 17520,
+   "sha256": "eaa045b2bfd805746e8a3ea169880003b7e4b87b54c17b2af6725aafb137e283"
+  },
+  {
+   "path": "items/iconos/amuleto_sangre.png.b64",
+   "bytes": 18304,
+   "sha256": "d9aaca0450018e49a994255107cfb5ad2029f08426f4b71b1003931b3864fdf0"
+  },
+  {
+   "path": "items/iconos/anillo_fuego.png.b64",
+   "bytes": 19760,
+   "sha256": "c24d7c6a20cb90e24c9e6c21ba2fe2f617a6baf24bea70bfe2ae42ffaec5fdb4"
+  },
+  {
+   "path": "items/iconos/anillo_hielo.png.b64",
+   "bytes": 19480,
+   "sha256": "dfd5a2d116cb1fe29a1cf216e55eef93334b24a9bf144298becbf67f8bedf189"
+  },
+  {
+   "path": "items/iconos/antidoto.png.b64",
+   "bytes": 20028,
+   "sha256": "1beeb3976fdb7a7b3377408339c16bcb151c52b6ad0c3864e31229d4c768ee51"
+  },
+  {
+   "path": "items/iconos/bruja_alas_t1.png.b64",
+   "bytes": 20504,
+   "sha256": "510b5877fcba74932bbd0d87016a10e17ee09955655b5e63bfa265bcb2e6b2db"
+  },
+  {
+   "path": "items/iconos/bruja_alas_t2.png.b64",
+   "bytes": 25240,
+   "sha256": "ffc31b5f175480c42ca89d96e2fa5d0a493b00c14c762dbc29a242b3008807ff"
+  },
+  {
+   "path": "items/iconos/bruja_alas_t3.png.b64",
+   "bytes": 58996,
+   "sha256": "be45fa40e222c6292fb0d934c04cbdf5d97da1d87b68a2dc9342cf7b8d3df9c1"
+  },
+  {
+   "path": "items/iconos/bruja_arma_t1.png.b64",
+   "bytes": 17348,
+   "sha256": "6a14a93917680a2e456a536898b8e96dee9a1fd66164ee208c36de8699cb6144"
+  },
+  {
+   "path": "items/iconos/bruja_arma_t2.png.b64",
+   "bytes": 18264,
+   "sha256": "d02b6f6920b60ed7b23059eb9c685fc3a5e53f0ad71bf54d83ad46b57af3d660"
+  },
+  {
+   "path": "items/iconos/bruja_arma_t3.png.b64",
+   "bytes": 52768,
+   "sha256": "d83ec21ffbb2c4cb40c044428da2e73577c4a05d4e80d5e6a42ea7d9bd58f3aa"
+  },
+  {
+   "path": "items/iconos/bruja_botas_t1.png.b64",
+   "bytes": 6972,
+   "sha256": "b22f8ca96b507323eb40060257753ce502cb34b8fa986c22100d5dbebbe7d9bc"
+  },
+  {
+   "path": "items/iconos/bruja_botas_t2.png.b64",
+   "bytes": 7040,
+   "sha256": "15a05e91dd1503d7b31ab39cae171c6684cb51a2666db1175f11a8772a3313c0"
+  },
+  {
+   "path": "items/iconos/bruja_botas_t3.png.b64",
+   "bytes": 32324,
+   "sha256": "29f0285de08d6909a2d7f4c94327eca3d919130cfad09e7711bdae4df741ed5a"
+  },
+  {
+   "path": "items/iconos/bruja_casco_t1.png.b64",
+   "bytes": 11496,
+   "sha256": "3ae5c4cc2a1a653a79bcc4c365fccfa8feb716643e1d15ecd863474f1cd41d5d"
+  },
+  {
+   "path": "items/iconos/bruja_casco_t2.png.b64",
+   "bytes": 11608,
+   "sha256": "237f9d3ccc6bcd10ee8f96d2ac4404c69d0c773e76e2489d7605e5f2406b81ad"
+  },
+  {
+   "path": "items/iconos/bruja_casco_t3.png.b64",
+   "bytes": 39552,
+   "sha256": "65714be8ebb774996b8e952e6e6e877866b8e6b304dd9ac131de83cc57cb00fa"
+  },
+  {
+   "path": "items/iconos/bruja_guantes_t1.png.b64",
+   "bytes": 8440,
+   "sha256": "2be1e5484970f2f7080a3c8d136050a6f7b11eb309752ed6b2e88c101b4927b0"
+  },
+  {
+   "path": "items/iconos/bruja_guantes_t2.png.b64",
+   "bytes": 8484,
+   "sha256": "ef7da2a85c06d0bc2b1e46a8a9fb3a2501bd02d4c4604eae39a05d6f3ac73ec8"
+  },
+  {
+   "path": "items/iconos/bruja_guantes_t3.png.b64",
+   "bytes": 34496,
+   "sha256": "b92f0367789ae956379d1b579033d400dcd98eb5ee852147187506e47103b8a8"
+  },
+  {
+   "path": "items/iconos/bruja_pantalon_t1.png.b64",
+   "bytes": 13280,
+   "sha256": "a63d25ed0051dba39097b7f8de08f8ff443e05103cd70f380f6577444149af12"
+  },
+  {
+   "path": "items/iconos/bruja_pantalon_t2.png.b64",
+   "bytes": 13400,
+   "sha256": "90a0024e6c3f4709a2939fdeba419fa9c8126c24fb3554bd183e4a80503a056b"
+  },
+  {
+   "path": "items/iconos/bruja_pantalon_t3.png.b64",
+   "bytes": 37844,
+   "sha256": "37347c53d619a80e830b080c172a22214b7a877d6a447317fccad0847a3bea05"
+  },
+  {
+   "path": "items/iconos/bruja_pecho_t1.png.b64",
+   "bytes": 19568,
+   "sha256": "1077aa59018f682e12707dcdf97cbde9831c85a8a46fa00103b9d499ea7dab29"
+  },
+  {
+   "path": "items/iconos/bruja_pecho_t2.png.b64",
+   "bytes": 19696,
+   "sha256": "6498e4a1587a64728b2cc21c6bc7ba0fe881931f3d77f80c885a066aaa836ad4"
+  },
+  {
+   "path": "items/iconos/bruja_pecho_t3.png.b64",
+   "bytes": 41732,
+   "sha256": "76165937d58f72087f93a6b437863dd81247975fca3fd501396d25da5ff32fc7"
+  },
+  {
+   "path": "items/iconos/caballero_hielo_alas_t1.png.b64",
+   "bytes": 22864,
+   "sha256": "eec78f0043c828bfbd743c1890d374b9ecdbd6253de1458b731dd0cd35a4d0c5"
+  },
+  {
+   "path": "items/iconos/caballero_hielo_alas_t2.png.b64",
+   "bytes": 28600,
+   "sha256": "47fd5585ffb8571627ec0b1ad5f73802ec6494504db192d6dd517f8c29396b62"
+  },
+  {
+   "path": "items/iconos/caballero_hielo_alas_t3.png.b64",
+   "bytes": 63004,
+   "sha256": "049e5ec31f547508b0395c31ef204c4615c61cb3bcf9b91d8c923a443f162bff"
+  },
+  {
+   "path": "items/iconos/caballero_hielo_arma_t1.png.b64",
+   "bytes": 16992,
+   "sha256": "174c831dd02c9cb277f4f8cf8d75f716eb958e4a396aed91b99e333919e756d8"
+  },
+  {
+   "path": "items/iconos/caballero_hielo_arma_t2.png.b64",
+   "bytes": 18096,
+   "sha256": "673ff57b3e2e710710f4361d39ce71c13ac306311e8d6e30a0ed997c5072f5af"
+  },
+  {
+   "path": "items/iconos/caballero_hielo_arma_t3.png.b64",
+   "bytes": 49256,
+   "sha256": "dd4f891b28b99db0e57c12c39987dc81dcca7450c57feab01aed4f8d1a3d78a8"
+  },
+  {
+   "path": "items/iconos/caballero_hielo_botas_t1.png.b64",
+   "bytes": 6936,
+   "sha256": "e46a4dc0da4d2924be0c187df106e87ee0f9bd0071e2c35914b6ab0fd53cfddd"
+  },
+  {
+   "path": "items/iconos/caballero_hielo_botas_t2.png.b64",
+   "bytes": 7000,
+   "sha256": "35fa86c44dda92cd8221377d53792b5cb4bb85fce96433c34c83d101112db5ed"
+  },
+  {
+   "path": "items/iconos/caballero_hielo_botas_t3.png.b64",
+   "bytes": 32444,
+   "sha256": "573ff2ca5c1a22ac7d25f4330dbf585e144e065ccd297dd1a8310582aec628e1"
+  },
+  {
+   "path": "items/iconos/caballero_hielo_casco_t1.png.b64",
+   "bytes": 11620,
+   "sha256": "cc0a435e067cea9101d6cb4dc7a8d4f82d644f6d38dd465bd0f114b710b930cf"
+  },
+  {
+   "path": "items/iconos/caballero_hielo_casco_t2.png.b64",
+   "bytes": 11728,
+   "sha256": "e3f21a94b6890b69749d3f0c72d54c06461303d0c44e34bbd4ac3e6abff6e671"
+  },
+  {
+   "path": "items/iconos/caballero_hielo_casco_t3.png.b64",
+   "bytes": 40372,
+   "sha256": "f0094fe4f74885286534b9bc8dd6ab4d9092c6c061fffc108ae304cde37ef595"
+  },
+  {
+   "path": "items/iconos/caballero_hielo_escudo_t1.png.b64",
+   "bytes": 19996,
+   "sha256": "011f5d90099d1d2249deaab10f5817cfc76275d3a87da902a0624f534bc501a7"
+  },
+  {
+   "path": "items/iconos/caballero_hielo_escudo_t2.png.b64",
+   "bytes": 20112,
+   "sha256": "bed4d195512b6bb88bf2ca49bbbc8c5dd32755a0ac8d403a7c511129dd8135a3"
+  },
+  {
+   "path": "items/iconos/caballero_hielo_escudo_t3.png.b64",
+   "bytes": 46968,
+   "sha256": "560b168f6256de3556e8201ad6b17fbcf2fa44c07b292842bd7d9e2c0678453b"
+  },
+  {
+   "path": "items/iconos/caballero_hielo_guantes_t1.png.b64",
+   "bytes": 8376,
+   "sha256": "16385b9a74a77431e7e16063dec5a7ce8b309b8327e1b205901e27367581c27b"
+  },
+  {
+   "path": "items/iconos/caballero_hielo_guantes_t2.png.b64",
+   "bytes": 8348,
+   "sha256": "cfa9ed684d978339eac93bc5c01ddff5aa5e3339ea952ccc21ae353b6180278b"
+  },
+  {
+   "path": "items/iconos/caballero_hielo_guantes_t3.png.b64",
+   "bytes": 34680,
+   "sha256": "be4538bc52baefd396e9c988cb0ad25f55b047f2f38814832ce56e097a430ba7"
+  },
+  {
+   "path": "items/iconos/caballero_hielo_pantalon_t1.png.b64",
+   "bytes": 12624,
+   "sha256": "6ee1aec361ad9c64f5824af6744b149c84a702ae426503ab5de8f14377d81612"
+  },
+  {
+   "path": "items/iconos/caballero_hielo_pantalon_t2.png.b64",
+   "bytes": 12768,
+   "sha256": "938a273b759323aa293724604c260017290170290d236ae05af009e7f9ed0384"
+  },
+  {
+   "path": "items/iconos/caballero_hielo_pantalon_t3.png.b64",
+   "bytes": 37632,
+   "sha256": "0f9d49858d133ad463f83dede64ebb2ecf409a748741e355c4270e6c83ed9d12"
+  },
+  {
+   "path": "items/iconos/caballero_hielo_pecho_t1.png.b64",
+   "bytes": 19360,
+   "sha256": "0a35315d534b03537142d9a71f9bf2c87961fa60fc6604db622a7fa902c0180e"
+  },
+  {
+   "path": "items/iconos/caballero_hielo_pecho_t2.png.b64",
+   "bytes": 19500,
+   "sha256": "6ea60f294dc51015c6d86a89c52e21ac7e9ad7e6026a03352b9bfa59337f54eb"
+  },
+  {
+   "path": "items/iconos/caballero_hielo_pecho_t3.png.b64",
+   "bytes": 41868,
+   "sha256": "37e8aa5464b4b541610c79418b6ceef4b9d349eff5d0b999aabddeea08c7953e"
+  },
+  {
+   "path": "items/iconos/caballero_oscuro_alas_t1.png.b64",
+   "bytes": 19544,
+   "sha256": "8bda41363f3742593c453a9e788672892cc110a9ded39b986cd70ba4cc186a80"
+  },
+  {
+   "path": "items/iconos/caballero_oscuro_alas_t2.png.b64",
+   "bytes": 24376,
+   "sha256": "d510c709cc9cd28d20e237e53efb07de6d9f659dd170ce3576af96b27edf67b5"
+  },
+  {
+   "path": "items/iconos/caballero_oscuro_alas_t3.png.b64",
+   "bytes": 48256,
+   "sha256": "c1b391b7106e1d760e1f2bd21a71fd464be207fa6de6dbe4b6e66ac33b2d103c"
+  },
+  {
+   "path": "items/iconos/caballero_oscuro_arma_t1.png.b64",
+   "bytes": 13216,
+   "sha256": "523bd7cc98494d50105bcd0326bb66e3b1916c249a670be283aec8b9e83fc43e"
+  },
+  {
+   "path": "items/iconos/caballero_oscuro_arma_t2.png.b64",
+   "bytes": 13244,
+   "sha256": "bb23b93ee31afff03452725d475b1a742501f43d67bd1a79891cec33f8c3e72e"
+  },
+  {
+   "path": "items/iconos/caballero_oscuro_arma_t3.png.b64",
+   "bytes": 34388,
+   "sha256": "0b9b9a3fc61558cbe853f29b633b67b1bdf2744e334846bcc9689e20dcd8ce08"
+  },
+  {
+   "path": "items/iconos/caballero_oscuro_botas_t1.png.b64",
+   "bytes": 6752,
+   "sha256": "e967ca3c5219f114cffa98178805d495ada89a26d074a6202d52bda16b70cbf4"
+  },
+  {
+   "path": "items/iconos/caballero_oscuro_botas_t2.png.b64",
+   "bytes": 6852,
+   "sha256": "affce25bca2050fe67cceaca8e5566da278225027a1c312275599359c127b14b"
+  },
+  {
+   "path": "items/iconos/caballero_oscuro_botas_t3.png.b64",
+   "bytes": 25180,
+   "sha256": "5d076862686dfe30a54182a3bb06b73edf65cd2f9bfad18a8693b8a208cc5d08"
+  },
+  {
+   "path": "items/iconos/caballero_oscuro_casco_t1.png.b64",
+   "bytes": 11128,
+   "sha256": "f21ecaf61d71eb279bd26fdc892f28a1bb9d5a1839e8864e594a404599344332"
+  },
+  {
+   "path": "items/iconos/caballero_oscuro_casco_t2.png.b64",
+   "bytes": 11232,
+   "sha256": "4076796c6902e33b441fbde5b0f46edf8517e664bba1a6f65fff29c02b5c2d20"
+  },
+  {
+   "path": "items/iconos/caballero_oscuro_casco_t3.png.b64",
+   "bytes": 31708,
+   "sha256": "791498ba4c66fc9e81463c8c9ad8f088769e5557bc1aeda7552ce1480cd7084e"
+  },
+  {
+   "path": "items/iconos/caballero_oscuro_escudo_t1.png.b64",
+   "bytes": 21232,
+   "sha256": "2115f0d6458ec94f5db07e07740d8e6b26b3f87f9af95b702115f27b0b7e31ef"
+  },
+  {
+   "path": "items/iconos/caballero_oscuro_escudo_t2.png.b64",
+   "bytes": 21336,
+   "sha256": "b6e6385186b1698e8f112dafdf99712486bb1ddda951b4696304e37a5b4fdfd0"
+  },
+  {
+   "path": "items/iconos/caballero_oscuro_escudo_t3.png.b64",
+   "bytes": 40484,
+   "sha256": "afc727e78a6674b6d5cba5e955206d27902187cc11055c9dd7f697fe0ee9ae3c"
+  },
+  {
+   "path": "items/iconos/caballero_oscuro_guantes_t1.png.b64",
+   "bytes": 8188,
+   "sha256": "b8302fbd33af5f0e1dae6318bece301826f01b6865fb5b06eea30a4210902bd7"
+  },
+  {
+   "path": "items/iconos/caballero_oscuro_guantes_t2.png.b64",
+   "bytes": 8224,
+   "sha256": "6a7a2a25aac45588e4d1f48164da5474eb7e791fa7336b15d8636250c77be697"
+  },
+  {
+   "path": "items/iconos/caballero_oscuro_guantes_t3.png.b64",
+   "bytes": 26228,
+   "sha256": "f0a0adc98928201e3d499162b65332cb9f054d1cbfec502bef29f4d7b686861e"
+  },
+  {
+   "path": "items/iconos/caballero_oscuro_pantalon_t1.png.b64",
+   "bytes": 12272,
+   "sha256": "cd09d62cfd68239c5e8ee81816b8ac888a2b90d10e8800eb068ed1e233bf987a"
+  },
+  {
+   "path": "items/iconos/caballero_oscuro_pantalon_t2.png.b64",
+   "bytes": 12396,
+   "sha256": "5463729b972f783e77731d37cac34529edc671a87e6514f14f4d4ffc4d5e17c8"
+  },
+  {
+   "path": "items/iconos/caballero_oscuro_pantalon_t3.png.b64",
+   "bytes": 29116,
+   "sha256": "5bbf1bf7afa675f9dfad73c2501b66d1cf2ff97488663fa690f23d35cf0f9b36"
+  },
+  {
+   "path": "items/iconos/caballero_oscuro_pecho_t1.png.b64",
+   "bytes": 19028,
+   "sha256": "b375bb275399521b70b85c1424d1e99b7b345be5381293f8bdf18f4f968c9324"
+  },
+  {
+   "path": "items/iconos/caballero_oscuro_pecho_t2.png.b64",
+   "bytes": 19160,
+   "sha256": "b97caf960cdd33bf99091420f47df8e2a0a9cabf07827ac94c52333e7ca1e9ef"
+  },
+  {
+   "path": "items/iconos/caballero_oscuro_pecho_t3.png.b64",
+   "bytes": 34652,
+   "sha256": "c2754709b38c0567b96a24ae816bcf4f2e606696bb6468ca3c24cdb607d94cd3"
+  },
+  {
+   "path": "items/iconos/caballo_guerra.png.b64",
+   "bytes": 38068,
+   "sha256": "ea94d564d97a0fef3539087fe0397721e8754998e3468676570ac642a232a348"
+  },
+  {
+   "path": "items/iconos/corazon_boss.png.b64",
+   "bytes": 15036,
+   "sha256": "9ddd8c0482387541697523604dea9b207ab2e43e9a2eb754e6e6b608ca2616ce"
+  },
+  {
+   "path": "items/iconos/cuervo_bruja.png.b64",
+   "bytes": 38664,
+   "sha256": "2d61fe2bfc88582c28e1172c40d789d366d31240b523333f6237eebf03d132f4"
+  },
+  {
+   "path": "items/iconos/elfa_alas_t1.png.b64",
+   "bytes": 23036,
+   "sha256": "24b825d09726897ec0a8bc6fea8eb497336594c10031538093f6c8bdebe96ea0"
+  },
+  {
+   "path": "items/iconos/elfa_alas_t2.png.b64",
+   "bytes": 28636,
+   "sha256": "d69e9f6437b153bd8e78e823da80d434b18ac36f9ca71b426b4ea82796e992af"
+  },
+  {
+   "path": "items/iconos/elfa_alas_t3.png.b64",
+   "bytes": 60112,
+   "sha256": "9cd86cafa8dd5f7794f62f2a6357bbad6bb46b67a6c073b73a9da3dee17fa853"
+  },
+  {
+   "path": "items/iconos/elfa_arma_t1.png.b64",
+   "bytes": 17748,
+   "sha256": "26f442693019ffe964cbb10e3cf9089b02f4034fcbfc37278aba32efec6ba03c"
+  },
+  {
+   "path": "items/iconos/elfa_arma_t2.png.b64",
+   "bytes": 18448,
+   "sha256": "5dd074e97ffca7c35eedaba6b851ad5d443476d3fd98c3f2d93dc22b48b6420c"
+  },
+  {
+   "path": "items/iconos/elfa_arma_t3.png.b64",
+   "bytes": 49232,
+   "sha256": "1d8f27cde12741bfaef7bfcd3fe074438caa03ba019219c264a25b49a0016a18"
+  },
+  {
+   "path": "items/iconos/elfa_botas_t1.png.b64",
+   "bytes": 6968,
+   "sha256": "f87bece1a7b22703f4e58d49fc9d708178cb699459f2afd38f515557f2795a01"
+  },
+  {
+   "path": "items/iconos/elfa_botas_t2.png.b64",
+   "bytes": 7040,
+   "sha256": "5994d50c79f0bdbd4cb4821db87667f0a0285b858085d37a378cf5edfcf8f1b0"
+  },
+  {
+   "path": "items/iconos/elfa_botas_t3.png.b64",
+   "bytes": 29884,
+   "sha256": "0b9399dc00dde47e91adfa5f05821523bf8b2c22a4c94a981ae470b9bfbc6716"
+  },
+  {
+   "path": "items/iconos/elfa_casco_t1.png.b64",
+   "bytes": 11884,
+   "sha256": "d43892abd7f98b761a244e55fbed5042392c1bc96a826fbe0800b53dfe0b38ef"
+  },
+  {
+   "path": "items/iconos/elfa_casco_t2.png.b64",
+   "bytes": 11960,
+   "sha256": "280e6a67757bb438c49e2c8fef847d15868d08cc5423e8a11d0d2b34a9444b26"
+  },
+  {
+   "path": "items/iconos/elfa_casco_t3.png.b64",
+   "bytes": 37664,
+   "sha256": "36faba507375d26adce41db0604f9a50ae893eb955783b2c7792f90b94f52908"
+  },
+  {
+   "path": "items/iconos/elfa_guantes_t1.png.b64",
+   "bytes": 8592,
+   "sha256": "8cc6f4160c7b34497a8ef8e60ef2eded7b95b54cf203dd6ce399c255af1b3185"
+  },
+  {
+   "path": "items/iconos/elfa_guantes_t2.png.b64",
+   "bytes": 8424,
+   "sha256": "83b35010e427cdacc4223f31d40c501984927d537bd26fa89bac8dcaf0abad69"
+  },
+  {
+   "path": "items/iconos/elfa_guantes_t3.png.b64",
+   "bytes": 32336,
+   "sha256": "3a8e70a7579cb0d1bae5fa58565d321df7115d5372e3cd3f223cb0ac3728a8dc"
+  },
+  {
+   "path": "items/iconos/elfa_pantalon_t1.png.b64",
+   "bytes": 13020,
+   "sha256": "1587489a8bf0f2878a903116320b6d411a42455ca1fc46b8df81319cb747c898"
+  },
+  {
+   "path": "items/iconos/elfa_pantalon_t2.png.b64",
+   "bytes": 13144,
+   "sha256": "c6b5bc4cab77a7e630a5621805867b9bb24af780be2fe2a87666c6dd7ac63ead"
+  },
+  {
+   "path": "items/iconos/elfa_pantalon_t3.png.b64",
+   "bytes": 34960,
+   "sha256": "01a73857c0a9ff810885ff683cf0bc748340deaeb69358a236f2f1a45a408ca8"
+  },
+  {
+   "path": "items/iconos/elfa_pecho_t1.png.b64",
+   "bytes": 19776,
+   "sha256": "946ba0ee90d8e70fb7a9d731d7f0914ace7b4e4494ab4cbdea2c001d96b5a5ef"
+  },
+  {
+   "path": "items/iconos/elfa_pecho_t2.png.b64",
+   "bytes": 19896,
+   "sha256": "bf02a2dcf19d299e7a8595d97c3d61f57f80d4b506e48b2e6ce929ba6dadf47e"
+  },
+  {
+   "path": "items/iconos/elfa_pecho_t3.png.b64",
+   "bytes": 39708,
+   "sha256": "45d18ef5fb9d9394c0a6203770933060a68d8549a33f3306980d33f77e3e9840"
+  },
+  {
+   "path": "items/iconos/elixir_furia.png.b64",
+   "bytes": 19924,
+   "sha256": "dbd6f43725d0db3b263ab4d53ddf13f3d8a16ca149a8435b8940f1710840375e"
+  },
+  {
+   "path": "items/iconos/escudo_vikingo.png.b64",
+   "bytes": 19812,
+   "sha256": "faf2d0bc65a2c1e7e68adb658312f8616b1c0b96164ba54ac6696aba47b31bc3"
+  },
+  {
+   "path": "items/iconos/flechas.png.b64",
+   "bytes": 7720,
+   "sha256": "92d8afb9432cbedbdfa3ae4da690f9af30a865068f0b57c5d357ff886a0e5ad9"
+  },
+  {
+   "path": "items/iconos/fragmento_ala.png.b64",
+   "bytes": 14780,
+   "sha256": "f20ac916cd88922a1e27d8ac830797cd735522a390b6b9751cb43a07278f087d"
+  },
+  {
+   "path": "items/iconos/joya_alma.png.b64",
+   "bytes": 47028,
+   "sha256": "8683f663d4ca2df6b442959a97da16cb9f6f9661b63aa42f15cd11e86eb05325"
+  },
+  {
+   "path": "items/iconos/joya_bendicion.png.b64",
+   "bytes": 46568,
+   "sha256": "0b0773391e16167c9a55306406ee03f2eb34937a53a57cc0f7d5d8647df3c172"
+  },
+  {
+   "path": "items/iconos/joya_caos.png.b64",
+   "bytes": 46052,
+   "sha256": "95a0a4c269af05bd9607c81655bf71b537dae94c51c14e580c2e9ff72ec29417"
+  },
+  {
+   "path": "items/iconos/joya_creacion.png.b64",
+   "bytes": 46932,
+   "sha256": "40b0ff3a09c839d7230d11c52f1216c614e6564cd4d71661b578817c7784beb7"
+  },
+  {
+   "path": "items/iconos/joya_guardian.png.b64",
+   "bytes": 47324,
+   "sha256": "3f2e60c41418cf684b3c4fbfc64140fe924050625f64d142134330e7402f6efb"
+  },
+  {
+   "path": "items/iconos/joya_vida.png.b64",
+   "bytes": 47312,
+   "sha256": "403c0d78fadba0312625bf2d02767aab77d0364880d68773f0baee8f0cbf30e6"
+  },
+  {
+   "path": "items/iconos/lobo_vikingo.png.b64",
+   "bytes": 42328,
+   "sha256": "b9ce64c8ccede1cbebdad04f35c82ce7b81f0542d51bc8402e01cb5e811b9b91"
+  },
+  {
+   "path": "items/iconos/mago_oscuro_alas_t1.png.b64",
+   "bytes": 19812,
+   "sha256": "737456e0e8a1f8e2b336a1acc8fc09406d7d5b7eaefabc44ab31462b2ff6a2f2"
+  },
+  {
+   "path": "items/iconos/mago_oscuro_alas_t2.png.b64",
+   "bytes": 24424,
+   "sha256": "becc19fcb0c7eef3a597d90efefe1090f3ab5bf99193fd1f78d67435c8f51e74"
+  },
+  {
+   "path": "items/iconos/mago_oscuro_alas_t3.png.b64",
+   "bytes": 56840,
+   "sha256": "0c063c33c9fa64fa9a177880a4a7c4e5ba7cf97f54bf0eaa9b1a1b9dd88812a4"
+  },
+  {
+   "path": "items/iconos/mago_oscuro_arma_t1.png.b64",
+   "bytes": 13280,
+   "sha256": "4fef84c20d4ad13776afcf817f8719107854780625273eb37895408c419dc366"
+  },
+  {
+   "path": "items/iconos/mago_oscuro_arma_t2.png.b64",
+   "bytes": 14320,
+   "sha256": "298427a6f660eafc8e5a9c84e68d9f597aa556f11488924089e5d539cd082f71"
+  },
+  {
+   "path": "items/iconos/mago_oscuro_arma_t3.png.b64",
+   "bytes": 47532,
+   "sha256": "3ed1eb0f5bd78885d810a932b210940519746bcd2e09f635af770b88f78cf294"
+  },
+  {
+   "path": "items/iconos/mago_oscuro_botas_t1.png.b64",
+   "bytes": 6920,
+   "sha256": "a6f9a9ce99f82bf802aa98748ec84ba2ae75821c7b7658e814b52bd2fae4c942"
+  },
+  {
+   "path": "items/iconos/mago_oscuro_botas_t2.png.b64",
+   "bytes": 6988,
+   "sha256": "39bff59543cd746f99f8d1dbc0253fb1333844dd31657584759e6055345d8e8a"
+  },
+  {
+   "path": "items/iconos/mago_oscuro_botas_t3.png.b64",
+   "bytes": 30568,
+   "sha256": "17bebe5cf50d1d7dc7ee5cb882656331fa29e7ee9ce04e2dbe12fd87e42cb43b"
+  },
+  {
+   "path": "items/iconos/mago_oscuro_casco_t1.png.b64",
+   "bytes": 11360,
+   "sha256": "6712bd5c79d63251abce1d2d6543a5bac1e9a3b02ee5d0cbeda34ec1ce60e21f"
+  },
+  {
+   "path": "items/iconos/mago_oscuro_casco_t2.png.b64",
+   "bytes": 11460,
+   "sha256": "45cfe49411fbc598219a54d1bfe0c142e98bf76f8befae0457a7bd6a967b1789"
+  },
+  {
+   "path": "items/iconos/mago_oscuro_casco_t3.png.b64",
+   "bytes": 37868,
+   "sha256": "d0dfc976a3c7e8c9fa55d0a49b6d30da6de5f15bd4fcec5f03f347c78922ba81"
+  },
+  {
+   "path": "items/iconos/mago_oscuro_guantes_t1.png.b64",
+   "bytes": 8328,
+   "sha256": "04522840531b1ece7b028eee3256daca01a6b9952d303cab06dfe289a4ecd453"
+  },
+  {
+   "path": "items/iconos/mago_oscuro_guantes_t2.png.b64",
+   "bytes": 8392,
+   "sha256": "b85bae90db37b3c9e4ed49a4c720580bc6b8043e3d91d8384a0d13db70e6b55b"
+  },
+  {
+   "path": "items/iconos/mago_oscuro_guantes_t3.png.b64",
+   "bytes": 32756,
+   "sha256": "a505d22d8c99534b508009603c1b81d28be4002073e16cc5de0f7c8d7ec079b7"
+  },
+  {
+   "path": "items/iconos/mago_oscuro_pantalon_t1.png.b64",
+   "bytes": 13196,
+   "sha256": "e01c88f754075189d098cd8fd9992da64f8ef43e2a34f5b55e336571a9223f2a"
+  },
+  {
+   "path": "items/iconos/mago_oscuro_pantalon_t2.png.b64",
+   "bytes": 13320,
+   "sha256": "d736c52762473e2110dbe777c3e076b41353b4b156109109bc45dbb39854ec85"
+  },
+  {
+   "path": "items/iconos/mago_oscuro_pantalon_t3.png.b64",
+   "bytes": 36336,
+   "sha256": "8be33a92ee0db733d89918839b88ed90a45b6e36bed49150a0844428b54fe89a"
+  },
+  {
+   "path": "items/iconos/mago_oscuro_pecho_t1.png.b64",
+   "bytes": 19316,
+   "sha256": "1bc5c2a21aa46fe65d8b756ab98b2588d215c387bc069e4b09028f41c60b4586"
+  },
+  {
+   "path": "items/iconos/mago_oscuro_pecho_t2.png.b64",
+   "bytes": 19444,
+   "sha256": "607478e98a8c2e4a7b3e6d3dc25bec58a1918c5f56bf0a28f5deaa95d9851b65"
+  },
+  {
+   "path": "items/iconos/mago_oscuro_pecho_t3.png.b64",
+   "bytes": 40228,
+   "sha256": "9d01d4b77723a7761548e00e2a89b68abefc07ac24f263721714b74369f5448f"
+  },
+  {
+   "path": "items/iconos/moneda_oro.png.b64",
+   "bytes": 25052,
+   "sha256": "ea38cc506442bcd65459913453bb0e2d02f3f222c5c074600e7c6520e8530203"
+  },
+  {
+   "path": "items/iconos/orco_alas_t1.png.b64",
+   "bytes": 20404,
+   "sha256": "a5edc619ae29dfb868907bc3a15137360d773a7e2dd040136bdf675a9f6214b0"
+  },
+  {
+   "path": "items/iconos/orco_alas_t2.png.b64",
+   "bytes": 25124,
+   "sha256": "57de12d5c337959cbf5ab1af79f3e9d823aaa6cf5240a47f288999d244167334"
+  },
+  {
+   "path": "items/iconos/orco_alas_t3.png.b64",
+   "bytes": 54656,
+   "sha256": "36a1d3f0e4e9a547bf8341481bc0397a9c04d3a7465f462a03d601dc30649a77"
+  },
+  {
+   "path": "items/iconos/orco_arma_t1.png.b64",
+   "bytes": 14152,
+   "sha256": "6e0ae54749a4ee68961847e52e22932154946dc6a630858dbbab764e9a5e9e0b"
+  },
+  {
+   "path": "items/iconos/orco_arma_t2.png.b64",
+   "bytes": 14236,
+   "sha256": "faa014895b8c878f4f28578b9d9e399431e1271a713add56b1185c8167cd4d10"
+  },
+  {
+   "path": "items/iconos/orco_arma_t3.png.b64",
+   "bytes": 41612,
+   "sha256": "a2a060e473b44657f483be9591db988552e25bd8a7a85d10e8766b0a0f0f2c7d"
+  },
+  {
+   "path": "items/iconos/orco_botas_t1.png.b64",
+   "bytes": 6716,
+   "sha256": "1d6776cbc98f45efc938340e5f3586534085d6967cce5ce60979c35b03e1cf3f"
+  },
+  {
+   "path": "items/iconos/orco_botas_t2.png.b64",
+   "bytes": 6776,
+   "sha256": "cc61db7528ed1e0c783385ef84fadf5bfdb7f1bb0fd9dfc598de896a6088a94e"
+  },
+  {
+   "path": "items/iconos/orco_botas_t3.png.b64",
+   "bytes": 29340,
+   "sha256": "89f624666b5d810d4c3dd10dedb771a86e98b099f6e9a4ff3627cdc1e459ebc4"
+  },
+  {
+   "path": "items/iconos/orco_casco_t1.png.b64",
+   "bytes": 10332,
+   "sha256": "f69ee6bcf9cd1bb4fdaa3f3fb6ce23b32c32e7583bf7065f8d9798e1520e0f4b"
+  },
+  {
+   "path": "items/iconos/orco_casco_t2.png.b64",
+   "bytes": 10452,
+   "sha256": "52cf73fea9aacb835741a0aaae6c94696bb0298668fc83d0f82de27145af896b"
+  },
+  {
+   "path": "items/iconos/orco_casco_t3.png.b64",
+   "bytes": 35436,
+   "sha256": "52ebc94a7f6278ca05dacff8645f7fc4a676ba746c60fd1fc5e4c1010e9daadc"
+  },
+  {
+   "path": "items/iconos/orco_guantes_t1.png.b64",
+   "bytes": 7828,
+   "sha256": "9f2dcc489820931ba17342726703133168e07593b402540725f880dc698f9a33"
+  },
+  {
+   "path": "items/iconos/orco_guantes_t2.png.b64",
+   "bytes": 7880,
+   "sha256": "15b3aa90175da4e908f1c96402477e2cad61c263819c54e94ad0949615cbb656"
+  },
+  {
+   "path": "items/iconos/orco_guantes_t3.png.b64",
+   "bytes": 31088,
+   "sha256": "80d92b99c66f17d2ad596830ac6d70836bd839661ad9971b31e51296bdd6d815"
+  },
+  {
+   "path": "items/iconos/orco_pantalon_t1.png.b64",
+   "bytes": 11776,
+   "sha256": "331b2a7b272f47fc0db836e74da0f4c3ec32846aa76f8a2975f65ded7bee4114"
+  },
+  {
+   "path": "items/iconos/orco_pantalon_t2.png.b64",
+   "bytes": 11908,
+   "sha256": "8c16460d0cc7b3327435ff3d44f864bc207ec18a8111c94954c5fe71c4f95464"
+  },
+  {
+   "path": "items/iconos/orco_pantalon_t3.png.b64",
+   "bytes": 33688,
+   "sha256": "5b4ec531d9d19f1f3bcc0cfc6cacc453c05a15d840a31358cadb2293928621de"
+  },
+  {
+   "path": "items/iconos/orco_pecho_t1.png.b64",
+   "bytes": 17212,
+   "sha256": "0f818797267ddfedc2a5e6b886cdf0734797bd20f3a029f1b86e7e974c7c9286"
+  },
+  {
+   "path": "items/iconos/orco_pecho_t2.png.b64",
+   "bytes": 17344,
+   "sha256": "913b8617a13634b4e9affdba52cc41be68d757f8494e0080a93000996faefb58"
+  },
+  {
+   "path": "items/iconos/orco_pecho_t3.png.b64",
+   "bytes": 36888,
+   "sha256": "5525128e4f068b2c2345036c9b227f98bfd0adcf62b8adff7fc0f3d273a48df5"
+  },
+  {
+   "path": "items/iconos/pergamino_evolucion1.png.b64",
+   "bytes": 10172,
+   "sha256": "5f83e8d6de280bb001ef56f4ae5fd11239dc5fa8bad7f4f8ae41cace21c15aab"
+  },
+  {
+   "path": "items/iconos/pergamino_evolucion2.png.b64",
+   "bytes": 10356,
+   "sha256": "8b54f2106c39ad1b3c745ee2a95fdfca4187681b99efc33090b9eba8e812b7af"
+  },
+  {
+   "path": "items/iconos/pocion_mana_mayor.png.b64",
+   "bytes": 20044,
+   "sha256": "0d4b857488d45773a0cab4637a3a3d51d5006928adc6b4af5448db2e9bd86e49"
+  },
+  {
+   "path": "items/iconos/pocion_mana_menor.png.b64",
+   "bytes": 19888,
+   "sha256": "e0f7220857fc48c790b56f07968606a5d153c109cbf3ed365ac1506a18d7c719"
+  },
+  {
+   "path": "items/iconos/pocion_vida_mayor.png.b64",
+   "bytes": 19924,
+   "sha256": "ca357c31e0bd4ab57e0b99ae1260c88a3bee58757d845833da613e321ec4986f"
+  },
+  {
+   "path": "items/iconos/pocion_vida_menor.png.b64",
+   "bytes": 19792,
+   "sha256": "b1e01a393a970fb92c8cb9067477e719267ac661ade456829720c0e008c2c8ac"
+  },
+  {
+   "path": "items/iconos/vikingo_alas_t1.png.b64",
+   "bytes": 20940,
+   "sha256": "c4121cb6d7f76ab95fa6adc2cc15d79a1fe0f3f6d8f98255b5e187552e9dff87"
+  },
+  {
+   "path": "items/iconos/vikingo_alas_t2.png.b64",
+   "bytes": 26220,
+   "sha256": "23e059624a34460f98a120bf4fa04b600714548d8775dd8948f95e93168ef22b"
+  },
+  {
+   "path": "items/iconos/vikingo_alas_t3.png.b64",
+   "bytes": 56204,
+   "sha256": "207b2ecd1c09036eb8a486f16afa5e28fffa8dd7bee8f0d623a2ceb83f2c5ff8"
+  },
+  {
+   "path": "items/iconos/vikingo_arma_t1.png.b64",
+   "bytes": 19672,
+   "sha256": "875e284d2f8ce5381af8b106981e3e06eda0e2e74becce839037492411d058eb"
+  },
+  {
+   "path": "items/iconos/vikingo_arma_t2.png.b64",
+   "bytes": 20612,
+   "sha256": "a34bc5fa565f54d1a5f3fe9d8d0f5b68e80d1b704cdacca986760a7edd253292"
+  },
+  {
+   "path": "items/iconos/vikingo_arma_t3.png.b64",
+   "bytes": 42832,
+   "sha256": "6cc0773663ad8d1a044d4d04d1a68361a3d3b346b594c85e5fcd3422d5c3339e"
+  },
+  {
+   "path": "items/iconos/vikingo_botas_t1.png.b64",
+   "bytes": 6840,
+   "sha256": "27150d70af6a641961e9abfed0d57bb4165efe87b29d2cd7491aaf43c696e7ad"
+  },
+  {
+   "path": "items/iconos/vikingo_botas_t2.png.b64",
+   "bytes": 6948,
+   "sha256": "c59c1c82c48847272d5c6ce184bc23d737ef254c5429458033b8a21f2d622e87"
+  },
+  {
+   "path": "items/iconos/vikingo_botas_t3.png.b64",
+   "bytes": 30072,
+   "sha256": "e3896d5ef6bb41ec2911ee7f92f3369ddc10ab4d8172de4bfccfaa2558e7f015"
+  },
+  {
+   "path": "items/iconos/vikingo_casco_t1.png.b64",
+   "bytes": 11448,
+   "sha256": "35b6f9acd635fe6653bc321e74b17e0bb1dbda8b8c34d0a6de03d4100a2ea05d"
+  },
+  {
+   "path": "items/iconos/vikingo_casco_t2.png.b64",
+   "bytes": 11536,
+   "sha256": "301bc0847b00863be2257fa2ed2a635c2965e184b1513cf013023b0623a16db8"
+  },
+  {
+   "path": "items/iconos/vikingo_casco_t3.png.b64",
+   "bytes": 37132,
+   "sha256": "7ae7e8b0b6f508a18ec7d769a3d228d08f497543fa2aebfe54b63bee2a58b3ad"
+  },
+  {
+   "path": "items/iconos/vikingo_escudo_t1.png.b64",
+   "bytes": 20000,
+   "sha256": "2f6cd2b852975e190add1000cf574240fb2d512e2c05f51200873e6871be8471"
+  },
+  {
+   "path": "items/iconos/vikingo_escudo_t2.png.b64",
+   "bytes": 20132,
+   "sha256": "0c1ceffd41a15fc26438993d89afde8558762d19c8701aed61d466f9840760e7"
+  },
+  {
+   "path": "items/iconos/vikingo_escudo_t3.png.b64",
+   "bytes": 44212,
+   "sha256": "68d37eaf1aed23105fa7d9ff3048240c2a19747562529ec6f599c3f2ac072a4a"
+  },
+  {
+   "path": "items/iconos/vikingo_guantes_t1.png.b64",
+   "bytes": 8312,
+   "sha256": "28b54e6940b1cd5bd9a62b09807a1709ffb7c54f75800ed55ba3d291315882ee"
+  },
+  {
+   "path": "items/iconos/vikingo_guantes_t2.png.b64",
+   "bytes": 8220,
+   "sha256": "3260440287504be66d4a41700a75c2b0bb4cbdfc7e5203503e6a2a9d4ab4fe66"
+  },
+  {
+   "path": "items/iconos/vikingo_guantes_t3.png.b64",
+   "bytes": 31960,
+   "sha256": "f5a1727c4a0f4dd60794ef5584268821262dc7997930c82149a921eebbc5b50b"
+  },
+  {
+   "path": "items/iconos/vikingo_pantalon_t1.png.b64",
+   "bytes": 12648,
+   "sha256": "8c8a33447ac661c7092387525072b7b316926da3cbe2e72550532b0ba29e3e84"
+  },
+  {
+   "path": "items/iconos/vikingo_pantalon_t2.png.b64",
+   "bytes": 12788,
+   "sha256": "e3c87481287bf9f8743f7d0d3867361b7d3358c0e847a1035f4d8acbab9342f3"
+  },
+  {
+   "path": "items/iconos/vikingo_pantalon_t3.png.b64",
+   "bytes": 34600,
+   "sha256": "d9e8e618a3ca2cd25919c01d8016bb710b84064ee40e983cef8648ad47aef22b"
+  },
+  {
+   "path": "items/iconos/vikingo_pecho_t1.png.b64",
+   "bytes": 19008,
+   "sha256": "68abdc07ca7107b910db105f6ecebe682423dbbb37262956cba0810e70c838a4"
+  },
+  {
+   "path": "items/iconos/vikingo_pecho_t2.png.b64",
+   "bytes": 19152,
+   "sha256": "8b2a893506b535a77818d781709db0efd3e5d41f5695548dc7ab357f4a0ead83"
+  },
+  {
+   "path": "items/iconos/vikingo_pecho_t3.png.b64",
+   "bytes": 39212,
+   "sha256": "bc8620947cc04a194bb9983380c2184943dd4133bbc8ca9517daac606776f37e"
+  },
+  {
+   "path": "items/manifest.json",
+   "bytes": 64219,
+   "sha256": "f2353003b61df4cae15596b5e2ce04c7b5aaf31fcaa4beced07414c117a5da21"
+  },
+  {
+   "path": "items/modelos/arco_elfa_base.glb.b64",
+   "bytes": 50424,
+   "sha256": "0ed31cb1abcb9a3816560f37b32a26dcb9844f457ee660b9b50840d386e7c2ce"
+  },
+  {
+   "path": "items/modelos/arco_elfa_epico.glb.b64",
+   "bytes": 70088,
+   "sha256": "d71d59319b69d054d6862531a2067df2ddf776a7ccdd4112071cb0eba506f15d"
+  },
+  {
+   "path": "items/modelos/baston_bruja_base.glb.b64",
+   "bytes": 108880,
+   "sha256": "5df3c841ed2c93c9f8eb6299d7a605c828eafe956b3abe9387ef8e5e0a5e0eb1"
+  },
+  {
+   "path": "items/modelos/baston_bruja_epico.glb.b64",
+   "bytes": 111928,
+   "sha256": "fc1075977d16ff1a947d50cbe0faa2da6ce20c49e0faad7e29eed42012e8926d"
+  },
+  {
+   "path": "items/modelos/baston_mago_oscuro_base.glb.b64",
+   "bytes": 38712,
+   "sha256": "555976ffd70cb838418d12639e41e5fc967b7c2f1a27dd152ab628fbfde89b1c"
+  },
+  {
+   "path": "items/modelos/baston_mago_oscuro_epico.glb.b64",
+   "bytes": 39788,
+   "sha256": "c910ef165565f5fa8e3fa3a1e5b7595e46fae8746d21c6e6a48fdce8f2185ce9"
+  },
+  {
+   "path": "items/modelos/escudo_caballero_hielo_base.glb.b64",
+   "bytes": 26680,
+   "sha256": "60d539ab5a3cbf6283981b1131e808f86dfd18b93749b15361774de94a4ba66a"
+  },
+  {
+   "path": "items/modelos/escudo_caballero_hielo_epico.glb.b64",
+   "bytes": 79448,
+   "sha256": "85b46d7a69a4985468d10e14ea456c7284dbdc157c8b91929f03da62a563c733"
+  },
+  {
+   "path": "items/modelos/espada_caballero_hielo_base.glb.b64",
+   "bytes": 77864,
+   "sha256": "143c5f682269f2d819785be9a909654fb8932e0e404b5b60d19a3386b7736609"
+  },
+  {
+   "path": "items/modelos/espada_caballero_hielo_epico.glb.b64",
+   "bytes": 79376,
+   "sha256": "bf1683a5c32721e714e9bebbcbb62c3dbf993d49c7fbd984ac5a687e2b27f371"
+  },
+  {
+   "path": "items/modelos/espada_caballero_oscuro_base.glb.b64",
+   "bytes": 66248,
+   "sha256": "d94c5322fa6ea2c7fd6b3ad5b05ec9808cfd2ec5b0019be4b363507638e84f63"
+  },
+  {
+   "path": "items/modelos/espada_caballero_oscuro_epico.glb.b64",
+   "bytes": 67244,
+   "sha256": "1c5a5080e8358a6d3cc2d262e8dc84367ac0334646b9eab2b46e0e758cd85e4c"
+  },
+  {
+   "path": "items/modelos/espada_orco_base.glb.b64",
+   "bytes": 76632,
+   "sha256": "081667f96f29383860aab9f7f406bfe5beefe5b6dbf14fd675468f068b0bb9ae"
+  },
+  {
+   "path": "items/modelos/espada_orco_epico.glb.b64",
+   "bytes": 78156,
+   "sha256": "45d3c22ca522e43bc64ec1f5bf5c9d1481cf4fe48c9173a54b04997400fb5716"
+  },
+  {
+   "path": "items/modelos/hacha_vikingo_base.glb.b64",
+   "bytes": 36780,
+   "sha256": "8398fe9ea7320076d18fa2fa01609e7f35e53b4f986e94a9f267a8515b863020"
+  },
+  {
+   "path": "items/modelos/hacha_vikingo_epico.glb.b64",
+   "bytes": 37760,
+   "sha256": "cc780171961836259cf3ca132c1c7c09cc4a8ef578d42dcbc7024f507bb876e3"
+  },
+  {
+   "path": "items/scripts/build_armas.py",
+   "bytes": 9427,
+   "sha256": "2a119e30f24036cda2df4348f3a37816ff6aee36c332510e5fe5754f0a85eef2"
+  },
+  {
+   "path": "items/scripts/datos_items.py",
+   "bytes": 7302,
+   "sha256": "d859addcedba3706b934958e2acadd5246f556439e27ff54b11810420b9e33e3"
+  },
+  {
+   "path": "items/scripts/generar_catalogo_manifest.py",
+   "bytes": 8838,
+   "sha256": "6d5e7b7066245f56672a9ac84a749b3f5513405cbb33a8d630eb03fb1ea8432a"
+  },
+  {
+   "path": "items/scripts/generar_iconos.py",
+   "bytes": 20721,
+   "sha256": "246839e64c663caa17e871d28e52200bbe82799be50d40ce01dd58eb44dcec3d"
+  },
+  {
+   "path": "items/scripts/items_base.json",
+   "bytes": 61260,
+   "sha256": "316fb60fb07b54eaac9f01fadfa1fa6d70d02f39677e689b2e9b5f9a904e2c9b"
+  },
+  {
+   "path": "items/scripts/verificar.py",
+   "bytes": 1765,
+   "sha256": "aaeab761c9e4b752b302fdefd51a4b2e37734f24eae4e34ae6a3930f9533cb1d"
+  },
+  {
+   "path": "localizacion/RENOMBRADO.md",
+   "bytes": 4877,
+   "sha256": "f247819a3630a5e90e9a73f0852e35f7fb4d597445e3c8c90bcb83bbe34e49b1"
+  },
+  {
+   "path": "localizacion/localizacion-overlay/Dialog.en.resx",
+   "bytes": 37790,
+   "sha256": "b2392fa43a44be43e74af409fc2e76eda978c8ab81de73655ba661618baee39c"
+  },
+  {
+   "path": "localizacion/localizacion-overlay/Dialog.es.resx",
+   "bytes": 38788,
+   "sha256": "352dcaef4c1bcf51fea0ca7f6bd4b2333611280bba933aff4652d0c95cac3da5"
+  },
+  {
+   "path": "localizacion/localizacion-overlay/Game.en.resx",
+   "bytes": 406727,
+   "sha256": "3e8d0c3497b8b2465093f123670d489b1cf9d216181eca860bd015785ea84f40"
+  },
+  {
+   "path": "localizacion/localizacion-overlay/Game.es.resx",
+   "bytes": 397426,
+   "sha256": "7534482b7e8a23d829564367229b77141e79221eb3385ebb2e58c2e625fe9611"
+  },
+  {
+   "path": "localizacion/preparar_overlay_resx.py",
+   "bytes": 2968,
+   "sha256": "b2b4c4b3dacef7ae86f97af5c28e6fb2b8a93714b85e90d881c3b11ea132476d"
+  },
+  {
+   "path": "localizacion/renombrar_datos.py",
+   "bytes": 6716,
+   "sha256": "fb8aea293a91266e9bb9a9ad547de9c7261e8d893736b634b38322e4a5da22b9"
+  },
+  {
+   "path": "mapas-8/01-valle-quests-capital/caminabilidad.png.b64",
+   "bytes": 2032,
+   "sha256": "9dbfe7e20477fe99af7991535ebfe91db56bec0064f12c61160d6d428630b5fb"
+  },
+  {
+   "path": "mapas-8/01-valle-quests-capital/heightmap.png.b64",
+   "bytes": 22668,
+   "sha256": "99df9e070bf3ebb0faf34a009cbc0db9be092b176e7164051a38aaa00d105bc8"
+  },
+  {
+   "path": "mapas-8/01-valle-quests-capital/minimapa.png.b64",
+   "bytes": 88808,
+   "sha256": "d5eb88764dca2c6523a6b1975fda75c1b4009b12335f341bbb30fc74ee92a923"
+  },
+  {
+   "path": "mapas-8/02-cumbres-heladas/caminabilidad.png.b64",
+   "bytes": 2612,
+   "sha256": "5948b79178a818ba2e609ab0340d531e06f840c09b48aee086e2f8de491e2270"
+  },
+  {
+   "path": "mapas-8/02-cumbres-heladas/heightmap.png.b64",
+   "bytes": 28792,
+   "sha256": "4dc2c17f1c8e1c0aa4b2821d851afd489dea0a1aa825f108d02fc1230823da87"
+  },
+  {
+   "path": "mapas-8/02-cumbres-heladas/minimapa.png.b64",
+   "bytes": 111568,
+   "sha256": "7e0c12fce887e44056e676a4976dc5fb8900384b7b35c27f162d568d6de2f1fa"
+  },
+  {
+   "path": "mapas-8/03-ciudad-sumergida/caminabilidad.png.b64",
+   "bytes": 2020,
+   "sha256": "63c1a8c7d02faef1986e048dafc0382b2d7dcabfb325771ced7a05f9162d5b72"
+  },
+  {
+   "path": "mapas-8/03-ciudad-sumergida/heightmap.png.b64",
+   "bytes": 22268,
+   "sha256": "2ada0c6420735f40d6b90cda37ecd2fe2ad1bedc7a5972886f6fc3e8bfe332bd"
+  },
+  {
+   "path": "mapas-8/03-ciudad-sumergida/minimapa.png.b64",
+   "bytes": 83308,
+   "sha256": "af997921aaefcdcfeddeda066ddd1e8fbd161bff991b3d177a057e6e75e43469"
+  },
+  {
+   "path": "mapas-8/04-selva-oscura/caminabilidad.png.b64",
+   "bytes": 2016,
+   "sha256": "b009df9265854d7b71e95c4f8d794b94be9b9370d87e73dee3af0d2a808ac637"
+  },
+  {
+   "path": "mapas-8/04-selva-oscura/heightmap.png.b64",
+   "bytes": 24524,
+   "sha256": "5d28d688671ff88caba448f4bb9678575aca44d74f23fb61d29adb33328505cf"
+  },
+  {
+   "path": "mapas-8/04-selva-oscura/minimapa.png.b64",
+   "bytes": 98756,
+   "sha256": "88a280f2691befcd19ee86cad98a28d6e5fba3bf5e22a39971e13d08842010d8"
+  },
+  {
+   "path": "mapas-8/05-desierto-ceniza/caminabilidad.png.b64",
+   "bytes": 1916,
+   "sha256": "881a8b99a910e3eed758b08af6a95e50d3f7969ba050fa51295cd14b37561125"
+  },
+  {
+   "path": "mapas-8/05-desierto-ceniza/heightmap.png.b64",
+   "bytes": 21812,
+   "sha256": "57893b0eb8aedbe7638fa1772916285d8a4001d6a7bee78a7ce4ce1f4ba4421a"
+  },
+  {
+   "path": "mapas-8/05-desierto-ceniza/minimapa.png.b64",
+   "bytes": 93856,
+   "sha256": "688f13579cf3e3d2dcdf4ec98552f8f551e380911c290797e07f83c330e6bd9e"
+  },
+  {
+   "path": "mapas-8/06-islas-del-cielo/caminabilidad.png.b64",
+   "bytes": 2964,
+   "sha256": "593138f157637fd073f6ca485d709ed7fd7aee0d18f28a2cf74218205f9854db"
+  },
+  {
+   "path": "mapas-8/06-islas-del-cielo/heightmap.png.b64",
+   "bytes": 18112,
+   "sha256": "d305ba92b7d0ec5cae3b039570c5a6e2a713f8a61b530ae6902f1974691760c6"
+  },
+  {
+   "path": "mapas-8/06-islas-del-cielo/minimapa.png.b64",
+   "bytes": 72528,
+   "sha256": "a5fa5d90ebf97e6b39c51a8fb0884f19a658de5d2f9d00e8926ae987c06809e3"
+  },
+  {
+   "path": "mapas-8/07-volcan-infernal/caminabilidad.png.b64",
+   "bytes": 2092,
+   "sha256": "4e78e115988ac33f2b43e7cc4bf253f60a0b760d44b69684dee34b3334de87a2"
+  },
+  {
+   "path": "mapas-8/07-volcan-infernal/heightmap.png.b64",
+   "bytes": 21104,
+   "sha256": "d827a4cc41e9892829e02a77b0a82c09167fc399cb96762013e754625c115903"
+  },
+  {
+   "path": "mapas-8/07-volcan-infernal/minimapa.png.b64",
+   "bytes": 70264,
+   "sha256": "ab763eb6c15bb1c8a7cc758eba60c489e865c1cebf980a95b1685c8278aa1a63"
+  },
+  {
+   "path": "mapas-8/08-mazmorra-inframundo/caminabilidad.png.b64",
+   "bytes": 1512,
+   "sha256": "bc55a0414619743fd3adf89740992f4665344c6718e89ec9bb514b251c202487"
+  },
+  {
+   "path": "mapas-8/08-mazmorra-inframundo/heightmap.png.b64",
+   "bytes": 13836,
+   "sha256": "939dee1ddb93d8ca880ab38f9966d4531f7636b08ab56c03518821a9858ac250"
+  },
+  {
+   "path": "mapas-8/08-mazmorra-inframundo/minimapa.png.b64",
+   "bytes": 25612,
+   "sha256": "04abe079aa1e6b724689f89affc9a7f82d86ef775a4e69ff7fb0aea60153f1ed"
+  },
+  {
+   "path": "mapas-8/ARTE-FINAL-8-MAPAS.md",
+   "bytes": 3231,
+   "sha256": "9caf7bb25930eedd3c11223a74fb344f5ae6276b666bdab1e8c8314f6715afc5"
+  },
+  {
+   "path": "mapas-8/DISENO-MAPAS.md",
+   "bytes": 7706,
+   "sha256": "a1fb8c2d2f75931b8045060f9a57dffba27496c8d9f37a7e2d5d635eeacb94fe"
+  },
+  {
+   "path": "mapas-8/INTEGRACION-MAPAS.md",
+   "bytes": 6741,
+   "sha256": "ba4b864c02d6c12347c3e1bc142e677886a6d4ce0df9d328a34a5dd8655b5dbd"
+  },
+  {
+   "path": "mapas-8/ISLAS-ARREGLO.md",
+   "bytes": 2478,
+   "sha256": "251d12873aabbd1808a345b2b6bbe1ba252af46ed3d12078afee3ac20d65f8d6"
+  },
+  {
+   "path": "mapas-8/PLAZA-NOCTURNA.md",
+   "bytes": 2114,
+   "sha256": "7b0fd0d97f019151af8f5fa2b425a863d114fb26d7408d7825e9e3f70581fa1c"
+  },
+  {
+   "path": "mapas-8/PODA-A-8.md",
+   "bytes": 6591,
+   "sha256": "3722d9245f9a04e622eebbe15e90439cf46e8be47b56253a504c81df4f2fd7f2"
+  },
+  {
+   "path": "mapas-8/arte_final_a.py",
+   "bytes": 46709,
+   "sha256": "185592f44a4871d9d7d0116f40fa61e40d13ab58825cbf2d57a22790551e9808"
+  },
+  {
+   "path": "mapas-8/arte_final_b.py",
+   "bytes": 56342,
+   "sha256": "82993a5a2438cec8c425d66c58037b056b92dd96cdc2a473f9b03b439fc6f12c"
+  },
+  {
+   "path": "mapas-8/arte_final_c.py",
+   "bytes": 46759,
+   "sha256": "05b2829a6000b3e01aadda69eed0e60028e2552eef594e40b2dfead5f5c5a1ea"
+  },
+  {
+   "path": "mapas-8/generar_mapas.py",
+   "bytes": 22532,
+   "sha256": "1ac19ffdcfc68e4e098363d3fe4c7eb5a6b05f25adbd666d0f2885c9bded985f"
+  },
+  {
+   "path": "mapas-8/integracion/conectividad.json",
+   "bytes": 986,
+   "sha256": "83c31ac9b4abb2245456ecf125c3b1753d0c377a2ae1a170a96d51b0191b31af"
+  },
+  {
+   "path": "mapas-8/integracion/generar_gate_bmd.py",
+   "bytes": 2242,
+   "sha256": "eb2bf230f58a2a54323d13642c106eb82468bac0dc13d801a680a626e4622a4f"
+  },
+  {
+   "path": "mapas-8/integracion/integracion-resumen.json",
+   "bytes": 2611,
+   "sha256": "6003801d5dfe9aad38bfa688b7df864390b278395b7d660c7826ccd912b79df0"
+  },
+  {
+   "path": "mapas-8/integracion/integrar-servidor.sql",
+   "bytes": 1099732,
+   "sha256": "56342030a64b995c14506fd135446d4fdeca9528eb369fa86b8c40c9f8351602"
+  },
+  {
+   "path": "mapas-8/integracion/verificar_conectividad.py",
+   "bytes": 1880,
+   "sha256": "fe373aeb49bd9be4e2671764b324c77a3988754a151414cb3b73e92a80a230b2"
+  },
+  {
+   "path": "mapas-8/integrar_mapas.py",
+   "bytes": 28962,
+   "sha256": "7faece8e683acf5240b3ebde28982d465ac863376b5a43356cf2355fb4b0027f"
+  },
+  {
+   "path": "mapas-8/integrar_servidor.py",
+   "bytes": 9696,
+   "sha256": "64982718c8ef8f03683193a8e0709a3f07832b349094fa9cbffb9f9c7048c98d"
+  },
+  {
+   "path": "mapas-8/plaza_nocturna.py",
+   "bytes": 7734,
+   "sha256": "a2123178036a457fb07d4339705b63a8763278dc1ee8414ff19ec5d5eb9c6ce0"
+  },
+  {
+   "path": "mapas-8/podar_a_8.py",
+   "bytes": 3961,
+   "sha256": "f4eb1b9db0f3e27fcbbc698f2dc44487b3c88cdb5d18f41a9025623e9fdd952d"
+  },
+  {
+   "path": "mapas-8/spawns.json",
+   "bytes": 18641,
+   "sha256": "4134cd5e473d653f9386aa0133bafdbf65429d22c1903efacc3795cf9f28876d"
+  },
+  {
+   "path": "mapas-8/verificar.py",
+   "bytes": 1884,
+   "sha256": "59c2ebc02075a50afcc6e0f6793b8f6614be493b81cf9a8114541d3f662ff588"
+  },
+  {
+   "path": "monstruos/PLAN-55-TIPOS-Y-POBLACION.md",
+   "bytes": 4918,
+   "sha256": "f94c517ae3eeb2f502d9912e5cfd9658d2503808022ae608ee9d6c8aa715b731"
+  },
+  {
+   "path": "monstruos/golem_piedra/glb/golem_piedra.glb.b64.part00",
+   "bytes": 2600000,
+   "sha256": "3f408097f3244d50c628434cb0d7963ba87caea62f4ba204cb8154dbae021c2f"
+  },
+  {
+   "path": "monstruos/golem_piedra/glb/golem_piedra.glb.b64.part01",
+   "bytes": 2600000,
+   "sha256": "a179a7355356668f13603c5489614f15183cda5308eb97f9a0cdda1814d8e354"
+  },
+  {
+   "path": "monstruos/golem_piedra/glb/golem_piedra.glb.b64.part02",
+   "bytes": 1014648,
+   "sha256": "9e14c38f0d9c045f361b16e0231a3d68b55887eb56860e16219ed378a894756b"
+  },
+  {
+   "path": "monstruos/scripts/ensamblar_rig.py",
+   "bytes": 8203,
+   "sha256": "f34351823ff1de5b7b044a0b8910312a95004300e842d069454d7725fd21f657"
+  },
+  {
+   "path": "monstruos/scripts/prep_refs.py",
+   "bytes": 2176,
+   "sha256": "16882edb7a6e05e241c01a3b69fd74ce7af87cc9fefa4b876bbc02c930b7772c"
+  },
+  {
+   "path": "monstruos/scripts/run_triposr.sh",
+   "bytes": 1264,
+   "sha256": "20c356a1f43ba47afb5a90721b958f63b2325fbc4e60e5ba9555d677ed746b85"
+  },
+  {
+   "path": "poderes-shadow-knight/RESULTADO-DATOS.md",
+   "bytes": 5211,
+   "sha256": "f39cde7a6bebe4fbf6bbb253aa4d17a0677166ded8060b7089f2eb1822a7bf99"
+  },
+  {
+   "path": "poderes-shadow-knight/RESULTADO-PILOTO.md",
+   "bytes": 912,
+   "sha256": "eda35e9e2466e764d7686c13cca1c4f425a633bd3754ecebdefbb7bb1907c0c0"
+  },
+  {
+   "path": "poderes-shadow-knight/RESULTADO-SERVIDOR-CLIENTE.md",
+   "bytes": 15318,
+   "sha256": "9d184a3360ba8810e646ac0d18c58944170ca45ea0ed07f0dd5affa96605d303"
+  },
+  {
+   "path": "poderes-shadow-knight/animaciones/RESULTADO-ANIMACIONES.md",
+   "bytes": 8666,
+   "sha256": "2a03b806d0f72249612f5973c976fdfd1725edfdc9dfcd9c735407afd02cb40d"
+  },
+  {
+   "path": "poderes-shadow-knight/animaciones/scripts/crear_clips.py",
+   "bytes": 13477,
+   "sha256": "e5fc9522418c6a229e4703041f31db8b488490b1023ea6395e6b910d2e1fa8e8"
+  },
+  {
+   "path": "poderes-shadow-knight/animaciones/scripts/render_hoja.py",
+   "bytes": 3101,
+   "sha256": "a9371305b234c7d3b7df7ce0adaf664a062e26e8334e0ab1d2cd1ed0f7e6bacb"
+  },
+  {
+   "path": "poderes-shadow-knight/animaciones/shadow_knight_casts.blend.b64.part00",
+   "bytes": 2600000,
+   "sha256": "086ccdbed6877a96e23a9bd103cbc69127d3029871455f113a08007da4ac5802"
+  },
+  {
+   "path": "poderes-shadow-knight/animaciones/shadow_knight_casts.blend.b64.part01",
+   "bytes": 255628,
+   "sha256": "92494415d3b2740c92e3a76b60f0370eab5e3bdb84ee3cce7f918132453f520f"
+  },
+  {
+   "path": "poderes-shadow-knight/animaciones/shadow_knight_casts.glb.b64.part00",
+   "bytes": 2600000,
+   "sha256": "7bccb6126fa28e7c047096252cbb547089ac9267d746b84aa480188aa1f98a13"
+  },
+  {
+   "path": "poderes-shadow-knight/animaciones/shadow_knight_casts.glb.b64.part01",
+   "bytes": 438872,
+   "sha256": "c4a043421bcc1a5987f3f63926c2ce77c57e1da2415b42b2cfb3a76dcc15ef85"
+  },
+  {
+   "path": "poderes-shadow-knight/efectos/blood_vortex.png.b64",
+   "bytes": 46192,
+   "sha256": "7c24b99450c27c687fc5cec582cf86a645918cc8f311ece303cde8a4c55a0c73"
+  },
+  {
+   "path": "poderes-shadow-knight/efectos/buff_pulse.png.b64",
+   "bytes": 67596,
+   "sha256": "ebe8fb457ef9869a3a57eb75c5d966d7e948b98f85092f44fb8eb5ccd819ed09"
+  },
+  {
+   "path": "poderes-shadow-knight/efectos/crescent_wave.png.b64",
+   "bytes": 18536,
+   "sha256": "82697fe53ca1d6744b10b829da11fb8700e73ccf0e3ad517916cfbb89eebbb41"
+  },
+  {
+   "path": "poderes-shadow-knight/efectos/cyclone_ring.png.b64",
+   "bytes": 59232,
+   "sha256": "bacd6266f97df200b0fc3439a4ac9a01b2c45f55f5b06f00d3a4d0c5d40540d9"
+  },
+  {
+   "path": "poderes-shadow-knight/efectos/falling_blade.png.b64",
+   "bytes": 22088,
+   "sha256": "bb68f04fcacb5870254b18c76ead3826cc36ac1cf7e1f0a741d945f1510e62e5"
+  },
+  {
+   "path": "poderes-shadow-knight/efectos/ground_crack.png.b64",
+   "bytes": 33340,
+   "sha256": "00716817ebb2db0bb02d6b4952a2a3614d2093e1a5ca1f4f8a3f957e3cf6c314"
+  },
+  {
+   "path": "poderes-shadow-knight/efectos/mark_sigil.png.b64",
+   "bytes": 19784,
+   "sha256": "d8771a3e8724b34055593e7fd6783e92c60dc11f63519fe7981f04b0e75ff579"
+  },
+  {
+   "path": "poderes-shadow-knight/efectos/ruby_burst.png.b64",
+   "bytes": 30920,
+   "sha256": "6bb1562cec63dd340806e7b11f060dc05b4ac57b55ef6d843e14580028e17203"
+  },
+  {
+   "path": "poderes-shadow-knight/efectos/slash_arc.png.b64",
+   "bytes": 25800,
+   "sha256": "e1d88725af1b1a615ef731eabec28b2413e1af64715c173d84273a3311947763"
+  },
+  {
+   "path": "poderes-shadow-knight/iconos/019-falling-oath.png.b64",
+   "bytes": 77492,
+   "sha256": "8dd8c5f99103e70059934cf4a3e33d9db0f2808be884465e715e286e64682a62"
+  },
+  {
+   "path": "poderes-shadow-knight/iconos/022-cyclone-guard.png.b64",
+   "bytes": 85752,
+   "sha256": "4b19c12c62520150eebb09d3a3b8360614bf565cfb5e77253c74763a03f60840"
+  },
+  {
+   "path": "poderes-shadow-knight/iconos/023-crimson-slash.png.b64",
+   "bytes": 81344,
+   "sha256": "5511351b8efdc8f2ec00da4c598fdb792b199857a3939d8326dbb0bbc6a4abb6"
+  },
+  {
+   "path": "poderes-shadow-knight/iconos/041-blood-storm.png.b64",
+   "bytes": 98600,
+   "sha256": "045009cc6c39830cc06bdd8b827e3f22dcab100a48275b10a12a0c53bc52a000"
+  },
+  {
+   "path": "poderes-shadow-knight/iconos/042-rageful-blow.png.b64",
+   "bytes": 71924,
+   "sha256": "55590e0425e91ea95cf13c883ff139ce3bf5bea9ed73a00549d73199ffbee59e"
+  },
+  {
+   "path": "poderes-shadow-knight/iconos/043-death-mark.png.b64",
+   "bytes": 77000,
+   "sha256": "8022fb79e8c6704cf44329cbf5bcdc6b8764ceeb3473c078287d76954e0267bb"
+  },
+  {
+   "path": "poderes-shadow-knight/iconos/044-crescent-eclipse.png.b64",
+   "bytes": 74768,
+   "sha256": "06d2c101f7978ccb9fd9ccd5c77b03f6b8e1df652b3094afddedfa13e8a5b5e0"
+  },
+  {
+   "path": "poderes-shadow-knight/iconos/048-swell-of-the-drop.png.b64",
+   "bytes": 93160,
+   "sha256": "f082a14e0b54faf48384e86a87a7e1dfd88fb479516ed033a87e083d3bcaaa4b"
+  },
+  {
+   "path": "poderes-shadow-knight/iconos/232-sovereign-fall.png.b64",
+   "bytes": 78836,
+   "sha256": "3fd211caa9586b43c20fc0c49940e76a42ae00f5259b0a5c0fc95dd608920aaf"
+  },
+  {
+   "path": "poderes-shadow-knight/iconos/344-ruby-judgment.png.b64",
+   "bytes": 75452,
+   "sha256": "158d42b35f61c7fefd71725e0747fc19bae48bbf5e71de51af12963b4ceda349"
+  },
+  {
+   "path": "poderes-shadow-knight/manifiesto.json",
+   "bytes": 9772,
+   "sha256": "2e7b068b17da815be3f3990e19dddf00c1a370f5be1ddd16b3cce2ce688d0a9c"
+  },
+  {
+   "path": "poderes-shadow-knight/scripts/generar.py",
+   "bytes": 22082,
+   "sha256": "c070094d168b43e2df1183c0fbd0f876e965107b64d22129dd17b02e328b406f"
+  },
+  {
+   "path": "poderes-shadow-knight/scripts/instalar.py",
+   "bytes": 7159,
+   "sha256": "09727f6057b7e81a63dc9df5bb55a1899ea464ededd40e3d3c1050a497e37e75"
+  },
+  {
+   "path": "poderes-shadow-knight/sonidos/019-falling-oath.wav.b64",
+   "bytes": 114132,
+   "sha256": "cd472570cfd40b779af091dec1afe4bb7cbd34eb9010d0035af98cfeb9f30a45"
+  },
+  {
+   "path": "poderes-shadow-knight/sonidos/022-cyclone-guard.wav.b64",
+   "bytes": 105900,
+   "sha256": "7458d26cd612f1553b3ae35117979aee00dd9a152c1928ade7ebcc2e9f7c40c5"
+  },
+  {
+   "path": "poderes-shadow-knight/sonidos/023-crimson-slash.wav.b64",
+   "bytes": 62388,
+   "sha256": "3004d599cf8ef8bee8852b723e8721bda0bc346f7a7718855c53d92bb0193e5c"
+  },
+  {
+   "path": "poderes-shadow-knight/sonidos/041-blood-storm.wav.b64",
+   "bytes": 129420,
+   "sha256": "c1412a89b54b4682aae71d5c3585566acdc4d6afb293b30a16402b1852df7811"
+  },
+  {
+   "path": "poderes-shadow-knight/sonidos/042-rageful-blow.wav.b64",
+   "bytes": 105900,
+   "sha256": "6c2a210602f0a405874ae912f7bbc82b2a1c765850e1bb71582c285ac89518df"
+  },
+  {
+   "path": "poderes-shadow-knight/sonidos/043-death-mark.wav.b64",
+   "bytes": 112956,
+   "sha256": "d34332e4c1fdad46f31f08cfe1e420207358e6abbe4910106a6194b39009ded8"
+  },
+  {
+   "path": "poderes-shadow-knight/sonidos/044-crescent-eclipse.wav.b64",
+   "bytes": 94140,
+   "sha256": "1120c5b60102c4ffb0d9b331c2a25f1c06a46fb676b79cdf156c1209a6354f81"
+  },
+  {
+   "path": "poderes-shadow-knight/sonidos/048-swell-of-the-drop.wav.b64",
+   "bytes": 129420,
+   "sha256": "da101da1ed9e35265eb9efc583b358ec9ef352b4333a96b58f8e175ebd07b402"
+  },
+  {
+   "path": "poderes-shadow-knight/sonidos/232-sovereign-fall.wav.b64",
+   "bytes": 185868,
+   "sha256": "178511aeb328e73295b16b2890ab1faff2924e599f158a8fd8e5fc8292715232"
+  },
+  {
+   "path": "poderes-shadow-knight/sonidos/344-ruby-judgment.wav.b64",
+   "bytes": 217616,
+   "sha256": "553ad2cf00c65db87f2dfbcbff065d022962523204e2d75932df7918af9224d1"
+  },
+  {
+   "path": "poderes-shadow-knight/sql/00-verificar-solo-lectura.sql",
+   "bytes": 2159,
+   "sha256": "87ec4081f43f4b4ed33a6bc9ffefd7fb3b0b308348534ff92f4bbdb5a1eefb6b"
+  },
+  {
+   "path": "poderes-shadow-knight/sql/01-renombrar-shadow-knight.sql",
+   "bytes": 3847,
+   "sha256": "30eb1d7bf167a39a14d5f94721eee03fec6b89d53248263a326bb95d3441e28e"
+  },
+  {
+   "path": "poderes-shadow-knight/sql/02-revertir-renombrado.sql",
+   "bytes": 816,
+   "sha256": "bfea7b7b471dc9e5ba4addc0f43928956f564afce7221eb3c3be4de73912588c"
+  },
+  {
+   "path": "poderes-shadow-knight/sql/03-opcional-otorgar-344-testgmDk.sql",
+   "bytes": 1827,
+   "sha256": "e25a55346139e062f259201c36aac8a8ce72d5770d5684358ab33a8a55111464"
+  },
+  {
+   "path": "reconstruir.py",
+   "bytes": 655,
+   "sha256": "dcaca3aec6dfa5fc0362f58411f6316a5025648ddd2bc36ad66296d0fb27905d"
+  },
+  {
+   "path": "servidor/RECONSTRUIR-SERVIDOR.md",
+   "bytes": 3165,
+   "sha256": "7a7fa4f005b5aea4e13acb3100b32353f197790461184cffdd7f25d6289079db"
+  },
+  {
+   "path": "servidor/alas_evolucion.sql",
+   "bytes": 7463,
+   "sha256": "78e63d534b21d74d442c041415f5d1bab03f3fb534a57cb53a6c290c4575b9dc"
+  },
+  {
+   "path": "servidor/aplicar_reglas.sql",
+   "bytes": 2104,
+   "sha256": "35bf0d877e8ed281a7d4f80a4b6765bbab0ccc64aaf1b64caa8bee8f202e0d9d"
+  },
+  {
+   "path": "servidor/probar_reset.py",
+   "bytes": 948,
+   "sha256": "0b221c560ef4b195524a40ed23e7299e75d65d8aee847a01639d285b2f5de711"
+  }
+ ],
+ "total": 398,
+ "bytes": 50498360,
+ "no_subido": [
+  {
+   "que": "MuMain/Data Webzen/assets ajenos/secretos",
+   "porque": "excluidos por regla"
+  },
+  {
+   "que": "capas personajes assets-medieval-v2-capas 78MB, piloto-shadow 73MB, correccion 63MB, monstruos-hibridos 134MB, piloto-items 16MB, evoluciones 17MB",
+   "porque": "binarios GLB grandes; conector texto tandas ~3MB = cientos de pushes; regenerables con scripts/docs/mockups ya en repo; piloto Muse rechazado, no aplicar como final"
+  },
+  {
+   "que": "audio/overlay-dripus 90MB",
+   "porque": "duplicado aplicable regenerable desde audio/scripts+musica+sfx+manifiesto incluidos"
+  },
+  {
+   "que": "videos propios (concepto 13MB y cliente)",
+   "porque": "no aplicables al juego; mockups ya en repo"
+  },
+  {
+   "que": "capturas/previews/hojas",
+   "porque": "no aplicables"
+  }
+ ]
+}

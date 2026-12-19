@@ -1,0 +1,2678 @@
+[
+ [
+  "mapas-8/DISENO-MAPAS.md",
+  7706,
+  "a1fb8c2d2f75931b8045060f9a57dffba27496c8d9f37a7e2d5d635eeacb94fe",
+  "texto"
+ ],
+ [
+  "mapas-8/PODA-A-8.md",
+  6591,
+  "3722d9245f9a04e622eebbe15e90439cf46e8be47b56253a504c81df4f2fd7f2",
+  "texto"
+ ],
+ [
+  "mapas-8/generar_mapas.py",
+  22532,
+  "1ac19ffdcfc68e4e098363d3fe4c7eb5a6b05f25adbd666d0f2885c9bded985f",
+  "texto"
+ ],
+ [
+  "mapas-8/hoja-contacto-minimapas.png",
+  541657,
+  "b8b78a16f9c1a6841c5a036e61f50dc512c0991ad74a527c9a8431480c8eb07c",
+  "b64 x1"
+ ],
+ [
+  "mapas-8/podar_a_8.py",
+  3961,
+  "f4eb1b9db0f3e27fcbbc698f2dc44487b3c88cdb5d18f41a9025623e9fdd952d",
+  "texto"
+ ],
+ [
+  "mapas-8/spawns.json",
+  18641,
+  "4134cd5e473d653f9386aa0133bafdbf65429d22c1903efacc3795cf9f28876d",
+  "texto"
+ ],
+ [
+  "mapas-8/verificar.py",
+  1884,
+  "59c2ebc02075a50afcc6e0f6793b8f6614be493b81cf9a8114541d3f662ff588",
+  "texto"
+ ],
+ [
+  "mapas-8/ARTE-FINAL-8-MAPAS.md",
+  3231,
+  "9caf7bb25930eedd3c11223a74fb344f5ae6276b666bdab1e8c8314f6715afc5",
+  "texto"
+ ],
+ [
+  "mapas-8/INTEGRACION-MAPAS.md",
+  6741,
+  "ba4b864c02d6c12347c3e1bc142e677886a6d4ce0df9d328a34a5dd8655b5dbd",
+  "texto"
+ ],
+ [
+  "mapas-8/ISLAS-ARREGLO.md",
+  2478,
+  "251d12873aabbd1808a345b2b6bbe1ba252af46ed3d12078afee3ac20d65f8d6",
+  "texto"
+ ],
+ [
+  "mapas-8/PLAZA-NOCTURNA.md",
+  2114,
+  "7b0fd0d97f019151af8f5fa2b425a863d114fb26d7408d7825e9e3f70581fa1c",
+  "texto"
+ ],
+ [
+  "mapas-8/arte_final_a.py",
+  46709,
+  "185592f44a4871d9d7d0116f40fa61e40d13ab58825cbf2d57a22790551e9808",
+  "texto"
+ ],
+ [
+  "mapas-8/arte_final_b.py",
+  56342,
+  "82993a5a2438cec8c425d66c58037b056b92dd96cdc2a473f9b03b439fc6f12c",
+  "texto"
+ ],
+ [
+  "mapas-8/arte_final_c.py",
+  46759,
+  "05b2829a6000b3e01aadda69eed0e60028e2552eef594e40b2dfead5f5c5a1ea",
+  "texto"
+ ],
+ [
+  "mapas-8/integrar_mapas.py",
+  28962,
+  "7faece8e683acf5240b3ebde28982d465ac863376b5a43356cf2355fb4b0027f",
+  "texto"
+ ],
+ [
+  "mapas-8/integrar_servidor.py",
+  9696,
+  "64982718c8ef8f03683193a8e0709a3f07832b349094fa9cbffb9f9c7048c98d",
+  "texto"
+ ],
+ [
+  "mapas-8/plaza_nocturna.py",
+  7734,
+  "a2123178036a457fb07d4339705b63a8763278dc1ee8414ff19ec5d5eb9c6ce0",
+  "texto"
+ ],
+ [
+  "mapas-8/01-valle-quests-capital/caminabilidad.png",
+  1522,
+  "aac2b7e336c4e3ec54bb9c7224535c23e301aeaa9ccf933b77351db4c5c28b8f",
+  "b64 x1"
+ ],
+ [
+  "mapas-8/01-valle-quests-capital/heightmap.png",
+  17000,
+  "970b702e4b720e9f41ba9f17448bc4db9d3ede3f3b2416afc07dd957f5162cb3",
+  "b64 x1"
+ ],
+ [
+  "mapas-8/01-valle-quests-capital/minimapa.png",
+  66605,
+  "29cf2c5323bae4c69725a4918f1315effeba924436df9f762d9bce45710ab82e",
+  "b64 x1"
+ ],
+ [
+  "mapas-8/02-cumbres-heladas/caminabilidad.png",
+  1958,
+  "1a235d04cbcb560067dbb60f48d89b1aa35d66a7dcbe0dec1f7f2181e94b358a",
+  "b64 x1"
+ ],
+ [
+  "mapas-8/02-cumbres-heladas/heightmap.png",
+  21594,
+  "3b5ea000945a2eb2bfe8d6f9c436f3997c0eb78b692eb36f18db4988d8c0316b",
+  "b64 x1"
+ ],
+ [
+  "mapas-8/02-cumbres-heladas/minimapa.png",
+  83675,
+  "4afbc4a0324729b5cca74d1dd2c6f74ea532310f3cb0777e6a5587c11b327f29",
+  "b64 x1"
+ ],
+ [
+  "mapas-8/03-ciudad-sumergida/caminabilidad.png",
+  1515,
+  "5563a479d3ce940133cbf7d7bc2739043a9ea5a6cb1cea026f93a39c81ee4247",
+  "b64 x1"
+ ],
+ [
+  "mapas-8/03-ciudad-sumergida/heightmap.png",
+  16701,
+  "715087b2e2f0454489ff76e580f52eecf5a49f3af24fe19f173908cc0722e130",
+  "b64 x1"
+ ],
+ [
+  "mapas-8/03-ciudad-sumergida/minimapa.png",
+  62481,
+  "a636eef3739819e76a896a84a26121cec1583c54d1524bf2873db4cf19ccefb9",
+  "b64 x1"
+ ],
+ [
+  "mapas-8/04-selva-oscura/caminabilidad.png",
+  1510,
+  "ca750d1fddd4a7b66e58cbb13cf8ad679068eb2501a75ecee3e17c499788f8ae",
+  "b64 x1"
+ ],
+ [
+  "mapas-8/04-selva-oscura/heightmap.png",
+  18392,
+  "22f2794a0687c45401a6cf4d7d18a96c2b2eb3e512fbfd94d8078f3cc470aac3",
+  "b64 x1"
+ ],
+ [
+  "mapas-8/04-selva-oscura/minimapa.png",
+  74066,
+  "89d09b9226093c4f648f2e706c59f383bae26c3312e3c8c8a5d70dc73c8a7ca5",
+  "b64 x1"
+ ],
+ [
+  "mapas-8/05-desierto-ceniza/caminabilidad.png",
+  1437,
+  "0da476f2be7eb7bd1ee32527967830b1e94f3634aaec7e43113180cef5f525b0",
+  "b64 x1"
+ ],
+ [
+  "mapas-8/05-desierto-ceniza/heightmap.png",
+  16358,
+  "9ffa8540eba6b1e4725a8bcb33b5bc65d6845a817c62918c52d7571b5618aaf8",
+  "b64 x1"
+ ],
+ [
+  "mapas-8/05-desierto-ceniza/minimapa.png",
+  70392,
+  "e4e47951caa9745650df924fd5ed4020429f80b5a76ebd2bc6fb8ebd43186441",
+  "b64 x1"
+ ],
+ [
+  "mapas-8/06-islas-del-cielo/caminabilidad.png",
+  2223,
+  "cc8d60a0bff039a5130aeef838b9c24d9e44c044a1f537cdd183138b5536bbbf",
+  "b64 x1"
+ ],
+ [
+  "mapas-8/06-islas-del-cielo/heightmap.png",
+  13582,
+  "2996e71cfc332773f6be680c32a1d8cffe8651fd33d2a20ce179f7e875535c34",
+  "b64 x1"
+ ],
+ [
+  "mapas-8/06-islas-del-cielo/minimapa.png",
+  54396,
+  "79180dbde6051f26aca9a02a453f7ae2671524d40557661dc5ca35433b6f1c56",
+  "b64 x1"
+ ],
+ [
+  "mapas-8/07-volcan-infernal/caminabilidad.png",
+  1569,
+  "1172d70c569a884eb67f4f1a1276902a08152ce295c8666c75b46387e0f3ee56",
+  "b64 x1"
+ ],
+ [
+  "mapas-8/07-volcan-infernal/heightmap.png",
+  15827,
+  "e7e14d256c67bc8f45757bb7956ec3fad37d51b162e4c4429b2e9848307101c2",
+  "b64 x1"
+ ],
+ [
+  "mapas-8/07-volcan-infernal/minimapa.png",
+  52696,
+  "1270ab225dbc0d16e9fc0057c4f9ceb87f19a8216d6e5823669bfa5e8a6dbd7f",
+  "b64 x1"
+ ],
+ [
+  "mapas-8/08-mazmorra-inframundo/caminabilidad.png",
+  1134,
+  "3bdfdbbe027c815e267a12ed3cd7d2eed935aca729fa3eb06a34bc939ee6c65e",
+  "b64 x1"
+ ],
+ [
+  "mapas-8/08-mazmorra-inframundo/heightmap.png",
+  10375,
+  "10fc0f687d9911caa133172652497569c1ac6221996633e91330a1f2f8e035cc",
+  "b64 x1"
+ ],
+ [
+  "mapas-8/08-mazmorra-inframundo/minimapa.png",
+  19209,
+  "dfb20decfd4e2cfba32a553dfb7bff2ff3385294252fd0acbcf34fcbaa84a224",
+  "b64 x1"
+ ],
+ [
+  "mapas-8/integracion/conectividad.json",
+  986,
+  "83c31ac9b4abb2245456ecf125c3b1753d0c377a2ae1a170a96d51b0191b31af",
+  "texto"
+ ],
+ [
+  "mapas-8/integracion/generar_gate_bmd.py",
+  2242,
+  "eb2bf230f58a2a54323d13642c106eb82468bac0dc13d801a680a626e4622a4f",
+  "texto"
+ ],
+ [
+  "mapas-8/integracion/integracion-resumen.json",
+  2611,
+  "6003801d5dfe9aad38bfa688b7df864390b278395b7d660c7826ccd912b79df0",
+  "texto"
+ ],
+ [
+  "mapas-8/integracion/integrar-servidor.sql",
+  1099732,
+  "56342030a64b995c14506fd135446d4fdeca9528eb369fa86b8c40c9f8351602",
+  "texto"
+ ],
+ [
+  "mapas-8/integracion/verificar_conectividad.py",
+  1880,
+  "fe373aeb49bd9be4e2671764b324c77a3988754a151414cb3b73e92a80a230b2",
+  "texto"
+ ],
+ [
+  "localizacion/renombrar_datos.py",
+  6716,
+  "fb8aea293a91266e9bb9a9ad547de9c7261e8d893736b634b38322e4a5da22b9",
+  "texto"
+ ],
+ [
+  "localizacion/preparar_overlay_resx.py",
+  2968,
+  "b2b4c4b3dacef7ae86f97af5c28e6fb2b8a93714b85e90d881c3b11ea132476d",
+  "texto"
+ ],
+ [
+  "localizacion/RENOMBRADO.md",
+  4877,
+  "f247819a3630a5e90e9a73f0852e35f7fb4d597445e3c8c90bcb83bbe34e49b1",
+  "texto"
+ ],
+ [
+  "localizacion/localizacion-overlay/Game.en.resx",
+  406727,
+  "3e8d0c3497b8b2465093f123670d489b1cf9d216181eca860bd015785ea84f40",
+  "texto"
+ ],
+ [
+  "localizacion/localizacion-overlay/Game.es.resx",
+  397426,
+  "7534482b7e8a23d829564367229b77141e79221eb3385ebb2e58c2e625fe9611",
+  "texto"
+ ],
+ [
+  "localizacion/localizacion-overlay/Dialog.en.resx",
+  37790,
+  "b2392fa43a44be43e74af409fc2e76eda978c8ab81de73655ba661618baee39c",
+  "texto"
+ ],
+ [
+  "localizacion/localizacion-overlay/Dialog.es.resx",
+  38788,
+  "352dcaef4c1bcf51fea0ca7f6bd4b2333611280bba933aff4652d0c95cac3da5",
+  "texto"
+ ],
+ [
+  "cliente-overlay/aplicar_identidad_v2.py",
+  1327,
+  "39ac9a6c17cca76f175ad82dac432abc16cc0c011e5f0df52334590e244eccea",
+  "texto"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/main_frame.rcss",
+  15375,
+  "b4c83cc99c084aaa86d959311e0066b37c181b4821f1f066b0bb638adb87b3f1",
+  "texto"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/mini_map.rcss",
+  6680,
+  "4de29a73243975f3e6c7c7394581d15606c026514164184ef087e3c7ce3ac570",
+  "texto"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/chat_log.rcss",
+  5960,
+  "12eb852ec9e9999a5e3447372887bef827ef56ed991daece87f5dcaef7fa9e91",
+  "texto"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/chat_input.rcss",
+  3769,
+  "51c5be5603f73d6a39343ac02a17b49b76a8d35d4471c6a5e36ee7bfe9886d8c",
+  "texto"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/login.rml",
+  4588,
+  "6cd0bab1455094d2f64c56f291e1831b75048fea63933fd8f0faf54c6d5bc7ea",
+  "texto"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/char_sel_main.rcss",
+  5625,
+  "33499f6ec13e6aad80066dc580863cbd6c0c3bce56ab319dd07207e33f6ca7e5",
+  "texto"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/char_sel_main.rml",
+  2665,
+  "00813382feac99a30e2464f6f218084d149bc87337b714b2aede78fc010cba3d",
+  "texto"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/theme.ini",
+  317,
+  "6cbd915f37f4be9009cdb24a9aeafd8d2adfd821cd91e55a1fcaf771a1e8edb6",
+  "texto"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/tokens.ini",
+  1970,
+  "98ddf94e2aee6433598c5317cf84b1643045a06ee364753c6145bd56efea80e5",
+  "texto"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/workspace.rcss",
+  5018,
+  "ac1618d73fdb2e993a4e069a79d18921f5730a3639c3b05ba4ed5da7114f8ff8",
+  "texto"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/login.rcss",
+  11995,
+  "ca92d56d38ca7ab48994662a604359c75de1f6da462e45d0c7f9a7f7df427826",
+  "texto"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/README.md",
+  4593,
+  "9cf20cc3704b3119fdb1925f82a5564590c5e48f9aa41c024695549c7d568af3",
+  "texto"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/login_scene.rml",
+  1924,
+  "8af0e34ab9a4595a3c4f35b94ba15caff809cfd618f8984392a47035f3659bce",
+  "texto"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/server_select.rcss",
+  8398,
+  "68bf7a91d00e1a19270b7f1a7634aeb35d4638a13a47c1f6aceb9ae83547d686",
+  "texto"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/login_scene.rcss",
+  700,
+  "a61f5ca78cea90478bde0bc8735d7c73e7e9f819eac4c3c13916787313b927e6",
+  "texto"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/login_main.rcss",
+  337,
+  "d568669ba8576450c573c3b174d661afc734e6f0010e14f343a0c108c8faf729",
+  "texto"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/server_select.rml",
+  3769,
+  "d3e60e4de0cb88b3488b50fb293d6a6d71a7da4e6bec2eef61546cab1ff824f3",
+  "texto"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/art/generar_arte.py",
+  7689,
+  "3be15c7ba516b1250000e9bddbed07e0a9b3808a85ee5a38aa7484449ae31caa",
+  "texto"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/art/bg-login.OZT",
+  2359344,
+  "36527537ad12651a29c73ee0a9e0d0b5af7d8a3aea42368c980b05068c401d0e",
+  "b64 x2"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/art/bg-login.png",
+  1260706,
+  "28429b9a07aa9296810f554ede022bf95fd31f9e025e95ac13d776ed8e83c89c",
+  "b64 x1"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/art/bg-seleccion.OZT",
+  2359344,
+  "36527537ad12651a29c73ee0a9e0d0b5af7d8a3aea42368c980b05068c401d0e",
+  "b64 x2"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/art/bg-seleccion.png",
+  1260706,
+  "28429b9a07aa9296810f554ede022bf95fd31f9e025e95ac13d776ed8e83c89c",
+  "b64 x1"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/art/logo-dripus.OZT",
+  1033648,
+  "f4628586f489b90458d890f9a9dd3dcb3a85fadcb6042e6525110bd9c6598695",
+  "b64 x1"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/art/logo-dripus.png",
+  341698,
+  "16efde3bba6eb48b4428097576989ece99ceaa4215ce1e2f1684483fc232899e",
+  "b64 x1"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/art/panel-frame.OZT",
+  1048624,
+  "75bbe39abdf8d26b3976e9e09ce8d2209e0bc1f93504e66d2b8298251ea7efc9",
+  "b64 x1"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/art/panel-frame.png",
+  232294,
+  "11456aa39239a0bff12efc3074d1001a17cdb13076a17e88eb0eff07d17b7ef0",
+  "b64 x1"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/art/btn-entrar.OZT",
+  147504,
+  "fcecaafa3e664159552b862257bfbf800c503b1a2334a8e286f276bb0e02be80",
+  "b64 x1"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/art/btn-entrar.png",
+  51123,
+  "216117ed4db381f1b94847dbfc13c0d1eeaf7352a8b3842d27ec26ebc131801d",
+  "b64 x1"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/art/orb-frame.OZT",
+  262192,
+  "c284cd5760c118a17a8dc3838142c1a52a54451c336f42ec820c22ab912dc0f5",
+  "b64 x1"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/art/orb-frame.png",
+  4664,
+  "cc931192f79b609a0e4b4db45a6864e0e7c6828e524f426bc58b4f2419c67cdc",
+  "b64 x1"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/art/marco-seleccion.OZT",
+  2359344,
+  "53502af9a7e4098abc2c094dc45bea36638aadbba62081d258eedbbce151dbc0",
+  "b64 x2"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/art/marco-seleccion.png",
+  5037,
+  "7834eea4735db6e04cb02a540834a91ec588e22113b688122efc307f0f06d261",
+  "b64 x1"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/art/emblema-gota.OZT",
+  1048624,
+  "54e2d1912c87dcdf4bfe0653cbb294b0be863de4766be02ef7710596112e6656",
+  "b64 x1"
+ ],
+ [
+  "cliente-overlay/tema-interfaz-dripus/art/emblema-gota.png",
+  269806,
+  "7dae1e086491da4ccf42b9a54dd6b6702a85554b36bc1b5cc67b13b1c75339e3",
+  "b64 x1"
+ ],
+ [
+  "cliente-overlay/fase2-gltf/scripts/adapt_glb.py",
+  11680,
+  "933601604f71ddeb9f4be5a48ff00cf96fe64d7d6b8f711e316ad8cabbf4ca35",
+  "texto"
+ ],
+ [
+  "cliente-overlay/fase2-gltf/scripts/bmd.py",
+  2027,
+  "33965cd9cdcb849de1d132e8d1947b17d41ba2c07af72b3c4a2836cec7a82dfc",
+  "texto"
+ ],
+ [
+  "cliente-overlay/fase2-gltf/scripts/ctrl.py",
+  443,
+  "972fc654cd5fc1fccbbaaa694ded2d55da6ec03b2c13f4983f5df034e48952db",
+  "texto"
+ ],
+ [
+  "cliente-overlay/fase2-gltf/scripts/validar_glb.py",
+  2079,
+  "70b5cc8887eae56574a496884ac055f437ae9b422da7fd2f9e54f331f8ecadc5",
+  "texto"
+ ],
+ [
+  "cliente-overlay/fase2-gltf/overlay/Data/Models/ModelFiles.json",
+  399,
+  "b61417bf60b35e5f724bc3674db77b5acdba2b755ecb57d9c095f1a2a86fd626",
+  "texto"
+ ],
+ [
+  "cliente-overlay/fase2-gltf/overlay/Data/Monster/GolemPiedraDripus.glb",
+  261136,
+  "1a5e648e027e39b2978c7e9f31d5ab0a05ca13c15aa6f49658a0f5e3e734d542",
+  "b64 x1"
+ ],
+ [
+  "audio/README.md",
+  5890,
+  "540317ca743e727e8ffb82f0cec90c5f9ac426e26260be83512547e869ad5960",
+  "texto"
+ ],
+ [
+  "audio/REEMPLAZO-AUDIO.md",
+  9289,
+  "dc19562ac03fb71ffb5f820a0e84d99f50ecfb2e3c658045d52b1decf889de41",
+  "texto"
+ ],
+ [
+  "audio/manifiesto-reemplazo.json",
+  153435,
+  "58a974c3d7ab753e57f66a5a05d92037a353a95059e4914f7bb3ef496d986926",
+  "texto"
+ ],
+ [
+  "audio/musica/tema-ingreso.mp3",
+  1281506,
+  "cb1c14e191a268b9018f37252a76ed39764f3d9d2a7ffd15144ca365b4ae6095",
+  "b64 x1"
+ ],
+ [
+  "audio/musica/tema-plaza.mp3",
+  1201885,
+  "0b85a45e3d333b77d99e4bcc784487d9f868e124ddc9f27e4f0ae67768ef0aab",
+  "b64 x1"
+ ],
+ [
+  "audio/scripts/generar_audio.py",
+  17861,
+  "2788ad702ef2e843acad7ff4607ee45bcf0a7509acd7088c6c876677e0e86754",
+  "texto"
+ ],
+ [
+  "audio/scripts/generar_reemplazo.py",
+  36935,
+  "7eb0753f365690daac34bdc31329b447c13edd5b6e5b686aba69294e6b4f557e",
+  "texto"
+ ],
+ [
+  "audio/scripts/instalar_reemplazo.sh",
+  1181,
+  "7e5ef9c28be864f23a0bcc3c308514f30bc61c0ec5e509cafc6f1246cd8e5fa5",
+  "texto"
+ ],
+ [
+  "audio/scripts/verificar_reemplazo.py",
+  3164,
+  "381f85e81f805bb7ef47e888b0934935be5bc364dd6245239920ccef492af291",
+  "texto"
+ ],
+ [
+  "audio/sfx/abrir-ventana-inventario.wav",
+  158804,
+  "9eefa74d06366005011c4fc3400e1464e5470c15093d6d64635e2189e431d7bc",
+  "b64 x1"
+ ],
+ [
+  "audio/sfx/aleteo-alas.wav",
+  282284,
+  "9673040ee352c59a08ec89c4b9161a1cdcdec137c463ae3487a6d911488f2b9e",
+  "b64 x1"
+ ],
+ [
+  "audio/sfx/beber-pocion.wav",
+  282284,
+  "aa66d7f40ecab57d6031e945f2315ef85a312eb95159ba806398b96a60b660a6",
+  "b64 x1"
+ ],
+ [
+  "audio/sfx/clic-interfaz.wav",
+  21212,
+  "2e8c986c32b81b492e912f05220175d3caf23711545e63aa418fa7503d46c4db",
+  "b64 x1"
+ ],
+ [
+  "audio/sfx/desenvainar-espada.wav",
+  211724,
+  "f4fe97d65fb5a1326147592395842499c4d78f28c554654fcfc9be8528549f5c",
+  "b64 x1"
+ ],
+ [
+  "audio/sfx/entrar-confirmar.wav",
+  247000,
+  "f5476c205835caf9c4bd09a9c103e72f3feec2885c6d7c915625dd48a53445e9",
+  "b64 x1"
+ ],
+ [
+  "audio/sfx/fragua-loop.wav",
+  705644,
+  "4952631f00dd0ff6f5f24570e9f55d5173c03f0986a92d4c0d49266a6ae99b1f",
+  "b64 x1"
+ ],
+ [
+  "audio/sfx/fuente-loop.wav",
+  705644,
+  "d09a654bd0c29cc4d72858b545053bb59dcba9a836744bd51c4f3867aef9c0ca",
+  "b64 x1"
+ ],
+ [
+  "audio/sfx/moneda-oro.wav",
+  176444,
+  "10fec764cb3007224b64a03a87a0c9c1836a4f152eee29f283809c87258e4a69",
+  "b64 x1"
+ ],
+ [
+  "audio/sfx/pasos-piedra.wav",
+  423404,
+  "1c9461e5f74a7df85427bb3be6e23481a5e36bc0e022040dc108cb1ae722ac33",
+  "b64 x1"
+ ],
+ [
+  "audio/sfx/seleccionar-personaje.wav",
+  317564,
+  "bc2f397dc26f346600389382fae380e3540c6db25898108816aab439f5259569",
+  "b64 x1"
+ ],
+ [
+  "audio/sfx/subir-nivel-evolucion.wav",
+  564524,
+  "4e324b5fc4a668edb3485a0d626b7095afc07531d926a29455753a2e356f494b",
+  "b64 x1"
+ ],
+ [
+  "items/CATALOGO-ITEMS.md",
+  11829,
+  "3d5adeca80c74a22b470829e19b98b9bcdcacb088a4c0959b7487798e9d6948f",
+  "texto"
+ ],
+ [
+  "items/hoja-contacto-armas-3d.png",
+  208432,
+  "e4f61f5ae8fc0b1899a2b4f2b06f16d2764c33458f804f7feda423d757ec0066",
+  "b64 x1"
+ ],
+ [
+  "items/hoja-contacto-iconos.png",
+  644671,
+  "48075fac524cd44e72f894bc1463cf112f921555850e25ea0bcdc3ef345fed96",
+  "b64 x1"
+ ],
+ [
+  "items/manifest.json",
+  64219,
+  "f2353003b61df4cae15596b5e2ce04c7b5aaf31fcaa4beced07414c117a5da21",
+  "texto"
+ ],
+ [
+  "items/iconos/amuleto_luna.png",
+  13139,
+  "9e441dc573afbe3cfc66c27ca0ce323e66ad2ec04cd02564e00a05d1eb2318ab",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/amuleto_sangre.png",
+  13727,
+  "d73064416ebaabc9b8c936edcb104c9faf95f21dc2938d64d9fa447eece6790c",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/anillo_fuego.png",
+  14818,
+  "8574944323a56465fcfdf68727382d375a1b2112be68aa1bf5438b0821951fb9",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/anillo_hielo.png",
+  14609,
+  "fe4872449edc015fe13608c218cdd5e6f9a026941106a8079a86a79234229c90",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/antidoto.png",
+  15021,
+  "7f15e86d7c989889c149e2b3b65709aa39d9f5bc9ad36f2801a7d7dc7a73c04a",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/bruja_alas_t1.png",
+  15377,
+  "8cadd682d20a9f18f4abbab07b1a07d0b9a4aded8a1aa6a5bc3a084a58a52b4e",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/bruja_alas_t2.png",
+  18928,
+  "c0e4b1fa70098608eef6689be34c44ae63c4045705fa6efd70426adf8410f206",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/bruja_alas_t3.png",
+  44247,
+  "a5c3672dd11d4c2dd142676145db80af5d1b0a6f6a71b910001aef9a3269ac9e",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/bruja_arma_t1.png",
+  13011,
+  "398bc07a93f6c82c2063ce4699f7288f2492ecf9d2a74384a30b49a9e6d66984",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/bruja_arma_t2.png",
+  13697,
+  "c7b189450023a165fb6e0359740f53e4aa7bfe1ebe1495dda6c46b416f41f796",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/bruja_arma_t3.png",
+  39574,
+  "5eed245b382aaccc618b19c520ed0b76a5db4fc345193502ef1ea20bafdf84c0",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/bruja_botas_t1.png",
+  5228,
+  "346bc4a0eaca75a9cd91286d8a0c6faa57b5c7a39f4401101dbc383ef8bb3e8b",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/bruja_botas_t2.png",
+  5280,
+  "baf939f1906dfca6b9745c1fb9ca102c5544d72025385958b693fb8160736921",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/bruja_botas_t3.png",
+  24242,
+  "94cc8d162d38c03bf99f3dbf4ab26797cf838c0462ab8ce153f35b36e940933c",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/bruja_casco_t1.png",
+  8621,
+  "ce3a2244e32f8769890adb01dc617e2773438e6c4cedacec8e90517cde2a65a7",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/bruja_casco_t2.png",
+  8705,
+  "79eec73a690a4c18ae6beadc61af670489c981bffdd124ccca16e05d0bc937e6",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/bruja_casco_t3.png",
+  29664,
+  "22a16e837c6cda44750ad1bcfa09a1dd341a91716286cb9267b4e48815bc5c95",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/bruja_guantes_t1.png",
+  6329,
+  "5e7e6f7e7b9c33747f475fd63343df481f468e2229d10c89dd75aa18a4024ebf",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/bruja_guantes_t2.png",
+  6361,
+  "a1e13daeb933b429653ced0a5f8d3a2a2273de9df1a1518dc43766c3b4bfa8a0",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/bruja_guantes_t3.png",
+  25872,
+  "2667a5997552c3e6d25f5ae29bb13da44c7c3c3faef256e924c837ba11a2d690",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/bruja_pantalon_t1.png",
+  9958,
+  "27ca421f9b4c2bbcfab8161d458a9ecc6452b9868f9b91f90b9fe255a29bfd4f",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/bruja_pantalon_t2.png",
+  10049,
+  "4f74ded8d72113f447322115dee0d092080ba623d2bf17852ad76bc81e44527d",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/bruja_pantalon_t3.png",
+  28382,
+  "8c2e7282c6c66b7362b5ba734a37c569758156697f9d83094859e5f882c0d29e",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/bruja_pecho_t1.png",
+  14675,
+  "d93aaa628a2b91bc56a4664ac2ab1eeca4d772a961be9bc8d4d117b86957c157",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/bruja_pecho_t2.png",
+  14772,
+  "7d2704f7d03b572126b10bea593dcdb6cb3de344cadca08a99db539442cfbd55",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/bruja_pecho_t3.png",
+  31298,
+  "c1ab3de29693cb8f3280f5f618be3a9f3f8f95c5a9df5e7239eec5784996ba23",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_hielo_alas_t1.png",
+  17148,
+  "b7da81163289bde6940dceaf8737ab825889b26c0bedbc0c85e86adf81abdafc",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_hielo_alas_t2.png",
+  21448,
+  "3fd2176ff360b04fc3f0caf7a6b5f2bde9e8300044340b8bd0dcb2ad7292cf31",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_hielo_alas_t3.png",
+  47252,
+  "14522a21107dd438cc8e6ff8267022690ed2ec702934f327e4c449f35252490b",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_hielo_arma_t1.png",
+  12742,
+  "2a1fab4cf4d1385bd951dd2c9d0e9fe9cd9dbf61ec9ad329b5e8a933eedcc14f",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_hielo_arma_t2.png",
+  13570,
+  "7b0001bbf266b540296cc10397e8c3c49198edf46b22294316905d406c025551",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_hielo_arma_t3.png",
+  36940,
+  "c6683a7a328e8f9a28135e8df82ab3fe44689c917bbec4b11780d51252b6bfe8",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_hielo_botas_t1.png",
+  5200,
+  "a426432a7430a2af44ce9f095e59bb2e164dc16220f103d1f1798fb1e79bc0d0",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_hielo_botas_t2.png",
+  5248,
+  "043c5de11f1f2acc4a59b643f5429528ed3e183a181c30359d9acfce7e70ed62",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_hielo_botas_t3.png",
+  24332,
+  "603175e7ec98482b543a08198c782d19ca26385ee60a45d6d4cfae0372b8508c",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_hielo_casco_t1.png",
+  8715,
+  "f26a0337cafe6b4c9f8fc0d217a648655811a6c63cf4038195fa27b43fd58fd1",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_hielo_casco_t2.png",
+  8794,
+  "29dea45150245127299d658b2b93fa195cc204c93dca9fdd1775ab70c4733046",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_hielo_casco_t3.png",
+  30279,
+  "b244649265d8f07aca7ac4f335473ca411f9e9d5e6d567040f3ef8906cb189fe",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_hielo_escudo_t1.png",
+  14996,
+  "c3db388a78623affdc45c8909a9037354ca49ba4bd015f899fedc79572b7d5e8",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_hielo_escudo_t2.png",
+  15084,
+  "cb0ce94e55ff8dc119f9f01c6d1f790bac5d24d13950ccd4fd12f01d1766e89b",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_hielo_escudo_t3.png",
+  35224,
+  "d260092ea1c2656fe842dc1cf691a2ac251c864585abf95fffc0446de5504d7f",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_hielo_guantes_t1.png",
+  6281,
+  "8496d4f5640784c7bd4fb9f0ba3bb92af7d3246ac50e94669406194f9302b863",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_hielo_guantes_t2.png",
+  6260,
+  "75357f1dd0d2adb9daa31e7185862b5a63a030f9df01da2a78632a17da7bae71",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_hielo_guantes_t3.png",
+  26008,
+  "95d2c80d4260b7ade181880768702d9c060c0236b0b07d6674f1d9a8fb88450f",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_hielo_pantalon_t1.png",
+  9467,
+  "b8865126fe6382139446bb6a6ee5e8b46e856efd5d4f001f082ec07570510ef6",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_hielo_pantalon_t2.png",
+  9575,
+  "c19e4a807059a3f5a9047b0d2e5e27a00a32247b736e7ac95683af790dccb33f",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_hielo_pantalon_t3.png",
+  28222,
+  "af1de5cd8f40e8e32bd2f473c55b5f8a948a95a09cb3d35da5d5f9de3b02a47e",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_hielo_pecho_t1.png",
+  14519,
+  "732d5ae7d4cf4b1747b9bf784124185f97334bb019274b1751eaf12ad76a84b3",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_hielo_pecho_t2.png",
+  14623,
+  "e0e6f834fdccd8c6aad08bb3fe71731ac37c21bd5bd24f9eb8af2eff400c0b8e",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_hielo_pecho_t3.png",
+  31399,
+  "a499298222c580ce5be5d9e90856468b11fa61fdc23d0da287dc4a9c4c140549",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_oscuro_alas_t1.png",
+  14656,
+  "2965736be3b1751dc44350008dca3af53b8f1f5be7f95808d0aad5e8a2a93458",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_oscuro_alas_t2.png",
+  18281,
+  "8d7fb756702eee5856d80530b40c654aeea87042c4d51507b16dbfad7604b368",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_oscuro_alas_t3.png",
+  36192,
+  "ecbeb428b1772d4652e55abebc5a1adc41377676b6fefe0656fbf53c02109a1f",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_oscuro_arma_t1.png",
+  9912,
+  "d98ee95f03bb19f7334653e07f3b2d6167591560aa1386a16d0b251d90f26cfb",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_oscuro_arma_t2.png",
+  9933,
+  "276e2934e45f97e9b2416a188a0b3ecaddac373982ace2535f7aff323e746063",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_oscuro_arma_t3.png",
+  25791,
+  "941dad9c69a8387e4ebae347e259416e47bdf13a874c87e5e382df94359d45cd",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_oscuro_botas_t1.png",
+  5063,
+  "501a7d22bddd63ad793ae28c85e0409f51fdf38ce120ecdce4f6820f49f095a2",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_oscuro_botas_t2.png",
+  5137,
+  "16bc79a35f970ad9d3facea52166cac06bf339d4a3809501aa2f29aec5aff598",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_oscuro_botas_t3.png",
+  18885,
+  "269f60add348292eace7a6357baea664b72d1ca77e20759f2fed5b1457db821b",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_oscuro_casco_t1.png",
+  8344,
+  "2597ad37abd41853d85fa1fdc798fe33bce2b1471d41fd0027aeba18f52415c0",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_oscuro_casco_t2.png",
+  8423,
+  "1c81b18fc92a9909caa746821c2544e99be82c0431416170ccf271c3af3731cb",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_oscuro_casco_t3.png",
+  23780,
+  "3715837dfb2449b67d1af9496864ea3bb6e6387f52a29ac420a21d09ed1ca418",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_oscuro_escudo_t1.png",
+  15924,
+  "f62898b154c04accbfb033c028d08bfffb649cc4e29d371f8095a746baf7f196",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_oscuro_escudo_t2.png",
+  16001,
+  "ced0399a6d11a015293937a3fe74ef28a2d2b520ee0deefd039c74b28d2fd75b",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_oscuro_escudo_t3.png",
+  30362,
+  "01a4479e10a04df00ca93787d569302d27b76351ed1f9b3c1f31826b3c76f4c9",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_oscuro_guantes_t1.png",
+  6141,
+  "ac5ea313718fe0797dacf78ee71f94bc6ea08f78c6636b516dccb2e01448a327",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_oscuro_guantes_t2.png",
+  6167,
+  "fc8b142aab9a63af053febeebac609d3478bf93b0d1df770df758ccddb8c8967",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_oscuro_guantes_t3.png",
+  19671,
+  "094d9755785e315fd29778b4f027fe9fc1feadbbe5c449b849f6eecc17ebd954",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_oscuro_pantalon_t1.png",
+  9203,
+  "e7760a4815c9bb11d79d5be6c22d361bbeaecf39dfd98d1fabebe03681278318",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_oscuro_pantalon_t2.png",
+  9296,
+  "f597547bb0586a07003795a515b93b3751a0401e4853900ca9fc92d2a161fc66",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_oscuro_pantalon_t3.png",
+  21836,
+  "dc5eb21ae1a2671bb630c5f71b1cea05d89fc6fe35d506e0dbe2c01d5841ef77",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_oscuro_pecho_t1.png",
+  14271,
+  "4b3f1814fc05932e8516c91c55c6e6e73ece2af0e95cda642c5dd01235d637ac",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_oscuro_pecho_t2.png",
+  14370,
+  "ab1e9c2d1ad8eccff4ae1bcec33f35840b5cf32c2f127d28c042d8be5f4fed4a",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballero_oscuro_pecho_t3.png",
+  25989,
+  "0d147e5ef6cb94d13aa7dcd60ff1159b5325cc46e9e8e7167c95715f16a9827f",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/caballo_guerra.png",
+  28549,
+  "d7d780b621ef26182fd6ceda4e2cb78ecee52fdc4bfae16a8ca9fb534dfcf382",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/corazon_boss.png",
+  11275,
+  "498f291c16e2a3fff491997a42a1a0836fcaad803ee18e5ee847965e7515052f",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/cuervo_bruja.png",
+  28997,
+  "ec0cbb2585215afec4f99197924a06ad888d0a4afa8b330078d9ff6578896e5d",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/elfa_alas_t1.png",
+  17277,
+  "24aea456fe24a64023cc75d595c37441799b7098cce384df49af16ae0d0c29fc",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/elfa_alas_t2.png",
+  21475,
+  "b4eba8deb5b86d84371fd9f2eb9182813e60cf57b44a033b6a827ce1cacb0955",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/elfa_alas_t3.png",
+  45084,
+  "73c157b565160d1406ff7a3a5a6921ec783615a450bb2d3f0c9d66d6b21ed3fe",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/elfa_arma_t1.png",
+  13311,
+  "418fcce2da84e22f8f923e97c131cabe57aa8752917959bc152920208fc696fa",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/elfa_arma_t2.png",
+  13834,
+  "10102b6bc820240c5e3882cacae24001c09967a79eb44eebdfb366000030d9d3",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/elfa_arma_t3.png",
+  36922,
+  "5151bd8e81933f9a816ff8ad972d4c0c9979ef0aec8f253da0ff6c96b0e604d9",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/elfa_botas_t1.png",
+  5224,
+  "90d154701ddc25583057a0cb0dda2948866eca1ba5d097b01fe382d32b98345d",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/elfa_botas_t2.png",
+  5280,
+  "123be0d1c8d139b61c6500046470113f73538a4aa23cf86db1302f381980b19b",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/elfa_botas_t3.png",
+  22413,
+  "5bc8cf709e9920b66e4437e52a2c29c60a75ec918edbefe278c81ff467a2df7a",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/elfa_casco_t1.png",
+  8913,
+  "4ca2dcb758c7814643edc25285986c67514d21b8b11550067bfe3a6b27641e98",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/elfa_casco_t2.png",
+  8968,
+  "3d440105d2c33721d14d4df2a5fd5e4f094a36ff560759368a6595a1fcdd4503",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/elfa_casco_t3.png",
+  28248,
+  "840ffe5659c4a24f4c05b8b7efcf1ebf72e9ff1ba978e8145780d90d01aa64e0",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/elfa_guantes_t1.png",
+  6443,
+  "6b4d3771d24a51c10ebc0cfca7eb1755c22135c46c812788376fe9ee861ac532",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/elfa_guantes_t2.png",
+  6318,
+  "6c015c01c1d88031ff9c7e21eba706e1538d404eed26712807bc9f9898c61eaf",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/elfa_guantes_t3.png",
+  24250,
+  "81a5ad40021803eb68bdcc13636117259d2149df805235080a56a3d321470ffc",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/elfa_pantalon_t1.png",
+  9764,
+  "6670688c0dd69ae05081b2da91d5beb621f75853e0a7cb1227f01a2a6af1d2b1",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/elfa_pantalon_t2.png",
+  9856,
+  "8fcb16058396af31a4733b649a20c4b51880fcb9a1cec796284099dac49ecf2a",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/elfa_pantalon_t3.png",
+  26219,
+  "c3df272b8da782f2e820edd81909dc5a0b7f79d5b3cae5a8311736b114207c4f",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/elfa_pecho_t1.png",
+  14832,
+  "7953c17f5b1a95a1ae7aa9ebb0d3e10896f64695836f013af80903118bfe722f",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/elfa_pecho_t2.png",
+  14921,
+  "1e6d9bcd89a5248dc72e7526863f4b928b90506eac1d91e25f12e56de40ccdf8",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/elfa_pecho_t3.png",
+  29781,
+  "ca363dc68479098f579928fbae3575dd806c7957fc46fc237ac076baa2b70468",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/elixir_furia.png",
+  14941,
+  "8d05baa22184a2b18b532aa89c0c6da00e3a83ce6e775c76b1b4c37830b8401a",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/escudo_vikingo.png",
+  14858,
+  "21eccf6b2d316e55682869cce4d313e5893b2a70d62bab9439e8128db8e8fa97",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/flechas.png",
+  5788,
+  "8be40f0074ade92fce4cae1f32f35db8a12a2e840673e250d8c8a27321862724",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/fragmento_ala.png",
+  11083,
+  "1b5e81d6c8787ed7e90dd5fd510586d6fb507e3adad2f6f4832c0ec2e5663555",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/joya_alma.png",
+  35269,
+  "1472ff8321e90a2649d19870fcc692b64069d14c76beb942995fb13f4677efbb",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/joya_bendicion.png",
+  34925,
+  "161f4025e7f4ceb880ef5190e0a13127bf51329b9dbd62fb95cd61898207b28a",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/joya_caos.png",
+  34538,
+  "0f85cea86f6ac6b6ea258bf7c151540e21e5d208445699a1041c19f9e02eae33",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/joya_creacion.png",
+  35199,
+  "cd6b053d2c21381417004098aba71b55f349739acd125fbd30cfa2c8355a84a6",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/joya_guardian.png",
+  35493,
+  "9152e42446f06bb4b729c30fb3a793a4ec51c88191dd49979346af18b96c8951",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/joya_vida.png",
+  35483,
+  "d9d758955301af0d03df54bb9d27fa8b2b8fde752742e87f4f54c09c8af28a54",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/lobo_vikingo.png",
+  31744,
+  "88adb2e44bff074a08166834c7348ef2f089a1638511b2565e75e7d192f58af9",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/mago_oscuro_alas_t1.png",
+  14859,
+  "57a1e254049e5a4db9aa8ce666d83c0962cef55f3c15f46a591fa685545bde4f",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/mago_oscuro_alas_t2.png",
+  18317,
+  "e1d6a0812e6407949dc8fcfba61e5e4186a0fd945636f2553ce74ec5588b93ed",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/mago_oscuro_alas_t3.png",
+  42630,
+  "532d194b8eff5bcd3c5c46843d82c65f684624b6da3c613b8fabcd942a6d1f2d",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/mago_oscuro_arma_t1.png",
+  9959,
+  "4f05b9b3058e937321ca1f4e0d69595ced7ca78288f7811df7988b2e29917f4f",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/mago_oscuro_arma_t2.png",
+  10739,
+  "e08ca61945f48fe30ac2cf7c2992b7361bd2929e61804ae8ee20158c45a5153f",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/mago_oscuro_arma_t3.png",
+  35648,
+  "4973a2c58beca7eafb7e70aca7dd3782617d23c9fe749e6f35903f3b731d0c05",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/mago_oscuro_botas_t1.png",
+  5189,
+  "0c5e8e55cc6aba05002a318720e43ea4d8acbdfd58b03f0b65ba94d85a3162ff",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/mago_oscuro_botas_t2.png",
+  5239,
+  "3b93ede449875a860b4ce85839ce0c52219b1f907b99cea433f4a9ec60a7c78f",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/mago_oscuro_botas_t3.png",
+  22926,
+  "f1dbe3975282b7a5e21abb2c44d917c4ac38294b07bf4d60b01a71f5611ca67e",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/mago_oscuro_casco_t1.png",
+  8518,
+  "ce4d6a4de8ed2b4a16e2274bbc493b2b85e72827170105b854fb8fa7107d1be1",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/mago_oscuro_casco_t2.png",
+  8594,
+  "c15a9ad3c65c0b32bf0b8dcb6ffbc14fb635096414cc76fd97e07930baea1d7c",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/mago_oscuro_casco_t3.png",
+  28399,
+  "0290179cbe9aef40935dbbd6136f4b56d058ed2c8983f0e1df9c7a59766c7f1e",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/mago_oscuro_guantes_t1.png",
+  6244,
+  "06a1d59ae16370d942a4bf6a39e771e7e1b666c07e02fa744bf391caf08c8cea",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/mago_oscuro_guantes_t2.png",
+  6292,
+  "33796841d8566dde50c672f588beb9b4498d52bb03de9e15d7318fa02eb289f6",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/mago_oscuro_guantes_t3.png",
+  24565,
+  "3e88d10108f3adbf688f33f396b687e6d65f80ac445b8a00ca98cbcec42949f4",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/mago_oscuro_pantalon_t1.png",
+  9896,
+  "d7e660e4c29827c8445f1bdecc1df99ee687a95f64395b7cae882ba19b2c4832",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/mago_oscuro_pantalon_t2.png",
+  9990,
+  "7f95fcdc72e620751cba1ee32a74b4edbdc5ed7a4265109b4b2f8b733e9eb15b",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/mago_oscuro_pantalon_t3.png",
+  27252,
+  "e973721c8ef08b70a3ff9aaf55b01603d4ae1a67aa82f322e90da53e61ce6466",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/mago_oscuro_pecho_t1.png",
+  14487,
+  "c36beeaae07a9b5bb60aaa240f4f8b269c3681cc353bd1f47c8149ec44b339a9",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/mago_oscuro_pecho_t2.png",
+  14582,
+  "11b67e4b7cdf5348e13d930c3b14ef875ea868449c6e87ecee3da84c009e3d02",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/mago_oscuro_pecho_t3.png",
+  30171,
+  "97da298e6ce5cc974410d4c4deeae0932fa97761393f33293ff2032824f69a54",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/moneda_oro.png",
+  18787,
+  "acf7c448a828dc9254a88168f9cc19ef36054ee2844f12cf4c8f0f04920f8e1c",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/orco_alas_t1.png",
+  15303,
+  "8414df61b097c765b928716bc3822740b64ead5883caf56633d0110890f87188",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/orco_alas_t2.png",
+  18841,
+  "38d490d9a92b6ab313c3e0f8255a5e37e6cb355a49f49732b3519a828b0d0407",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/orco_alas_t3.png",
+  40992,
+  "40c4be5cd9bea75c52432f8f86656339a39a08828c47d65ce3abbfb7a648efb7",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/orco_arma_t1.png",
+  10612,
+  "05acd4909283b13e5f710503d5e7a1c47bf1578d7a0749e3403106db0ae61687",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/orco_arma_t2.png",
+  10676,
+  "97e1a277547276dcf986b967e2a380e59c70f7b55eeecd64ce9621fd5d1e0577",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/orco_arma_t3.png",
+  31209,
+  "09e3a5a7d9b7d29bd30aff5b6d9db772a04c642242895aad3573d3dfabcc39bb",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/orco_botas_t1.png",
+  5037,
+  "6682e0a7afd83b52dc452403b1f800bdc169a1e0131f314325bd261688ac6170",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/orco_botas_t2.png",
+  5082,
+  "4d1fcb6a6cd8df2009a0c76faf260b7eae1787f0fc5306a1b6fcea7e60e2288a",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/orco_botas_t3.png",
+  22005,
+  "85f97eb8d8004bf259cef6a6955f466f6a127aec9e3c07992260c2cb8ed9eeca",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/orco_casco_t1.png",
+  7748,
+  "9f29b3b68ee0c5545713fce208387d36ab2cb98ed6e89b4f8cee0064df386cca",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/orco_casco_t2.png",
+  7838,
+  "db6b1fdb4690b923994316be306d08f13393e904fa0063502bdc80d239c516c7",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/orco_casco_t3.png",
+  26575,
+  "8dd81f7c56ee57d4ef5d426383757c2f125c51c6a5cbee0d0ba53c7d0f395e9e",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/orco_guantes_t1.png",
+  5869,
+  "fb4b5691ae6ae5f89ea61d912673623056407381104295845852f819824045e1",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/orco_guantes_t2.png",
+  5908,
+  "5ad3ffea0c5045b1d65be1b9f75e9013ccd537bf1aa288ddbde5407c0be166c1",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/orco_guantes_t3.png",
+  23314,
+  "efabd911908699e79ef8b94675e47c37ede05b47f0be24060ebb97094553a972",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/orco_pantalon_t1.png",
+  8830,
+  "e3faa1525b4e6c21894add4beb1d803abdb9904f462dfce9f6131f8fe29e8bf3",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/orco_pantalon_t2.png",
+  8930,
+  "fd15f44e12015c7fb9b9d822072493af32a2e9913444a7b0ee2e8fa5a588cc6b",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/orco_pantalon_t3.png",
+  25265,
+  "8a8678e83acca301829d65a5765717e00a2568fa230fb7fe594d4cb7dff39cfe",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/orco_pecho_t1.png",
+  12909,
+  "f10e58985ab94ab25c1285ec75d54e2633b95acbc09ec113f1fbdbb2d648711a",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/orco_pecho_t2.png",
+  13007,
+  "bbfb059da054fbade0897f7c266058b5ce29288a50d39d9627fcde06a5be2555",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/orco_pecho_t3.png",
+  27664,
+  "a1edddf1250d062e04bfd782d1dabce5d931c55624f8dc728089e9f25f7dad6c",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/pergamino_evolucion1.png",
+  7628,
+  "30286abea14d0677422ec2c07fdb2d40c4b3847bf341acb22ea69444314fbb6f",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/pergamino_evolucion2.png",
+  7767,
+  "299aa2089fe1b1354dd5025cc0a8a55fc97fd49481141147471d3d73a3009899",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/pocion_mana_mayor.png",
+  15033,
+  "f812cfd01785dab29d5acdb07cc5ac398b40fc3bbeab25c4fe77d6971ca85908",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/pocion_mana_menor.png",
+  14915,
+  "bdfb6a4ef16ee3e13b597ab38bc5a0fd0378de6a52b2fa13b2bda1190dc9a7f3",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/pocion_vida_mayor.png",
+  14941,
+  "296c53e54c0d5e40b32fff3188169eae5fdcd25329205d4ae44b2978d2fe7559",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/pocion_vida_menor.png",
+  14844,
+  "3ab5079f761e5591f1a743ccd45278287f77c42de03f8d353e5237642bdfb744",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/vikingo_alas_t1.png",
+  15703,
+  "48b1f52719f56af0a297cd0435208d8b14623f2823bfab1b4be4c207549fdc43",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/vikingo_alas_t2.png",
+  19664,
+  "9d3e7005625cf734c5b540567c15bec0e1c8cb0a9a4bc8d4c83826bd66a7d1db",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/vikingo_alas_t3.png",
+  42152,
+  "3f724c9c324fb033b31e79f0046a6412702714aae13faeb354548e2746ea83b5",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/vikingo_arma_t1.png",
+  14752,
+  "9c3a37594b00d9262d83db5f6f36da4fd03d7c73ce4c75c617b6bcc7b672af2f",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/vikingo_arma_t2.png",
+  15458,
+  "e36953a7e5f5b500fd9a026c233705b6f376f24ba0a33fff6399274b47fe7e5b",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/vikingo_arma_t3.png",
+  32122,
+  "c613fdbc239cec8c4bc38f62fcc63676b4c606b60b22f5d3e8ef54aa6fdd0265",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/vikingo_botas_t1.png",
+  5128,
+  "344f17afa8f23dda8f3ad12340159528819174ff2298921f8bbb1edd5a24946a",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/vikingo_botas_t2.png",
+  5209,
+  "5509aae76dd3f5107339ab52c7a488c39de3822a676acd0eb9074ddb177065f6",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/vikingo_botas_t3.png",
+  22552,
+  "f9b8ab4a3beef1ffb8fcf5f59f45d8f24ba8f258d91e2d50b7079d311f495331",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/vikingo_casco_t1.png",
+  8584,
+  "d6ddc938ae08d2c32a65104b56afabb729a4da58c027d2ee6975c3e6456f7939",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/vikingo_casco_t2.png",
+  8652,
+  "586a7a2737939919c5d5b6810dde7d694028b55f05a14019b2d3bdab8749be59",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/vikingo_casco_t3.png",
+  27847,
+  "d6fdd639fb4a7e59ab88378df8c65a22a329777dd887c029daa9e69e358e8fe1",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/vikingo_escudo_t1.png",
+  14998,
+  "68d4fd3803f86184b0bd44a8236696b8797a1cb4959312934b6db089816f1b3a",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/vikingo_escudo_t2.png",
+  15098,
+  "fa7cf6e10dbe5ce2ac406515d804582d2ab75139790a3b372b1428c725d7777f",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/vikingo_escudo_t3.png",
+  33157,
+  "6fb5f08db84a200acadb2bf1a061a01e149832b8e240f20c2eee900155121c14",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/vikingo_guantes_t1.png",
+  6232,
+  "30037514e35ced367eeab249134885146031be12ff72ccefe2096aefe1903360",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/vikingo_guantes_t2.png",
+  6165,
+  "31f33a6b168849329268e8263a1dc093f1f712d2b3df7e626a5b5847c173c2a3",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/vikingo_guantes_t3.png",
+  23970,
+  "dfbf42857113b2847da0fd6ac2a1204f664d87054b980eea85a28b2f8f17f075",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/vikingo_pantalon_t1.png",
+  9486,
+  "40aa67124f6913b8e1b57b0f61320bd467576adb01e035109bf8f4a84068cbb1",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/vikingo_pantalon_t2.png",
+  9589,
+  "50ab5f5357204cebcb1a73d8139e1df476992d4868e40e616ee3392ada25ae3d",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/vikingo_pantalon_t3.png",
+  25949,
+  "474b8b1c9c6fb103fd413d4f4c53a138dd12bc7bd05b02f47db6c91c292da703",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/vikingo_pecho_t1.png",
+  14256,
+  "77298aaa7416499a388f066fbd0c6cde6e8de41a4ae42352a7b7b2c1fc2c156e",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/vikingo_pecho_t2.png",
+  14364,
+  "11f76df64eff5623ded016e8238fb3547b92931db955f1feae1981fb15cbc4a0",
+  "b64 x1"
+ ],
+ [
+  "items/iconos/vikingo_pecho_t3.png",
+  29407,
+  "c33f0439b816a880b4dcf1db6fe6df9c3b47cd5b05faa805524b7b4cfbcf05e3",
+  "b64 x1"
+ ],
+ [
+  "items/modelos/arco_elfa_base.glb",
+  37816,
+  "58760aa7e3faeeac66be88ed2efe25158568bccf7a7cdd4afc6e169d0471337f",
+  "b64 x1"
+ ],
+ [
+  "items/modelos/arco_elfa_epico.glb",
+  52564,
+  "b0838cbd00af8d292a83549a6b0a671aa2fb155613076d9ab125b90c5e2950ce",
+  "b64 x1"
+ ],
+ [
+  "items/modelos/baston_bruja_base.glb",
+  81660,
+  "27dff2e424233144282f98e60166d4cdd1ebb45676ef3eee0c0b747bbe2de77e",
+  "b64 x1"
+ ],
+ [
+  "items/modelos/baston_bruja_epico.glb",
+  83944,
+  "29c799f17c1db8828c83610acdfbc86b4e1a9c631b3be28e3c8b70aba8d417fb",
+  "b64 x1"
+ ],
+ [
+  "items/modelos/baston_mago_oscuro_base.glb",
+  29032,
+  "a56471ec475f16d864792dd86e7c3563501de943273dcca01b0dc7e0eebc1575",
+  "b64 x1"
+ ],
+ [
+  "items/modelos/baston_mago_oscuro_epico.glb",
+  29840,
+  "a84602eb81d751143e07387015cf8cf23441d928b6d1f429433f6654de09ced2",
+  "b64 x1"
+ ],
+ [
+  "items/modelos/escudo_caballero_hielo_base.glb",
+  20008,
+  "b07e201581b14ca0646e1bcad7f8c0beed3752205d879436773d5c8fcdc47dd6",
+  "b64 x1"
+ ],
+ [
+  "items/modelos/escudo_caballero_hielo_epico.glb",
+  59584,
+  "0218480a495261dfa7241951079da20cc29bb69e7d652c247bcd8bbd41c115d1",
+  "b64 x1"
+ ],
+ [
+  "items/modelos/espada_caballero_hielo_base.glb",
+  58396,
+  "cda15441edf287ef0fe3f912f6b75fe53daf4ed3c95ab32a4933f46866f41639",
+  "b64 x1"
+ ],
+ [
+  "items/modelos/espada_caballero_hielo_epico.glb",
+  59532,
+  "e334af59ec5281a370fccb884e682818c8c3cef5a1aa4476ccd74752779cb15f",
+  "b64 x1"
+ ],
+ [
+  "items/modelos/espada_caballero_oscuro_base.glb",
+  49684,
+  "becd005138a57bbb77de62501b622f77a382775c0831dec15013d004cf6bfc97",
+  "b64 x1"
+ ],
+ [
+  "items/modelos/espada_caballero_oscuro_epico.glb",
+  50432,
+  "ff1b584f02f771c4a5050ad8f3e278896a1f3b1d067f016c3bc132189d1a7a66",
+  "b64 x1"
+ ],
+ [
+  "items/modelos/espada_orco_base.glb",
+  57472,
+  "9a1b151fd6733f6f4e5d4a78cca379b36b8e35e01fd02d33e8ea57fc83ea9c7b",
+  "b64 x1"
+ ],
+ [
+  "items/modelos/espada_orco_epico.glb",
+  58616,
+  "21ccb4f69bacf09f48914a88410b0acfcc596400181ee539da4e2f57171d0887",
+  "b64 x1"
+ ],
+ [
+  "items/modelos/hacha_vikingo_base.glb",
+  27584,
+  "e44c998810fda2ba433a148a85d49713654040addf405316519d7d7242db6d3c",
+  "b64 x1"
+ ],
+ [
+  "items/modelos/hacha_vikingo_epico.glb",
+  28320,
+  "3b9c918faa13c989f0411ca8cc76dd6d4132320eebbec1181c533818a0765e5e",
+  "b64 x1"
+ ],
+ [
+  "items/previews/arco_elfa_base.png",
+  160189,
+  "81d127bfc843cd13a9797a8f1a58e0629bcf918e198929d679a58b26c7cbab64",
+  "b64 x1"
+ ],
+ [
+  "items/previews/arco_elfa_epico.png",
+  162054,
+  "225f84135a9ae0dc893ff89673b72001a019bbd1d3f91c1353bb47eb31f6f3ea",
+  "b64 x1"
+ ],
+ [
+  "items/previews/baston_bruja_base.png",
+  161322,
+  "ddb36ab50aee0cb079145b27c8a87248e2b633dc6b6ac3075131bc243eb818fa",
+  "b64 x1"
+ ],
+ [
+  "items/previews/baston_bruja_epico.png",
+  162904,
+  "a4bc0b708d5e3fb5db037b694035a903024e7b85df9dd642ab3d07f86fa99944",
+  "b64 x1"
+ ],
+ [
+  "items/previews/baston_mago_oscuro_base.png",
+  158743,
+  "e2863cd030597cfba722986cde08c3c6db4e37a2e2ba36d7121be453b1d6c4f9",
+  "b64 x1"
+ ],
+ [
+  "items/previews/baston_mago_oscuro_epico.png",
+  159688,
+  "4bb40fe814655e1e418b698d3b648a094743e4caa7a09b43bc3f6483247b7e84",
+  "b64 x1"
+ ],
+ [
+  "items/previews/escudo_caballero_hielo_base.png",
+  167974,
+  "fb9f81e122859542fc45f6b86182952382435562e1dde5bc7244198dd06bba3f",
+  "b64 x1"
+ ],
+ [
+  "items/previews/escudo_caballero_hielo_epico.png",
+  174566,
+  "aa874f3c0c6cccd1cac6312216663dedfbf354e5aab9a1db880c0f9b161b5a89",
+  "b64 x1"
+ ],
+ [
+  "items/previews/espada_caballero_hielo_base.png",
+  160617,
+  "a6a4b3592b2be971600898df0419a7c98e6bf110fe3b8e8583fa3c9bf44e6523",
+  "b64 x1"
+ ],
+ [
+  "items/previews/espada_caballero_hielo_epico.png",
+  163653,
+  "9e162cc49ee211f9eb9b7c48f3e2883a12efb3906c914bc7305c8cba9dec9ea9",
+  "b64 x1"
+ ],
+ [
+  "items/previews/espada_caballero_oscuro_base.png",
+  157044,
+  "dedc89230d5e568702db0efcc0905dc87cbeeabfb32a7f63119f35fe1946610f",
+  "b64 x1"
+ ],
+ [
+  "items/previews/espada_caballero_oscuro_epico.png",
+  159846,
+  "c5b29ef8fb469705d859d5d214ef8e1d2f92b4177d049053ea2cb62bf7e35b7e",
+  "b64 x1"
+ ],
+ [
+  "items/previews/espada_orco_base.png",
+  159529,
+  "5f5f0ec71661ff2d5dca2428b777f9b6dac2fc95d9a03feb56007aeaeb81edc3",
+  "b64 x1"
+ ],
+ [
+  "items/previews/espada_orco_epico.png",
+  162266,
+  "9c02e9a4bcf160ed9bb15a17db36f89e255c71fbfc6c7de53373673f0f41dcf6",
+  "b64 x1"
+ ],
+ [
+  "items/previews/hacha_vikingo_base.png",
+  169367,
+  "6b64b1ecb06625bf6f10cb0df168b73294759a4b3f7c4a5fcaed59391aa9666d",
+  "b64 x1"
+ ],
+ [
+  "items/previews/hacha_vikingo_epico.png",
+  173948,
+  "b02008a8dfa53d6fbae45ee72acf4a9b73a3e525511df70ba0c721d867780edc",
+  "b64 x1"
+ ],
+ [
+  "items/scripts/build_armas.py",
+  9427,
+  "2a119e30f24036cda2df4348f3a37816ff6aee36c332510e5fe5754f0a85eef2",
+  "texto"
+ ],
+ [
+  "items/scripts/datos_items.py",
+  7302,
+  "d859addcedba3706b934958e2acadd5246f556439e27ff54b11810420b9e33e3",
+  "texto"
+ ],
+ [
+  "items/scripts/generar_catalogo_manifest.py",
+  8838,
+  "6d5e7b7066245f56672a9ac84a749b3f5513405cbb33a8d630eb03fb1ea8432a",
+  "texto"
+ ],
+ [
+  "items/scripts/generar_iconos.py",
+  20721,
+  "246839e64c663caa17e871d28e52200bbe82799be50d40ce01dd58eb44dcec3d",
+  "texto"
+ ],
+ [
+  "items/scripts/items_base.json",
+  61260,
+  "316fb60fb07b54eaac9f01fadfa1fa6d70d02f39677e689b2e9b5f9a904e2c9b",
+  "texto"
+ ],
+ [
+  "items/scripts/verificar.py",
+  1765,
+  "aaeab761c9e4b752b302fdefd51a4b2e37734f24eae4e34ae6a3930f9533cb1d",
+  "texto"
+ ],
+ [
+  "poderes-shadow-knight/RESULTADO-DATOS.md",
+  5211,
+  "f39cde7a6bebe4fbf6bbb253aa4d17a0677166ded8060b7089f2eb1822a7bf99",
+  "texto"
+ ],
+ [
+  "poderes-shadow-knight/RESULTADO-PILOTO.md",
+  912,
+  "eda35e9e2466e764d7686c13cca1c4f425a633bd3754ecebdefbb7bb1907c0c0",
+  "texto"
+ ],
+ [
+  "poderes-shadow-knight/RESULTADO-SERVIDOR-CLIENTE.md",
+  15318,
+  "9d184a3360ba8810e646ac0d18c58944170ca45ea0ed07f0dd5affa96605d303",
+  "texto"
+ ],
+ [
+  "poderes-shadow-knight/hoja-contacto.png",
+  343343,
+  "3760ca9630c1c100c06de8857fb41db9d7beaaf29b96087fdf6777c65c0fe55a",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/hoja-efectos.png",
+  193032,
+  "34d2ab0342f0f835ab1960ae11daae728ab89d26b554ea594405ce78bb8a0441",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/manifiesto.json",
+  9772,
+  "2e7b068b17da815be3f3990e19dddf00c1a370f5be1ddd16b3cce2ce688d0a9c",
+  "texto"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/RESULTADO-ANIMACIONES.md",
+  8666,
+  "2a03b806d0f72249612f5973c976fdfd1725edfdc9dfcd9c735407afd02cb40d",
+  "texto"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/hoja-poses.png",
+  1674188,
+  "0f8cf5019497c65f60d85998c08c7ec9d98c83e3d15ef2b50519d56ac9d73657",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/shadow_knight_casts.blend",
+  2141720,
+  "55077cee61b708ed38f63ae6b22ce6b2f94aace54db0ebdccf3f4123b6b70807",
+  "b64 x2"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/shadow_knight_casts.glb",
+  2279152,
+  "f8d95fef69ba30ccb961a6e43dfccccce67c519e322bc496288eeff936cf9c21",
+  "b64 x2"
+ ],
+ [
+  "poderes-shadow-knight/efectos/blood_vortex.png",
+  34642,
+  "d17bd0e9d7a46ed6064bd9c2280f92e258f00cddb7724bd48065ba97d530365d",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/efectos/buff_pulse.png",
+  50697,
+  "2621576ae9f2b6464f10fe31927751b8bbf42ed5b01caae034ce0235aacd0b27",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/efectos/crescent_wave.png",
+  13901,
+  "6e3e079a86b190f8ae62a1225222b4af6c142f6d4567895a22641049709ea7a8",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/efectos/cyclone_ring.png",
+  44422,
+  "9f053871e60ff0ac4f8d5e3b5d2b19c33d03a44e11a6b445fe767efd1286d358",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/efectos/falling_blade.png",
+  16566,
+  "8e05a951874e278b71f32191a15168d6c72d519f75829151d9c2c2f87a5f5024",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/efectos/ground_crack.png",
+  25004,
+  "ec6c81753ad6b7c9517858533eac27deb2273542bee631204dbf90223fb23ccc",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/efectos/mark_sigil.png",
+  14836,
+  "4882fca24297e18ae7b7b749ca662eb0d7266789962ae0f719ed084b397bffaa",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/efectos/ruby_burst.png",
+  23190,
+  "54d518cfa44c5b722a62d75b432d1361fe7ef754709669d00d6895b7eb436fd3",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/efectos/slash_arc.png",
+  19348,
+  "5db05bfcfba6c94b3d02876151d2d24031261fe720137cb53ee00caa7e73e74c",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/iconos/019-falling-oath.png",
+  58117,
+  "84d44608ad3721f53ea72d03c65ca2ec27e02a9f5abe39e3fd2535b088cae3f5",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/iconos/022-cyclone-guard.png",
+  64314,
+  "b658cee26a0971f3fb7d31524037ed2f4f89cb4de6197df6076740a1ee799fc8",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/iconos/023-crimson-slash.png",
+  61007,
+  "26b67b3782006848b41dd2e8d744da4afaac871de55a8e445d75b63b5cc0f64a",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/iconos/041-blood-storm.png",
+  73948,
+  "5901d5c3754ebca57f02c36db60977cd6e1d6e36c58f3599bbe4178660c8900d",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/iconos/042-rageful-blow.png",
+  53941,
+  "c79c178ad129554d246389214723c051c3a7a7dd081b1503bad2358055fde515",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/iconos/043-death-mark.png",
+  57748,
+  "55470c39507d5e5b0a634275952c36ff0f56dcb8a1e15c034f1f595de03319c7",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/iconos/044-crescent-eclipse.png",
+  56074,
+  "b9f9eadd654831d92c84a4bbaee74760a71755b12a0c11d4dee7b70ff3197460",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/iconos/048-swell-of-the-drop.png",
+  69868,
+  "b174eeb7808143e6845160a87dc49c2aee4963865d2947b5d3b195ecf1b70c76",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/iconos/232-sovereign-fall.png",
+  59127,
+  "681f0c856c2ab94ec9e1724cc41d926a6bb47040a519f9c25e02e3db4c96c90a",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/iconos/344-ruby-judgment.png",
+  56588,
+  "5c9b7393bf28b87dd6ece2900383b9e837b25120abf511c4a26e083d2bc4870d",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/scripts/generar.py",
+  22082,
+  "c070094d168b43e2df1183c0fbd0f876e965107b64d22129dd17b02e328b406f",
+  "texto"
+ ],
+ [
+  "poderes-shadow-knight/scripts/instalar.py",
+  7159,
+  "09727f6057b7e81a63dc9df5bb55a1899ea464ededd40e3d3c1050a497e37e75",
+  "texto"
+ ],
+ [
+  "poderes-shadow-knight/sonidos/019-falling-oath.wav",
+  85598,
+  "539c52aa40b4da39a82e0541578ec7f244b78bf5fcd4d713c2fb343d26a33a2a",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/sonidos/022-cyclone-guard.wav",
+  79424,
+  "29c5d7ab9e1d8aa54730c35793d8feb93050c3826e37cd4a35e34a7e8669abcc",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/sonidos/023-crimson-slash.wav",
+  46790,
+  "9e0248e2e552d293f6a26b97a799e9f1a3206302566a154dcd03a08fbc96b866",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/sonidos/041-blood-storm.wav",
+  97064,
+  "4a9838a6234a4372137fa60862be868046b14c2ddf0eebbc1800354d8a3a12ee",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/sonidos/042-rageful-blow.wav",
+  79424,
+  "3f68215f9f0a861849ab238858def3baca348fb4c50f91392e93bb2750d5fc73",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/sonidos/043-death-mark.wav",
+  84716,
+  "8894c95ef1c792b5b688beeb8f88e1a95e5083637962de18f4483f50e052c841",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/sonidos/044-crescent-eclipse.wav",
+  70604,
+  "917517a4dca8dd17bca8382b2f93374eff6c146dffe2d88a186a39ffd6439c12",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/sonidos/048-swell-of-the-drop.wav",
+  97064,
+  "b7656b700ebe53cb712c1b865f2cb68437aa8c43aba6af30f7cf01691c82b1aa",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/sonidos/232-sovereign-fall.wav",
+  139400,
+  "941eec0583be16653e2875a84bda761987554e1c004413384defc3f65558a347",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/sonidos/344-ruby-judgment.wav",
+  163212,
+  "cc6b22a00670d1024fe7f2c1b8d310011332d5473b06d2e33fa889b8300f5d4e",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/sql/00-verificar-solo-lectura.sql",
+  2159,
+  "87ec4081f43f4b4ed33a6bc9ffefd7fb3b0b308348534ff92f4bbdb5a1eefb6b",
+  "texto"
+ ],
+ [
+  "poderes-shadow-knight/sql/01-renombrar-shadow-knight.sql",
+  3847,
+  "30eb1d7bf167a39a14d5f94721eee03fec6b89d53248263a326bb95d3441e28e",
+  "texto"
+ ],
+ [
+  "poderes-shadow-knight/sql/02-revertir-renombrado.sql",
+  816,
+  "bfea7b7b471dc9e5ba4addc0f43928956f564afce7221eb3c3be4de73912588c",
+  "texto"
+ ],
+ [
+  "poderes-shadow-knight/sql/03-opcional-otorgar-344-testgmDk.sql",
+  1827,
+  "e25a55346139e062f259201c36aac8a8ce72d5770d5684358ab33a8a55111464",
+  "texto"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_blood_storm_0.png",
+  91469,
+  "19fb69213be06b9a48577bdc66660bf0cfb466087103351038fad51d353786f7",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_blood_storm_1.png",
+  93512,
+  "a69f57fcb4a6435325f08be79a648a2d636604ef928be2cafd4ff1df3df9566f",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_blood_storm_2.png",
+  93838,
+  "58b1fcdb2ef640200a10605d20d8f6ae8a8a9d5ccca5fee5ca7997c2799fdb74",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_crescent_eclipse_0.png",
+  93856,
+  "bad19ba920eb65f34a8b78de6fdba347e7891d74e4b6a3bae18ee2048d54b61b",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_crescent_eclipse_1.png",
+  89820,
+  "ab123595cc47462fc85ab948644b8f97eb7450eb8b92b8c58403c95923b10548",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_crescent_eclipse_2.png",
+  91282,
+  "60b4fa8a80bd76058585e79c755d3b93938669c49269493fb347e286f66b8cd5",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_crimson_slash_0.png",
+  94372,
+  "5ed02b8989186db12e749185382bed29aa13d08f30300f92f6c73ddeb57944d1",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_crimson_slash_1.png",
+  91398,
+  "f018e94d81c31d86fce1b96617783e24910b1f43f3e2778d20fa8a7c81623150",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_crimson_slash_2.png",
+  93858,
+  "7218a6d53214fa2198cfde48493f51d4fe32dee084210636638e271056cf5e5e",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_cyclone_guard_0.png",
+  91394,
+  "c2b1b85cf61ca27ff3c337f62e6698d5ed3f1277ca09360288da2c6c4bea7b3c",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_cyclone_guard_1.png",
+  91360,
+  "4b24def9bf5cfa8c3bacc676624c2dd1a08f84542470182e8815daa55f5a604b",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_cyclone_guard_2.png",
+  93853,
+  "942716805dc39b0e6d8a855a451b62a20be8250f4fef434d89339470fdcefe1b",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_death_mark_0.png",
+  94090,
+  "15a70bf614954d9c808cb54a65ff0babd99f1636f59de3e090f05ed70687ece4",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_death_mark_1.png",
+  91762,
+  "8487fa8140f7696049fbf710e2929d45ff7b30cd92236c6a63b771add8c51c81",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_death_mark_2.png",
+  93123,
+  "8fbf970ddc8ce1c8317e77e2eba667767a4bcab9315638bbb69d7c205ab3771e",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_falling_oath_0.png",
+  94801,
+  "9116554d63482fc73db187d511fdc0b38931f745c06484927229b8e88f95b3ed",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_falling_oath_1.png",
+  93953,
+  "e45323372184948c8f1af57969bd35f09b9002da0531ff2ed8277be5fffe0847",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_falling_oath_2.png",
+  93796,
+  "0319cb4468d7673ba864a23d3d95124fb10875894205db8adb39255ba4a45949",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_rageful_blow_0.png",
+  89770,
+  "15fc4fed593ff04afa7f7de4b19246299b36b8c275cf22ddd976c31f874b7f60",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_rageful_blow_1.png",
+  92004,
+  "9861a6267a76d1137521431725f4e1edee3241f99228a19f777048b1785066e1",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_rageful_blow_2.png",
+  93738,
+  "9b2aba85946e8bca2b276a3889c707ef2b9fccdd45fd1464487073b9b3ee4721",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_ruby_judgment_0.png",
+  92700,
+  "df5904822fcdbcde09f7fa1c97e80447200de5d113c929e2f70785bc018644f0",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_ruby_judgment_1.png",
+  90617,
+  "e7ae9354ed0eb20ef8227e746ab41212d1753f0c6d08ca11f2a7d19005d6222c",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_ruby_judgment_2.png",
+  91974,
+  "51b41dfa3847f3ff211313fbeff05a8c33de2af9e75b64c7a65a1fb6c8952682",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_sovereign_fall_0.png",
+  92237,
+  "d9cd67c132a6ee327d5da9325b030f49c2b78c2b146b607041c8d414abde358a",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_sovereign_fall_1.png",
+  92393,
+  "89c2dcc1f299a9b405d984d7fdb653193a22d6f4926caec0e07bcbcd077ff33b",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_sovereign_fall_2.png",
+  92641,
+  "a8fc442d99fcdc1c073207a521ec893824b4f6b08c163527603cf97bdd6f4d4a",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_swell_of_the_drop_0.png",
+  93008,
+  "969b6316301b80e16715fb21e8fd45c1b9480ecc29bb24dff26af0bb64c87b15",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_swell_of_the_drop_1.png",
+  89738,
+  "7a29e4ca05a799a172678f33d615ab0432e81ecce93b5189b3f1cdd8156ba13c",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/renders/cast_swell_of_the_drop_2.png",
+  92021,
+  "5e6c7bd7622c68d08a805610e248fbe9c2c344af21c129c06d28d6be8e600ff1",
+  "b64 x1"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/scripts/crear_clips.py",
+  13477,
+  "e5fc9522418c6a229e4703041f31db8b488490b1023ea6395e6b910d2e1fa8e8",
+  "texto"
+ ],
+ [
+  "poderes-shadow-knight/animaciones/scripts/render_hoja.py",
+  3101,
+  "a9371305b234c7d3b7df7ce0adaf664a062e26e8334e0ab1d2cd1ed0f7e6bacb",
+  "texto"
+ ],
+ [
+  "monstruos/PLAN-55-TIPOS-Y-POBLACION.md",
+  4918,
+  "f94c517ae3eeb2f502d9912e5cfd9658d2503808022ae608ee9d6c8aa715b731",
+  "texto"
+ ],
+ [
+  "monstruos/scripts/ensamblar_rig.py",
+  8203,
+  "f34351823ff1de5b7b044a0b8910312a95004300e842d069454d7725fd21f657",
+  "texto"
+ ],
+ [
+  "monstruos/scripts/prep_refs.py",
+  2176,
+  "16882edb7a6e05e241c01a3b69fd74ce7af87cc9fefa4b876bbc02c930b7772c",
+  "texto"
+ ],
+ [
+  "monstruos/scripts/run_triposr.sh",
+  1264,
+  "20c356a1f43ba47afb5a90721b958f63b2325fbc4e60e5ba9555d677ed746b85",
+  "texto"
+ ],
+ [
+  "monstruos/golem_piedra/glb/golem_piedra.glb",
+  4660984,
+  "c21053ff3a748859af55d05a8ca5828f4635b1d2147047d163fbfa4570589383",
+  "b64 x3"
+ ],
+ [
+  "docs/ARQUITECTURA-Y-PLAN-CLIENTE.md",
+  34610,
+  "a92641baecf553ffeefe1f94111c79f7c21190a787917b5f2c995e828bccc6df",
+  "texto"
+ ],
+ [
+  "docs/AUDITORIA-Y-LLUVIA-DE-IDEAS.md",
+  19632,
+  "b1abf422820977cb47bd55ab2397a0e85408eaa547f527a948ecba82dd112a67",
+  "texto"
+ ],
+ [
+  "docs/DIRECCION-DE-ARTE.md",
+  5833,
+  "689700cbb5225633a34c617354992cbe2c607d04a2cd5968bb4acbfa547ae8e0",
+  "texto"
+ ],
+ [
+  "docs/GUIA-DOCKER-DESKTOP-PC.md",
+  3319,
+  "990e0588b522786634f607372ea743f049d1e66f3ece3b181f52b8f45ee865e2",
+  "texto"
+ ],
+ [
+  "docs/FASE0-RESULTADO.md",
+  4759,
+  "667771e30441742d3807e358e34255bf1dd603e70bcde63f1d415e33dfd4e9c0",
+  "texto"
+ ],
+ [
+  "docs/ARQUITECTURA-LORE-Y-PODERES.md",
+  23530,
+  "7a10203678c33e9fef14e4f4103497ea781f6482325391fa38e8bcfac6917516",
+  "texto"
+ ],
+ [
+  "docs/COORDINACION-PLAN-APROBADO.md",
+  2503,
+  "fee0c39ee476de2a888adb034b220b3aad3755588216436c792757a8bb34abd9",
+  "texto"
+ ],
+ [
+  "docs/ESTADO-Y-PLAN.md",
+  29769,
+  "7bcbbb7d6a715a0909d4d4c8ea9696e25c42745dd098c73890630d3e6e91228a",
+  "texto"
+ ],
+ [
+  "docs/FASE2-RESULTADO.md",
+  7519,
+  "38a4cbcdee29fcccab5428b7d44bda339dd99363469aff2a56146b0fa09e8a95",
+  "texto"
+ ],
+ [
+  "docs/FASE2B-RESULTADO.md",
+  4518,
+  "dfd58f2960301ef6e8d998e8f6ab6b31ef23682c2adc4d5f1414d39f87069604",
+  "texto"
+ ],
+ [
+  "docs/FASE3-RESULTADO.md",
+  5104,
+  "d8f66b272955e0a99d3a566fdf960b86ba6c4fe7256c32a8e794a0b875b916dc",
+  "texto"
+ ],
+ [
+  "docs/IDENTIDAD-DRIPUS.md",
+  10730,
+  "3e9b5af4322833135bb695ee645017e61f7f6314bde154bf7e205dae9bee8bcf",
+  "texto"
+ ],
+ [
+  "docs/PLAN-ITEMS-DRIPUS.md",
+  15773,
+  "b974f18c8e5d65057cd7a860aeaed6dda314e625acc263aafbfffe8c27b1d3d0",
+  "texto"
+ ],
+ [
+  "docs/PLAN-PERSONAJES-DEFINITIVOS.md",
+  13626,
+  "c385f0068fc82850322b8fcf94dcf6c5e9869490fb5ef0582acf1de9bd4a9923",
+  "texto"
+ ],
+ [
+  "docs/PLAN-PODERES.md",
+  14182,
+  "1ee0c4c7b62bc9a36b8d41509c51161043eea673b21cff30ea8891dc3ac18901",
+  "texto"
+ ],
+ [
+  "docs/PLAN-SETS-UNICOS.md",
+  20112,
+  "9c41a6ee0261e114e29e4c75b6805da9f1154f7bea30043fd89f3e78dcf725e9",
+  "texto"
+ ],
+ [
+  "docs/REGLAS-JUEGO.md",
+  6016,
+  "c9244bccb573cc8bc09596e417444452be3189cdf669fc5de2897acaea61595a",
+  "texto"
+ ],
+ [
+  "docs/CONTINUACION.md",
+  3499,
+  "a6aed916a43970af4593daf838dbb35947744523694fe0074447a5f55da9e853",
+  "texto"
+ ],
+ [
+  "docs/INTERFAZ-CORRECCIONES.md",
+  7013,
+  "e60fe4e0cf4500455af6a016194b301bae8e5879483422dbb39ff98f997d82f3",
+  "texto"
+ ],
+ [
+  "servidor/aplicar_reglas.sql",
+  2104,
+  "35bf0d877e8ed281a7d4f80a4b6765bbab0ccc64aaf1b64caa8bee8f202e0d9d",
+  "texto"
+ ],
+ [
+  "servidor/alas_evolucion.sql",
+  7463,
+  "78e63d534b21d74d442c041415f5d1bab03f3fb534a57cb53a6c290c4575b9dc",
+  "texto"
+ ],
+ [
+  "servidor/RECONSTRUIR-SERVIDOR.md",
+  3165,
+  "7a7fa4f005b5aea4e13acb3100b32353f197790461184cffdd7f25d6289079db",
+  "texto"
+ ],
+ [
+  "servidor/probar_reset.py",
+  948,
+  "0b221c560ef4b195524a40ed23e7299e75d65d8aee847a01639d285b2f5de711",
+  "texto"
+ ],
+ [
+  "cliente-codigo/parche-dripus-cliente.patch",
+  47571,
+  "f4b0d74cc6989efa276f89486884781d7740ba5c6595943b4ab5940ac8988d1c",
+  "texto"
+ ],
+ [
+  "cliente-codigo/INVENTARIO-CAMBIOS-CLIENTE.md",
+  3994,
+  "10dfb2d0e64f8c829892dbe8b0b374c27520b5757616c10edbf27535fcb60019",
+  "texto"
+ ]
+]

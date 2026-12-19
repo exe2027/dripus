@@ -1,0 +1,937 @@
+diff --git a/docs/glb-models.md b/docs/glb-models.md
+index e67a5c9..caf5b48 100644
+--- a/docs/glb-models.md
++++ b/docs/glb-models.md
+@@ -1,5 +1,9 @@
+-# GLB monster models
+-
+-A monster model can be drawn from a glTF 2.0 binary (`.glb`) instead of its
+-BMD. The BMD stays: it gives the model its actions (key counts, play speed,
++# GLB monster, player body and equipment models
++
++A monster model, a player body part, or an item model can be drawn from a glTF 2.0 binary (`.glb`) instead of its
++BMD. An item is named `MODEL_ITEM_<group>_<number>`; an equipment piece so named is modelled in body
++coordinates on its own rig (joints past the BMD bones, like a body part) and is posed by the player
++action under the character transform, wings, weapon and shield included. A `.glb` body part (the
++class body in its clothes, in the armor slot) is drawn under the equipment, so equipping a set
++never hides the body. The BMD stays: it gives the model its actions (key counts, play speed,
+ loop and lock flags), so action durations and every frame-based game check
+@@ -34,3 +38,3 @@ Code: `src/source/Data/GameData/ModelData/` (the table),
+ |---|---|
+-| `model` | The model's code name, one of the monster models (`MODEL_MONSTER01 + N` names of `_enum.h`). |
++| `model` | The model's code name: a monster model (`MODEL_MONSTER01 + N` names of `_enum.h`) or a player body part (`MODEL_BODY_<HELM\|ARMOR\|PANTS\|GLOVES\|BOOTS>_CLASS<NN>`, class 01-07, evolution stages 201-207 and 301-307). |
+ | `file` | The glTF binary, relative to `Data/`. |
+@@ -131 +135,14 @@ the root bone, with one log line.
+   models share.
++
++## Player body parts
++
++A body part entry replaces that part's BMD (`ArmorClass02.bmd` and kin) when
++the player models load; without an entry the BMD part stands. The part BMD's
++bones are the contract, as for a monster, and the file's own rig rides as
++extra joints past them. `actions` keys are player action indices
++(`PLAYER_*` of `_enum.h`, e.g. 1 stop, 15 walk, 39 sword attack, 237 die):
++the extra joints are posed from the mapped clip under the player object's
++transform, while the BMD bones keep the player object's pose, so equipped
++items anchored to link bones still follow. A full-body file on the armor
++part plus empty files on the other four parts shows one whole body; an
++equipped armor item draws its own model instead of the body part.
+diff --git a/src/MuEditor/UI/Common/MuEditorUI.cpp b/src/MuEditor/UI/Common/MuEditorUI.cpp
+index 8770ee3..b9941b8 100644
+--- a/src/MuEditor/UI/Common/MuEditorUI.cpp
++++ b/src/MuEditor/UI/Common/MuEditorUI.cpp
+@@ -16,2 +16,3 @@
+ #include <algorithm>
++#include <cstdlib>
+ #include <cstring>
+@@ -66,2 +67,15 @@ void CMuEditorUI::RenderToolbarOpen(bool& editorEnabled)
+ {
++    // The green "Open Editor" button is hidden by default: a game build must
++    // not wear editor chrome (F12 toggles the editor either way). Developers
++    // who want the button opt in with MU_SHOW_EDITOR_BUTTON=1.
++    static const bool showOpenButton = [] {
++        const char* value = std::getenv("MU_SHOW_EDITOR_BUTTON");
++        return value != nullptr && std::strcmp(value, "1") == 0;
++    }();
++    if (!showOpenButton)
++    {
++        m_openButtonMinX = m_openButtonMaxX = m_openButtonMinY = m_openButtonMaxY = 0.f;
++        return;
++    }
++
+     // When editor is disabled, show only "Open Editor" button
+diff --git a/src/bin/config.ini.template b/src/bin/config.ini.template
+index 331123e..9183dd3 100644
+--- a/src/bin/config.ini.template
++++ b/src/bin/config.ini.template
+@@ -28,3 +28,3 @@ Relay=
+ [UI]
+-Locale=en
++Locale=es
+ TranslateItemNames=1
+diff --git a/src/source/App/Platform/Windows/Winmain.cpp b/src/source/App/Platform/Windows/Winmain.cpp
+index 26e5df4..0f86641 100644
+--- a/src/source/App/Platform/Windows/Winmain.cpp
++++ b/src/source/App/Platform/Windows/Winmain.cpp
+@@ -2323,3 +2323,3 @@ bool StartClient(char* szCmdLine)
+     g_sdlWindow =
+-        SDL_CreateWindow("MU Online", static_cast<int>(WindowWidth), static_cast<int>(WindowHeight), windowFlags);
++        SDL_CreateWindow("DRIPUS", static_cast<int>(WindowWidth), static_cast<int>(WindowHeight), windowFlags);
+     if (!g_sdlWindow)
+diff --git a/src/source/Data/DataHandler/ItemData/ItemModelLoader.cpp b/src/source/Data/DataHandler/ItemData/ItemModelLoader.cpp
+index aaf56e8..8577af3 100644
+--- a/src/source/Data/DataHandler/ItemData/ItemModelLoader.cpp
++++ b/src/source/Data/DataHandler/ItemData/ItemModelLoader.cpp
+@@ -9,2 +9,3 @@
+ #include "Data/DataHandler/LoadData.h"
++#include "Data/DataHandler/ModelData/ModelFileDataHandler.h"
+ #include "Data/GameData/Common/DataPaths.h"
+@@ -24,2 +25,3 @@
+ #include <string_view>
++#include <unordered_set>
+ #include <utility>
+@@ -81,3 +83,3 @@ void MarkNoneBlendMeshes(int itemType, const ItemModelDefinition& model)
+ {
+-    BMD& bmd = Models[ToModelSlot(itemType)];
++    BMD& bmd = ::Models[ToModelSlot(itemType)];
+     for (const int mesh : model.noneBlendMeshes)
+@@ -98,3 +100,3 @@ void CheckGlowMeshes(int itemType, const ItemModelDefinition& model)
+ {
+-    const int meshCount = Models[ToModelSlot(itemType)].NumMeshs;
++    const int meshCount = ::Models[ToModelSlot(itemType)].NumMeshs;
+     GlowJson::ForEachMesh(model.glow,
+@@ -139,3 +141,3 @@ void ApplyMaterial(int itemType, const ItemModelDefinition& model)
+ {
+-    BMD& bmd = Models[ToModelSlot(itemType)];
++    BMD& bmd = ::Models[ToModelSlot(itemType)];
+     bmd.SpecularStrength = static_cast<float>(model.material.specular);
+@@ -169,2 +171,6 @@ std::vector<std::wstring> LoaderFolders(const std::vector<std::string>& textureF
+ 
++// Item slots whose model came from Data/Models/ModelFiles.json: their
++// textures open with the .glb, not from the item folders.
++std::unordered_set<int> g_glbItemSlots;
++
+ // Whether the file was opened.
+@@ -177,2 +183,10 @@ bool OpenModel(int itemType, const ItemModelDefinition& model, const LookNames&
+     }
++    // A .glb named for this item in the model file table replaces the BMD
++    // (its bones are the contract); without one the BMD stands. Equipment
++    // pieces so replaced are drawn over the player body (docs/glb-models.md).
++    const int slot = ToModelSlot(itemType);
++    if (Data::Models::ApplyModelFile(::Models[slot], slot, Data::Models::GetModelFileTable()))
++    {
++        g_glbItemSlots.insert(slot);
++    }
+     MarkNoneBlendMeshes(itemType, model);
+@@ -232,4 +246,11 @@ void OpenModelTextures(int itemType, const ItemModelDefinition& model)
+ {
++    const int slot = ToModelSlot(itemType);
++    if (g_glbItemSlots.contains(slot))
++    {
++        const std::vector<std::wstring> folders = LoaderFolders(model.textureFolders);
++        Data::Models::OpenModelFileTextures(slot, folders, Data::Models::GetModelFileTable());
++        return;
++    }
+     std::vector<TextureProblem> textureProblems;
+-    gLoadData.OpenTexture(ToModelSlot(itemType), LoaderFolders(model.textureFolders), textureProblems);
++    gLoadData.OpenTexture(slot, LoaderFolders(model.textureFolders), textureProblems);
+     for (const TextureProblem& textureProblem : textureProblems)
+@@ -277,3 +298,3 @@ void OpenTextures()
+             // The textures of a shared model are loaded with the slot that opened it.
+-            if (!Models[ToModelSlot(itemType)].SharesData())
++            if (!::Models[ToModelSlot(itemType)].SharesData())
+             {
+@@ -286,3 +307,3 @@ void SwapOpenedModels(int firstItemType, int secondItemType)
+ {
+-    if (Models == nullptr || !IsValidItemType(firstItemType) || !IsValidItemType(secondItemType))
++    if (::Models == nullptr || !IsValidItemType(firstItemType) || !IsValidItemType(secondItemType))
+     {
+@@ -295,5 +316,5 @@ void SwapOpenedModels(int firstItemType, int secondItemType)
+     // The material values are the model's (ApplyMaterial), so they move with it.
+-    std::swap(Models[firstSlot].SpecularStrength, Models[secondSlot].SpecularStrength);
+-    std::swap(Models[firstSlot].Roughness, Models[secondSlot].Roughness);
+-    std::swap(Models[firstSlot].Metallic, Models[secondSlot].Metallic);
++    std::swap(::Models[firstSlot].SpecularStrength, ::Models[secondSlot].SpecularStrength);
++    std::swap(::Models[firstSlot].Roughness, ::Models[secondSlot].Roughness);
++    std::swap(::Models[firstSlot].Metallic, ::Models[secondSlot].Metallic);
+ }
+@@ -302,3 +323,3 @@ std::vector<ItemModelProblem> ReopenModels(std::span<const int> itemTypes, const
+ {
+-    if (Models == nullptr)
++    if (::Models == nullptr)
+     {
+@@ -316,3 +337,3 @@ std::vector<ItemModelProblem> ReopenModels(std::span<const int> itemTypes, const
+             {
+-                Models[ToModelSlot(itemType)].Release();
++                ::Models[ToModelSlot(itemType)].Release();
+             }
+@@ -332,6 +353,6 @@ std::vector<ItemModelProblem> ReopenModels(std::span<const int> itemTypes, const
+             {
+-                Models[ToModelSlot(itemType)].Release();
++                ::Models[ToModelSlot(itemType)].Release();
+             }
+         }
+-        if (opens && Models[ToModelSlot(itemType)].NumMeshs > 0)
++        if (opens && ::Models[ToModelSlot(itemType)].NumMeshs > 0)
+         {
+@@ -349,3 +370,3 @@ void OpenPartModel(int modelType, const LookNames& lookNames)
+ {
+-    if (Models == nullptr)
++    if (::Models == nullptr)
+     {
+@@ -366,6 +387,6 @@ void OpenPartModel(int modelType, const LookNames& lookNames)
+         MU_LOG_ERROR(logger, "Part model {}: the model file {} is missing", model.name, model.file);
+-        Models[modelType].Release();
++        ::Models[modelType].Release();
+         return;
+     }
+-    BMD& bmd = Models[modelType];
++    BMD& bmd = ::Models[modelType];
+     for (const int mesh : model.noneBlendMeshes)
+diff --git a/src/source/Data/DataHandler/MonsterData/MonsterModelLoader.cpp b/src/source/Data/DataHandler/MonsterData/MonsterModelLoader.cpp
+index c49add7..1508b09 100644
+--- a/src/source/Data/DataHandler/MonsterData/MonsterModelLoader.cpp
++++ b/src/source/Data/DataHandler/MonsterData/MonsterModelLoader.cpp
+@@ -257,3 +257,3 @@ bool Open(int slot)
+     }
+-    const bool fromModelFile = monsterRange && Data::Models::ApplyModelFile(target, slot, modelFiles);
++    const bool fromModelFile = Data::Models::ApplyModelFile(target, slot, modelFiles);
+     if (fromModelFile)
+diff --git a/src/source/Data/GameConfig/GameConfigConstants.h b/src/source/Data/GameConfig/GameConfigConstants.h
+index 7bf51cf..26147ab 100644
+--- a/src/source/Data/GameConfig/GameConfigConstants.h
++++ b/src/source/Data/GameConfig/GameConfigConstants.h
+@@ -150,3 +150,4 @@ namespace CfgDefaults
+     // I18N locale code; "en" is the default the resx generator falls back to.
+-    inline constexpr wchar_t CfgDefaultUILocale[] = L"en";
++    // Dripus is Spanish-first: a fresh config reads Spanish.
++    inline constexpr wchar_t CfgDefaultUILocale[] = L"es";
+     inline constexpr bool CfgDefaultTranslateItemNames = true;
+diff --git a/src/source/Data/GameData/ModelData/ModelFileSymbols.cpp b/src/source/Data/GameData/ModelData/ModelFileSymbols.cpp
+index ab08376..eb30982 100644
+--- a/src/source/Data/GameData/ModelData/ModelFileSymbols.cpp
++++ b/src/source/Data/GameData/ModelData/ModelFileSymbols.cpp
+@@ -235,2 +235,195 @@ constexpr ModelFileSymbol MonsterModelSymbols[] = {
+ // clang-format on
++// The player body parts (helm/armor/pants/gloves/boots per class and
++// evolution stage, the slots OpenPlayerClassBodyParts fills): a .glb named
++// here replaces that part, posed by the player object (docs/glb-models.md).
++constexpr ModelFileSymbol kPlayerBodySymbols[] = {
++    {"MODEL_BODY_HELM_CLASS01", MODEL_BODY_HELM + 0},
++    {"MODEL_BODY_HELM_CLASS02", MODEL_BODY_HELM + 1},
++    {"MODEL_BODY_HELM_CLASS03", MODEL_BODY_HELM + 2},
++    {"MODEL_BODY_HELM_CLASS04", MODEL_BODY_HELM + 3},
++    {"MODEL_BODY_HELM_CLASS05", MODEL_BODY_HELM + 4},
++    {"MODEL_BODY_HELM_CLASS06", MODEL_BODY_HELM + 5},
++    {"MODEL_BODY_HELM_CLASS07", MODEL_BODY_HELM + 6},
++    {"MODEL_BODY_HELM_CLASS201", MODEL_BODY_HELM + 7},
++    {"MODEL_BODY_HELM_CLASS202", MODEL_BODY_HELM + 8},
++    {"MODEL_BODY_HELM_CLASS203", MODEL_BODY_HELM + 9},
++    {"MODEL_BODY_HELM_CLASS204", MODEL_BODY_HELM + 10},
++    {"MODEL_BODY_HELM_CLASS205", MODEL_BODY_HELM + 11},
++    {"MODEL_BODY_HELM_CLASS206", MODEL_BODY_HELM + 12},
++    {"MODEL_BODY_HELM_CLASS207", MODEL_BODY_HELM + 13},
++    {"MODEL_BODY_HELM_CLASS301", MODEL_BODY_HELM + 14},
++    {"MODEL_BODY_HELM_CLASS302", MODEL_BODY_HELM + 15},
++    {"MODEL_BODY_HELM_CLASS303", MODEL_BODY_HELM + 16},
++    {"MODEL_BODY_HELM_CLASS304", MODEL_BODY_HELM + 17},
++    {"MODEL_BODY_HELM_CLASS305", MODEL_BODY_HELM + 18},
++    {"MODEL_BODY_HELM_CLASS306", MODEL_BODY_HELM + 19},
++    {"MODEL_BODY_HELM_CLASS307", MODEL_BODY_HELM + 20},
++    {"MODEL_BODY_ARMOR_CLASS01", MODEL_BODY_ARMOR + 0},
++    {"MODEL_BODY_ARMOR_CLASS02", MODEL_BODY_ARMOR + 1},
++    {"MODEL_BODY_ARMOR_CLASS03", MODEL_BODY_ARMOR + 2},
++    {"MODEL_BODY_ARMOR_CLASS04", MODEL_BODY_ARMOR + 3},
++    {"MODEL_BODY_ARMOR_CLASS05", MODEL_BODY_ARMOR + 4},
++    {"MODEL_BODY_ARMOR_CLASS06", MODEL_BODY_ARMOR + 5},
++    {"MODEL_BODY_ARMOR_CLASS07", MODEL_BODY_ARMOR + 6},
++    {"MODEL_BODY_ARMOR_CLASS201", MODEL_BODY_ARMOR + 7},
++    {"MODEL_BODY_ARMOR_CLASS202", MODEL_BODY_ARMOR + 8},
++    {"MODEL_BODY_ARMOR_CLASS203", MODEL_BODY_ARMOR + 9},
++    {"MODEL_BODY_ARMOR_CLASS204", MODEL_BODY_ARMOR + 10},
++    {"MODEL_BODY_ARMOR_CLASS205", MODEL_BODY_ARMOR + 11},
++    {"MODEL_BODY_ARMOR_CLASS206", MODEL_BODY_ARMOR + 12},
++    {"MODEL_BODY_ARMOR_CLASS207", MODEL_BODY_ARMOR + 13},
++    {"MODEL_BODY_ARMOR_CLASS301", MODEL_BODY_ARMOR + 14},
++    {"MODEL_BODY_ARMOR_CLASS302", MODEL_BODY_ARMOR + 15},
++    {"MODEL_BODY_ARMOR_CLASS303", MODEL_BODY_ARMOR + 16},
++    {"MODEL_BODY_ARMOR_CLASS304", MODEL_BODY_ARMOR + 17},
++    {"MODEL_BODY_ARMOR_CLASS305", MODEL_BODY_ARMOR + 18},
++    {"MODEL_BODY_ARMOR_CLASS306", MODEL_BODY_ARMOR + 19},
++    {"MODEL_BODY_ARMOR_CLASS307", MODEL_BODY_ARMOR + 20},
++    {"MODEL_BODY_PANTS_CLASS01", MODEL_BODY_PANTS + 0},
++    {"MODEL_BODY_PANTS_CLASS02", MODEL_BODY_PANTS + 1},
++    {"MODEL_BODY_PANTS_CLASS03", MODEL_BODY_PANTS + 2},
++    {"MODEL_BODY_PANTS_CLASS04", MODEL_BODY_PANTS + 3},
++    {"MODEL_BODY_PANTS_CLASS05", MODEL_BODY_PANTS + 4},
++    {"MODEL_BODY_PANTS_CLASS06", MODEL_BODY_PANTS + 5},
++    {"MODEL_BODY_PANTS_CLASS07", MODEL_BODY_PANTS + 6},
++    {"MODEL_BODY_PANTS_CLASS201", MODEL_BODY_PANTS + 7},
++    {"MODEL_BODY_PANTS_CLASS202", MODEL_BODY_PANTS + 8},
++    {"MODEL_BODY_PANTS_CLASS203", MODEL_BODY_PANTS + 9},
++    {"MODEL_BODY_PANTS_CLASS204", MODEL_BODY_PANTS + 10},
++    {"MODEL_BODY_PANTS_CLASS205", MODEL_BODY_PANTS + 11},
++    {"MODEL_BODY_PANTS_CLASS206", MODEL_BODY_PANTS + 12},
++    {"MODEL_BODY_PANTS_CLASS207", MODEL_BODY_PANTS + 13},
++    {"MODEL_BODY_PANTS_CLASS301", MODEL_BODY_PANTS + 14},
++    {"MODEL_BODY_PANTS_CLASS302", MODEL_BODY_PANTS + 15},
++    {"MODEL_BODY_PANTS_CLASS303", MODEL_BODY_PANTS + 16},
++    {"MODEL_BODY_PANTS_CLASS304", MODEL_BODY_PANTS + 17},
++    {"MODEL_BODY_PANTS_CLASS305", MODEL_BODY_PANTS + 18},
++    {"MODEL_BODY_PANTS_CLASS306", MODEL_BODY_PANTS + 19},
++    {"MODEL_BODY_PANTS_CLASS307", MODEL_BODY_PANTS + 20},
++    {"MODEL_BODY_GLOVES_CLASS01", MODEL_BODY_GLOVES + 0},
++    {"MODEL_BODY_GLOVES_CLASS02", MODEL_BODY_GLOVES + 1},
++    {"MODEL_BODY_GLOVES_CLASS03", MODEL_BODY_GLOVES + 2},
++    {"MODEL_BODY_GLOVES_CLASS04", MODEL_BODY_GLOVES + 3},
++    {"MODEL_BODY_GLOVES_CLASS05", MODEL_BODY_GLOVES + 4},
++    {"MODEL_BODY_GLOVES_CLASS06", MODEL_BODY_GLOVES + 5},
++    {"MODEL_BODY_GLOVES_CLASS07", MODEL_BODY_GLOVES + 6},
++    {"MODEL_BODY_GLOVES_CLASS201", MODEL_BODY_GLOVES + 7},
++    {"MODEL_BODY_GLOVES_CLASS202", MODEL_BODY_GLOVES + 8},
++    {"MODEL_BODY_GLOVES_CLASS203", MODEL_BODY_GLOVES + 9},
++    {"MODEL_BODY_GLOVES_CLASS204", MODEL_BODY_GLOVES + 10},
++    {"MODEL_BODY_GLOVES_CLASS205", MODEL_BODY_GLOVES + 11},
++    {"MODEL_BODY_GLOVES_CLASS206", MODEL_BODY_GLOVES + 12},
++    {"MODEL_BODY_GLOVES_CLASS207", MODEL_BODY_GLOVES + 13},
++    {"MODEL_BODY_GLOVES_CLASS301", MODEL_BODY_GLOVES + 14},
++    {"MODEL_BODY_GLOVES_CLASS302", MODEL_BODY_GLOVES + 15},
++    {"MODEL_BODY_GLOVES_CLASS303", MODEL_BODY_GLOVES + 16},
++    {"MODEL_BODY_GLOVES_CLASS304", MODEL_BODY_GLOVES + 17},
++    {"MODEL_BODY_GLOVES_CLASS305", MODEL_BODY_GLOVES + 18},
++    {"MODEL_BODY_GLOVES_CLASS306", MODEL_BODY_GLOVES + 19},
++    {"MODEL_BODY_GLOVES_CLASS307", MODEL_BODY_GLOVES + 20},
++    {"MODEL_BODY_BOOTS_CLASS01", MODEL_BODY_BOOTS + 0},
++    {"MODEL_BODY_BOOTS_CLASS02", MODEL_BODY_BOOTS + 1},
++    {"MODEL_BODY_BOOTS_CLASS03", MODEL_BODY_BOOTS + 2},
++    {"MODEL_BODY_BOOTS_CLASS04", MODEL_BODY_BOOTS + 3},
++    {"MODEL_BODY_BOOTS_CLASS05", MODEL_BODY_BOOTS + 4},
++    {"MODEL_BODY_BOOTS_CLASS06", MODEL_BODY_BOOTS + 5},
++    {"MODEL_BODY_BOOTS_CLASS07", MODEL_BODY_BOOTS + 6},
++    {"MODEL_BODY_BOOTS_CLASS201", MODEL_BODY_BOOTS + 7},
++    {"MODEL_BODY_BOOTS_CLASS202", MODEL_BODY_BOOTS + 8},
++    {"MODEL_BODY_BOOTS_CLASS203", MODEL_BODY_BOOTS + 9},
++    {"MODEL_BODY_BOOTS_CLASS204", MODEL_BODY_BOOTS + 10},
++    {"MODEL_BODY_BOOTS_CLASS205", MODEL_BODY_BOOTS + 11},
++    {"MODEL_BODY_BOOTS_CLASS206", MODEL_BODY_BOOTS + 12},
++    {"MODEL_BODY_BOOTS_CLASS207", MODEL_BODY_BOOTS + 13},
++    {"MODEL_BODY_BOOTS_CLASS301", MODEL_BODY_BOOTS + 14},
++    {"MODEL_BODY_BOOTS_CLASS302", MODEL_BODY_BOOTS + 15},
++    {"MODEL_BODY_BOOTS_CLASS303", MODEL_BODY_BOOTS + 16},
++    {"MODEL_BODY_BOOTS_CLASS304", MODEL_BODY_BOOTS + 17},
++    {"MODEL_BODY_BOOTS_CLASS305", MODEL_BODY_BOOTS + 18},
++    {"MODEL_BODY_BOOTS_CLASS306", MODEL_BODY_BOOTS + 19},
++    {"MODEL_BODY_BOOTS_CLASS307", MODEL_BODY_BOOTS + 20},
++};
++
++// The NPC models (Data/Monsters/Models.json slots past the monster range).
++constexpr ModelFileSymbol kNpcSymbols[] = {
++    {"MODEL_MERCHANT_FEMALE", MODEL_MERCHANT_FEMALE},
++    {"MODEL_MERCHANT_MAN", MODEL_MERCHANT_MAN},
++    {"MODEL_MERCHANT_GIRL", MODEL_MERCHANT_GIRL},
++    {"MODEL_SMITH", MODEL_SMITH},
++    {"MODEL_SCIENTIST", MODEL_SCIENTIST},
++    {"MODEL_SNOW_MERCHANT", MODEL_SNOW_MERCHANT},
++    {"MODEL_SNOW_SMITH", MODEL_SNOW_SMITH},
++    {"MODEL_SNOW_WIZARD", MODEL_SNOW_WIZARD},
++    {"MODEL_ELF_WIZARD", MODEL_ELF_WIZARD},
++    {"MODEL_ELF_MERCHANT", MODEL_ELF_MERCHANT},
++    {"MODEL_MASTER", MODEL_MASTER},
++    {"MODEL_STORAGE", MODEL_STORAGE},
++    {"MODEL_TOURNAMENT", MODEL_TOURNAMENT},
++    {"MODEL_MIX_NPC", MODEL_MIX_NPC},
++    {"MODEL_NPC_DEVILSQUARE", MODEL_NPC_DEVILSQUARE},
++    {"MODEL_NPC_SEVINA", MODEL_NPC_SEVINA},
++    {"MODEL_NPC_ARCHANGEL", MODEL_NPC_ARCHANGEL},
++    {"MODEL_NPC_ARCHANGEL_MESSENGER", MODEL_NPC_ARCHANGEL_MESSENGER},
++    {"MODEL_DEVIAS_TRADER", MODEL_DEVIAS_TRADER},
++    {"MODEL_NPC_BREEDER", MODEL_NPC_BREEDER},
++    {"MODEL_KALIMA_SHOP", MODEL_KALIMA_SHOP},
++    {"MODEL_BC_NPC1", MODEL_BC_NPC1},
++    {"MODEL_BC_NPC2", MODEL_BC_NPC2},
++    {"MODEL_NPC_CAPATULT_ATT", MODEL_NPC_CAPATULT_ATT},
++    {"MODEL_NPC_CAPATULT_DEF", MODEL_NPC_CAPATULT_DEF},
++    {"MODEL_NPC_SENATUS", MODEL_NPC_SENATUS},
++    {"MODEL_NPC_GATE_SWITCH", MODEL_NPC_GATE_SWITCH},
++    {"MODEL_NPC_CROWN", MODEL_NPC_CROWN},
++    {"MODEL_NPC_CHECK_FLOOR", MODEL_NPC_CHECK_FLOOR},
++    {"MODEL_NPC_CLERK", MODEL_NPC_CLERK},
++    {"MODEL_NPC_BARRIER", MODEL_NPC_BARRIER},
++    {"MODEL_NPC_SERBIS", MODEL_NPC_SERBIS},
++    {"MODEL_CRYWOLF_STATUE", MODEL_CRYWOLF_STATUE},
++    {"MODEL_CRYWOLF_ALTAR1", MODEL_CRYWOLF_ALTAR1},
++    {"MODEL_CRYWOLF_ALTAR2", MODEL_CRYWOLF_ALTAR2},
++    {"MODEL_CRYWOLF_ALTAR3", MODEL_CRYWOLF_ALTAR3},
++    {"MODEL_CRYWOLF_ALTAR4", MODEL_CRYWOLF_ALTAR4},
++    {"MODEL_CRYWOLF_ALTAR5", MODEL_CRYWOLF_ALTAR5},
++    {"MODEL_KANTURU2ND_ENTER_NPC", MODEL_KANTURU2ND_ENTER_NPC},
++    {"MODEL_SMELTING_NPC", MODEL_SMELTING_NPC},
++    {"MODEL_REFINERY_NPC", MODEL_REFINERY_NPC},
++    {"MODEL_RECOVERY_NPC", MODEL_RECOVERY_NPC},
++    {"MODEL_WEDDING_NPC", MODEL_WEDDING_NPC},
++    {"MODEL_NPC_DEVIN", MODEL_NPC_DEVIN},
++    {"MODEL_NPC_QUARREL", MODEL_NPC_QUARREL},
++    {"MODEL_NPC_CASTEL_GATE", MODEL_NPC_CASTEL_GATE},
++    {"MODEL_CURSEDTEMPLE_ENTER_NPC", MODEL_CURSEDTEMPLE_ENTER_NPC},
++    {"MODEL_CURSEDTEMPLE_ALLIED_NPC", MODEL_CURSEDTEMPLE_ALLIED_NPC},
++    {"MODEL_CURSEDTEMPLE_ILLUSION_NPC", MODEL_CURSEDTEMPLE_ILLUSION_NPC},
++    {"MODEL_CURSEDTEMPLE_STATUE", MODEL_CURSEDTEMPLE_STATUE},
++    {"MODEL_CURSEDTEMPLE_ALLIED_BASKET", MODEL_CURSEDTEMPLE_ALLIED_BASKET},
++    {"MODEL_CURSEDTEMPLE_ILLUSION__BASKET", MODEL_CURSEDTEMPLE_ILLUSION__BASKET},
++    {"MODEL_ELBELAND_SILVIA", MODEL_ELBELAND_SILVIA},
++    {"MODEL_ELBELAND_RHEA", MODEL_ELBELAND_RHEA},
++    {"MODEL_ELBELAND_MARCE", MODEL_ELBELAND_MARCE},
++    {"MODEL_NPC_CHERRYBLOSSOM", MODEL_NPC_CHERRYBLOSSOM},
++    {"MODEL_NPC_CHERRYBLOSSOMTREE", MODEL_NPC_CHERRYBLOSSOMTREE},
++    {"MODEL_SEED_MASTER", MODEL_SEED_MASTER},
++    {"MODEL_SEED_INVESTIGATOR", MODEL_SEED_INVESTIGATOR},
++    {"MODEL_LITTLESANTA", MODEL_LITTLESANTA},
++    {"MODEL_XMAS2008_SNOWMAN", MODEL_XMAS2008_SNOWMAN},
++    {"MODEL_XMAS2008_SNOWMAN_NPC", MODEL_XMAS2008_SNOWMAN_NPC},
++    {"MODEL_XMAS2008_SANTA_NPC", MODEL_XMAS2008_SANTA_NPC},
++    {"MODEL_DUEL_NPC_TITUS", MODEL_DUEL_NPC_TITUS},
++    {"MODEL_GAMBLE_NPC_MOSS", MODEL_GAMBLE_NPC_MOSS},
++    {"MODEL_DOPPELGANGER_NPC_LUGARD", MODEL_DOPPELGANGER_NPC_LUGARD},
++    {"MODEL_DOPPELGANGER_NPC_BOX", MODEL_DOPPELGANGER_NPC_BOX},
++    {"MODEL_DOPPELGANGER_NPC_GOLDENBOX", MODEL_DOPPELGANGER_NPC_GOLDENBOX},
++    {"MODAL_GENS_NPC_DUPRIAN", MODAL_GENS_NPC_DUPRIAN},
++    {"MODAL_GENS_NPC_BARNERT", MODAL_GENS_NPC_BARNERT},
++    {"MODEL_UNITEDMARKETPLACE_CHRISTIN", MODEL_UNITEDMARKETPLACE_CHRISTIN},
++    {"MODEL_UNITEDMARKETPLACE_RAUL", MODEL_UNITEDMARKETPLACE_RAUL},
++    {"MODEL_UNITEDMARKETPLACE_JULIA", MODEL_UNITEDMARKETPLACE_JULIA},
++    {"MODEL_KARUTAN_NPC_REINA", MODEL_KARUTAN_NPC_REINA},
++    {"MODEL_KARUTAN_NPC_VOLVO", MODEL_KARUTAN_NPC_VOLVO},
++    {"MODEL_LUCKYITEM_NPC", MODEL_LUCKYITEM_NPC},
++    {"MODEL_TERSIA", MODEL_TERSIA},
++    {"MODEL_BENA", MODEL_BENA},
++};
++
+ } // namespace
+@@ -251,2 +444,52 @@ const ModelFileSymbol* FindModelFileSymbol(std::string_view code)
+     }
++    for (const ModelFileSymbol& symbol : kPlayerBodySymbols)
++    {
++        if (symbol.code == code)
++        {
++            return &symbol;
++        }
++    }
++    for (const ModelFileSymbol& symbol : kNpcSymbols)
++    {
++        if (symbol.code == code)
++        {
++            return &symbol;
++        }
++    }
++    // Item models by group and number: MODEL_ITEM_<group>_<number> names the
++    // slot MODEL_ITEM + group * MAX_ITEM_INDEX + number, the slot the item
++    // model loader opens (docs/glb-models.md). Equipment pieces named here
++    // are drawn over the player body, posed by the player object.
++    constexpr std::string_view ItemPrefix = "MODEL_ITEM_";
++    if (code.starts_with(ItemPrefix))
++    {
++        const std::string_view rest = code.substr(ItemPrefix.size());
++        const size_t separator = rest.find('_');
++        int group = -1;
++        int number = -1;
++        const auto parse = [](std::string_view text, int& value)
++        {
++            if (text.empty())
++            {
++                return false;
++            }
++            value = 0;
++            for (const char digit : text)
++            {
++                if (digit < '0' || digit > '9')
++                {
++                    return false;
++                }
++                value = value * 10 + (digit - '0');
++            }
++            return true;
++        };
++        if (separator != std::string_view::npos && parse(rest.substr(0, separator), group) &&
++            parse(rest.substr(separator + 1), number) && group < MAX_ITEM_TYPE && number < MAX_ITEM_INDEX)
++        {
++            static ModelFileSymbol itemSymbol;
++            itemSymbol = {code, MODEL_ITEM + group * MAX_ITEM_INDEX + number};
++            return &itemSymbol;
++        }
++    }
+     return nullptr;
+diff --git a/src/source/Data/GameData/ModelData/ModelFileSymbols.h b/src/source/Data/GameData/ModelData/ModelFileSymbols.h
+index e6db299..a788517 100644
+--- a/src/source/Data/GameData/ModelData/ModelFileSymbols.h
++++ b/src/source/Data/GameData/ModelData/ModelFileSymbols.h
+@@ -14,3 +14,4 @@ struct ModelFileSymbol
+ 
+-// The models that Data/Models/ModelFiles.json may name (the monster models),
++// The models that Data/Models/ModelFiles.json may name (monster and NPC
++// models and player body parts),
+ // one symbol per number, sorted by number.
+diff --git a/src/source/Engine/Object/PlayerBodyModels.cpp b/src/source/Engine/Object/PlayerBodyModels.cpp
+index a1a7152..eb35d9e 100644
+--- a/src/source/Engine/Object/PlayerBodyModels.cpp
++++ b/src/source/Engine/Object/PlayerBodyModels.cpp
+@@ -3,2 +3,3 @@
+ #include "Data/DataHandler/LoadData.h"
++#include "Data/DataHandler/ModelData/ModelFileDataHandler.h"
+ #include "Core/Utilities/Log/MuLogger.h"
+@@ -9,2 +10,3 @@
+ #include <string>
++#include <unordered_set>
+ #include <vector>
+@@ -13,2 +15,6 @@ namespace
+ {
++// Body part slots whose model came from Data/Models/ModelFiles.json: their
++// textures open with the .glb, not from the Player folder.
++std::unordered_set<int> g_glbBodyParts;
++
+ void OpenBodyPart(int slot, const std::wstring& fileName, bool useS6PlayerModels)
+@@ -17,6 +23,16 @@ void OpenBodyPart(int slot, const std::wstring& fileName, bool useS6PlayerModels
+     constexpr bool improvedIsOptional = true;
+-    if (!useS6PlayerModels && gLoadData.AccessModel(slot, Engine::Object::ImprovedPlayerModelFolder, fileName.c_str(),
++    if (useS6PlayerModels || !gLoadData.AccessModel(slot, Engine::Object::ImprovedPlayerModelFolder, fileName.c_str(),
+                                                     -1, improvedIsOptional))
+-        return;
+-    gLoadData.AccessModel(slot, Engine::Object::OriginalPlayerModelFolder, fileName.c_str());
++    {
++        gLoadData.AccessModel(slot, Engine::Object::OriginalPlayerModelFolder, fileName.c_str());
++    }
++    // A .glb named for this part in the model file table replaces the BMD
++    // part (its bones are the contract); without one the BMD part stands.
++    const Data::Models::ModelFiles& modelFiles = Data::Models::GetModelFileTable();
++    if (Data::Models::ApplyModelFile(Models[slot], slot, modelFiles))
++    {
++        const std::wstring playerFolder = L"Player\\";
++        Data::Models::OpenModelFileTextures(slot, std::span<const std::wstring>(&playerFolder, 1), modelFiles);
++        g_glbBodyParts.insert(slot);
++    }
+ }
+@@ -43,2 +59,6 @@ void OpenBodyTextures(int slot, const std::wstring& fileName)
+ {
++    if (g_glbBodyParts.contains(slot))
++    {
++        return;
++    }
+     const std::wstring textureSubfolder = L"Player\\";
+diff --git a/src/source/Engine/Object/ZzzCharacter.cpp b/src/source/Engine/Object/ZzzCharacter.cpp
+index c8258b1..c63ead9 100644
+--- a/src/source/Engine/Object/ZzzCharacter.cpp
++++ b/src/source/Engine/Object/ZzzCharacter.cpp
+@@ -7278,3 +7278,16 @@ vec34_t* RenderLinkObject(float x, float y, float z, const CHARACTER* c, const P
+     vec3_t Temp;
+-    if (reused)
++    if (HasGlbPartRig(*b))
++    {
++        // A .glb equipment piece (wings, weapon, shield) is modelled in body
++        // coordinates on its own rig: pose it by the player action under the
++        // character transform, like a body part, not hung from a link bone.
++        // Transform applies BodyScale/BodyOrigin over the local pose, so
++        // those are the character's, not the link placement's.
++        VectorCopy(o->Position, b->BodyOrigin);
++        VectorCopy(o->Position, Object->Position);
++        b->BodyScale = o->Scale;
++        bones = DrawnPose(o);
++        PoseGlbPartJoints(o, b, Translate, bones);
++    }
++    else if (reused)
+         bones = Engine::Object::Attachments::Bones(*slot);
+@@ -10181,2 +10194,15 @@ void RenderCharacter(const CHARACTER* c, const OBJECT* o, int Select)
+         {
++            // A .glb body (the class body in its clothes) stays under the
++            // equipment: equipped pieces replace their part slot, so the
++            // body part is drawn first and the set over it.
++            const int baseClass = gCharacterManager.GetBaseClass(c->Class);
++            const int stage = gCharacterManager.IsThirdClass(c->Class)    ? 2
++                              : gCharacterManager.IsSecondClass(c->Class) ? 1
++                                                                          : 0;
++            const int bodySlot = MODEL_BODY_ARMOR + stage * MAX_CLASS + baseClass;
++            if (c->BodyPart[BODYPART_ARMOR].Type != bodySlot && HasGlbPartRig(Models[bodySlot]))
++            {
++                RenderPartObject(&c->Object, bodySlot, &c->BodyPart[BODYPART_ARMOR], bodyLight, o->Alpha, 0, 0, 0,
++                                 false, false, Translate, Select);
++            }
+             for (int i = MAX_BODYPART - 1; i >= 0; i--)
+diff --git a/src/source/Engine/Object/ZzzObject.cpp b/src/source/Engine/Object/ZzzObject.cpp
+index 1156c15..09a959c 100644
+--- a/src/source/Engine/Object/ZzzObject.cpp
++++ b/src/source/Engine/Object/ZzzObject.cpp
+@@ -7550,2 +7550,37 @@ void StepPartCloth(OBJECT* o, PART_t* p, int Type, int ItemLevel, bool Translate
+ 
++
++// A player body part or equipment piece loaded from a .glb carries its own
++// rig past the BMD bones: pose those joints from the clip mapped to the
++// player action, under the object's own transform, into the pose the part
++// is drawn with. Whether the model carries such a rig.
++bool PoseGlbPartJoints(const OBJECT* o, BMD* b, bool Translate, float (*bones)[3][4])
++{
++    const auto* gltf = Render::Models::Gltf::SkinnedModelOf(*b);
++    if (gltf == nullptr || static_cast<int>(gltf->joints.size()) <= gltf->muBoneCount)
++    {
++        return false;
++    }
++    // Local pose only: BMD::Transform/SkinVertex applies BodyScale and
++    // BodyOrigin (the character's scale and position) on top of the bones,
++    // exactly as for the BMD bones. Baking position/scale in here too would
++    // displace the part by the character's world position a second time.
++    (void)Translate;
++    float parent[3][4];
++    AngleMatrix(o->Angle, parent);
++    const int action = o->CurrentAction;
++    int keyIntervals = 1;
++    if (action >= 0 && action < MAX_PLAYER_ACTION && Models[MODEL_PLAYER].Actions != nullptr)
++    {
++        keyIntervals = std::max(Models[MODEL_PLAYER].Actions[action].NumAnimationKeys - 1, 1);
++    }
++    gltf->PoseExtraJoints(action, o->AnimationFrame, keyIntervals, parent, bones);
++    return true;
++}
++
++bool HasGlbPartRig(const BMD& b)
++{
++    const auto* gltf = Render::Models::Gltf::SkinnedModelOf(b);
++    return gltf != nullptr && static_cast<int>(gltf->joints.size()) > gltf->muBoneCount;
++}
++
+ void RenderPartObject(const OBJECT* o, int Type, const void* p2, const vec3_t Light, float Alpha, int ItemLevel,
+@@ -7617,10 +7652,5 @@ void RenderPartObject(const OBJECT* o, int Type, const void* p2, const vec3_t Li
+ 
+-    if (GlobalTransform)
+-    {
+-        b->Transform(BoneTransform, o->BoundingBoxMin, o->BoundingBoxMax, nullptr, Translate);
+-    }
+-    else
+-    {
+-        b->Transform(DrawnPose(o), o->BoundingBoxMin, o->BoundingBoxMax, nullptr, Translate);
+-    }
++    float (*bones)[3][4] = GlobalTransform ? BoneTransform : DrawnPose(o);
++    PoseGlbPartJoints(o, b, Translate, bones);
++    b->Transform(bones, o->BoundingBoxMin, o->BoundingBoxMax, nullptr, Translate);
+ 
+diff --git a/src/source/Engine/Object/ZzzObject.h b/src/source/Engine/Object/ZzzObject.h
+index 5605ba8..3ed60dd 100644
+--- a/src/source/Engine/Object/ZzzObject.h
++++ b/src/source/Engine/Object/ZzzObject.h
+@@ -162,2 +162,7 @@ void RenderPartObject(const OBJECT* o, int Type, const void* p, const vec3_t Lig
+ 
++// A .glb body part or equipment piece carries its own rig past the BMD
++// bones, posed by the player action under the object's transform.
++bool HasGlbPartRig(const BMD& b);
++bool PoseGlbPartJoints(const OBJECT* o, BMD* b, bool Translate, float (*bones)[3][4]);
++
+ // bones: the pose drawn; none for the object's own (or the shared bones without a bone matrix).
+diff --git a/src/source/Engine/Object/ZzzOpenData.cpp b/src/source/Engine/Object/ZzzOpenData.cpp
+index b2912a1..65d0307 100644
+--- a/src/source/Engine/Object/ZzzOpenData.cpp
++++ b/src/source/Engine/Object/ZzzOpenData.cpp
+@@ -2245,2 +2245,4 @@ static void OpenBasicDataStep2()
+ 
++    // The model file table first: player body parts may come from a .glb.
++    OpenModelFileData();
+     OpenPlayers();
+@@ -2257,3 +2259,2 @@ static void OpenBasicDataStep4()
+     OpenEffectTypeData();
+-    OpenModelFileData();
+ }
+diff --git a/src/source/Render/Models/Gltf/GlbLoader.cpp b/src/source/Render/Models/Gltf/GlbLoader.cpp
+index 2142d09..09dccff 100644
+--- a/src/source/Render/Models/Gltf/GlbLoader.cpp
++++ b/src/source/Render/Models/Gltf/GlbLoader.cpp
+@@ -724,5 +724,13 @@ private:
+         };
+-        skinned_->actionClips.assign(std::max<short>(model_.NumActions, 0), -1);
+-        skinned_->actionCrossfades.assign(std::max<short>(model_.NumActions, 0), std::nullopt);
+-        for (int action = 0; action < model_.NumActions; ++action)
++        // A player body part's table entry keys its clips by player action,
++        // beyond the part BMD's own single action, so the map covers the
++        // highest keyed action too.
++        int actionCount = std::max<short>(model_.NumActions, 0);
++        for (const auto& [action, mapping] : actions_)
++        {
++            actionCount = std::max(actionCount, action + 1);
++        }
++        skinned_->actionClips.assign(actionCount, -1);
++        skinned_->actionCrossfades.assign(actionCount, std::nullopt);
++        for (int action = 0; action < actionCount; ++action)
+         {
+diff --git a/src/source/Render/Models/Gltf/SkinnedModel.cpp b/src/source/Render/Models/Gltf/SkinnedModel.cpp
+index a2f8014..aebe19d 100644
+--- a/src/source/Render/Models/Gltf/SkinnedModel.cpp
++++ b/src/source/Render/Models/Gltf/SkinnedModel.cpp
+@@ -175,2 +175,21 @@ void SkinnedModel::SampleJoint(int joint, int action, float keyTime, int keyInte
+ 
++void SkinnedModel::PoseExtraJoints(int action, float keyTime, int keyIntervals, const float parent[3][4],
++                                   float (*boneMatrices)[3][4]) const
++{
++    for (size_t i = static_cast<size_t>(std::max(muBoneCount, 0)); i < joints.size(); ++i)
++    {
++        JointPose pose;
++        SampleJoint(static_cast<int>(i), action, keyTime, keyIntervals, pose);
++        float local[3][4];
++        QuaternionMatrix(pose.rotation.data(), local);
++        for (int r = 0; r < 3; ++r)
++        {
++            local[r][3] = pose.position[r];
++        }
++        const int parentJoint = joints[i].parent;
++        const float (*above)[4] = parentJoint >= muBoneCount ? boneMatrices[parentJoint] : parent;
++        R_ConcatTransforms(above, local, boneMatrices[i]);
++    }
++}
++
+ std::vector<Matrix34> SkinnedModel::RestPose() const
+diff --git a/src/source/Render/Models/Gltf/SkinnedModel.h b/src/source/Render/Models/Gltf/SkinnedModel.h
+index c305e0a..9e47f60 100644
+--- a/src/source/Render/Models/Gltf/SkinnedModel.h
++++ b/src/source/Render/Models/Gltf/SkinnedModel.h
+@@ -243,2 +243,9 @@ public:
+ 
++    // Poses the joints past the BMD's own bones (a player body part's own
++    // rig) into `boneMatrices` at their joint indices, from the clip the
++    // table maps to `action`, under the object's parent matrix. The BMD
++    // bones' entries are left as the caller posed them (the player object).
++    void PoseExtraJoints(int action, float keyTime, int keyIntervals, const float parent[3][4],
++                         float (*boneMatrices)[3][4]) const;
++
+     // The rest pose of every joint in MU model space (no parent matrix).
+diff --git a/src/source/Scenes/LoadingScene.cpp b/src/source/Scenes/LoadingScene.cpp
+index 9e91278..0210dd6 100644
+--- a/src/source/Scenes/LoadingScene.cpp
++++ b/src/source/Scenes/LoadingScene.cpp
+@@ -18,2 +18,3 @@
+ #include "UI/RmlBridge/RmlTheme.h"
++#include "UI/RmlBridge/RmlThemedView.h"
+ #include <RmlUi/Core/ElementDocument.h>
+@@ -76,3 +77,5 @@ namespace
+     // comment for why it now outlives this function.
+-    Rml::ElementDocument* s_rmlLoadingDoc = nullptr;
++    // Themed, like every other window: a theme may fork loading.rml/loading.rcss (the dripus
++    // theme replaces the original MU continent art with its own loading screen).
++    UI::RmlBridge::ThemedView<> s_loadingView({{"loading.rml"}});
+ }
+@@ -81,7 +84,3 @@ void HideLoadingSceneOverlay()
+ {
+-    if (s_rmlLoadingDoc)
+-    {
+-        s_rmlLoadingDoc->Close();
+-        s_rmlLoadingDoc = nullptr;
+-    }
++    s_loadingView.Hide();
+ }
+@@ -91,8 +90,6 @@ void ShowLoadingSceneOverlay()
+     // One copy only: a load can start again before the world that opened it became ready.
+-    if (s_rmlLoadingDoc || !RmlUiRuntime::Instance().IsCreated())
++    if (!RmlUiRuntime::Instance().IsCreated() || !s_loadingView.Ensure())
+         return;
+-    s_rmlLoadingDoc = RmlUiRuntime::Instance().GetContext()->LoadDocument("Data/Interface/RmlUi/loading.rml");
+-    UI::RmlBridge::ApplyStackingDepth(s_rmlLoadingDoc, "loading.rml");
+-    if (s_rmlLoadingDoc)
+-        s_rmlLoadingDoc->Show();
++    if (Rml::ElementDocument* doc = s_loadingView.Document())
++        doc->Show();
+ }
+@@ -150,3 +147,3 @@ void LoadingScene(HDC hDC)
+ 
+-    // s_rmlLoadingDoc deliberately stays open here -- see this function's own header comment and
++    // The loading document deliberately stays open here -- see this function's own header comment and
+     // HideLoadingSceneOverlay().
+diff --git a/src/source/Scenes/MainScene.cpp b/src/source/Scenes/MainScene.cpp
+index e72cbbb..dfb06e1 100644
+--- a/src/source/Scenes/MainScene.cpp
++++ b/src/source/Scenes/MainScene.cpp
+@@ -623,3 +623,3 @@ static void RenderGameWorldPass(BYTE& byWaterMap, int width, int height)
+         else
+-            if (gMapManager.WorldActive != WD_10HEAVEN && gMapManager.WorldActive != -1)
++            if (gMapManager.WorldActive != -1)
+             {
+diff --git a/src/source/UI/HUD/MiniMap.cpp b/src/source/UI/HUD/MiniMap.cpp
+index 76b1c75..e6fcfbe 100644
+--- a/src/source/UI/HUD/MiniMap.cpp
++++ b/src/source/UI/HUD/MiniMap.cpp
+@@ -50,2 +50,9 @@ constexpr float kSideElementWidth = 41.7f;
+ constexpr float kSideElementHeight = 8.f;
++// The corner minimap's circle, in its document's pixels (corner_minimap.rcss
++// sizes #clip to match), and the map scale inside it: 0.5 shows about 350 of
++// the map's 800 pixels across the circle.
++constexpr float kCornerDiameter = 176.f;
++constexpr float kCornerScale = 0.5f;
++constexpr float kCornerMarkerSize = 12.f;
++constexpr float kCornerPortalSize = 16.f;
+ 
+@@ -148,2 +155,3 @@ void mu::ui::window::CMiniMap::Release()
+     m_RmlView.Release();
++    m_CornerView.Release();
+ }
+@@ -182,2 +190,3 @@ bool mu::ui::window::CMiniMap::Update()
+     SyncRmlModel();
++    SyncCorner();
+ 
+@@ -487 +496,83 @@ void mu::ui::window::CMiniMap::SyncHint()
+ }
++
++void mu::ui::window::CMiniMap::BindCornerRmlModel(Rml::DataModelConstructor& c, CornerMiniMapRmlModel& model)
++{
++    c.Bind("map_source", &model.mapSource);
++    c.Bind("map_transform", &model.mapTransform);
++
++    auto marker = c.RegisterStruct<CornerMiniMapMarkerEntry>();
++    marker.RegisterMember("portal", &CornerMiniMapMarkerEntry::portal);
++    marker.RegisterMember("left", &CornerMiniMapMarkerEntry::left);
++    marker.RegisterMember("top", &CornerMiniMapMarkerEntry::top);
++    c.RegisterArray<std::vector<CornerMiniMapMarkerEntry>>();
++    c.Bind("markers", &model.markers);
++}
++
++// The persistent corner minimap: the same turned map geometry as the Tab map
++// (MiniMapLayout.h), in a fake screen the size of the circle, so the hero
++// stays centred and the markers land where the full map puts them. Shown
++// whenever the hero is in a world that has a map, except while the
++// full-screen map is open; the theme sheet decides whether it draws.
++void mu::ui::window::CMiniMap::SyncCorner()
++{
++    m_CornerView.Ensure();
++    if (!m_CornerView.Document())
++        return;
++
++    const bool visible = m_bSuccess && Hero != nullptr && !IsVisible();
++    UI::RmlBridge::SyncDocumentVisibility(m_CornerView.Document(), visible);
++    if (!visible)
++        return;
++
++    const UI::MiniMap::Screen circle{kCornerDiameter, kCornerDiameter, kCornerScale, kCornerScale, 0.f, 0.f};
++    const float length = UI::MiniMap::MapLength;
++    const float heroY = (static_cast<float>(Hero->PositionX) / 256.f) * length;
++    const float heroX = (static_cast<float>(Hero->PositionY) / 256.f) * length;
++
++    Rml::String source;
++    if (!m_WorldName.empty())
++        source = "../../../../" + StringUtils::WideToNarrow(m_WorldName.c_str()) + "/mini_map.tga";
++    Sync(m_CornerView.Binder(), &CornerMiniMapRmlModel::mapSource, "map_source", std::move(source));
++    Sync(m_CornerView.Binder(), &CornerMiniMapRmlModel::mapTransform, "map_transform",
++         MatrixText(UI::MiniMap::ElementToQuad(
++             UI::MiniMap::MapQuad(circle, heroX, heroY, length, UI::MiniMap::MapRotation), length, length)));
++
++    std::vector<CornerMiniMapMarkerEntry> markers;
++    for (int i = 0; i < MAX_MINI_MAP_DATA; i++)
++    {
++        const MINI_MAP& data = m_Mini_Map_Data[i];
++        if (data.Kind <= 0)
++            break;
++        if ((data.Kind != 1 && data.Kind != 2) || !MarkerDrawn(data))
++            continue;
++
++        const bool portal = data.Kind == 2;
++        const float size = portal ? kCornerPortalSize : kCornerMarkerSize;
++        const float pointY = (static_cast<float>(data.Location[0]) / 256.f) * length;
++        const float pointX = (static_cast<float>(data.Location[1]) / 256.f) * length;
++        const UI::MiniMap::Marker marker = UI::MiniMap::MarkerQuad(
++            circle, heroX, heroY, pointX, pointY, size, static_cast<float>(data.Rotation), length,
++            UI::MiniMap::MapRotation, portal);
++        // The quad's first corner is half a marker up-left of its centre in
++        // the unturned frame; centre the theme's square icon on the point
++        // instead, and drop markers the circle cannot show.
++        const float centreX = (marker.quad.topLeft.x + marker.quad.topRight.x) / 2.f;
++        const float centreY = (marker.quad.topLeft.y + marker.quad.bottomLeft.y) / 2.f;
++        const float dx = centreX - kCornerDiameter / 2.f;
++        const float dy = centreY - kCornerDiameter / 2.f;
++        if (dx * dx + dy * dy > (kCornerDiameter / 2.f) * (kCornerDiameter / 2.f))
++            continue;
++        markers.push_back({portal, centreX - size / 2.f, centreY - size / 2.f});
++    }
++
++    CornerMiniMapRmlModel& model = m_CornerView.GetModel();
++    const bool same = model.markers.size() == markers.size() &&
++                      std::equal(markers.begin(), markers.end(), model.markers.begin(),
++                                 [](const CornerMiniMapMarkerEntry& a, const CornerMiniMapMarkerEntry& b)
++                                 { return a.portal == b.portal && a.left == b.left && a.top == b.top; });
++    if (!same)
++    {
++        model.markers = std::move(markers);
++        m_CornerView.MarkDirty("markers");
++    }
++}
+diff --git a/src/source/UI/HUD/MiniMap.h b/src/source/UI/HUD/MiniMap.h
+index 749e6d4..6ec6bfb 100644
+--- a/src/source/UI/HUD/MiniMap.h
++++ b/src/source/UI/HUD/MiniMap.h
+@@ -56,2 +56,4 @@ private:
+     void SyncClips();
++    void SyncCorner();
++    void BindCornerRmlModel(Rml::DataModelConstructor& c, CornerMiniMapRmlModel& model);
+ 
+@@ -68,2 +70,7 @@ private:
+         {{"Data/Interface/RmlUi/mini_map.rml"}}};
++    // The persistent corner minimap, fed from the same marker data. Its theme
++    // sheet decides whether it draws (modern/legacy hide it, dripus shows it).
++    UI::RmlBridge::ThemedView<CornerMiniMapRmlModel> m_CornerView{"corner_minimap",
++        [this](Rml::DataModelConstructor& c, CornerMiniMapRmlModel& model) { BindCornerRmlModel(c, model); },
++        {{"Data/Interface/RmlUi/corner_minimap.rml"}}};
+     bool m_PendingClose = false;
+diff --git a/src/source/UI/HUD/MiniMapRmlModel.h b/src/source/UI/HUD/MiniMapRmlModel.h
+index 3f00d56..6d9d27b 100644
+--- a/src/source/UI/HUD/MiniMapRmlModel.h
++++ b/src/source/UI/HUD/MiniMapRmlModel.h
+@@ -42,2 +42,19 @@ struct MiniMapRmlModel
+ };
++
++// One marker of the corner minimap, in the circle's own pixels.
++struct CornerMiniMapMarkerEntry
++{
++    bool portal = false; // MINI_MAP::Kind 2 (a gate), else an NPC
++    float left = 0.f, top = 0.f;
++};
++
++// The persistent corner minimap (corner_minimap.rml): a hero-centred crop of
++// the same map texture, in the circle's own pixel box. The theme decides
++// whether it draws at all; C++ only binds the picture.
++struct CornerMiniMapRmlModel
++{
++    Rml::String mapSource;    // the world's mini_map texture, relative to the document
++    Rml::String mapTransform; // CSS matrix() placing the 800x800 map element
++    std::vector<CornerMiniMapMarkerEntry> markers;
++};
+ } // namespace mu::ui::window
+diff --git a/src/source/UI/HUD/SlideWindow.cpp b/src/source/UI/HUD/SlideWindow.cpp
+index 50990aa..31182a6 100644
+--- a/src/source/UI/HUD/SlideWindow.cpp
++++ b/src/source/UI/HUD/SlideWindow.cpp
+@@ -75,2 +75,5 @@ void mu::ui::window::CSlideWindow::SyncRmlModel()
+ 
++    // The ticker lane sits below the top bar (map name, corner buttons): at
++    // the original's y=0 it scrolled straight over them.
++    constexpr float kTickerTopOffset = 30.f;
+     SyncField(m_RmlView.Binder(), &SlideNoticeRmlModel::shown, "shown", d.shown);
+@@ -79,4 +82,4 @@ void mu::ui::window::CSlideWindow::SyncRmlModel()
+         SyncField(m_RmlView.Binder(), &SlideNoticeRmlModel::textX, "text_x", d.x);
+-        SyncField(m_RmlView.Binder(), &SlideNoticeRmlModel::textTop, "text_top", static_cast<float>(d.y));
+-        SyncField(m_RmlView.Binder(), &SlideNoticeRmlModel::bandTop, "band_top", static_cast<float>(d.y - 3));
++        SyncField(m_RmlView.Binder(), &SlideNoticeRmlModel::textTop, "text_top", static_cast<float>(d.y) + kTickerTopOffset);
++        SyncField(m_RmlView.Binder(), &SlideNoticeRmlModel::bandTop, "band_top", static_cast<float>(d.y - 3) + kTickerTopOffset);
+         SyncField(m_RmlView.Binder(), &SlideNoticeRmlModel::bandHeight, "band_height", static_cast<float>(d.bandHeight));
+diff --git a/src/source/UI/RmlBridge/RmlStackingOrder.cpp b/src/source/UI/RmlBridge/RmlStackingOrder.cpp
+index 5af6cad..05afd63 100644
+--- a/src/source/UI/RmlBridge/RmlStackingOrder.cpp
++++ b/src/source/UI/RmlBridge/RmlStackingOrder.cpp
+@@ -40,2 +40,5 @@ constexpr DocumentPlacement Placements[] = {
+     {"main_frame_top.rml", 1.05f, MainScene},
++    // The persistent corner minimap: over the world labels, under the corner
++    // buttons and every window. Themes that hide it never draw it.
++    {"corner_minimap.rml", 1.04f, MainScene},
+     // The duel and soccer boards drew under every panel.
+diff --git a/tests/data/test_model_files.cpp b/tests/data/test_model_files.cpp
+index 834c811..7d95b5a 100644
+--- a/tests/data/test_model_files.cpp
++++ b/tests/data/test_model_files.cpp
+@@ -116,2 +116,10 @@ TEST_CASE("ModelFileSymbols name every monster model once, sorted by number")
+     CHECK(Data::Models::FindModelFileSymbol("MODEL_PLAYER") == nullptr);
++    const auto* armor = Data::Models::FindModelFileSymbol("MODEL_BODY_ARMOR_CLASS02");
++    REQUIRE(armor != nullptr);
++    CHECK(armor->type == MODEL_BODY_ARMOR + 1);
++    const auto* item = Data::Models::FindModelFileSymbol("MODEL_ITEM_8_16");
++    REQUIRE(item != nullptr);
++    CHECK(item->type == MODEL_ITEM + 8 * MAX_ITEM_INDEX + 16);
++    CHECK(Data::Models::FindModelFileSymbol("MODEL_ITEM_16_0") == nullptr);
++    CHECK(Data::Models::FindModelFileSymbol("MODEL_ITEM_8_512") == nullptr);
+ }
