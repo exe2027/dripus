@@ -123,3 +123,19 @@ Revisados `c78bfd7` (blender-mcp), `41fa5ac` (paquete-muse-mapas-loc), `26ba75d`
 6. **Blender MCP (`c78bfd7`) y Tripo (`7f15278`)**: solo local, loopback, telemetría off, OAuth sin secretos y regla de no gastar créditos: pasa. Tripo/TripoSR ya falló en el piloto (V2): ningún asset Tripo entra como personaje/set definitivo sin retexturizado propio y validación en cliente contra mockup, imagen por imagen.
 
 Siguiente paso único: subir evidencia visual de V4 + oleada-1 a las ramas, pull main en cada frente, y esperar el sí del dueño sobre V4 antes de declarar clases replicadas.
+
+## Piloto Colab GPU autorizado por el dueño — 2026-12-19
+
+El dueño autorizó **un piloto único con GPU de Google Colab** (plan Google AI Pro: 200 unidades de cómputo/mes; la GPU de 96 GB no está garantizada en Pro, queda para planes superiores y según disponibilidad). Esto cambia la regla anterior de no subir referencias **solo para este piloto y solo con mockups propios de Dripus**.
+
+Orden de ejecución, sin saltarse pasos:
+
+1. **Verificar antes de gastar**: confirma en la cuenta del dueño que el plan Google AI Pro está activo, cuántas unidades Colab quedan y qué GPU asigna Colab al runtime. Reporta esos tres datos antes de correr nada pesado. No gastes unidades de más: nada de runtimes encendidos sin uso.
+2. **Piloto único: Shadow Knight.** Genera el modelo con **TRELLIS.2** o el mejor image-to-3D disponible en ese runtime, desde el mockup propio de Shadow Knight ya en el repo (`mockups/`). Una sola clase, una sola prueba.
+3. **Reglas Dripus intactas en el resultado**: capas separadas (cuerpo con ropa por defecto; casco/pecho/hombreras/guantes/pantalón/botas/arma/escudo/alas como ítems equipables separados), **sin alas ni arma pegados** al cuerpo, pantalón/botas/pies visibles, manos legibles. Si el modelo sale fusionado en una sola masa, dilo y sepáralo o descártalo: no entra como definitivo.
+4. **Comparación obligatoria en cliente real**: el piloto Colab contra (a) el repintado sobre plantilla actual y (b) el mockup. Capturas de cerca en selección y caminando en el mundo, donde se lean rostro, manos, pantalón, botas y pies. Valida imagen por imagen y di qué defectos quedan, sin redondear.
+5. **No replicar en masa**: ni a las otras 6 clases ni a sets/monstruos hasta que el dueño vea la comparación y dé su sí expreso. El piloto no autoriza producción en serie.
+6. **Límites duros**: a Colab solo suben mockups propios de Dripus. **Nunca** MuMain, Data de Webzen, assets de terceros ni secretos/credenciales. Nada de eso entra tampoco al repo.
+7. **Apagar al terminar**: detén el runtime de Colab apenas bajes los resultados, para no quemar unidades. Reporta cuántas unidades consumió el piloto y cuántas quedan.
+
+Entrega del piloto: modelo + texturas en tu rama `gemini/<frente>`, capturas de la comparación en el repo (no solo citadas: los archivos tienen que estar), informe pasa/no pasa contra mockup y unidades gastadas. Sin evidencia en el repo, el piloto no se da por hecho.
