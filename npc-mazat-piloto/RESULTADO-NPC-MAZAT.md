@@ -74,10 +74,17 @@ plantilla. Trabajo de este frente:
 
 ## Cliente real
 
-Pendiente de completar en esta corrida (lock serial /tmp/dripus-client.lock,
-otro cliente de otro frente ocupaba la VM y la RAM disponible era <1 GB).
-Ver capturas 08–11 y cliente.log cuando termine; sin esa captura no se
-afirma integración en cliente, solo adaptación GLB verificada por parseo.
+Intentado con lock serial `flock -w 1800 /tmp/dripus-client.lock`: el
+cliente arrancó (overlay-npc) pero el socket de control nunca apareció en
+5 min y la corrida murió (capturas/captura-cliente.log, cliente.log solo
+con la línea de user folder). Causa medida: contención de otros frentes,
+RAM disponible 288–884 MB durante la ventana (el cliente necesita ~3 GB)
+y otro cliente Main en paralelo. Segunda espera con compuerta de RAM
+>3,4 GB tampoco se abrió y se cortó. Sin captura de cliente NO se afirma
+integración en cliente: solo adaptación GLB al slot Smith verificada por
+parseo (clips idle/walk/attack/die, 59 nodos). Reintentar cuando la VM
+esté libre: `flock -w 1800 /tmp/dripus-client.lock -c 'python3
+scripts/capturar_cliente.py'`.
 
 ## Qué falta para que pase
 
