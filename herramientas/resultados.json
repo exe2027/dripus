@@ -1,0 +1,13 @@
+{"fecha":"2026-12-20","vm_gpu":null,"pc_dueno":"GTX 980M 8GB",
+"trellis2":{"licencia":"MIT","vram_min_gb":24,"pasa":false,"bloqueo":"sin sesion Colab verificable sin arrancar runtime; notebook con compuerta listo, 0 unidades gastadas"},
+"bmd_viewer_xulek":{"licencia":"ISC","version":"1.1.0","pasa":"visor si, no ejecutado en VM por revision de riesgo del clon"},
+"material_maker":{"licencia":"MIT","pasa":"PC dueno si, VM no (sin GPU/EGL)"},
+"armorpaint":{"licencia":"zlib fuente, binarios US$19","pasa":"solo pagando o compilando en PC dueno"},
+"repintado_zonas":{"pasa":true,"zonas_pct":{"rubi":0.77,"dorado":3.47,"acero":16.75,"oscuro":71.39}},
+"unirig":{"licencia":"MIT","vram_min_gb":8,"pasa":false,"motivo":"VM sin GPU; 980M Maxwell sin flash-attn; rig plantilla manda"},
+"gltf_transform":{"licencia":"MIT","version":"4.5.1","pasa":true,
+ "casco_bytes":[2138760,200776],"arma_bytes":[603752,59612],
+ "casco_conservador_bytes":1322796,"arma_conservador_bytes":341316,
+ "casco_tris":[25864,2068],"validate":"sin errores"},
+"bmd_plantilla_stats_local":{"armadura":{"meshes":4,"vertices":126,"tris":156,"huesos":56},
+ "espada":{"meshes":1,"vertices":42,"tris":68,"huesos":1}}}
