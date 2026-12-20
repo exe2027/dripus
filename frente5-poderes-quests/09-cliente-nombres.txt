@@ -1,0 +1,10 @@
+19 {'en': 'Falling Oath', 'es': 'Falling Oath', 'pt': 'Falling Oath'}
+22 {'en': 'Cyclone Guard', 'es': 'Cyclone Guard', 'pt': 'Cyclone Guard'}
+23 {'en': 'Crimson Slash', 'es': 'Crimson Slash', 'pt': 'Crimson Slash'}
+41 {'en': 'Blood Storm', 'es': 'Blood Storm', 'pt': 'Blood Storm'}
+42 {'en': 'Wrath of the Oath', 'es': 'Wrath of the Oath', 'pt': 'Wrath of the Oath'}
+43 {'en': 'Death Mark', 'es': 'Death Mark', 'pt': 'Death Mark'}
+44 {'en': 'Crescent Eclipse', 'es': 'Crescent Eclipse', 'pt': 'Crescent Eclipse'}
+48 {'en': 'Swell of the Drop', 'es': 'Swell of the Drop', 'pt': 'Swell of the Drop'}
+232 {'en': 'Sovereign Fall', 'es': 'Sovereign Fall', 'pt': 'Sovereign Fall'}
+344 {'en': 'Ruby Judgment', 'es': 'Ruby Judgment', 'pt': 'Ruby Judgment'}

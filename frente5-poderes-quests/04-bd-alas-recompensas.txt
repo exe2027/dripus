@@ -1,0 +1,14 @@
+Alas de evolución — Bruja|0|2|220|Gain Hero Status (Bloody Summoner)|Bloody Summoner
+Alas de evolución — Caballero Oscuro|0|2|220|Gain Hero Status (Blade Knight)|Blade Knight
+Alas de evolución — Elfa|0|2|220|Gain Hero Status (Muse Elf)|Muse Elf
+Alas de evolución — Mago Oscuro|0|2|220|Gain Hero Status (Soul Master)|Soul Master
+Alas épicas — Bruja|0|6|400|Into the 'Darkness' Zone|Dimension Master
+Alas épicas — Caballero Oscuro|0|6|400|Into the 'Darkness' Zone|Blade Master
+Alas épicas — Caballero de Hielo|0|6|400|Into the 'Darkness' Zone|Duel Master
+Alas épicas — Elfa|0|6|400|Into the 'Darkness' Zone|High Elf
+Alas épicas — Mago Oscuro|0|6|400|Into the 'Darkness' Zone|Grand Master
+Alas épicas — Orco|0|6|400|Into the 'Darkness' Zone|Fist Master
+Alas épicas — Vikingo|0|6|400|Into the 'Darkness' Zone|Lord Emperor
+Alas de evolución — Caballero de Hielo|18|88|220|Clearing a Path to Icarus (Magic Gladiator)|Magic Gladiator
+Capa de evolución — Orco|18|88|220|Clearing a Path to Icarus (Rage Fighter)|Rage Fighter
+Capa de evolución — Vikingo|18|88|220|Clearing a Path to Icarus (Dark Lord)|Dark Lord

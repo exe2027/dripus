@@ -1,0 +1,32 @@
+19|Falling Oath|0|3|4,6,7,12,13,16,17,24,25
+22|Cyclone Guard|0|2|4,6,7,12,13,16,17
+23|Crimson Slash|0|2|4,6,7,12,13,16,17
+41|Blood Storm|0|2|6,7,12,13
+42|Wrath of the Oath|60|3|6,7
+43|Death Mark|70|2|6,7
+44|Crescent Eclipse|90|4|7
+48|Swell of the Drop|0|0|4,6,7
+232|Sovereign Fall|110|5|7
+344|Ruby Judgment|180|3|7
+quest_final|Blade Knight|400
+quest_final|Bloody Summoner|400
+quest_final|Dark Lord|400
+quest_final|Magic Gladiator|400
+quest_final|Muse Elf|400
+quest_final|Rage Fighter|400
+quest_final|Soul Master|400
+alas|Alas de evolución — Bruja|0|1|150
+alas|Alas de evolución — Caballero Oscuro|0|1|150
+alas|Alas de evolución — Elfa|0|1|150
+alas|Alas de evolución — Mago Oscuro|0|1|150
+alas|Alas de evolución — Caballero de Hielo|18|88|220
+alas|Capa de evolución — Orco|18|88|220
+alas|Capa de evolución — Vikingo|18|88|220
+alas|Alas épicas — Bruja|0|6|400
+alas|Alas épicas — Caballero Oscuro|0|6|400
+alas|Alas épicas — Caballero de Hielo|0|6|400
+alas|Alas épicas — Elfa|0|6|400
+alas|Alas épicas — Mago Oscuro|0|6|400
+alas|Alas épicas — Orco|0|6|400
+alas|Alas épicas — Vikingo|0|6|400
+testgmDk_skills|41,42,43,44,48,232,344

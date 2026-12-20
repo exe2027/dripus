@@ -1,0 +1,64 @@
+pvp|Server 0|t|1
+pvp|Server 1|t|1
+pvp|Server 2|t|1
+minigames|34|34
+names|Castillo Carmesí 1|1
+names|Castillo Carmesí 2|1
+names|Castillo Carmesí 3|1
+names|Castillo Carmesí 4|1
+names|Castillo Carmesí 5|1
+names|Castillo Carmesí 6|1
+names|Castillo Carmesí 7|1
+names|Castillo Carmesí 8|1
+names|Castillo del Caos 1|1
+names|Castillo del Caos 2|1
+names|Castillo del Caos 3|1
+names|Castillo del Caos 4|1
+names|Castillo del Caos 5|1
+names|Castillo del Caos 6|1
+names|Castillo del Caos 7|1
+names|Guardia Imperial Domingo|1
+names|Guardia Imperial Jueves|1
+names|Guardia Imperial Lunes|1
+names|Guardia Imperial Martes|1
+names|Guardia Imperial Miércoles|1
+names|Guardia Imperial Sábado|1
+names|Guardia Imperial Viernes|1
+names|La Caída de la Gota 1|1
+names|La Caída de la Gota 2|1
+names|La Caída de la Gota 3|1
+names|La Caída de la Gota 4|1
+names|Plaza del Juicio 1|1
+names|Plaza del Juicio 2|1
+names|Plaza del Juicio 3|1
+names|Plaza del Juicio 4|1
+names|Plaza del Juicio 5|1
+names|Plaza del Juicio 6|1
+names|Plaza del Juicio 7|1
+names|Torre de la Fragua|1
+drop|119|0.23644
+reset|t
+reset_cfg|{
+  "$id": "",
+  "ResetLimit": null,
+  "RequiredLevel": 400,
+  "LevelAfterReset": 1,
+  "RequiredMoney": 1000000,
+  "MultiplyRequiredMoneyByResetCount": true,
+  "RequiredResetItem": null,
+  "ItemCostTiers": {
+    "$id": "",
+    "$values": []
+  },
+  "ResetStats": true,
+  "PointsPerReset": 1500,
+  "MultiplyPointsByResetCount": true,
+  "ReplacePointsPerReset": true,
+  "PointsTiers": {
+    "$id": "",
+    "$values": []
+  },
+  "MoveHome": true,
+  "LogOut": true
+}
+pk_plugins|803

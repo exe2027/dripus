@@ -1,0 +1,53 @@
+2026-12-20 10:11:48.962 +00:00 [Information] [] Creating host...
+2026-12-20 10:11:49.894 +00:00 [Information] [] Host created
+2026-12-20 10:12:10.278 +00:00 [Information] [] Starting host...
+2026-12-20 10:12:10.836 +00:00 [Information] [MUnique.OpenMU.ChatServer.ChatServer] Begin starting
+2026-12-20 10:12:10.847 +00:00 [Information] [MUnique.OpenMU.ChatServer.ChatServer] Finished starting
+2026-12-20 10:12:11.911 +00:00 [Information] [MUnique.OpenMU.Startup.GameServerContainer] Game Server 0 - [Server 0] initialized
+2026-12-20 10:12:11.965 +00:00 [Information] [MUnique.OpenMU.Startup.GameServerContainer] Game Server 1 - [Server 1] initialized
+2026-12-20 10:12:12.029 +00:00 [Information] [MUnique.OpenMU.Startup.GameServerContainer] Game Server 2 - [Server 2] initialized
+2026-12-20 10:12:12.818 +00:00 [Information] [MUnique.OpenMU.GameLogic.Raklion.RaklionContext] Raklion event started with 15 spider eggs.
+2026-12-20 10:12:12.905 +00:00 [Information] [] Host started, elapsed time: 00:00:02.6089990
+2026-12-20 10:12:12.907 +00:00 [Information] [] Admin Panel bound to urls: "http://127.0.0.1:8080"
+2026-12-20 10:12:12.926 +00:00 [Information] [MUnique.OpenMU.GameServer.DefaultTcpGameServerListener] Starting Server Listener, port 45901
+2026-12-20 10:12:12.977 +00:00 [Information] [MUnique.OpenMU.ConnectServer.ConnectServer] GameServer "ServerInfo { Id = 0, Description = Server 0, MaximumConnections = 1000, CurrentConnections = 0 }" is registering with endpoint "127.127.127.127:45901"
+2026-12-20 10:12:12.978 +00:00 [Information] [MUnique.OpenMU.GameLogic.Raklion.RaklionContext] Raklion event started with 15 spider eggs.
+2026-12-20 10:12:12.981 +00:00 [Information] [MUnique.OpenMU.GameLogic.Raklion.RaklionContext] Raklion event started with 15 spider eggs.
+2026-12-20 10:12:12.984 +00:00 [Information] [MUnique.OpenMU.ConnectServer.ConnectServer] GameServer "ServerInfo { Id = 0, Description = Server 0, MaximumConnections = 1000, CurrentConnections = 0 }" has registered with endpoint "127.127.127.127:45901"
+2026-12-20 10:12:12.986 +00:00 [Information] [MUnique.OpenMU.GameServer.DefaultTcpGameServerListener] Server listener started.
+2026-12-20 10:12:12.987 +00:00 [Information] [MUnique.OpenMU.GameServer.DefaultTcpGameServerListener] Starting Server Listener, port 45902
+2026-12-20 10:12:12.987 +00:00 [Information] [MUnique.OpenMU.ConnectServer.ConnectServer] GameServer "ServerInfo { Id = 0, Description = Server 0, MaximumConnections = 1000, CurrentConnections = 0 }" is registering with endpoint "127.127.127.127:45902"
+2026-12-20 10:12:12.988 +00:00 [Information] [MUnique.OpenMU.ConnectServer.ConnectServer] GameServer "ServerInfo { Id = 0, Description = Server 0, MaximumConnections = 1000, CurrentConnections = 0 }" has registered with endpoint "127.127.127.127:45902"
+2026-12-20 10:12:12.990 +00:00 [Information] [MUnique.OpenMU.GameServer.DefaultTcpGameServerListener] Server listener started.
+2026-12-20 10:12:12.990 +00:00 [Information] [MUnique.OpenMU.GameServer.DefaultTcpGameServerListener] Starting Server Listener, port 45903
+2026-12-20 10:12:12.990 +00:00 [Information] [MUnique.OpenMU.ConnectServer.ConnectServer] GameServer "ServerInfo { Id = 1, Description = Server 1, MaximumConnections = 1000, CurrentConnections = 0 }" is registering with endpoint "127.127.127.127:45903"
+2026-12-20 10:12:12.991 +00:00 [Information] [MUnique.OpenMU.ConnectServer.ConnectServer] GameServer "ServerInfo { Id = 1, Description = Server 1, MaximumConnections = 1000, CurrentConnections = 0 }" has registered with endpoint "127.127.127.127:45903"
+2026-12-20 10:12:12.991 +00:00 [Information] [MUnique.OpenMU.GameServer.DefaultTcpGameServerListener] Server listener started.
+2026-12-20 10:12:12.991 +00:00 [Information] [MUnique.OpenMU.GameServer.DefaultTcpGameServerListener] Starting Server Listener, port 45904
+2026-12-20 10:12:12.991 +00:00 [Information] [MUnique.OpenMU.ConnectServer.ConnectServer] GameServer "ServerInfo { Id = 1, Description = Server 1, MaximumConnections = 1000, CurrentConnections = 0 }" is registering with endpoint "127.127.127.127:45904"
+2026-12-20 10:12:12.991 +00:00 [Information] [MUnique.OpenMU.ConnectServer.ConnectServer] GameServer "ServerInfo { Id = 1, Description = Server 1, MaximumConnections = 1000, CurrentConnections = 0 }" has registered with endpoint "127.127.127.127:45904"
+2026-12-20 10:12:12.991 +00:00 [Information] [MUnique.OpenMU.GameServer.DefaultTcpGameServerListener] Server listener started.
+2026-12-20 10:12:12.992 +00:00 [Information] [MUnique.OpenMU.GameServer.DefaultTcpGameServerListener] Starting Server Listener, port 45905
+2026-12-20 10:12:12.993 +00:00 [Information] [MUnique.OpenMU.ConnectServer.ConnectServer] GameServer "ServerInfo { Id = 2, Description = Server 2, MaximumConnections = 1000, CurrentConnections = 0 }" is registering with endpoint "127.127.127.127:45905"
+2026-12-20 10:12:12.993 +00:00 [Information] [MUnique.OpenMU.ConnectServer.ConnectServer] GameServer "ServerInfo { Id = 2, Description = Server 2, MaximumConnections = 1000, CurrentConnections = 0 }" has registered with endpoint "127.127.127.127:45905"
+2026-12-20 10:12:12.993 +00:00 [Information] [MUnique.OpenMU.GameServer.DefaultTcpGameServerListener] Server listener started.
+2026-12-20 10:12:12.993 +00:00 [Information] [MUnique.OpenMU.GameServer.DefaultTcpGameServerListener] Starting Server Listener, port 45906
+2026-12-20 10:12:12.993 +00:00 [Information] [MUnique.OpenMU.ConnectServer.ConnectServer] GameServer "ServerInfo { Id = 2, Description = Server 2, MaximumConnections = 1000, CurrentConnections = 0 }" is registering with endpoint "127.127.127.127:45906"
+2026-12-20 10:12:12.993 +00:00 [Information] [MUnique.OpenMU.ConnectServer.ConnectServer] GameServer "ServerInfo { Id = 2, Description = Server 2, MaximumConnections = 1000, CurrentConnections = 0 }" has registered with endpoint "127.127.127.127:45906"
+2026-12-20 10:12:12.993 +00:00 [Information] [MUnique.OpenMU.GameServer.DefaultTcpGameServerListener] Server listener started.
+2026-12-20 10:12:12.994 +00:00 [Information] [MUnique.OpenMU.ConnectServer.ConnectServer] Begin starting
+2026-12-20 10:12:12.996 +00:00 [Information] [MUnique.OpenMU.ConnectServer.ClientListener] Client Listener started, Port 44405
+2026-12-20 10:12:12.997 +00:00 [Information] [MUnique.OpenMU.ConnectServer.ConnectServer] Finished starting
+2026-12-20 10:12:12.997 +00:00 [Information] [MUnique.OpenMU.ConnectServer.ConnectServer] Begin starting
+2026-12-20 10:12:12.997 +00:00 [Information] [MUnique.OpenMU.ConnectServer.ClientListener] Client Listener started, Port 44406
+2026-12-20 10:12:12.997 +00:00 [Information] [MUnique.OpenMU.ConnectServer.ConnectServer] Finished starting
+2026-12-20 10:12:13.109 +00:00 [Information] [MUnique.OpenMU.GameLogic.Gens.GensRankingPlugIn] Calculated the gens ranking of 0 members.
+2026-12-20 10:12:13.119 +00:00 [Information] [MUnique.OpenMU.GameLogic.Crywolf.CrywolfContext] This game server runs the crywolf event.
+2026-12-20 10:12:13.119 +00:00 [Information] [MUnique.OpenMU.GameLogic.Crywolf.CrywolfContext] The crywolf event runs on the game server 0. This game server takes over its occupation state.
+2026-12-20 10:12:13.119 +00:00 [Information] [MUnique.OpenMU.GameLogic.Crywolf.CrywolfContext] The crywolf event runs on the game server 0. This game server takes over its occupation state.
+2026-12-20 10:12:13.362 +00:00 [Information] [MUnique.OpenMU.GameLogic.Crywolf.CrywolfPlugIn] Neither the benefits nor the penalties of the crywolf fortress apply. Occupation: Peace.
+2026-12-20 10:12:13.622 +00:00 [Information] [CastleSiegePlugIn] Castle Siege initialized in state RegisterGuild; the state ends at 12/22/2026 00:00:00.
+2026-12-20 10:12:13.622 +00:00 [Information] [CastleSiegePlugIn] Castle Siege initialized in state RegisterGuild; the state ends at 12/22/2026 00:00:00.
+2026-12-20 10:12:13.622 +00:00 [Information] [CastleSiegePlugIn] Castle Siege initialized in state RegisterGuild; the state ends at 12/22/2026 00:00:00.
+2026-12-20 10:12:22.917 +00:00 [Information] [MUnique.OpenMU.Web.AdminPanel.Services.ConfigurationSearchIndexCache] Configuration search data loaded in 6834 ms.
+2026-12-20 10:12:25.294 +00:00 [Information] [MUnique.OpenMU.Web.AdminPanel.Services.ConfigurationSearchIndexCache] Configuration search index loaded with 200225 entries in 2375 ms.

@@ -1,0 +1,29 @@
+DropItemGroupItemDefinition
+ItemCraftingRequiredItemItemDefinition
+ItemDefinition
+ItemDefinitionCharacterClass
+ItemDefinitionItemOptionDefinition
+ItemDefinitionItemSetGroup
+ItemDefinition_backup_20261218_alas
+ItemDropItemGroupItemDefinition
+QuestDefinition
+QuestDefinition_backup_20261218_alas
+QuestItemRequirement
+QuestMonsterKillRequirement
+QuestReward
+QuestReward_backup_20261218_alas
+alas_items|14
+Alas de evolución — Bruja|t|f|f
+Alas de evolución — Caballero Oscuro|t|f|f
+Alas de evolución — Caballero de Hielo|t|f|f
+Alas de evolución — Elfa|t|f|f
+Alas de evolución — Mago Oscuro|t|f|f
+Alas épicas — Bruja|t|f|f
+Alas épicas — Caballero Oscuro|t|f|f
+Alas épicas — Caballero de Hielo|t|f|f
+Alas épicas — Elfa|t|f|f
+Alas épicas — Mago Oscuro|t|f|f
+Alas épicas — Orco|t|f|f
+Alas épicas — Vikingo|t|f|f
+Capa de evolución — Orco|t|f|f
+Capa de evolución — Vikingo|t|f|f

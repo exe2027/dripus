@@ -1,0 +1,45 @@
+0|0|Find the 'Scroll of Emperor' (Dark Knight)|150|Dark Knight|1|5
+0|0|Find the 'Scroll of Emperor' (Dark Wizard)|150|Dark Wizard|1|5
+0|0|Find the 'Scroll of Emperor' (Fairy Elf)|150|Fairy Elf|1|5
+0|0|Find the 'Scroll of Emperor' (Summoner)|150|Summoner|1|5
+0|1|Treasures of MU (Dark Knight)|150|Dark Knight|2|5,6
+0|1|Treasures of MU (Dark Wizard)|150|Dark Wizard|2|5,6
+0|1|Treasures of MU (Fairy Elf)|150|Fairy Elf|2|5,6
+0|1|Treasures of MU (Summoner)|150|Summoner|2|5,6
+0|2|Gain Hero Status (Blade Knight)|220|Blade Knight|3|3,8,8
+0|2|Gain Hero Status (Bloody Summoner)|220|Bloody Summoner|3|3,8,8
+0|2|Gain Hero Status (Muse Elf)|220|Muse Elf|4|3,8,8,9
+0|2|Gain Hero Status (Soul Master)|220|Soul Master|3|3,8,8
+0|3|Secret of the 'Dark Stone'|220|Blade Knight|1|8
+18|88|Clearing a Path to Icarus (Dark Lord)|220|Dark Lord|2|1,3
+18|88|Clearing a Path to Icarus (Magic Gladiator)|220|Magic Gladiator|2|1,3
+18|88|Clearing a Path to Icarus (Rage Fighter)|220|Rage Fighter|2|1,3
+18|89|Clearing a Path to Icarus (Blade Knight)|220|Blade Knight|1|1
+18|89|Clearing a Path to Icarus (Bloody Summoner)|220|Bloody Summoner|1|1
+18|89|Clearing a Path to Icarus (Dark Knight)|220|Dark Knight|1|1
+18|89|Clearing a Path to Icarus (Dark Wizard)|220|Dark Wizard|1|1
+18|89|Clearing a Path to Icarus (Fairy Elf)|220|Fairy Elf|1|1
+18|89|Clearing a Path to Icarus (Muse Elf)|220|Muse Elf|1|1
+18|89|Clearing a Path to Icarus (Soul Master)|220|Soul Master|1|1
+18|89|Clearing a Path to Icarus (Summoner)|220|Summoner|1|1
+18|92|Clearing a Path to Icarus (Dark Lord)|220|Dark Lord|1|3
+18|92|Clearing a Path to Icarus (Magic Gladiator)|220|Magic Gladiator|1|3
+18|92|Clearing a Path to Icarus (Rage Fighter)|220|Rage Fighter|1|3
+18|93|Clearing a Path to Icarus (Blade Knight)|220|Blade Knight|1|3
+18|93|Clearing a Path to Icarus (Bloody Summoner)|220|Bloody Summoner|1|3
+18|93|Clearing a Path to Icarus (Dark Knight)|220|Dark Knight|1|3
+18|93|Clearing a Path to Icarus (Dark Wizard)|220|Dark Wizard|1|3
+18|93|Clearing a Path to Icarus (Fairy Elf)|220|Fairy Elf|1|3
+18|93|Clearing a Path to Icarus (Muse Elf)|220|Muse Elf|1|3
+18|93|Clearing a Path to Icarus (Soul Master)|220|Soul Master|1|3
+18|93|Clearing a Path to Icarus (Summoner)|220|Summoner|1|3
+0|4|Evidence of Strength|380|-|1|5
+0|5|Infiltrate The Barracks of Balgass|400|-|1|5
+0|6|Into the 'Darkness' Zone|400|Blade Master|3|3,5,7
+0|6|Into the 'Darkness' Zone|400|Dimension Master|3|3,5,7
+0|6|Into the 'Darkness' Zone|400|Duel Master|3|3,5,7
+0|6|Into the 'Darkness' Zone|400|Fist Master|3|3,5,7
+0|6|Into the 'Darkness' Zone|400|Grand Master|3|3,5,7
+0|6|Into the 'Darkness' Zone|400|High Elf|3|3,5,7
+0|6|Into the 'Darkness' Zone|400|Lord Emperor|3|3,5,7
+quest_item_rewards_alas|0

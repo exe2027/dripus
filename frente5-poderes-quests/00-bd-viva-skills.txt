@@ -1,0 +1,74 @@
+ Number |                                            Name                                             | SkillType | DamageType | Range | AttackDamage | MovesToTarget | MovesTarget | MasterDefinitionId 
+--------+---------------------------------------------------------------------------------------------+-----------+------------+-------+--------------+---------------+-------------+--------------------
+     19 | Falling Slash||zh-CN=地裂斩||@src=SkillNames/FallingSlash||@stamp=293290e6                  |         0 |          0 |     3 |            0 | t             | t           | 
+     22 | Cyclone||zh-CN=旋风斩||@src=SkillNames/Cyclone||@stamp=41123f6a                             |         0 |          0 |     2 |            0 | t             | t           | 
+     23 | Slash||zh-CN=天地十字剑||@src=SkillNames/Slash||@stamp=94d703f4                             |         0 |          0 |     2 |            0 | t             | t           | 
+     41 | Twisting Slash||zh-CN=霹雳回旋斩||@src=SkillNames/TwistingSlash||@stamp=ee2f73aa            |         3 |          0 |     2 |            0 | f             | f           | 
+     42 | Rageful Blow||zh-CN=雷霆裂闪||@src=SkillNames/RagefulBlow||@stamp=5cea5ee1                  |         3 |          0 |     3 |           60 | f             | f           | 
+     43 | Death Stab||zh-CN=袭风刺||@src=SkillNames/DeathStab||@stamp=f5540a13                        |         0 |          0 |     2 |           70 | f             | f           | 
+     44 | Crescent Moon Slash||zh-CN=月牙斩||@src=SkillNames/CrescentMoonSlash||@stamp=3d412f90       |         0 |          0 |     4 |           90 | t             | t           | 
+     48 | Swell Life||zh-CN=生命之光||@src=SkillNames/SwellLife||@stamp=c805c1f8                      |        10 |         -1 |     0 |            0 | f             | f           | 
+    232 | Strike of Destruction||zh-CN=毁灭一击||@src=SkillNames/StrikeOfDestruction||@stamp=cbd4967c |         3 |          0 |     5 |          110 | f             | f           | 
+(9 rows)
+
+ Number | class_number |                                                   class_name                                                    
+--------+--------------+-----------------------------------------------------------------------------------------------------------------
+     19 |            4 | Dark Knight||de=Dunkler Ritter||zh-CN=剑士||@src=CharacterClassNames/DarkKnight||@stamp=5594df9b
+     19 |            6 | Blade Knight||de=Klingenritter||zh-CN=骑士||@src=CharacterClassNames/BladeKnight||@stamp=4aaedb26
+     19 |            7 | Blade Master||de=Klingenmeister||zh-CN=神骑士||@src=CharacterClassNames/BladeMaster||@stamp=054c1bba
+     19 |           12 | Magic Gladiator||de=Magischer Gladiator||zh-CN=魔剑士||@src=CharacterClassNames/MagicGladiator||@stamp=eef5b681
+     19 |           13 | Duel Master||de=Duellmeister||zh-CN=剑圣||@src=CharacterClassNames/DuelMaster||@stamp=b231147c
+     19 |           16 | Dark Lord||de=Dunkler Lord||zh-CN=圣导师||@src=CharacterClassNames/DarkLord||@stamp=2098b81a
+     19 |           17 | Lord Emperor||de=Lord-Imperator||zh-CN=祭祀||@src=CharacterClassNames/LordEmperor||@stamp=8225bca6
+     19 |           24 | Rage Fighter||de=Wutkämpfer||zh-CN=格斗家||@src=CharacterClassNames/RageFighter||@stamp=8fb5ce78
+     19 |           25 | Fist Master||de=Faustmeister||zh-CN=格斗大师||@src=CharacterClassNames/FistMaster||@stamp=e1720658
+     22 |            4 | Dark Knight||de=Dunkler Ritter||zh-CN=剑士||@src=CharacterClassNames/DarkKnight||@stamp=5594df9b
+     22 |            6 | Blade Knight||de=Klingenritter||zh-CN=骑士||@src=CharacterClassNames/BladeKnight||@stamp=4aaedb26
+     22 |            7 | Blade Master||de=Klingenmeister||zh-CN=神骑士||@src=CharacterClassNames/BladeMaster||@stamp=054c1bba
+     22 |           12 | Magic Gladiator||de=Magischer Gladiator||zh-CN=魔剑士||@src=CharacterClassNames/MagicGladiator||@stamp=eef5b681
+     22 |           13 | Duel Master||de=Duellmeister||zh-CN=剑圣||@src=CharacterClassNames/DuelMaster||@stamp=b231147c
+     22 |           16 | Dark Lord||de=Dunkler Lord||zh-CN=圣导师||@src=CharacterClassNames/DarkLord||@stamp=2098b81a
+     22 |           17 | Lord Emperor||de=Lord-Imperator||zh-CN=祭祀||@src=CharacterClassNames/LordEmperor||@stamp=8225bca6
+     23 |            4 | Dark Knight||de=Dunkler Ritter||zh-CN=剑士||@src=CharacterClassNames/DarkKnight||@stamp=5594df9b
+     23 |            6 | Blade Knight||de=Klingenritter||zh-CN=骑士||@src=CharacterClassNames/BladeKnight||@stamp=4aaedb26
+     23 |            7 | Blade Master||de=Klingenmeister||zh-CN=神骑士||@src=CharacterClassNames/BladeMaster||@stamp=054c1bba
+     23 |           12 | Magic Gladiator||de=Magischer Gladiator||zh-CN=魔剑士||@src=CharacterClassNames/MagicGladiator||@stamp=eef5b681
+     23 |           13 | Duel Master||de=Duellmeister||zh-CN=剑圣||@src=CharacterClassNames/DuelMaster||@stamp=b231147c
+     23 |           16 | Dark Lord||de=Dunkler Lord||zh-CN=圣导师||@src=CharacterClassNames/DarkLord||@stamp=2098b81a
+     23 |           17 | Lord Emperor||de=Lord-Imperator||zh-CN=祭祀||@src=CharacterClassNames/LordEmperor||@stamp=8225bca6
+     41 |            4 | Dark Knight||de=Dunkler Ritter||zh-CN=剑士||@src=CharacterClassNames/DarkKnight||@stamp=5594df9b
+     41 |            6 | Blade Knight||de=Klingenritter||zh-CN=骑士||@src=CharacterClassNames/BladeKnight||@stamp=4aaedb26
+     41 |            7 | Blade Master||de=Klingenmeister||zh-CN=神骑士||@src=CharacterClassNames/BladeMaster||@stamp=054c1bba
+     41 |           12 | Magic Gladiator||de=Magischer Gladiator||zh-CN=魔剑士||@src=CharacterClassNames/MagicGladiator||@stamp=eef5b681
+     41 |           13 | Duel Master||de=Duellmeister||zh-CN=剑圣||@src=CharacterClassNames/DuelMaster||@stamp=b231147c
+     42 |            6 | Blade Knight||de=Klingenritter||zh-CN=骑士||@src=CharacterClassNames/BladeKnight||@stamp=4aaedb26
+     42 |            7 | Blade Master||de=Klingenmeister||zh-CN=神骑士||@src=CharacterClassNames/BladeMaster||@stamp=054c1bba
+     43 |            6 | Blade Knight||de=Klingenritter||zh-CN=骑士||@src=CharacterClassNames/BladeKnight||@stamp=4aaedb26
+     43 |            7 | Blade Master||de=Klingenmeister||zh-CN=神骑士||@src=CharacterClassNames/BladeMaster||@stamp=054c1bba
+     44 |            4 | Dark Knight||de=Dunkler Ritter||zh-CN=剑士||@src=CharacterClassNames/DarkKnight||@stamp=5594df9b
+     44 |            6 | Blade Knight||de=Klingenritter||zh-CN=骑士||@src=CharacterClassNames/BladeKnight||@stamp=4aaedb26
+     44 |            7 | Blade Master||de=Klingenmeister||zh-CN=神骑士||@src=CharacterClassNames/BladeMaster||@stamp=054c1bba
+     48 |            4 | Dark Knight||de=Dunkler Ritter||zh-CN=剑士||@src=CharacterClassNames/DarkKnight||@stamp=5594df9b
+     48 |            6 | Blade Knight||de=Klingenritter||zh-CN=骑士||@src=CharacterClassNames/BladeKnight||@stamp=4aaedb26
+     48 |            7 | Blade Master||de=Klingenmeister||zh-CN=神骑士||@src=CharacterClassNames/BladeMaster||@stamp=054c1bba
+    232 |            6 | Blade Knight||de=Klingenritter||zh-CN=骑士||@src=CharacterClassNames/BladeKnight||@stamp=4aaedb26
+    232 |            7 | Blade Master||de=Klingenmeister||zh-CN=神骑士||@src=CharacterClassNames/BladeMaster||@stamp=054c1bba
+(40 rows)
+
+   Name    | class_number |                                              class_name                                              | MasterLevelUpPoints 
+-----------+--------------+------------------------------------------------------------------------------------------------------+---------------------
+ test400Dk |            7 | Blade Master||de=Klingenmeister||zh-CN=神骑士||@src=CharacterClassNames/BladeMaster||@stamp=054c1bba |                 100
+ testgmDk  |            7 | Blade Master||de=Klingenmeister||zh-CN=神骑士||@src=CharacterClassNames/BladeMaster||@stamp=054c1bba |                 100
+ test1Dk   |            4 | Dark Knight||de=Dunkler Ritter||zh-CN=剑士||@src=CharacterClassNames/DarkKnight||@stamp=5594df9b     |                   0
+(3 rows)
+
+   Name   | Number |                                            Name                                             | Level 
+----------+--------+---------------------------------------------------------------------------------------------+-------
+ testgmDk |     41 | Twisting Slash||zh-CN=霹雳回旋斩||@src=SkillNames/TwistingSlash||@stamp=ee2f73aa            |     0
+ testgmDk |     42 | Rageful Blow||zh-CN=雷霆裂闪||@src=SkillNames/RagefulBlow||@stamp=5cea5ee1                  |     0
+ testgmDk |     43 | Death Stab||zh-CN=袭风刺||@src=SkillNames/DeathStab||@stamp=f5540a13                        |     0
+ testgmDk |     44 | Crescent Moon Slash||zh-CN=月牙斩||@src=SkillNames/CrescentMoonSlash||@stamp=3d412f90       |     0
+ testgmDk |     48 | Swell Life||zh-CN=生命之光||@src=SkillNames/SwellLife||@stamp=c805c1f8                      |     0
+ testgmDk |    232 | Strike of Destruction||zh-CN=毁灭一击||@src=SkillNames/StrikeOfDestruction||@stamp=cbd4967c |     0
+(6 rows)
+
