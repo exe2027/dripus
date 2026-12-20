@@ -1,0 +1,586 @@
+:Models
+diff --git a/src/source/Data/GameData/ModelData/ModelFileSymbols.h b/src/source/Data/GameData/ModelData/ModelFileSymbols.h
+index e6db299..a788517 100644
+--- a/src/source/Data/GameData/ModelData/ModelFileSymbols.h
++++ b/src/source/Data/GameData/ModelData/ModelFileSymbols.h
+@@ -12,7 +12,8 @@ struct ModelFileSymbol
+     int type = 0;
+ };
+ 
+-// The models that Data/Models/ModelFiles.json may name (the monster models),
++// The models that Data/Models/ModelFiles.json may name (monster and NPC
++// models and player body parts),
+ // one symbol per number, sorted by number.
+ std::span<const ModelFileSymbol> GetModelFileSymbols();
+ 
+diff --git a/src/source/Engine/Object/PlayerBodyModels.cpp b/src/source/Engine/Object/PlayerBodyModels.cpp
+index a1a7152..eb35d9e 100644
+--- a/src/source/Engine/Object/PlayerBodyModels.cpp
++++ b/src/source/Engine/Object/PlayerBodyModels.cpp
+@@ -1,24 +1,40 @@
+ #include "stdafx.h"
+ #include "Engine/Object/PlayerBodyModels.h"
+ #include "Data/DataHandler/LoadData.h"
++#include "Data/DataHandler/ModelData/ModelFileDataHandler.h"
+ #include "Core/Utilities/Log/MuLogger.h"
+ #include "Render/Textures/ZzzTexture.h"
+ 
+ #include <algorithm>
+ #include <span>
+ #include <string>
++#include <unordered_set>
+ #include <vector>
+ 
+ namespace
+ {
++// Body part slots whose model came from Data/Models/ModelFiles.json: their
++// textures open with the .glb, not from the Player folder.
++std::unordered_set<int> g_glbBodyParts;
++
+ void OpenBodyPart(int slot, const std::wstring& fileName, bool useS6PlayerModels)
+ {
+     // A missing improved file is skipped quietly; an invalid header is reported by AccessModel.
+     constexpr bool improvedIsOptional = true;
+-    if (!useS6PlayerModels && gLoadData.AccessModel(slot, Engine::Object::ImprovedPlayerModelFolder, fileName.c_str(),
++    if (useS6PlayerModels || !gLoadData.AccessModel(slot, Engine::Object::ImprovedPlayerModelFolder, fileName.c_str(),
+                                                     -1, improvedIsOptional))
+-        return;
+-    gLoadData.AccessModel(slot, Engine::Object::OriginalPlayerModelFolder, fileName.c_str());
++    {
++        gLoadData.AccessModel(slot, Engine::Object::OriginalPlayerModelFolder, fileName.c_str());
++    }
++    // A .glb named for this part in the model file table replaces the BMD
++    // part (its bones are the contract); without one the BMD part stands.
++    const Data::Models::ModelFiles& modelFiles = Data::Models::GetModelFileTable();
++    if (Data::Models::ApplyModelFile(Models[slot], slot, modelFiles))
++    {
++        const std::wstring playerFolder = L"Player\\";
++        Data::Models::OpenModelFileTextures(slot, std::span<const std::wstring>(&playerFolder, 1), modelFiles);
++        g_glbBodyParts.insert(slot);
++    }
+ }
+ 
+ // Body parts are opened individually, not shared. OpenTexture acquires one reference per index,
+@@ -41,6 +57,10 @@ void ReleaseRejectedBody(BMD& model, std::span<const TextureProblem> problems)
+ 
+ void OpenBodyTextures(int slot, const std::wstring& fileName)
+ {
++    if (g_glbBodyParts.contains(slot))
++    {
++        return;
++    }
+     const std::wstring textureSubfolder = L"Player\\";
+     const std::wstring improvedFile = std::wstring(Engine::Object::ImprovedPlayerModelFolder) + fileName + L".bmd";
+     if (gLoadData.GetModelFile(slot) != improvedFile)
+diff --git a/src/source/Engine/Object/ZzzCharacter.cpp b/src/source/Engine/Object/ZzzCharacter.cpp
+index c8258b1..c63ead9 100644
+--- a/src/source/Engine/Object/ZzzCharacter.cpp
++++ b/src/source/Engine/Object/ZzzCharacter.cpp
+@@ -7276,7 +7276,20 @@ vec34_t* RenderLinkObject(float x, float y, float z, const CHARACTER* c, const P
+     const float (*savedActiveBones)[3][4] = g_pActiveBoneTransform;
+ 
+     vec3_t Temp;
+-    if (reused)
++    if (HasGlbPartRig(*b))
++    {
++        // A .glb equipment piece (wings, weapon, shield) is modelled in body
++        // coordinates on its own rig: pose it by the player action under the
++        // character transform, like a body part, not hung from a link bone.
++        // Transform applies BodyScale/BodyOrigin over the local pose, so
++        // those are the character's, not the link placement's.
++        VectorCopy(o->Position, b->BodyOrigin);
++        VectorCopy(o->Position, Object->Position);
++        b->BodyScale = o->Scale;
++        bones = DrawnPose(o);
++        PoseGlbPartJoints(o, b, Translate, bones);
++    }
++    else if (reused)
+         bones = Engine::Object::Attachments::Bones(*slot);
+     else
+     {
+@@ -10179,6 +10192,19 @@ void RenderCharacter(const CHARACTER* c, const OBJECT* o, int Select)
+         else
+ #endif // GUILD_WAR_EVENT
+         {
++            // A .glb body (the class body in its clothes) stays under the
++            // equipment: equipped pieces replace their part slot, so the
++            // body part is drawn first and the set over it.
++            const int baseClass = gCharacterManager.GetBaseClass(c->Class);
++            const int stage = gCharacterManager.IsThirdClass(c->Class)    ? 2
++                              : gCharacterManager.IsSecondClass(c->Class) ? 1
++                                                                          : 0;
++            const int bodySlot = MODEL_BODY_ARMOR + stage * MAX_CLASS + baseClass;
++            if (c->BodyPart[BODYPART_ARMOR].Type != bodySlot && HasGlbPartRig(Models[bodySlot]))
++            {
++                RenderPartObject(&c->Object, bodySlot, &c->BodyPart[BODYPART_ARMOR], bodyLight, o->Alpha, 0, 0, 0,
++                                 false, false, Translate, Select);
++            }
+             for (int i = MAX_BODYPART - 1; i >= 0; i--)
+             {
+                 const PART_t* p = &c->BodyPart[i];
+diff --git a/src/source/Engine/Object/ZzzObject.cpp b/src/source/Engine/Object/ZzzObject.cpp
+index 1156c15..09a959c 100644
+--- a/src/source/Engine/Object/ZzzObject.cpp
++++ b/src/source/Engine/Object/ZzzObject.cpp
+@@ -7548,6 +7548,41 @@ void StepPartCloth(OBJECT* o, PART_t* p, int Type, int ItemLevel, bool Translate
+     }
+ }
+ 
++
++// A player body part or equipment piece loaded from a .glb carries its own
++// rig past the BMD bones: pose those joints from the clip mapped to the
++// player action, under the object's own transform, into the pose the part
++// is drawn with. Whether the model carries such a rig.
++bool PoseGlbPartJoints(const OBJECT* o, BMD* b, bool Translate, float (*bones)[3][4])
++{
++    const auto* gltf = Render::Models::Gltf::SkinnedModelOf(*b);
++    if (gltf == nullptr || static_cast<int>(gltf->joints.size()) <= gltf->muBoneCount)
++    {
++        return false;
++    }
++    // Local pose only: BMD::Transform/SkinVertex applies BodyScale and
++    // BodyOrigin (the character's scale and position) on top of the bones,
++    // exactly as for the BMD bones. Baking position/scale in here too would
++    // displace the part by the character's world position a second time.
++    (void)Translate;
++    float parent[3][4];
++    AngleMatrix(o->Angle, parent);
++    const int action = o->CurrentAction;
++    int keyIntervals = 1;
++    if (action >= 0 && action < MAX_PLAYER_ACTION && Models[MODEL_PLAYER].Actions != nullptr)
++    {
++        keyIntervals = std::max(Models[MODEL_PLAYER].Actions[action].NumAnimationKeys - 1, 1);
++    }
++    gltf->PoseExtraJoints(action, o->AnimationFrame, keyIntervals, parent, bones);
++    return true;
++}
++
++bool HasGlbPartRig(const BMD& b)
++{
++    const auto* gltf = Render::Models::Gltf::SkinnedModelOf(b);
++    return gltf != nullptr && static_cast<int>(gltf->joints.size()) > gltf->muBoneCount;
++}
++
+ void RenderPartObject(const OBJECT* o, int Type, const void* p2, const vec3_t Light, float Alpha, int ItemLevel,
+                       int ExcellentFlags, int ancientDiscriminator, bool GlobalTransform, bool HideSkin, bool Translate,
+                       int Select, int RenderType)
+@@ -7615,14 +7650,9 @@ void RenderPartObject(const OBJECT* o, int Type, const void* p2, const vec3_t Li
+     }
+     BodyLight(o, b);
+ 
+-    if (GlobalTransform)
+-    {
+-        b->Transform(BoneTransform, o->BoundingBoxMin, o->BoundingBoxMax, nullptr, Translate);
+-    }
+-    else
+-    {
+-        b->Transform(DrawnPose(o), o->BoundingBoxMin, o->BoundingBoxMax, nullptr, Translate);
+-    }
++    float (*bones)[3][4] = GlobalTransform ? BoneTransform : DrawnPose(o);
++    PoseGlbPartJoints(o, b, Translate, bones);
++    b->Transform(bones, o->BoundingBoxMin, o->BoundingBoxMax, nullptr, Translate);
+ 
+     if (p && p->m_pCloth[0] && PartClothKind(Type) > 0)
+     {
+diff --git a/src/source/Engine/Object/ZzzObject.h b/src/source/Engine/Object/ZzzObject.h
+index 5605ba8..3ed60dd 100644
+--- a/src/source/Engine/Object/ZzzObject.h
++++ b/src/source/Engine/Object/ZzzObject.h
+@@ -160,6 +160,11 @@ void RenderPartObject(const OBJECT* o, int Type, const void* p, const vec3_t Lig
+                       int ExcellentFlags = 0, int ancientDiscriminator = 0, bool GlobalTransform = false,
+                       bool HideSkin = false, bool Translate = false, int Select = 0, int RenderType = RENDER_TEXTURE);
+ 
++// A .glb body part or equipment piece carries its own rig past the BMD
++// bones, posed by the player action under the object's transform.
++bool HasGlbPartRig(const BMD& b);
++bool PoseGlbPartJoints(const OBJECT* o, BMD* b, bool Translate, float (*bones)[3][4]);
++
+ // bones: the pose drawn; none for the object's own (or the shared bones without a bone matrix).
+ void RenderPartObjectEdge(BMD* b, const OBJECT* o, int Flag, bool Translate, float Scale,
+                           float (*bones)[3][4] = nullptr, const DrawLook* look = nullptr);
+diff --git a/src/source/Engine/Object/ZzzOpenData.cpp b/src/source/Engine/Object/ZzzOpenData.cpp
+index b2912a1..65d0307 100644
+--- a/src/source/Engine/Object/ZzzOpenData.cpp
++++ b/src/source/Engine/Object/ZzzOpenData.cpp
+@@ -2243,6 +2243,8 @@ static void OpenBasicDataStep2()
+ 
+     g_ErrorReport.Write(L"> First Load Files OK.\r\n");
+ 
++    // The model file table first: player body parts may come from a .glb.
++    OpenModelFileData();
+     OpenPlayers();
+ }
+ 
+@@ -2255,7 +2257,6 @@ static void OpenBasicDataStep4()
+ {
+     OpenItems();
+     OpenEffectTypeData();
+-    OpenModelFileData();
+ }
+ 
+ static void OpenBasicDataStep5()
+diff --git a/src/source/Render/Models/Gltf/GlbLoader.cpp b/src/source/Render/Models/Gltf/GlbLoader.cpp
+index 2142d09..09dccff 100644
+--- a/src/source/Render/Models/Gltf/GlbLoader.cpp
++++ b/src/source/Render/Models/Gltf/GlbLoader.cpp
+@@ -722,9 +722,17 @@ private:
+                 std::find_if(clips.begin(), clips.end(), [&](const Clip& clip) { return clip.name == name; });
+             return found != clips.end() ? static_cast<int>(found - clips.begin()) : -1;
+         };
+-        skinned_->actionClips.assign(std::max<short>(model_.NumActions, 0), -1);
+-        skinned_->actionCrossfades.assign(std::max<short>(model_.NumActions, 0), std::nullopt);
+-        for (int action = 0; action < model_.NumActions; ++action)
++        // A player body part's table entry keys its clips by player action,
++        // beyond the part BMD's own single action, so the map covers the
++        // highest keyed action too.
++        int actionCount = std::max<short>(model_.NumActions, 0);
++        for (const auto& [action, mapping] : actions_)
++        {
++            actionCount = std::max(actionCount, action + 1);
++        }
++        skinned_->actionClips.assign(actionCount, -1);
++        skinned_->actionCrossfades.assign(actionCount, std::nullopt);
++        for (int action = 0; action < actionCount; ++action)
+         {
+             const auto entry = actions_.find(action);
+             if (entry != actions_.end())
+diff --git a/src/source/Render/Models/Gltf/SkinnedModel.cpp b/src/source/Render/Models/Gltf/SkinnedModel.cpp
+index a2f8014..aebe19d 100644
+--- a/src/source/Render/Models/Gltf/SkinnedModel.cpp
++++ b/src/source/Render/Models/Gltf/SkinnedModel.cpp
+@@ -173,6 +173,25 @@ void SkinnedModel::SampleJoint(int joint, int action, float keyTime, int keyInte
+     }
+ }
+ 
++void SkinnedModel::PoseExtraJoints(int action, float keyTime, int keyIntervals, const float parent[3][4],
++                                   float (*boneMatrices)[3][4]) const
++{
++    for (size_t i = static_cast<size_t>(std::max(muBoneCount, 0)); i < joints.size(); ++i)
++    {
++        JointPose pose;
++        SampleJoint(static_cast<int>(i), action, keyTime, keyIntervals, pose);
++        float local[3][4];
++        QuaternionMatrix(pose.rotation.data(), local);
++        for (int r = 0; r < 3; ++r)
++        {
++            local[r][3] = pose.position[r];
++        }
++        const int parentJoint = joints[i].parent;
++        const float (*above)[4] = parentJoint >= muBoneCount ? boneMatrices[parentJoint] : parent;
++        R_ConcatTransforms(above, local, boneMatrices[i]);
++    }
++}
++
+ std::vector<Matrix34> SkinnedModel::RestPose() const
+ {
+     std::vector<Matrix34> world(joints.size());
+diff --git a/src/source/Render/Models/Gltf/SkinnedModel.h b/src/source/Render/Models/Gltf/SkinnedModel.h
+index c305e0a..9e47f60 100644
+--- a/src/source/Render/Models/Gltf/SkinnedModel.h
++++ b/src/source/Render/Models/Gltf/SkinnedModel.h
+@@ -241,6 +241,13 @@ public:
+     // angleY. With AngleQuaternion's order that is Rz(-angleY) * q * Rx(-angleX).
+     static void TurnHead(Quaternion& rotation, float angleX, float angleY);
+ 
++    // Poses the joints past the BMD's own bones (a player body part's own
++    // rig) into `boneMatrices` at their joint indices, from the clip the
++    // table maps to `action`, under the object's parent matrix. The BMD
++    // bones' entries are left as the caller posed them (the player object).
++    void PoseExtraJoints(int action, float keyTime, int keyIntervals, const float parent[3][4],
++                         float (*boneMatrices)[3][4]) const;
++
+     // The rest pose of every joint in MU model space (no parent matrix).
+     [[nodiscard]] std::vector<Matrix34> RestPose() const;
+ 
+diff --git a/src/source/Scenes/LoadingScene.cpp b/src/source/Scenes/LoadingScene.cpp
+index 9e91278..0210dd6 100644
+--- a/src/source/Scenes/LoadingScene.cpp
++++ b/src/source/Scenes/LoadingScene.cpp
+@@ -16,6 +16,7 @@
+ #include "UI/Dialogs/ReconnectDialog.h"
+ #include "Render/RmlUi/RmlUiRuntime.h"
+ #include "UI/RmlBridge/RmlTheme.h"
++#include "UI/RmlBridge/RmlThemedView.h"
+ #include <RmlUi/Core/ElementDocument.h>
+ 
+ 
+@@ -74,27 +75,23 @@ namespace
+     // Owns the RmlUi loading-screen wallpaper document across the whole "entering the world"
+     // gap, not just LoadingScene()'s own one-frame flash -- see HideLoadingSceneOverlay()'s
+     // comment for why it now outlives this function.
+-    Rml::ElementDocument* s_rmlLoadingDoc = nullptr;
++    // Themed, like every other window: a theme may fork loading.rml/loading.rcss (the dripus
++    // theme replaces the original MU continent art with its own loading screen).
++    UI::RmlBridge::ThemedView<> s_loadingView({{"loading.rml"}});
+ }
+ 
+ void HideLoadingSceneOverlay()
+ {
+-    if (s_rmlLoadingDoc)
+-    {
+-        s_rmlLoadingDoc->Close();
+-        s_rmlLoadingDoc = nullptr;
+-    }
++    s_loadingView.Hide();
+ }
+ 
+ void ShowLoadingSceneOverlay()
+ {
+     // One copy only: a load can start again before the world that opened it became ready.
+-    if (s_rmlLoadingDoc || !RmlUiRuntime::Instance().IsCreated())
++    if (!RmlUiRuntime::Instance().IsCreated() || !s_loadingView.Ensure())
+         return;
+-    s_rmlLoadingDoc = RmlUiRuntime::Instance().GetContext()->LoadDocument("Data/Interface/RmlUi/loading.rml");
+-    UI::RmlBridge::ApplyStackingDepth(s_rmlLoadingDoc, "loading.rml");
+-    if (s_rmlLoadingDoc)
+-        s_rmlLoadingDoc->Show();
++    if (Rml::ElementDocument* doc = s_loadingView.Document())
++        doc->Show();
+ }
+ 
+ void LoadingScene(HDC hDC)
+@@ -148,7 +145,7 @@ void LoadingScene(HDC hDC)
+ #endif
+     UI::Reconnect::RenderDialog();
+ 
+-    // s_rmlLoadingDoc deliberately stays open here -- see this function's own header comment and
++    // The loading document deliberately stays open here -- see this function's own header comment and
+     // HideLoadingSceneOverlay().
+ 
+     SceneFlag = MAIN_SCENE;
+diff --git a/src/source/Scenes/MainScene.cpp b/src/source/Scenes/MainScene.cpp
+index e72cbbb..dfb06e1 100644
+--- a/src/source/Scenes/MainScene.cpp
++++ b/src/source/Scenes/MainScene.cpp
+@@ -621,7 +621,7 @@ static void RenderGameWorldPass(BYTE& byWaterMap, int width, int height)
+             }
+         }
+         else
+-            if (gMapManager.WorldActive != WD_10HEAVEN && gMapManager.WorldActive != -1)
++            if (gMapManager.WorldActive != -1)
+             {
+                 if ((gMapManager.IsPKField() || IsDoppelGanger2()) && renderStatic)
+                 {
+diff --git a/src/source/UI/HUD/MiniMap.cpp b/src/source/UI/HUD/MiniMap.cpp
+index 76b1c75..e6fcfbe 100644
+--- a/src/source/UI/HUD/MiniMap.cpp
++++ b/src/source/UI/HUD/MiniMap.cpp
+@@ -48,6 +48,13 @@ constexpr int kSideTiles = 20;
+ // .edge-side's element size in mini_map.rcss (the tile's texel rectangle).
+ constexpr float kSideElementWidth = 41.7f;
+ constexpr float kSideElementHeight = 8.f;
++// The corner minimap's circle, in its document's pixels (corner_minimap.rcss
++// sizes #clip to match), and the map scale inside it: 0.5 shows about 350 of
++// the map's 800 pixels across the circle.
++constexpr float kCornerDiameter = 176.f;
++constexpr float kCornerScale = 0.5f;
++constexpr float kCornerMarkerSize = 12.f;
++constexpr float kCornerPortalSize = 16.f;
+ 
+ template <typename Model, typename T>
+ void Sync(RmlModelBinder<Model>& binder, T Model::* field, const char* name, T value)
+@@ -146,6 +153,7 @@ void mu::ui::window::CMiniMap::Release()
+     }
+ 
+     m_RmlView.Release();
++    m_CornerView.Release();
+ }
+ 
+ void mu::ui::window::CMiniMap::SetBtnPos(int Num, float x, float y, float nx, float ny)
+@@ -180,6 +188,7 @@ bool mu::ui::window::CMiniMap::Render()
+ bool mu::ui::window::CMiniMap::Update()
+ {
+     SyncRmlModel();
++    SyncCorner();
+ 
+     if (m_PendingClose)
+     {
+@@ -485,3 +494,85 @@ void mu::ui::window::CMiniMap::SyncHint()
+     Sync(m_RmlView.Binder(), &MiniMapRmlModel::hintWidth, "hint_width", width);
+     Sync(m_RmlView.Binder(), &MiniMapRmlModel::hintHeight, "hint_height", height);
+ }
++
++void mu::ui::window::CMiniMap::BindCornerRmlModel(Rml::DataModelConstructor& c, CornerMiniMapRmlModel& model)
++{
++    c.Bind("map_source", &model.mapSource);
++    c.Bind("map_transform", &model.mapTransform);
++
++    auto marker = c.RegisterStruct<CornerMiniMapMarkerEntry>();
++    marker.RegisterMember("portal", &CornerMiniMapMarkerEntry::portal);
++    marker.RegisterMember("left", &CornerMiniMapMarkerEntry::left);
++    marker.RegisterMember("top", &CornerMiniMapMarkerEntry::top);
++    c.RegisterArray<std::vector<CornerMiniMapMarkerEntry>>();
++    c.Bind("markers", &model.markers);
++}
++
++// The persistent corner minimap: the same turned map geometry as the Tab map
++// (MiniMapLayout.h), in a fake screen the size of the circle, so the hero
++// stays centred and the markers land where the full map puts them. Shown
++// whenever the hero is in a world that has a map, except while the
++// full-screen map is open; the theme sheet decides whether it draws.
++void mu::ui::window::CMiniMap::SyncCorner()
++{
++    m_CornerView.Ensure();
++    if (!m_CornerView.Document())
++        return;
++
++    const bool visible = m_bSuccess && Hero != nullptr && !IsVisible();
++    UI::RmlBridge::SyncDocumentVisibility(m_CornerView.Document(), visible);
++    if (!visible)
++        return;
++
++    const UI::MiniMap::Screen circle{kCornerDiameter, kCornerDiameter, kCornerScale, kCornerScale, 0.f, 0.f};
++    const float length = UI::MiniMap::MapLength;
++    const float heroY = (static_cast<float>(Hero->PositionX) / 256.f) * length;
++    const float heroX = (static_cast<float>(Hero->PositionY) / 256.f) * length;
++
++    Rml::String source;
++    if (!m_WorldName.empty())
++        source = "../../../../" + StringUtils::WideToNarrow(m_WorldName.c_str()) + "/mini_map.tga";
++    Sync(m_CornerView.Binder(), &CornerMiniMapRmlModel::mapSource, "map_source", std::move(source));
++    Sync(m_CornerView.Binder(), &CornerMiniMapRmlModel::mapTransform, "map_transform",
++         MatrixText(UI::MiniMap::ElementToQuad(
++             UI::MiniMap::MapQuad(circle, heroX, heroY, length, UI::MiniMap::MapRotation), length, length)));
++
++    std::vector<CornerMiniMapMarkerEntry> markers;
++    for (int i = 0; i < MAX_MINI_MAP_DATA; i++)
++    {
++        const MINI_MAP& data = m_Mini_Map_Data[i];
++        if (data.Kind <= 0)
++            break;
++        if ((data.Kind != 1 && data.Kind != 2) || !MarkerDrawn(data))
++            continue;
++
++        const bool portal = data.Kind == 2;
++        const float size = portal ? kCornerPortalSize : kCornerMarkerSize;
++        const float pointY = (static_cast<float>(data.Location[0]) / 256.f) * length;
++        const float pointX = (static_cast<float>(data.Location[1]) / 256.f) * length;
++        const UI::MiniMap::Marker marker = UI::MiniMap::MarkerQuad(
++            circle, heroX, heroY, pointX, pointY, size, static_cast<float>(data.Rotation), length,
++            UI::MiniMap::MapRotation, portal);
++        // The quad's first corner is half a marker up-left of its centre in
++        // the unturned frame; centre the theme's square icon on the point
++        // instead, and drop markers the circle cannot show.
++        const float centreX = (marker.quad.topLeft.x + marker.quad.topRight.x) / 2.f;
++        const float centreY = (marker.quad.topLeft.y + marker.quad.bottomLeft.y) / 2.f;
++        const float dx = centreX - kCornerDiameter / 2.f;
++        const float dy = centreY - kCornerDiameter / 2.f;
++        if (dx * dx + dy * dy > (kCornerDiameter / 2.f) * (kCornerDiameter / 2.f))
++            continue;
++        markers.push_back({portal, centreX - size / 2.f, centreY - size / 2.f});
++    }
++
++    CornerMiniMapRmlModel& model = m_CornerView.GetModel();
++    const bool same = model.markers.size() == markers.size() &&
++                      std::equal(markers.begin(), markers.end(), model.markers.begin(),
++                                 [](const CornerMiniMapMarkerEntry& a, const CornerMiniMapMarkerEntry& b)
++                                 { return a.portal == b.portal && a.left == b.left && a.top == b.top; });
++    if (!same)
++    {
++        model.markers = std::move(markers);
++        m_CornerView.MarkDirty("markers");
++    }
++}
+diff --git a/src/source/UI/HUD/MiniMap.h b/src/source/UI/HUD/MiniMap.h
+index 749e6d4..6ec6bfb 100644
+--- a/src/source/UI/HUD/MiniMap.h
++++ b/src/source/UI/HUD/MiniMap.h
+@@ -54,6 +54,8 @@ private:
+     void SyncMap();
+     void SyncHint();
+     void SyncClips();
++    void SyncCorner();
++    void BindCornerRmlModel(Rml::DataModelConstructor& c, CornerMiniMapRmlModel& model);
+ 
+     CManager* m_pNewUIMng;
+     MINI_MAP m_Mini_Map_Data[MAX_MINI_MAP_DATA];
+@@ -66,6 +68,11 @@ private:
+     UI::RmlBridge::ThemedView<MiniMapRmlModel> m_RmlView{"mini_map",
+         [this](Rml::DataModelConstructor& c, MiniMapRmlModel& model) { BindRmlModel(c, model); },
+         {{"Data/Interface/RmlUi/mini_map.rml"}}};
++    // The persistent corner minimap, fed from the same marker data. Its theme
++    // sheet decides whether it draws (modern/legacy hide it, dripus shows it).
++    UI::RmlBridge::ThemedView<CornerMiniMapRmlModel> m_CornerView{"corner_minimap",
++        [this](Rml::DataModelConstructor& c, CornerMiniMapRmlModel& model) { BindCornerRmlModel(c, model); },
++        {{"Data/Interface/RmlUi/corner_minimap.rml"}}};
+     bool m_PendingClose = false;
+     // The screen the border tiles' matrices were built for (SyncScreen()).
+     UI::MiniMap::Screen m_SideLinesScreen;
+diff --git a/src/source/UI/HUD/MiniMapRmlModel.h b/src/source/UI/HUD/MiniMapRmlModel.h
+index 3f00d56..6d9d27b 100644
+--- a/src/source/UI/HUD/MiniMapRmlModel.h
++++ b/src/source/UI/HUD/MiniMapRmlModel.h
+@@ -40,4 +40,21 @@ struct MiniMapRmlModel
+     Rml::String hintText;
+     float hintLeft = 0.f, hintTop = 0.f, hintWidth = 0.f, hintHeight = 0.f;
+ };
++
++// One marker of the corner minimap, in the circle's own pixels.
++struct CornerMiniMapMarkerEntry
++{
++    bool portal = false; // MINI_MAP::Kind 2 (a gate), else an NPC
++    float left = 0.f, top = 0.f;
++};
++
++// The persistent corner minimap (corner_minimap.rml): a hero-centred crop of
++// the same map texture, in the circle's own pixel box. The theme decides
++// whether it draws at all; C++ only binds the picture.
++struct CornerMiniMapRmlModel
++{
++    Rml::String mapSource;    // the world's mini_map texture, relative to the document
++    Rml::String mapTransform; // CSS matrix() placing the 800x800 map element
++    std::vector<CornerMiniMapMarkerEntry> markers;
++};
+ } // namespace mu::ui::window
+diff --git a/src/source/UI/HUD/SlideWindow.cpp b/src/source/UI/HUD/SlideWindow.cpp
+index 50990aa..31182a6 100644
+--- a/src/source/UI/HUD/SlideWindow.cpp
++++ b/src/source/UI/HUD/SlideWindow.cpp
+@@ -73,12 +73,15 @@ void mu::ui::window::CSlideWindow::SyncRmlModel()
+     SyncField(m_RmlView.Binder(), &SlideNoticeRmlModel::rootScale, "root_scale", transform.scaleY);
+     UI::RmlBridge::SyncNativeTextSize(m_RmlView.Binder());
+ 
++    // The ticker lane sits below the top bar (map name, corner buttons): at
++    // the original's y=0 it scrolled straight over them.
++    constexpr float kTickerTopOffset = 30.f;
+     SyncField(m_RmlView.Binder(), &SlideNoticeRmlModel::shown, "shown", d.shown);
+     if (d.shown)
+     {
+         SyncField(m_RmlView.Binder(), &SlideNoticeRmlModel::textX, "text_x", d.x);
+-        SyncField(m_RmlView.Binder(), &SlideNoticeRmlModel::textTop, "text_top", static_cast<float>(d.y));
+-        SyncField(m_RmlView.Binder(), &SlideNoticeRmlModel::bandTop, "band_top", static_cast<float>(d.y - 3));
++        SyncField(m_RmlView.Binder(), &SlideNoticeRmlModel::textTop, "text_top", static_cast<float>(d.y) + kTickerTopOffset);
++        SyncField(m_RmlView.Binder(), &SlideNoticeRmlModel::bandTop, "band_top", static_cast<float>(d.y - 3) + kTickerTopOffset);
+         SyncField(m_RmlView.Binder(), &SlideNoticeRmlModel::bandHeight, "band_height", static_cast<float>(d.bandHeight));
+         // RmlUi's rgba() alpha is 0-255, not 0-1, so both colours are built whole here rather
+         // than assembled in the document.
+diff --git a/src/source/UI/RmlBridge/RmlStackingOrder.cpp b/src/source/UI/RmlBridge/RmlStackingOrder.cpp
+index 5af6cad..05afd63 100644
+--- a/src/source/UI/RmlBridge/RmlStackingOrder.cpp
++++ b/src/source/UI/RmlBridge/RmlStackingOrder.cpp
+@@ -38,6 +38,9 @@ constexpr DocumentPlacement Placements[] = {
+     {"hud_status.rml", 1.0f, MainScene},
+     // The modern theme's top-right button row: under every window, which dock over it.
+     {"main_frame_top.rml", 1.05f, MainScene},
++    // The persistent corner minimap: over the world labels, under the corner
++    // buttons and every window. Themes that hide it never draw it.
++    {"corner_minimap.rml", 1.04f, MainScene},
+     // The duel and soccer boards drew under every panel.
+     {"duel_window.rml", 1.1f, MainScene},
+     {"blood_castle_time.rml", 1.2f, MainScene},
+diff --git a/tests/data/test_model_files.cpp b/tests/data/test_model_files.cpp
+index 834c811..7d95b5a 100644
+--- a/tests/data/test_model_files.cpp
++++ b/tests/data/test_model_files.cpp
+@@ -114,6 +114,14 @@ TEST_CASE("ModelFileSymbols name every monster model once, sorted by number")
+     REQUIRE(yeti != nullptr);
+     CHECK(yeti->type == MODEL_ELITE_YETI);
+     CHECK(Data::Models::FindModelFileSymbol("MODEL_PLAYER") == nullptr);
++    const auto* armor = Data::Models::FindModelFileSymbol("MODEL_BODY_ARMOR_CLASS02");
++    REQUIRE(armor != nullptr);
++    CHECK(armor->type == MODEL_BODY_ARMOR + 1);
++    const auto* item = Data::Models::FindModelFileSymbol("MODEL_ITEM_8_16");
++    REQUIRE(item != nullptr);
++    CHECK(item->type == MODEL_ITEM + 8 * MAX_ITEM_INDEX + 16);
++    CHECK(Data::Models::FindModelFileSymbol("MODEL_ITEM_16_0") == nullptr);
++    CHECK(Data::Models::FindModelFileSymbol("MODEL_ITEM_8

@@ -1,0 +1,563 @@
+diff --git a/docs/glb-models.md b/docs/glb-models.md
+index e67a5c9..caf5b48 100644
+--- a/docs/glb-models.md
++++ b/docs/glb-models.md
+@@ -1,7 +1,11 @@
+-# GLB monster models
+-
+-A monster model can be drawn from a glTF 2.0 binary (`.glb`) instead of its
+-BMD. The BMD stays: it gives the model its actions (key counts, play speed,
++# GLB monster, player body and equipment models
++
++A monster model, a player body part, or an item model can be drawn from a glTF 2.0 binary (`.glb`) instead of its
++BMD. An item is named `MODEL_ITEM_<group>_<number>`; an equipment piece so named is modelled in body
++coordinates on its own rig (joints past the BMD bones, like a body part) and is posed by the player
++action under the character transform, wings, weapon and shield included. A `.glb` body part (the
++class body in its clothes, in the armor slot) is drawn under the equipment, so equipping a set
++never hides the body. The BMD stays: it gives the model its actions (key counts, play speed,
+ loop and lock flags), so action durations and every frame-based game check
+ are unchanged, and it is the fallback when a file is refused. Nothing changes
+ until a model file table names a file: the shipped table has no entries.
+@@ -32,7 +36,7 @@ Code: `src/source/Data/GameData/ModelData/` (the table),
+ 
+ | Field | Meaning |
+ |---|---|
+-| `model` | The model's code name, one of the monster models (`MODEL_MONSTER01 + N` names of `_enum.h`). |
++| `model` | The model's code name: a monster model (`MODEL_MONSTER01 + N` names of `_enum.h`) or a player body part (`MODEL_BODY_<HELM\|ARMOR\|PANTS\|GLOVES\|BOOTS>_CLASS<NN>`, class 01-07, evolution stages 201-207 and 301-307). |
+ | `file` | The glTF binary, relative to `Data/`. |
+ | `actions` | Optional. Per MU action index: the `clip` that plays it (default: the clip named `actionNN`, e.g. `action02`) and/or the `crossfade` into it in ticks (default: the playback rule's fade). |
+ | `lod` | Optional. Below the projected screen height `screenHeights[0]` (a fraction of the window's height) LOD 1 is drawn, below `screenHeights[1]` LOD 2 (descending, above 0); a level changes back to a finer one only above `h × (1 + hysteresis)` (0 ≤ hysteresis < 1). Defaults: `[0.2, 0.1]` and `0.1`. |
+@@ -129,3 +133,16 @@ the root bone, with one log line.
+ - `tests/render/test_animation_sampling.cpp` and
+   `test_animation_playback_rule.cpp` cover the playback rule BMD and GLB
+   models share.
++
++## Player body parts
++
++A body part entry replaces that part's BMD (`ArmorClass02.bmd` and kin) when
++the player models load; without an entry the BMD part stands. The part BMD's
++bones are the contract, as for a monster, and the file's own rig rides as
++extra joints past them. `actions` keys are player action indices
++(`PLAYER_*` of `_enum.h`, e.g. 1 stop, 15 walk, 39 sword attack, 237 die):
++the extra joints are posed from the mapped clip under the player object's
++transform, while the BMD bones keep the player object's pose, so equipped
++items anchored to link bones still follow. A full-body file on the armor
++part plus empty files on the other four parts shows one whole body; an
++equipped armor item draws its own model instead of the body part.
+diff --git a/src/MuEditor/UI/Common/MuEditorUI.cpp b/src/MuEditor/UI/Common/MuEditorUI.cpp
+index 8770ee3..b9941b8 100644
+--- a/src/MuEditor/UI/Common/MuEditorUI.cpp
++++ b/src/MuEditor/UI/Common/MuEditorUI.cpp
+@@ -14,6 +14,7 @@
+ #include "I18N/All.h"
+ 
+ #include <algorithm>
++#include <cstdlib>
+ #include <cstring>
+ #include "../MuEditor/UI/Console/MuEditorConsoleUI.h"
+ #include "../MuEditor/UI/ItemTools/ItemToolWindow.h"
+@@ -64,6 +65,19 @@ bool CMuEditorUI::IsOnOpenButton(float x, float y) const
+ 
+ void CMuEditorUI::RenderToolbarOpen(bool& editorEnabled)
+ {
++    // The green "Open Editor" button is hidden by default: a game build must
++    // not wear editor chrome (F12 toggles the editor either way). Developers
++    // who want the button opt in with MU_SHOW_EDITOR_BUTTON=1.
++    static const bool showOpenButton = [] {
++        const char* value = std::getenv("MU_SHOW_EDITOR_BUTTON");
++        return value != nullptr && std::strcmp(value, "1") == 0;
++    }();
++    if (!showOpenButton)
++    {
++        m_openButtonMinX = m_openButtonMaxX = m_openButtonMinY = m_openButtonMaxY = 0.f;
++        return;
++    }
++
+     // When editor is disabled, show only "Open Editor" button
+     // Use NoInputs flag to allow game mouse to pass through, but handle button clicks manually
+     ImGuiIO& io = ImGui::GetIO();
+diff --git a/src/bin/config.ini.template b/src/bin/config.ini.template
+index 331123e..9183dd3 100644
+--- a/src/bin/config.ini.template
++++ b/src/bin/config.ini.template
+@@ -26,7 +26,7 @@ ChatServerPort=45980
+ ; Use wss:// for a relay on the internet; ws:// is for a relay on your own machine or network.
+ Relay=
+ [UI]
+-Locale=en
++Locale=es
+ TranslateItemNames=1
+ Font=
+ RmlTheme=legacy
+diff --git a/src/source/App/Platform/Windows/Winmain.cpp b/src/source/App/Platform/Windows/Winmain.cpp
+index 26e5df4..0f86641 100644
+--- a/src/source/App/Platform/Windows/Winmain.cpp
++++ b/src/source/App/Platform/Windows/Winmain.cpp
+@@ -2321,7 +2321,7 @@ bool StartClient(char* szCmdLine)
+         Core::Platform::BuildSDLWindowFlags(windowMode != WindowMode::Windowed, false) | SDL_WINDOW_HIDDEN;
+ 
+     g_sdlWindow =
+-        SDL_CreateWindow("MU Online", static_cast<int>(WindowWidth), static_cast<int>(WindowHeight), windowFlags);
++        SDL_CreateWindow("DRIPUS", static_cast<int>(WindowWidth), static_cast<int>(WindowHeight), windowFlags);
+     if (!g_sdlWindow)
+     {
+         g_ErrorReport.Write(L"> SDL_CreateWindow failed.\r\n");
+diff --git a/src/source/Data/DataHandler/ItemData/ItemModelLoader.cpp b/src/source/Data/DataHandler/ItemData/ItemModelLoader.cpp
+index aaf56e8..8577af3 100644
+--- a/src/source/Data/DataHandler/ItemData/ItemModelLoader.cpp
++++ b/src/source/Data/DataHandler/ItemData/ItemModelLoader.cpp
+@@ -7,6 +7,7 @@
+ #include "Core/Text/Utf8.h"
+ #include "Core/Utilities/Log/MuLogger.h"
+ #include "Data/DataHandler/LoadData.h"
++#include "Data/DataHandler/ModelData/ModelFileDataHandler.h"
+ #include "Data/GameData/Common/DataPaths.h"
+ #include "Data/GameData/ItemData/ItemDatabase.h"
+ #include "Data/GameData/ItemData/ItemModelDatabase.h"
+@@ -22,6 +23,7 @@
+ #include <optional>
+ #include <string>
+ #include <string_view>
++#include <unordered_set>
+ #include <utility>
+ #include <vector>
+ 
+@@ -79,7 +81,7 @@ void AddProblem(ItemModelProblem problem)
+ 
+ void MarkNoneBlendMeshes(int itemType, const ItemModelDefinition& model)
+ {
+-    BMD& bmd = Models[ToModelSlot(itemType)];
++    BMD& bmd = ::Models[ToModelSlot(itemType)];
+     for (const int mesh : model.noneBlendMeshes)
+     {
+         if (mesh >= bmd.NumMeshs)
+@@ -96,7 +98,7 @@ void MarkNoneBlendMeshes(int itemType, const ItemModelDefinition& model)
+ 
+ void CheckGlowMeshes(int itemType, const ItemModelDefinition& model)
+ {
+-    const int meshCount = Models[ToModelSlot(itemType)].NumMeshs;
++    const int meshCount = ::Models[ToModelSlot(itemType)].NumMeshs;
+     GlowJson::ForEachMesh(model.glow,
+                           [&](const std::string& field, int mesh)
+                           {
+@@ -137,7 +139,7 @@ void CheckModel(int itemType, const ItemModelDefinition& model, const LookNames&
+ // that uses the data of a shared model.
+ void ApplyMaterial(int itemType, const ItemModelDefinition& model)
+ {
+-    BMD& bmd = Models[ToModelSlot(itemType)];
++    BMD& bmd = ::Models[ToModelSlot(itemType)];
+     bmd.SpecularStrength = static_cast<float>(model.material.specular);
+     const auto toFloat = [](const std::optional<double>& value)
+     { return value ? std::optional<float>(static_cast<float>(*value)) : std::nullopt; };
+@@ -167,6 +169,10 @@ std::vector<std::wstring> LoaderFolders(const std::vector<std::string>& textureF
+     return folders;
+ }
+ 
++// Item slots whose model came from Data/Models/ModelFiles.json: their
++// textures open with the .glb, not from the item folders.
++std::unordered_set<int> g_glbItemSlots;
++
+ // Whether the file was opened.
+ bool OpenModel(int itemType, const ItemModelDefinition& model, const LookNames& lookNames)
+ {
+@@ -175,6 +181,14 @@ bool OpenModel(int itemType, const ItemModelDefinition& model, const LookNames&
+         AddProblem(MakeProblem(ItemModelProblemType::ModelFileMissing, model));
+         return false;
+     }
++    // A .glb named for this item in the model file table replaces the BMD
++    // (its bones are the contract); without one the BMD stands. Equipment
++    // pieces so replaced are drawn over the player body (docs/glb-models.md).
++    const int slot = ToModelSlot(itemType);
++    if (Data::Models::ApplyModelFile(::Models[slot], slot, Data::Models::GetModelFileTable()))
++    {
++        g_glbItemSlots.insert(slot);
++    }
+     MarkNoneBlendMeshes(itemType, model);
+     ApplyMaterial(itemType, model);
+     CheckModel(itemType, model, lookNames);
+@@ -230,8 +244,15 @@ void AddTextureProblem(const ItemModelDefinition& model, const TextureProblem& t
+ 
+ void OpenModelTextures(int itemType, const ItemModelDefinition& model)
+ {
++    const int slot = ToModelSlot(itemType);
++    if (g_glbItemSlots.contains(slot))
++    {
++        const std::vector<std::wstring> folders = LoaderFolders(model.textureFolders);
++        Data::Models::OpenModelFileTextures(slot, folders, Data::Models::GetModelFileTable());
++        return;
++    }
+     std::vector<TextureProblem> textureProblems;
+-    gLoadData.OpenTexture(ToModelSlot(itemType), LoaderFolders(model.textureFolders), textureProblems);
++    gLoadData.OpenTexture(slot, LoaderFolders(model.textureFolders), textureProblems);
+     for (const TextureProblem& textureProblem : textureProblems)
+     {
+         AddTextureProblem(model, textureProblem);
+@@ -275,7 +296,7 @@ void OpenTextures()
+         [](int itemType, const ItemModelDefinition& model)
+         {
+             // The textures of a shared model are loaded with the slot that opened it.
+-            if (!Models[ToModelSlot(itemType)].SharesData())
++            if (!::Models[ToModelSlot(itemType)].SharesData())
+             {
+                 OpenModelTextures(itemType, model);
+             }
+@@ -284,7 +305,7 @@ void OpenTextures()
+ 
+ void SwapOpenedModels(int firstItemType, int secondItemType)
+ {
+-    if (Models == nullptr || !IsValidItemType(firstItemType) || !IsValidItemType(secondItemType))
++    if (::Models == nullptr || !IsValidItemType(firstItemType) || !IsValidItemType(secondItemType))
+     {
+         return;
+     }
+@@ -293,14 +314,14 @@ void SwapOpenedModels(int firstItemType, int secondItemType)
+     const int secondSlot = ToModelSlot(secondItemType);
+     gLoadData.SwapModels(firstSlot, secondSlot);
+     // The material values are the model's (ApplyMaterial), so they move with it.
+-    std::swap(Models[firstSlot].SpecularStrength, Models[secondSlot].SpecularStrength);
+-    std::swap(Models[firstSlot].Roughness, Models[secondSlot].Roughness);
+-    std::swap(Models[firstSlot].Metallic, Models[secondSlot].Metallic);
++    std::swap(::Models[firstSlot].SpecularStrength, ::Models[secondSlot].SpecularStrength);
++    std::swap(::Models[firstSlot].Roughness, ::Models[secondSlot].Roughness);
++    std::swap(::Models[firstSlot].Metallic, ::Models[secondSlot].Metallic);
+ }
+ 
+ std::vector<ItemModelProblem> ReopenModels(std::span<const int> itemTypes, const LookNames& lookNames)
+ {
+-    if (Models == nullptr)
++    if (::Models == nullptr)
+     {
+         return {};
+     }
+@@ -314,7 +335,7 @@ std::vector<ItemModelProblem> ReopenModels(std::span<const int> itemTypes, const
+         {
+             if (IsValidItemType(itemType))
+             {
+-                Models[ToModelSlot(itemType)].Release();
++                ::Models[ToModelSlot(itemType)].Release();
+             }
+             continue;
+         }
+@@ -330,10 +351,10 @@ std::vector<ItemModelProblem> ReopenModels(std::span<const int> itemTypes, const
+             // without a model, not with the one its slot had before.
+             if (sharedModelsOpenedBy.find(model->model)->second == NotOpened)
+             {
+-                Models[ToModelSlot(itemType)].Release();
++                ::Models[ToModelSlot(itemType)].Release();
+             }
+         }
+-        if (opens && Models[ToModelSlot(itemType)].NumMeshs > 0)
++        if (opens && ::Models[ToModelSlot(itemType)].NumMeshs > 0)
+         {
+             OpenModelTextures(itemType, *model);
+         }
+@@ -347,7 +368,7 @@ std::vector<ItemModelProblem> ReopenModels(std::span<const int> itemTypes, const
+ 
+ void OpenPartModel(int modelType, const LookNames& lookNames)
+ {
+-    if (Models == nullptr)
++    if (::Models == nullptr)
+     {
+         return;
+     }
+@@ -364,10 +385,10 @@ void OpenPartModel(int modelType, const LookNames& lookNames)
+     if (!AccessModelFile(modelType, model.file))
+     {
+         MU_LOG_ERROR(logger, "Part model {}: the model file {} is missing", model.name, model.file);
+-        Models[modelType].Release();
++        ::Models[modelType].Release();
+         return;
+     }
+-    BMD& bmd = Models[modelType];
++    BMD& bmd = ::Models[modelType];
+     for (const int mesh : model.noneBlendMeshes)
+     {
+         if (mesh < bmd.NumMeshs)
+diff --git a/src/source/Data/DataHandler/MonsterData/MonsterModelLoader.cpp b/src/source/Data/DataHandler/MonsterData/MonsterModelLoader.cpp
+index c49add7..1508b09 100644
+--- a/src/source/Data/DataHandler/MonsterData/MonsterModelLoader.cpp
++++ b/src/source/Data/DataHandler/MonsterData/MonsterModelLoader.cpp
+@@ -255,7 +255,7 @@ bool Open(int slot)
+         const char* name = target.Bones[*model->headBone].Name;
+         headBoneName.assign(name, strnlen(name, sizeof(target.Bones[0].Name)));
+     }
+-    const bool fromModelFile = monsterRange && Data::Models::ApplyModelFile(target, slot, modelFiles);
++    const bool fromModelFile = Data::Models::ApplyModelFile(target, slot, modelFiles);
+     if (fromModelFile)
+     {
+         Data::Models::OpenModelFileTextures(slot, LoaderFolders(FoldersOnMap(*model)), modelFiles);
+diff --git a/src/source/Data/GameConfig/GameConfigConstants.h b/src/source/Data/GameConfig/GameConfigConstants.h
+index 7bf51cf..26147ab 100644
+--- a/src/source/Data/GameConfig/GameConfigConstants.h
++++ b/src/source/Data/GameConfig/GameConfigConstants.h
+@@ -148,7 +148,8 @@ namespace CfgDefaults
+     inline constexpr int CfgDefaultZoom = 1735;  // OrbitalCamera DEFAULT_RADIUS — matches Default-cam camera-to-Hero distance
+ 
+     // I18N locale code; "en" is the default the resx generator falls back to.
+-    inline constexpr wchar_t CfgDefaultUILocale[] = L"en";
++    // Dripus is Spanish-first: a fresh config reads Spanish.
++    inline constexpr wchar_t CfgDefaultUILocale[] = L"es";
+     inline constexpr bool CfgDefaultTranslateItemNames = true;
+ 
+     // UI font family name. Empty = each platform's built-in default (Tahoma on
+diff --git a/src/source/Data/GameData/ModelData/ModelFileSymbols.cpp b/src/source/Data/GameData/ModelData/ModelFileSymbols.cpp
+index ab08376..eb30982 100644
+--- a/src/source/Data/GameData/ModelData/ModelFileSymbols.cpp
++++ b/src/source/Data/GameData/ModelData/ModelFileSymbols.cpp
+@@ -233,6 +233,199 @@ constexpr ModelFileSymbol MonsterModelSymbols[] = {
+     {"MODEL_NACONDRA", MODEL_NACONDRA},
+ };
+ // clang-format on
++// The player body parts (helm/armor/pants/gloves/boots per class and
++// evolution stage, the slots OpenPlayerClassBodyParts fills): a .glb named
++// here replaces that part, posed by the player object (docs/glb-models.md).
++constexpr ModelFileSymbol kPlayerBodySymbols[] = {
++    {"MODEL_BODY_HELM_CLASS01", MODEL_BODY_HELM + 0},
++    {"MODEL_BODY_HELM_CLASS02", MODEL_BODY_HELM + 1},
++    {"MODEL_BODY_HELM_CLASS03", MODEL_BODY_HELM + 2},
++    {"MODEL_BODY_HELM_CLASS04", MODEL_BODY_HELM + 3},
++    {"MODEL_BODY_HELM_CLASS05", MODEL_BODY_HELM + 4},
++    {"MODEL_BODY_HELM_CLASS06", MODEL_BODY_HELM + 5},
++    {"MODEL_BODY_HELM_CLASS07", MODEL_BODY_HELM + 6},
++    {"MODEL_BODY_HELM_CLASS201", MODEL_BODY_HELM + 7},
++    {"MODEL_BODY_HELM_CLASS202", MODEL_BODY_HELM + 8},
++    {"MODEL_BODY_HELM_CLASS203", MODEL_BODY_HELM + 9},
++    {"MODEL_BODY_HELM_CLASS204", MODEL_BODY_HELM + 10},
++    {"MODEL_BODY_HELM_CLASS205", MODEL_BODY_HELM + 11},
++    {"MODEL_BODY_HELM_CLASS206", MODEL_BODY_HELM + 12},
++    {"MODEL_BODY_HELM_CLASS207", MODEL_BODY_HELM + 13},
++    {"MODEL_BODY_HELM_CLASS301", MODEL_BODY_HELM + 14},
++    {"MODEL_BODY_HELM_CLASS302", MODEL_BODY_HELM + 15},
++    {"MODEL_BODY_HELM_CLASS303", MODEL_BODY_HELM + 16},
++    {"MODEL_BODY_HELM_CLASS304", MODEL_BODY_HELM + 17},
++    {"MODEL_BODY_HELM_CLASS305", MODEL_BODY_HELM + 18},
++    {"MODEL_BODY_HELM_CLASS306", MODEL_BODY_HELM + 19},
++    {"MODEL_BODY_HELM_CLASS307", MODEL_BODY_HELM + 20},
++    {"MODEL_BODY_ARMOR_CLASS01", MODEL_BODY_ARMOR + 0},
++    {"MODEL_BODY_ARMOR_CLASS02", MODEL_BODY_ARMOR + 1},
++    {"MODEL_BODY_ARMOR_CLASS03", MODEL_BODY_ARMOR + 2},
++    {"MODEL_BODY_ARMOR_CLASS04", MODEL_BODY_ARMOR + 3},
++    {"MODEL_BODY_ARMOR_CLASS05", MODEL_BODY_ARMOR + 4},
++    {"MODEL_BODY_ARMOR_CLASS06", MODEL_BODY_ARMOR + 5},
++    {"MODEL_BODY_ARMOR_CLASS07", MODEL_BODY_ARMOR + 6},
++    {"MODEL_BODY_ARMOR_CLASS201", MODEL_BODY_ARMOR + 7},
++    {"MODEL_BODY_ARMOR_CLASS202", MODEL_BODY_ARMOR + 8},
++    {"MODEL_BODY_ARMOR_CLASS203", MODEL_BODY_ARMOR + 9},
++    {"MODEL_BODY_ARMOR_CLASS204", MODEL_BODY_ARMOR + 10},
++    {"MODEL_BODY_ARMOR_CLASS205", MODEL_BODY_ARMOR + 11},
++    {"MODEL_BODY_ARMOR_CLASS206", MODEL_BODY_ARMOR + 12},
++    {"MODEL_BODY_ARMOR_CLASS207", MODEL_BODY_ARMOR + 13},
++    {"MODEL_BODY_ARMOR_CLASS301", MODEL_BODY_ARMOR + 14},
++    {"MODEL_BODY_ARMOR_CLASS302", MODEL_BODY_ARMOR + 15},
++    {"MODEL_BODY_ARMOR_CLASS303", MODEL_BODY_ARMOR + 16},
++    {"MODEL_BODY_ARMOR_CLASS304", MODEL_BODY_ARMOR + 17},
++    {"MODEL_BODY_ARMOR_CLASS305", MODEL_BODY_ARMOR + 18},
++    {"MODEL_BODY_ARMOR_CLASS306", MODEL_BODY_ARMOR + 19},
++    {"MODEL_BODY_ARMOR_CLASS307", MODEL_BODY_ARMOR + 20},
++    {"MODEL_BODY_PANTS_CLASS01", MODEL_BODY_PANTS + 0},
++    {"MODEL_BODY_PANTS_CLASS02", MODEL_BODY_PANTS + 1},
++    {"MODEL_BODY_PANTS_CLASS03", MODEL_BODY_PANTS + 2},
++    {"MODEL_BODY_PANTS_CLASS04", MODEL_BODY_PANTS + 3},
++    {"MODEL_BODY_PANTS_CLASS05", MODEL_BODY_PANTS + 4},
++    {"MODEL_BODY_PANTS_CLASS06", MODEL_BODY_PANTS + 5},
++    {"MODEL_BODY_PANTS_CLASS07", MODEL_BODY_PANTS + 6},
++    {"MODEL_BODY_PANTS_CLASS201", MODEL_BODY_PANTS + 7},
++    {"MODEL_BODY_PANTS_CLASS202", MODEL_BODY_PANTS + 8},
++    {"MODEL_BODY_PANTS_CLASS203", MODEL_BODY_PANTS + 9},
++    {"MODEL_BODY_PANTS_CLASS204", MODEL_BODY_PANTS + 10},
++    {"MODEL_BODY_PANTS_CLASS205", MODEL_BODY_PANTS + 11},
++    {"MODEL_BODY_PANTS_CLASS206", MODEL_BODY_PANTS + 12},
++    {"MODEL_BODY_PANTS_CLASS207", MODEL_BODY_PANTS + 13},
++    {"MODEL_BODY_PANTS_CLASS301", MODEL_BODY_PANTS + 14},
++    {"MODEL_BODY_PANTS_CLASS302", MODEL_BODY_PANTS + 15},
++    {"MODEL_BODY_PANTS_CLASS303", MODEL_BODY_PANTS + 16},
++    {"MODEL_BODY_PANTS_CLASS304", MODEL_BODY_PANTS + 17},
++    {"MODEL_BODY_PANTS_CLASS305", MODEL_BODY_PANTS + 18},
++    {"MODEL_BODY_PANTS_CLASS306", MODEL_BODY_PANTS + 19},
++    {"MODEL_BODY_PANTS_CLASS307", MODEL_BODY_PANTS + 20},
++    {"MODEL_BODY_GLOVES_CLASS01", MODEL_BODY_GLOVES + 0},
++    {"MODEL_BODY_GLOVES_CLASS02", MODEL_BODY_GLOVES + 1},
++    {"MODEL_BODY_GLOVES_CLASS03", MODEL_BODY_GLOVES + 2},
++    {"MODEL_BODY_GLOVES_CLASS04", MODEL_BODY_GLOVES + 3},
++    {"MODEL_BODY_GLOVES_CLASS05", MODEL_BODY_GLOVES + 4},
++    {"MODEL_BODY_GLOVES_CLASS06", MODEL_BODY_GLOVES + 5},
++    {"MODEL_BODY_GLOVES_CLASS07", MODEL_BODY_GLOVES + 6},
++    {"MODEL_BODY_GLOVES_CLASS201", MODEL_BODY_GLOVES + 7},
++    {"MODEL_BODY_GLOVES_CLASS202", MODEL_BODY_GLOVES + 8},
++    {"MODEL_BODY_GLOVES_CLASS203", MODEL_BODY_GLOVES + 9},
++    {"MODEL_BODY_GLOVES_CLASS204", MODEL_BODY_GLOVES + 10},
++    {"MODEL_BODY_GLOVES_CLASS205", MODEL_BODY_GLOVES + 11},
++    {"MODEL_BODY_GLOVES_CLASS206", MODEL_BODY_GLOVES + 12},
++    {"MODEL_BODY_GLOVES_CLASS207", MODEL_BODY_GLOVES + 13},
++    {"MODEL_BODY_GLOVES_CLASS301", MODEL_BODY_GLOVES + 14},
++    {"MODEL_BODY_GLOVES_CLASS302", MODEL_BODY_GLOVES + 15},
++    {"MODEL_BODY_GLOVES_CLASS303", MODEL_BODY_GLOVES + 16},
++    {"MODEL_BODY_GLOVES_CLASS304", MODEL_BODY_GLOVES + 17},
++    {"MODEL_BODY_GLOVES_CLASS305", MODEL_BODY_GLOVES + 18},
++    {"MODEL_BODY_GLOVES_CLASS306", MODEL_BODY_GLOVES + 19},
++    {"MODEL_BODY_GLOVES_CLASS307", MODEL_BODY_GLOVES + 20},
++    {"MODEL_BODY_BOOTS_CLASS01", MODEL_BODY_BOOTS + 0},
++    {"MODEL_BODY_BOOTS_CLASS02", MODEL_BODY_BOOTS + 1},
++    {"MODEL_BODY_BOOTS_CLASS03", MODEL_BODY_BOOTS + 2},
++    {"MODEL_BODY_BOOTS_CLASS04", MODEL_BODY_BOOTS + 3},
++    {"MODEL_BODY_BOOTS_CLASS05", MODEL_BODY_BOOTS + 4},
++    {"MODEL_BODY_BOOTS_CLASS06", MODEL_BODY_BOOTS + 5},
++    {"MODEL_BODY_BOOTS_CLASS07", MODEL_BODY_BOOTS + 6},
++    {"MODEL_BODY_BOOTS_CLASS201", MODEL_BODY_BOOTS + 7},
++    {"MODEL_BODY_BOOTS_CLASS202", MODEL_BODY_BOOTS + 8},
++    {"MODEL_BODY_BOOTS_CLASS203", MODEL_BODY_BOOTS + 9},
++    {"MODEL_BODY_BOOTS_CLASS204", MODEL_BODY_BOOTS + 10},
++    {"MODEL_BODY_BOOTS_CLASS205", MODEL_BODY_BOOTS + 11},
++    {"MODEL_BODY_BOOTS_CLASS206", MODEL_BODY_BOOTS + 12},
++    {"MODEL_BODY_BOOTS_CLASS207", MODEL_BODY_BOOTS + 13},
++    {"MODEL_BODY_BOOTS_CLASS301", MODEL_BODY_BOOTS + 14},
++    {"MODEL_BODY_BOOTS_CLASS302", MODEL_BODY_BOOTS + 15},
++    {"MODEL_BODY_BOOTS_CLASS303", MODEL_BODY_BOOTS + 16},
++    {"MODEL_BODY_BOOTS_CLASS304", MODEL_BODY_BOOTS + 17},
++    {"MODEL_BODY_BOOTS_CLASS305", MODEL_BODY_BOOTS + 18},
++    {"MODEL_BODY_BOOTS_CLASS306", MODEL_BODY_BOOTS + 19},
++    {"MODEL_BODY_BOOTS_CLASS307", MODEL_BODY_BOOTS + 20},
++};
++
++// The NPC models (Data/Monsters/Models.json slots past the monster range).
++constexpr ModelFileSymbol kNpcSymbols[] = {
++    {"MODEL_MERCHANT_FEMALE", MODEL_MERCHANT_FEMALE},
++    {"MODEL_MERCHANT_MAN", MODEL_MERCHANT_MAN},
++    {"MODEL_MERCHANT_GIRL", MODEL_MERCHANT_GIRL},
++    {"MODEL_SMITH", MODEL_SMITH},
++    {"MODEL_SCIENTIST", MODEL_SCIENTIST},
++    {"MODEL_SNOW_MERCHANT", MODEL_SNOW_MERCHANT},
++    {"MODEL_SNOW_SMITH", MODEL_SNOW_SMITH},
++    {"MODEL_SNOW_WIZARD", MODEL_SNOW_WIZARD},
++    {"MODEL_ELF_WIZARD", MODEL_ELF_WIZARD},
++    {"MODEL_ELF_MERCHANT", MODEL_ELF_MERCHANT},
++    {"MODEL_MASTER", MODEL_MASTER},
++    {"MODEL_STORAGE", MODEL_STORAGE},
++    {"MODEL_TOURNAMENT", MODEL_TOURNAMENT},
++    {"MODEL_MIX_NPC", MODEL_MIX_NPC},
++    {"MODEL_NPC_DEVILSQUARE", MODEL_NPC_DEVILSQUARE},
++    {"MODEL_NPC_SEVINA", MODEL_NPC_SEVINA},
++    {"MODEL_NPC_ARCHANGEL", MODEL_NPC_ARCHANGEL},
++    {"MODEL_NPC_ARCHANGEL_MESSENGER", MODEL_NPC_ARCHANGEL_MESSENGER},
++    {"MODEL_DEVIAS_TRADER", MODEL_DEVIAS_TRADER},
++    {"MODEL_NPC_BREEDER", MODEL_NPC_BREEDER},
++    {"MODEL_KALIMA_SHOP", MODEL_KALIMA_SHOP},
++    {"MODEL_BC_NPC1", MODEL_BC_NPC1},
++    {"MODEL_BC_NPC2", MODEL_BC_NPC2},
++    {"MODEL_NPC_CAPATULT_ATT", MODEL_NPC_CAPATULT_ATT},
++    {"MODEL_NPC_CAPATULT_DEF", MODEL_NPC_CAPATULT_DEF},
++    {"MODEL_NPC_SENATUS", MODEL_NPC_SENATUS},
++    {"MODEL_NPC_GATE_SWITCH", MODEL_NPC_GATE_SWITCH},
++    {"MODEL_NPC_CROWN", MODEL_NPC_CROWN},
++    {"MODEL_NPC_CHECK_FLOOR", MODEL_NPC_CHECK_FLOOR},
++    {"MODEL_NPC_CLERK", MODEL_NPC_CLERK},
++    {"MODEL_NPC_BARRIER", MODEL_NPC_BARRIER},
++    {"MODEL_NPC_SERBIS", MODEL_NPC_SERBIS},
++    {"MODEL_CRYWOLF_STATUE", MODEL_CRYWOLF_STATUE},
++    {"MODEL_CRYWOLF_ALTAR1", MODEL_CRYWOLF_ALTAR1},
++    {"MODEL_CRYWOLF_ALTAR2", MODEL_CRYWOLF_ALTAR2},
++    {"MODEL_CRYWOLF_ALTAR3", MODEL_CRYWOLF_ALTAR3},
++    {"MODEL_CRYWOLF_ALTAR4", MODEL_CRYWOLF_ALTAR4},
++    {"MODEL_CRYWOLF_ALTAR5", MODEL_CRYWOLF_ALTAR5},
++    {"MODEL_KANTURU2ND_ENTER_NPC", MODEL_KANTURU2ND_ENTER_NPC},
++    {"MODEL_SMELTING_NPC", MODEL_SMELTING_NPC},
++    {"MODEL_REFINERY_NPC", MODEL_REFINERY_NPC},
++    {"MODEL_RECOVERY_NPC", MODEL_RECOVERY_NPC},
++    {"MODEL_WEDDING_NPC", MODEL_WEDDING_NPC},
++    {"MODEL_NPC_DEVIN", MODEL_NPC_DEVIN},
++    {"MODEL_NPC_QUARREL", MODEL_NPC_QUARREL},
++    {"MODEL_NPC_CASTEL_GATE", MODEL_NPC_CASTEL_GATE},
++    {"MODEL_CURSEDTEMPLE_ENTER_NPC", MODEL_CURSEDTEMPLE_ENTER_NPC},
++    {"MODEL_CURSEDTEMPLE_ALLIED_NPC", MODEL_CURSEDTEMPLE_ALLIED_NPC},
++    {"MODEL_CURSEDTEMPLE_ILLUSION_NPC", MODEL_CURSEDTEMPLE_ILLUSION_NPC},
++    {"MODEL_CURSEDTEMPLE_STATUE", MODEL_CURSEDTEMPLE_STATUE},
++    {"MODEL_CURSEDTEMPLE_ALLIED_BASKET", MODEL_CURSEDTEMPLE_ALLIED_BASKET},
++    {"MODEL_CURSEDTEMPLE_ILLUSION__BASKET", MODEL_CURSEDTEMPLE_ILLUSION__BASKET},
++    {"MODEL_ELBELAND_SILVIA", MODEL_ELBELAND_SILVIA},
++    {"MODEL_ELBELAND_RHEA", MODEL_ELBELAND_RHEA},
++    {"MODEL_ELBELAND_MARCE", MODEL_ELBELAND_MARCE},
++    {"MODEL_NPC_CHERRYBLOSSOM", MODEL_NPC_CHERRYBLOSSOM},
++    {"MODEL_NPC_CHERRYBLOSSOMTREE", MODEL_NPC_CHERRYBLOSSOMTREE},
++    {"MODEL_SEED_MASTER", MODEL_SEED_MASTER},
++    {"MODEL_SEED_INVESTIGATOR", MODEL_SEED_INVESTIGATOR},
++    {"MODEL_LITTLESANTA", MODEL_LITTLESANTA},
++    {"MODEL_XMAS2008_SNOWMAN", MODEL_XMAS2008_SNOWMAN},
++    {"MODEL_XMAS2008_SNOWMAN_NPC", MODEL_XMAS2008_SNOWMAN_NPC},
++    {"MODEL_XMAS2008_SANTA_NPC", MODEL_XMAS2008_SANTA_NPC},
++    {"MODEL_DUEL_NPC_TITUS", MODEL_DUEL_NPC_TITUS},
++    {"MODEL_GAMBLE_NPC_MOSS", MODEL_GAMBLE_NPC_MOSS},
++    {"MODEL_DOPPELGANGER_NPC_LUGARD", MODEL_DOPPELGANGER_NPC_LUGARD},
++    {"MODEL_DOPPELGANGER_NPC_BOX", MODEL_DOPPELGANGER_NPC_BOX},
++    {"MODEL_DOPPELGANGER_NPC_GOLDENBOX", MODEL_DOPPELGANGER_NPC_GOLDENBOX},
++    {"MODAL_GENS_NPC_DUPRIAN", MODAL_GENS_NPC_DUPRIAN},
++    {"MODAL_GENS_NPC_BARNERT", MODAL_GENS_NPC_BARNERT},
++    {"MODEL_UNITEDMARKETPLACE_CHRISTIN", MODEL_UNITEDMARKETPLACE_CHRISTIN},
++    {"MODEL_UNITEDMARKETPLACE_RAUL", MODEL_UNITEDMARKETPLACE_RAUL},
++    {"MODEL_UNITEDMARKETPLACE_JULIA", MODEL_UNITEDMARKETPLACE_JULIA},
++    {"MODEL_KARUTAN_NPC_REINA", MODEL_KARUTAN_NPC_REINA},
++    {"MODEL_KARUTAN_NPC_VOLVO", MODEL_KARUTAN_NPC_VOLVO},
++    {"MODEL_LUCKYITEM_NPC", MODEL_LUCKYITEM_NPC},
++    {"MODEL_TERSIA", MODEL_TERSIA},
++    {"MODEL_BENA", MODEL_BENA},
++};
++
+ } // namespace
+ 
+ std::span<const ModelFileSymbol> GetModelFileSymbols()
+@@ -249,6 +442,56 @@ const ModelFileSymbol* FindModelFileSymbol(std::string_view code)
+             return &symbol;
+         }
+     }
++    for (const ModelFileSymbol& symbol : kPlayerBodySymbols)
++    {
++        if (symbol.code == code)
++        {
++            return &symbol;
++        }
++    }
++    for (const ModelFileSymbol& symbol : kNpcSymbols)
++    {
++        if (symbol.code == code)
++        {
++            return &symbol;
++        }
++    }
++    // Item models by group and number: MODEL_ITEM_<group>_<number> names the
++    // slot MODEL_ITEM + group * MAX_ITEM_INDEX + number, the slot the item
++    // model loader opens (docs/glb-models.md). Equipment pieces named here
++    // are drawn over the player body, posed by the player object.
++    constexpr std::string_view ItemPrefix = "MODEL_ITEM_";
++    if (code.starts_with(ItemPrefix))
++    {
++        const std::string_view rest = code.substr(ItemPrefix.size());
++        const size_t separator = rest.find('_');
++        int group = -1;
++        int number = -1;
++        const auto parse = [](std::string_view text, int& value)
++        {
++            if (text.empty())
++            {
++                return false;
++            }
++            value = 0;
++            for (const char digit : text)
++            {
++                if (digit < '0' || digit > '9')
++                {
++                    return false;
++                }
++                value = value * 10 + (digit - '0');
++            }
++            return true;
++        };
++        if (separator != std::string_view::npos && parse(rest.substr(0, separator), group) &&
++            parse(rest.substr(separator + 1), number) && group < MAX_ITEM_TYPE && number < MAX_ITEM_INDEX)
++        {
++            static ModelFileSymbol itemSymbol;
++            itemSymbol = {code, MODEL_ITEM + group * MAX_ITEM_INDEX + number};
++            return &itemSymbol;
++        }
++    }
+     return nullptr;
+ }
+ } // namespace Data:

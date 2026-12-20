@@ -1,0 +1,4 @@
+_512") == nullptr);
+ }
+ 
+ // Core/Globals/_enum.h's MODEL_MONSTER01 + N block, which ModelFileSymbols
