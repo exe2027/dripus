@@ -152,3 +152,15 @@ Revisados `1974d76` (oleada-5), `b6b580d` (oleada-6), `e0cc91a` (oleada-7), `7cf
 6. **Réplica a 6 clases (oleada-10)**: fue orden del dueño, no se marca como no autorizada. Queda provisional hasta evidencia en repo + juicio del dueño en cliente; no declarar 490 texturas/354 ítems como definitivos sin eso.
 
 Siguiente paso único: evidencia visual en repo de oleadas 5–10 + quitar la credencial de los dos validadores + pull main en cada frente; después, juicio del dueño sobre láminas de cerca antes de seguir replicando.
+
+## Piloto NPC Mazat autorizado por el dueño — 2026-12-20
+
+El dueño eligió **a) Piloto NPC Mazat**. Herramienta: `maravillalabs/mazat` (MIT). Es un piloto acotado, no una vía principal ni reemplazo del repintado sobre plantilla.
+
+1. **Un solo NPC** medieval oscuro de Dripus (p. ej. guardián/herrero de la Capital), adulto y proporcionado: **nada anime chibi**, nada toon brillante que rompa la dirección de arte oscura. Si Mazat no puede salir de ese registro, dilo sin redondear y descarta el piloto.
+2. Exporta **VRM** desde Mazat y conviértelo/integralo en el **cliente real** (ruta BMD/glTF propia según corresponda), con rig y animaciones **idle y walk** funcionando en el mundo, no solo render del editor.
+3. Evidencia **dentro del repo** en tu rama `gemini/<frente>`: capturas de cerca en cliente (frente/perfil/espalda, rostro, manos, pantalón, botas/pies legibles), comparación contra el mockup de NPC/personajes y informe pasa/no pasa con defectos exactos. Evidencia citada fuera del repo = no verificable = no pasa.
+4. **Licencia**: incluye el aviso MIT de Mazat y notices de cualquier asset de terceros que uses; verifica que cada asset exportado permite uso en el juego. Sin assets de licencia dudosa.
+5. **No subas** MuMain, Data Webzen, assets ajenos ni secretos al repo; a Mazat/Colab solo material propio.
+6. **No repliques en masa** (más NPC, clases o sets con Mazat) hasta el sí expreso del dueño tras ver este piloto en cliente.
+7. **Orden**: este piloto **no desplaza** el piloto TRELLIS Shadow en Colab ni el repintado sobre plantilla; va según la cola actual de frentes. Si compite por tiempo con esos, primero TRELLIS/repintado y Mazat después.
