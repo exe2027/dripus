@@ -1,0 +1,59 @@
+{
+  "excluidos_no_subir": {
+    "archivos_locales": [
+      {
+        "bytes": 1489440,
+        "nombre": "shadow_v3_rig.glb",
+        "sha256": "6a5181c60376859f68f15072026205ac94517d8138408bfed04fae2721b4c922"
+      },
+      {
+        "bytes": 1562260,
+        "nombre": "shadow_final_actionforge.glb",
+        "sha256": "fa10d33fc67863ab49c6534c54076ca9b7294d705b8548f64ad07d50bca9d953"
+      },
+      {
+        "bytes": 1210767,
+        "nombre": "shadow-final-actionforge.mp4",
+        "sha256": "9e3fa43b690a92656c902f19ddc4be81ed3c4dc603a4e0882be06ab9c0949fe2"
+      },
+      {
+        "bytes": 251760,
+        "nombre": "hoja-shadow-final.jpg",
+        "sha256": "a6347049352240cca47847f6f8155d64b556c9cf72d293729edeb12bd7bc0cc7"
+      },
+      {
+        "bytes": 113499,
+        "nombre": "hoja-video-frames.jpg",
+        "sha256": "3061cdac6ef5478f1dc78883af5e73a572503ecb48d6bc48c9a0790093c06672"
+      },
+      {
+        "bytes": 574240,
+        "nombre": "final-frente.png",
+        "sha256": "0cf45a0e4aa4ad6f67f5ef21ba771e8a164326ecbaa15ce94fee5871e53edaf3"
+      },
+      {
+        "bytes": 512115,
+        "nombre": "final-perfil.png",
+        "sha256": "5877b6055c045cf57edd3ba8aad25339f6c2a544fbfaf07d1b13389168508193"
+      },
+      {
+        "bytes": 558110,
+        "nombre": "final-espalda.png",
+        "sha256": "3dc23c663b620e1adedd22facb44169a1fa684f132bb6c1146dabc963308bfab"
+      }
+    ],
+    "motivo": "Los GLB incrustan texturas derivadas de la plantilla de cliente de terceros (repintadas por zonas) y los renders/video/frames las muestran; no son material propio y no van al repo. El conector de subida ademas solo acepta texto UTF-8."
+  },
+  "fecha": "2026-12-21",
+  "herramientas": "Ya en el repo en herramientas/ (commit 16dc4d02bc4cca18c3a0196f016534c44bd39c9a, 7 archivos de texto); verificado presente en el head de main al preparar este paquete, sin cambios locales pendientes.",
+  "incluidos_propios": [
+    "RESULTADO.md",
+    "exportar_v3_glb.py",
+    "aplicar_actionforge.py",
+    "MANIFIESTO.json",
+    "README-PAQUETE.md"
+  ],
+  "paquete": "shadow-final",
+  "reconstruccion": "exportar_v3_glb.py lee la geometria/texturas plantilla SOLO locales (piloto-shadow-plantilla-v3/mejorar_v3.py) y aplicar_actionforge.py usa clips ActionForge CC0 locales; sin ese material local no se regeneran los GLB desde el repo, a proposito.",
+  "veredicto": "NO nivel mockup #14; mejor cuerpo disponible (v3 plantilla repintada por zonas + ActionForge CC0). No validado en cliente plantilla."
+}
