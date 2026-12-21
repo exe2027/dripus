@@ -1,0 +1,6435 @@
+[
+ {
+  "cmd": {
+   "cmd": "ping"
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "build": "Dec 18 2026 16:09:39",
+    "commit": "3c9b5483022d6d5ecc62f0911b60b049540f0390",
+    "commit_changed": true,
+    "scene": "webzen"
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "screenshot",
+   "out": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-01-login.jpg"
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "height": 720,
+    "path": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-01-login.jpg",
+    "width": 1280
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "login",
+   "account": "test400"
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "account": "test400",
+    "characters": [
+     {
+      "level": 1,
+      "name": "test400Dk",
+      "slot": 1
+     },
+     {
+      "level": 400,
+      "name": "test400Dw",
+      "slot": 2
+     },
+     {
+      "level": 400,
+      "name": "test400Elf",
+      "slot": 3
+     },
+     {
+      "level": 400,
+      "name": "test400Dl",
+      "slot": 4
+     },
+     {
+      "level": 400,
+      "name": "test400Mg",
+      "slot": 5
+     }
+    ],
+    "scene": "character_list"
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "screenshot",
+   "out": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-02-seleccion.jpg"
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "height": 720,
+    "path": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-02-seleccion.jpg",
+    "width": 1280
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "select-char",
+   "name": "test400Dk"
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "character": "test400Dk",
+    "map": 0,
+    "position": [
+     138,
+     135
+    ],
+    "scene": "world",
+    "slot": 1
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "screenshot",
+   "out": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-03-mundo.jpg"
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "height": 720,
+    "path": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-03-mundo.jpg",
+    "width": 1280
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "state"
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "account": "test400",
+    "ag": 25,
+    "alive": true,
+    "buffs": [],
+    "character": "test400Dk",
+    "class": 12,
+    "class_name": "Maestro de la espada",
+    "combo": true,
+    "equipment": [
+     {
+      "durability": 168,
+      "height": 4,
+      "level": 0,
+      "max_durability": 168,
+      "name": "Espada Divina de Arcángel",
+      "slot": 0,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 2,
+      "level": 0,
+      "max_durability": 60,
+      "name": "Escudo Dragón",
+      "slot": 1,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Yelmo Caballero Dragón",
+      "slot": 2,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 3,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Armadura Caballero Dragón",
+      "slot": 3,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Pantalones Caballero Dragón",
+      "slot": 4,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Guantes Caballero Dragón",
+      "slot": 5,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Botas Caballero Dragón",
+      "slot": 6,
+      "width": 2
+     },
+     {
+      "durability": 219,
+      "height": 3,
+      "level": 0,
+      "max_durability": 220,
+      "name": "Ala de Tormenta",
+      "slot": 7,
+      "width": 4
+     }
+    ],
+    "experience": 0,
+    "hp": 110,
+    "id": 512,
+    "inventory": [
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 12,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 13,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 14,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 15,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 16,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 17,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 18,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 19,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 20,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 21,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 22,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 23,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 24,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 25,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 26,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 27,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 28,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 29,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 30,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 31,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 32,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 33,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 34,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 35,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Manzana",
+      "slot": 36,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Curación Pequeña",
+      "slot": 37,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Curación",
+      "slot": 38,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Curación Grande",
+      "slot": 39,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Maná Pequeña",
+      "slot": 40,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Maná",
+      "slot": 41,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Maná Grande",
+      "slot": 42,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 2,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Cerveza",
+      "slot": 43,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de SD Pequeña",
+      "slot": 44,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de SD",
+      "slot": 45,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de SD Grande",
+      "slot": 46,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Golpe Furioso",
+      "slot": 47,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Mayor Fortaleza",
+      "slot": 48,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Puñalada de la Muerte",
+      "slot": 49,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Cristal de Destrucción",
+      "slot": 50,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 2,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Cerveza",
+      "slot": 51,
+      "width": 1
+     },
+     {
+      "durability": 30,
+      "height": 1,
+      "level": 0,
+      "max_durability": 30,
+      "name": "Anillo de los Magos",
+      "slot": 52,
+      "width": 1
+     },
+     {
+      "durability": 50,
+      "height": 1,
+      "level": 0,
+      "max_durability": 65,
+      "name": "Anillo de Hielo",
+      "slot": 53,
+      "width": 1
+     },
+     {
+      "durability": 50,
+      "height": 1,
+      "level": 0,
+      "max_durability": 65,
+      "name": "Anillo de Veneno",
+      "slot": 54,
+      "width": 1
+     },
+     {
+      "durability": 50,
+      "height": 1,
+      "level": 0,
+      "max_durability": 65,
+      "name": "Pendiente de Luz",
+      "slot": 55,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Azote Tornado",
+      "slot": 56,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Cuerno de Dinorant",
+      "slot": 59,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Diablillo",
+      "slot": 60,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Angel Guardián",
+      "slot": 62,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Cuerno de Uniria",
+      "slot": 70,
+      "width": 1
+     }
+    ],
+    "level": 1,
+    "level_up_points": 1500,
+    "mana": 20,
+    "map": 0,
+    "map_name": "Valle de las Quests — Capital",
+    "max_ag": 25,
+    "max_hp": 112,
+    "max_mana": 20,
+    "max_sd": 317,
+    "my_shop": {
+     "items": [],
+     "open": false,
+     "title": ""
+    },
+    "nearby": [
+     {
+      "alive": true,
+      "hp_percent": null,
+      "id": 630,
+      "kind": "npc",
+      "level": 0,
+      "monster": 247,
+      "name": "Guardia",
+      "pixel": null,
+      "position": [
+       129,
+       126
+      ]
+     },
+     {
+      "alive": true,
+      "hp_percent": null,
+      "id": 632,
+      "kind": "npc",
+      "level": 0,
+      "monster": 240,
+      "name": "Guardián de Seguridad",
+      "pixel": null,
+      "position": [
+       144,
+       128
+      ]
+     }
+    ],
+    "next_experience": 100,
+    "npc_quest": null,
+    "npc_shop": null,
+    "party": [],
+    "position": [
+     138,
+     135
+    ],
+    "purchase_shop": null,
+    "quests": [
+     {
+      "index": 0,
+      "name": "�Encontrar el 'Rollo de Emperado󠄁𐀗𐄁Ā��󠄁��𐀁��",
+      "state": "complete"
+     },
+     {
+      "index": 1,
+      "name": "Tres Tesoros de Mu",
+      "state": "complete"
+     },
+     {
+      "index": 2,
+      "name": "�Obt�n el 'Estado de H�roe'!",
+      "state": "complete"
+     },
+     {
+      "index": 3,
+      "name": "Secreto de la 'Piedra Oscura'",
+      "state": "complete"
+     },
+     {
+      "index": 4,
+      "name": "Evidencia de Fuerza",
+      "state": "not_started"
+     },
+     {
+      "index": 5,
+      "name": "Inf�ltrate en la zona de la 'Bar���������𐈁�����𐈁��",
+      "state": "not_started"
+     },
+     {
+      "index": 6,
+      "name": "Dentro de la zona de la 'Oscurid�𐀀�𐈁��",
+      "state": "not_started"
+     }
+    ],
+    "repair_mode": false,
+    "safe_zone": true,
+    "scene": "world",
+    "sd": 317,
+    "skills": [
+     22
+    ],
+    "stats": {
+     "agility": 20,
+     "command": 0,
+     "energy": 10,
+     "strength": 28,
+     "vitality": 25
+    },
+    "target": null,
+    "trade": null,
+    "zen": 9000000
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "tooltip",
+   "group": 8,
+   "number": 29,
+   "level": 0
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "lines": [
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     },
+     {
+      "bold": true,
+      "color": 0,
+      "text": "Armadura Caballero Dragón"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "Defensa: 88"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "Durabilidad: [90/90]"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "Requisito de nivel mínimo: 380"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "(falta 379)"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "Requisito de fuerza: 734"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "(falta 706)"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "Requisito de agilidad: 272"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "(falta 252)"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "Puede ser equipado con Caballero de la espada"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "tooltip",
+   "group": 8,
+   "number": 29,
+   "level": 6
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "lines": [
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     },
+     {
+      "bold": true,
+      "color": 0,
+      "text": "Armadura Caballero Dragón +6"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "Defensa: 106"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "Durabilidad: [98/98]"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "Requisito de nivel mínimo: 380"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "(falta 379)"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "Requisito de fuerza: 825"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "(falta 797)"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "Requisito de agilidad: 304"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "(falta 284)"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "Puede ser equipado con Caballero de la espada"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "tooltip",
+   "group": 8,
+   "number": 29,
+   "level": 9
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "lines": [
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     },
+     {
+      "bold": true,
+      "color": 3,
+      "text": "Armadura Caballero Dragón +9"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "Defensa: 115"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "Durabilidad: [104/104]"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "Requisito de nivel mínimo: 380"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "(falta 379)"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "Requisito de fuerza: 871"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "(falta 843)"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "Requisito de agilidad: 320"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "(falta 300)"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "Puede ser equipado con Caballero de la espada"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "tooltip",
+   "group": 8,
+   "number": 29,
+   "level": 13
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "lines": [
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     },
+     {
+      "bold": true,
+      "color": 3,
+      "text": "Armadura Caballero Dragón +13"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "Defensa: 137"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "Durabilidad: [122/122]"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "Requisito de nivel mínimo: 380"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "(falta 379)"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "Requisito de fuerza: 932"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "(falta 904)"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "Requisito de agilidad: 342"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "(falta 322)"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "Puede ser equipado con Caballero de la espada"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "tooltip",
+   "group": 8,
+   "number": 29,
+   "level": 13,
+   "excellent": 40,
+   "option": 4,
+   "luck": true
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "lines": [
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     },
+     {
+      "bold": true,
+      "color": 4,
+      "text": "Excelente Armadura Caballero Dragón +13"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     },
+     {
+      "bold": false,
+      "color": 1,
+      "text": "Defensa: 176"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "Durabilidad: [137/137]"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "Requisito de nivel mínimo: 380"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "(falta 379)"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "Requisito de fuerza: 1080"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "(falta 1052)"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "Requisito de agilidad: 387"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "(falta 367)"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "Puede ser equipado con Caballero de la espada"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     },
+     {
+      "bold": false,
+      "color": 1,
+      "text": "Suerte (tasa de éxito de Jewel of Soul +25%)"
+     },
+     {
+      "bold": false,
+      "color": 1,
+      "text": "Suerte (tasa de daño crítico +5%)"
+     },
+     {
+      "bold": false,
+      "color": 1,
+      "text": "Defensa adicional +16"
+     },
+     {
+      "bold": false,
+      "color": 1,
+      "text": "Incrementar HP máximo +4%"
+     },
+     {
+      "bold": false,
+      "color": 1,
+      "text": "Disminución de daño +4%"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "tooltip",
+   "group": 0,
+   "number": 19,
+   "level": 13,
+   "excellent": 40,
+   "option": 4,
+   "skill": true,
+   "luck": true
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "lines": [
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     },
+     {
+      "bold": true,
+      "color": 6,
+      "text": "Espada Divina de Arcángel +13"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     },
+     {
+      "bold": false,
+      "color": 1,
+      "text": "Daño con una mano: 337 ~ 347"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "Velocidad de ataque: 45"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "Durabilidad: [200/200]"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "Requisito de fuerza: 670"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "(falta 642)"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "Requisito de agilidad: 245"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "(falta 225)"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "Puede ser equipado con caballero oscuro"
+     },
+     {
+      "bold": false,
+      "color": 5,
+      "text": "Puede ser equipado con Gladiador mágico"
+     },
+     {
+      "bold": false,
+      "color": 5,
+      "text": "Puede ser equipado con señor oscuro"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     },
+     {
+      "bold": false,
+      "color": 1,
+      "text": "Habilidad de corte de ciclón (Mana:9)"
+     },
+     {
+      "bold": false,
+      "color": 1,
+      "text": "Suerte (tasa de éxito de Jewel of Soul +25%)"
+     },
+     {
+      "bold": false,
+      "color": 1,
+      "text": "Suerte (tasa de daño crítico +5%)"
+     },
+     {
+      "bold": false,
+      "color": 1,
+      "text": "Daño adicional +16"
+     },
+     {
+      "bold": false,
+      "color": 1,
+      "text": "Excelente tasa de daño +10%"
+     },
+     {
+      "bold": false,
+      "color": 1,
+      "text": "Aumentar daño +2%"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "tooltip",
+   "group": 12,
+   "number": 36,
+   "level": 13,
+   "option": 4
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "lines": [
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     },
+     {
+      "bold": true,
+      "color": 3,
+      "text": "Ala de Tormenta +13"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "Defensa: 122"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "Aumenta el daño un 65%"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "Absorbe el 65% del daño"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "aumentar la velocidad"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "Durabilidad: [252/252]"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "Requisito de nivel mínimo: 400"
+     },
+     {
+      "bold": false,
+      "color": 2,
+      "text": "(falta 399)"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "Puede ser equipado con Maestro de la espada"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     },
+     {
+      "bold": false,
+      "color": 1,
+      "text": "Recuperación automática de HP 4%"
+     },
+     {
+      "bold": false,
+      "color": 0,
+      "text": "\n"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "hotkey",
+   "key": "i"
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "key": "i"
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "screenshot",
+   "out": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-04-inventario.jpg"
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "height": 720,
+    "path": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-04-inventario.jpg",
+    "width": 1280
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "hotkey",
+   "key": "i"
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "key": "i"
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "equip",
+   "slot": 2,
+   "target_slot": 120
+  },
+  "result": {
+   "error": "empty_slot",
+   "message": "inventory slot 2 is empty",
+   "ok": false
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "screenshot",
+   "out": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-05-sin-casco.jpg"
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "height": 720,
+    "path": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-05-sin-casco.jpg",
+    "width": 1280
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "state"
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "account": "test400",
+    "ag": 25,
+    "alive": true,
+    "buffs": [],
+    "character": "test400Dk",
+    "class": 12,
+    "class_name": "Maestro de la espada",
+    "combo": true,
+    "equipment": [
+     {
+      "durability": 168,
+      "height": 4,
+      "level": 0,
+      "max_durability": 168,
+      "name": "Espada Divina de Arcángel",
+      "slot": 0,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 2,
+      "level": 0,
+      "max_durability": 60,
+      "name": "Escudo Dragón",
+      "slot": 1,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Yelmo Caballero Dragón",
+      "slot": 2,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 3,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Armadura Caballero Dragón",
+      "slot": 3,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Pantalones Caballero Dragón",
+      "slot": 4,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Guantes Caballero Dragón",
+      "slot": 5,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Botas Caballero Dragón",
+      "slot": 6,
+      "width": 2
+     },
+     {
+      "durability": 219,
+      "height": 3,
+      "level": 0,
+      "max_durability": 220,
+      "name": "Ala de Tormenta",
+      "slot": 7,
+      "width": 4
+     }
+    ],
+    "experience": 0,
+    "hp": 110,
+    "id": 512,
+    "inventory": [
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 12,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 13,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 14,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 15,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 16,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 17,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 18,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 19,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 20,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 21,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 22,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 23,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 24,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 25,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 26,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 27,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 28,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 29,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 30,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 31,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 32,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 33,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 34,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 35,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Manzana",
+      "slot": 36,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Curación Pequeña",
+      "slot": 37,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Curación",
+      "slot": 38,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Curación Grande",
+      "slot": 39,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Maná Pequeña",
+      "slot": 40,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Maná",
+      "slot": 41,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Maná Grande",
+      "slot": 42,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 2,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Cerveza",
+      "slot": 43,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de SD Pequeña",
+      "slot": 44,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de SD",
+      "slot": 45,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de SD Grande",
+      "slot": 46,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Golpe Furioso",
+      "slot": 47,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Mayor Fortaleza",
+      "slot": 48,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Puñalada de la Muerte",
+      "slot": 49,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Cristal de Destrucción",
+      "slot": 50,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 2,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Cerveza",
+      "slot": 51,
+      "width": 1
+     },
+     {
+      "durability": 30,
+      "height": 1,
+      "level": 0,
+      "max_durability": 30,
+      "name": "Anillo de los Magos",
+      "slot": 52,
+      "width": 1
+     },
+     {
+      "durability": 50,
+      "height": 1,
+      "level": 0,
+      "max_durability": 65,
+      "name": "Anillo de Hielo",
+      "slot": 53,
+      "width": 1
+     },
+     {
+      "durability": 50,
+      "height": 1,
+      "level": 0,
+      "max_durability": 65,
+      "name": "Anillo de Veneno",
+      "slot": 54,
+      "width": 1
+     },
+     {
+      "durability": 50,
+      "height": 1,
+      "level": 0,
+      "max_durability": 65,
+      "name": "Pendiente de Luz",
+      "slot": 55,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Azote Tornado",
+      "slot": 56,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Cuerno de Dinorant",
+      "slot": 59,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Diablillo",
+      "slot": 60,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Angel Guardián",
+      "slot": 62,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Cuerno de Uniria",
+      "slot": 70,
+      "width": 1
+     }
+    ],
+    "level": 1,
+    "level_up_points": 1500,
+    "mana": 20,
+    "map": 0,
+    "map_name": "Valle de las Quests — Capital",
+    "max_ag": 25,
+    "max_hp": 112,
+    "max_mana": 20,
+    "max_sd": 317,
+    "my_shop": {
+     "items": [],
+     "open": false,
+     "title": ""
+    },
+    "nearby": [
+     {
+      "alive": true,
+      "hp_percent": null,
+      "id": 630,
+      "kind": "npc",
+      "level": 0,
+      "monster": 247,
+      "name": "Guardia",
+      "pixel": null,
+      "position": [
+       127,
+       125
+      ]
+     },
+     {
+      "alive": true,
+      "hp_percent": null,
+      "id": 632,
+      "kind": "npc",
+      "level": 0,
+      "monster": 240,
+      "name": "Guardián de Seguridad",
+      "pixel": null,
+      "position": [
+       144,
+       128
+      ]
+     }
+    ],
+    "next_experience": 100,
+    "npc_quest": null,
+    "npc_shop": null,
+    "party": [],
+    "position": [
+     138,
+     135
+    ],
+    "purchase_shop": null,
+    "quests": [
+     {
+      "index": 0,
+      "name": "�Encontrar el 'Rollo de Emperado󠄁𐀗𐄁Ā��󠄁��𐀁��",
+      "state": "complete"
+     },
+     {
+      "index": 1,
+      "name": "Tres Tesoros de Mu",
+      "state": "complete"
+     },
+     {
+      "index": 2,
+      "name": "�Obt�n el 'Estado de H�roe'!",
+      "state": "complete"
+     },
+     {
+      "index": 3,
+      "name": "Secreto de la 'Piedra Oscura'",
+      "state": "complete"
+     },
+     {
+      "index": 4,
+      "name": "Evidencia de Fuerza",
+      "state": "not_started"
+     },
+     {
+      "index": 5,
+      "name": "Inf�ltrate en la zona de la 'Bar���������𐈁�����𐈁��",
+      "state": "not_started"
+     },
+     {
+      "index": 6,
+      "name": "Dentro de la zona de la 'Oscurid�𐀀�𐈁��",
+      "state": "not_started"
+     }
+    ],
+    "repair_mode": false,
+    "safe_zone": true,
+    "scene": "world",
+    "sd": 317,
+    "skills": [
+     22
+    ],
+    "stats": {
+     "agility": 20,
+     "command": 0,
+     "energy": 10,
+     "strength": 28,
+     "vitality": 25
+    },
+    "target": null,
+    "trade": null,
+    "zen": 9000000
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "equip",
+   "slot": 120,
+   "target_slot": 2
+  },
+  "result": {
+   "error": "empty_slot",
+   "message": "inventory slot 120 is empty",
+   "ok": false
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "screenshot",
+   "out": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-06-con-casco.jpg"
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "height": 720,
+    "path": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-06-con-casco.jpg",
+    "width": 1280
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "equip",
+   "slot": 7,
+   "target_slot": 120
+  },
+  "result": {
+   "error": "empty_slot",
+   "message": "inventory slot 7 is empty",
+   "ok": false
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "screenshot",
+   "out": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-05-sin-alas.jpg"
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "height": 720,
+    "path": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-05-sin-alas.jpg",
+    "width": 1280
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "state"
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "account": "test400",
+    "ag": 25,
+    "alive": true,
+    "buffs": [],
+    "character": "test400Dk",
+    "class": 12,
+    "class_name": "Maestro de la espada",
+    "combo": true,
+    "equipment": [
+     {
+      "durability": 168,
+      "height": 4,
+      "level": 0,
+      "max_durability": 168,
+      "name": "Espada Divina de Arcángel",
+      "slot": 0,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 2,
+      "level": 0,
+      "max_durability": 60,
+      "name": "Escudo Dragón",
+      "slot": 1,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Yelmo Caballero Dragón",
+      "slot": 2,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 3,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Armadura Caballero Dragón",
+      "slot": 3,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Pantalones Caballero Dragón",
+      "slot": 4,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Guantes Caballero Dragón",
+      "slot": 5,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Botas Caballero Dragón",
+      "slot": 6,
+      "width": 2
+     },
+     {
+      "durability": 219,
+      "height": 3,
+      "level": 0,
+      "max_durability": 220,
+      "name": "Ala de Tormenta",
+      "slot": 7,
+      "width": 4
+     }
+    ],
+    "experience": 0,
+    "hp": 110,
+    "id": 512,
+    "inventory": [
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 12,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 13,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 14,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 15,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 16,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 17,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 18,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 19,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 20,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 21,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 22,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 23,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 24,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 25,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 26,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 27,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 28,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 29,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 30,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 31,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 32,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 33,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 34,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 35,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Manzana",
+      "slot": 36,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Curación Pequeña",
+      "slot": 37,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Curación",
+      "slot": 38,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Curación Grande",
+      "slot": 39,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Maná Pequeña",
+      "slot": 40,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Maná",
+      "slot": 41,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Maná Grande",
+      "slot": 42,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 2,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Cerveza",
+      "slot": 43,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de SD Pequeña",
+      "slot": 44,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de SD",
+      "slot": 45,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de SD Grande",
+      "slot": 46,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Golpe Furioso",
+      "slot": 47,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Mayor Fortaleza",
+      "slot": 48,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Puñalada de la Muerte",
+      "slot": 49,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Cristal de Destrucción",
+      "slot": 50,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 2,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Cerveza",
+      "slot": 51,
+      "width": 1
+     },
+     {
+      "durability": 30,
+      "height": 1,
+      "level": 0,
+      "max_durability": 30,
+      "name": "Anillo de los Magos",
+      "slot": 52,
+      "width": 1
+     },
+     {
+      "durability": 50,
+      "height": 1,
+      "level": 0,
+      "max_durability": 65,
+      "name": "Anillo de Hielo",
+      "slot": 53,
+      "width": 1
+     },
+     {
+      "durability": 50,
+      "height": 1,
+      "level": 0,
+      "max_durability": 65,
+      "name": "Anillo de Veneno",
+      "slot": 54,
+      "width": 1
+     },
+     {
+      "durability": 50,
+      "height": 1,
+      "level": 0,
+      "max_durability": 65,
+      "name": "Pendiente de Luz",
+      "slot": 55,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Azote Tornado",
+      "slot": 56,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Cuerno de Dinorant",
+      "slot": 59,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Diablillo",
+      "slot": 60,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Angel Guardián",
+      "slot": 62,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Cuerno de Uniria",
+      "slot": 70,
+      "width": 1
+     }
+    ],
+    "level": 1,
+    "level_up_points": 1500,
+    "mana": 20,
+    "map": 0,
+    "map_name": "Valle de las Quests — Capital",
+    "max_ag": 25,
+    "max_hp": 112,
+    "max_mana": 20,
+    "max_sd": 317,
+    "my_shop": {
+     "items": [],
+     "open": false,
+     "title": ""
+    },
+    "nearby": [
+     {
+      "alive": true,
+      "hp_percent": null,
+      "id": 630,
+      "kind": "npc",
+      "level": 0,
+      "monster": 247,
+      "name": "Guardia",
+      "pixel": null,
+      "position": [
+       127,
+       125
+      ]
+     },
+     {
+      "alive": true,
+      "hp_percent": null,
+      "id": 632,
+      "kind": "npc",
+      "level": 0,
+      "monster": 240,
+      "name": "Guardián de Seguridad",
+      "pixel": null,
+      "position": [
+       144,
+       128
+      ]
+     }
+    ],
+    "next_experience": 100,
+    "npc_quest": null,
+    "npc_shop": null,
+    "party": [],
+    "position": [
+     138,
+     135
+    ],
+    "purchase_shop": null,
+    "quests": [
+     {
+      "index": 0,
+      "name": "�Encontrar el 'Rollo de Emperado󠄁𐀗𐄁Ā��󠄁��𐀁��",
+      "state": "complete"
+     },
+     {
+      "index": 1,
+      "name": "Tres Tesoros de Mu",
+      "state": "complete"
+     },
+     {
+      "index": 2,
+      "name": "�Obt�n el 'Estado de H�roe'!",
+      "state": "complete"
+     },
+     {
+      "index": 3,
+      "name": "Secreto de la 'Piedra Oscura'",
+      "state": "complete"
+     },
+     {
+      "index": 4,
+      "name": "Evidencia de Fuerza",
+      "state": "not_started"
+     },
+     {
+      "index": 5,
+      "name": "Inf�ltrate en la zona de la 'Bar���������𐈁�����𐈁��",
+      "state": "not_started"
+     },
+     {
+      "index": 6,
+      "name": "Dentro de la zona de la 'Oscurid�𐀀�𐈁��",
+      "state": "not_started"
+     }
+    ],
+    "repair_mode": false,
+    "safe_zone": true,
+    "scene": "world",
+    "sd": 317,
+    "skills": [
+     22
+    ],
+    "stats": {
+     "agility": 20,
+     "command": 0,
+     "energy": 10,
+     "strength": 28,
+     "vitality": 25
+    },
+    "target": null,
+    "trade": null,
+    "zen": 9000000
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "equip",
+   "slot": 120,
+   "target_slot": 7
+  },
+  "result": {
+   "error": "empty_slot",
+   "message": "inventory slot 120 is empty",
+   "ok": false
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "screenshot",
+   "out": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-06-con-alas.jpg"
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "height": 720,
+    "path": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-06-con-alas.jpg",
+    "width": 1280
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "equip",
+   "slot": 0,
+   "target_slot": 120
+  },
+  "result": {
+   "error": "empty_slot",
+   "message": "inventory slot 0 is empty",
+   "ok": false
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "screenshot",
+   "out": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-05-sin-arma.jpg"
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "height": 720,
+    "path": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-05-sin-arma.jpg",
+    "width": 1280
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "state"
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "account": "test400",
+    "ag": 25,
+    "alive": true,
+    "buffs": [],
+    "character": "test400Dk",
+    "class": 12,
+    "class_name": "Maestro de la espada",
+    "combo": true,
+    "equipment": [
+     {
+      "durability": 168,
+      "height": 4,
+      "level": 0,
+      "max_durability": 168,
+      "name": "Espada Divina de Arcángel",
+      "slot": 0,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 2,
+      "level": 0,
+      "max_durability": 60,
+      "name": "Escudo Dragón",
+      "slot": 1,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Yelmo Caballero Dragón",
+      "slot": 2,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 3,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Armadura Caballero Dragón",
+      "slot": 3,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Pantalones Caballero Dragón",
+      "slot": 4,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Guantes Caballero Dragón",
+      "slot": 5,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Botas Caballero Dragón",
+      "slot": 6,
+      "width": 2
+     },
+     {
+      "durability": 219,
+      "height": 3,
+      "level": 0,
+      "max_durability": 220,
+      "name": "Ala de Tormenta",
+      "slot": 7,
+      "width": 4
+     }
+    ],
+    "experience": 0,
+    "hp": 110,
+    "id": 512,
+    "inventory": [
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 12,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 13,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 14,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 15,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 16,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 17,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 18,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 19,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 20,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 21,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 22,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 23,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 24,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 25,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 26,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 27,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 28,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 29,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 30,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 31,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 32,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 33,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 34,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 35,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Manzana",
+      "slot": 36,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Curación Pequeña",
+      "slot": 37,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Curación",
+      "slot": 38,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Curación Grande",
+      "slot": 39,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Maná Pequeña",
+      "slot": 40,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Maná",
+      "slot": 41,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Maná Grande",
+      "slot": 42,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 2,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Cerveza",
+      "slot": 43,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de SD Pequeña",
+      "slot": 44,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de SD",
+      "slot": 45,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de SD Grande",
+      "slot": 46,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Golpe Furioso",
+      "slot": 47,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Mayor Fortaleza",
+      "slot": 48,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Puñalada de la Muerte",
+      "slot": 49,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Cristal de Destrucción",
+      "slot": 50,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 2,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Cerveza",
+      "slot": 51,
+      "width": 1
+     },
+     {
+      "durability": 30,
+      "height": 1,
+      "level": 0,
+      "max_durability": 30,
+      "name": "Anillo de los Magos",
+      "slot": 52,
+      "width": 1
+     },
+     {
+      "durability": 50,
+      "height": 1,
+      "level": 0,
+      "max_durability": 65,
+      "name": "Anillo de Hielo",
+      "slot": 53,
+      "width": 1
+     },
+     {
+      "durability": 50,
+      "height": 1,
+      "level": 0,
+      "max_durability": 65,
+      "name": "Anillo de Veneno",
+      "slot": 54,
+      "width": 1
+     },
+     {
+      "durability": 50,
+      "height": 1,
+      "level": 0,
+      "max_durability": 65,
+      "name": "Pendiente de Luz",
+      "slot": 55,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Azote Tornado",
+      "slot": 56,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Cuerno de Dinorant",
+      "slot": 59,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Diablillo",
+      "slot": 60,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Angel Guardián",
+      "slot": 62,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Cuerno de Uniria",
+      "slot": 70,
+      "width": 1
+     }
+    ],
+    "level": 1,
+    "level_up_points": 1500,
+    "mana": 20,
+    "map": 0,
+    "map_name": "Valle de las Quests — Capital",
+    "max_ag": 25,
+    "max_hp": 112,
+    "max_mana": 20,
+    "max_sd": 317,
+    "my_shop": {
+     "items": [],
+     "open": false,
+     "title": ""
+    },
+    "nearby": [
+     {
+      "alive": true,
+      "hp_percent": null,
+      "id": 630,
+      "kind": "npc",
+      "level": 0,
+      "monster": 247,
+      "name": "Guardia",
+      "pixel": null,
+      "position": [
+       126,
+       123
+      ]
+     },
+     {
+      "alive": true,
+      "hp_percent": null,
+      "id": 632,
+      "kind": "npc",
+      "level": 0,
+      "monster": 240,
+      "name": "Guardián de Seguridad",
+      "pixel": null,
+      "position": [
+       144,
+       128
+      ]
+     }
+    ],
+    "next_experience": 100,
+    "npc_quest": null,
+    "npc_shop": null,
+    "party": [],
+    "position": [
+     138,
+     135
+    ],
+    "purchase_shop": null,
+    "quests": [
+     {
+      "index": 0,
+      "name": "�Encontrar el 'Rollo de Emperado󠄁𐀗𐄁Ā��󠄁��𐀁��",
+      "state": "complete"
+     },
+     {
+      "index": 1,
+      "name": "Tres Tesoros de Mu",
+      "state": "complete"
+     },
+     {
+      "index": 2,
+      "name": "�Obt�n el 'Estado de H�roe'!",
+      "state": "complete"
+     },
+     {
+      "index": 3,
+      "name": "Secreto de la 'Piedra Oscura'",
+      "state": "complete"
+     },
+     {
+      "index": 4,
+      "name": "Evidencia de Fuerza",
+      "state": "not_started"
+     },
+     {
+      "index": 5,
+      "name": "Inf�ltrate en la zona de la 'Bar���������𐈁�����𐈁��",
+      "state": "not_started"
+     },
+     {
+      "index": 6,
+      "name": "Dentro de la zona de la 'Oscurid�𐀀�𐈁��",
+      "state": "not_started"
+     }
+    ],
+    "repair_mode": false,
+    "safe_zone": true,
+    "scene": "world",
+    "sd": 317,
+    "skills": [
+     22
+    ],
+    "stats": {
+     "agility": 20,
+     "command": 0,
+     "energy": 10,
+     "strength": 28,
+     "vitality": 25
+    },
+    "target": null,
+    "trade": null,
+    "zen": 9000000
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "equip",
+   "slot": 120,
+   "target_slot": 0
+  },
+  "result": {
+   "error": "empty_slot",
+   "message": "inventory slot 120 is empty",
+   "ok": false
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "screenshot",
+   "out": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-06-con-arma.jpg"
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "height": 720,
+    "path": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-06-con-arma.jpg",
+    "width": 1280
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "equip",
+   "slot": 1,
+   "target_slot": 120
+  },
+  "result": {
+   "error": "empty_slot",
+   "message": "inventory slot 1 is empty",
+   "ok": false
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "screenshot",
+   "out": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-05-sin-escudo.jpg"
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "height": 720,
+    "path": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-05-sin-escudo.jpg",
+    "width": 1280
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "state"
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "account": "test400",
+    "ag": 25,
+    "alive": true,
+    "buffs": [],
+    "character": "test400Dk",
+    "class": 12,
+    "class_name": "Maestro de la espada",
+    "combo": true,
+    "equipment": [
+     {
+      "durability": 168,
+      "height": 4,
+      "level": 0,
+      "max_durability": 168,
+      "name": "Espada Divina de Arcángel",
+      "slot": 0,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 2,
+      "level": 0,
+      "max_durability": 60,
+      "name": "Escudo Dragón",
+      "slot": 1,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Yelmo Caballero Dragón",
+      "slot": 2,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 3,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Armadura Caballero Dragón",
+      "slot": 3,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Pantalones Caballero Dragón",
+      "slot": 4,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Guantes Caballero Dragón",
+      "slot": 5,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Botas Caballero Dragón",
+      "slot": 6,
+      "width": 2
+     },
+     {
+      "durability": 219,
+      "height": 3,
+      "level": 0,
+      "max_durability": 220,
+      "name": "Ala de Tormenta",
+      "slot": 7,
+      "width": 4
+     }
+    ],
+    "experience": 0,
+    "hp": 110,
+    "id": 512,
+    "inventory": [
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 12,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 13,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 14,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 15,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 16,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 17,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 18,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 19,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 20,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 21,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 22,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 23,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 24,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 25,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 26,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 27,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 28,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 29,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 30,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 31,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 32,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 33,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 34,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 35,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Manzana",
+      "slot": 36,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Curación Pequeña",
+      "slot": 37,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Curación",
+      "slot": 38,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Curación Grande",
+      "slot": 39,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Maná Pequeña",
+      "slot": 40,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Maná",
+      "slot": 41,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Maná Grande",
+      "slot": 42,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 2,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Cerveza",
+      "slot": 43,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de SD Pequeña",
+      "slot": 44,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de SD",
+      "slot": 45,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de SD Grande",
+      "slot": 46,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Golpe Furioso",
+      "slot": 47,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Mayor Fortaleza",
+      "slot": 48,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Puñalada de la Muerte",
+      "slot": 49,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Cristal de Destrucción",
+      "slot": 50,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 2,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Cerveza",
+      "slot": 51,
+      "width": 1
+     },
+     {
+      "durability": 30,
+      "height": 1,
+      "level": 0,
+      "max_durability": 30,
+      "name": "Anillo de los Magos",
+      "slot": 52,
+      "width": 1
+     },
+     {
+      "durability": 50,
+      "height": 1,
+      "level": 0,
+      "max_durability": 65,
+      "name": "Anillo de Hielo",
+      "slot": 53,
+      "width": 1
+     },
+     {
+      "durability": 50,
+      "height": 1,
+      "level": 0,
+      "max_durability": 65,
+      "name": "Anillo de Veneno",
+      "slot": 54,
+      "width": 1
+     },
+     {
+      "durability": 50,
+      "height": 1,
+      "level": 0,
+      "max_durability": 65,
+      "name": "Pendiente de Luz",
+      "slot": 55,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Azote Tornado",
+      "slot": 56,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Cuerno de Dinorant",
+      "slot": 59,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Diablillo",
+      "slot": 60,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Angel Guardián",
+      "slot": 62,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Cuerno de Uniria",
+      "slot": 70,
+      "width": 1
+     }
+    ],
+    "level": 1,
+    "level_up_points": 1500,
+    "mana": 20,
+    "map": 0,
+    "map_name": "Valle de las Quests — Capital",
+    "max_ag": 25,
+    "max_hp": 112,
+    "max_mana": 20,
+    "max_sd": 317,
+    "my_shop": {
+     "items": [],
+     "open": false,
+     "title": ""
+    },
+    "nearby": [
+     {
+      "alive": true,
+      "hp_percent": null,
+      "id": 630,
+      "kind": "npc",
+      "level": 0,
+      "monster": 247,
+      "name": "Guardia",
+      "pixel": null,
+      "position": [
+       126,
+       126
+      ]
+     },
+     {
+      "alive": true,
+      "hp_percent": null,
+      "id": 632,
+      "kind": "npc",
+      "level": 0,
+      "monster": 240,
+      "name": "Guardián de Seguridad",
+      "pixel": null,
+      "position": [
+       144,
+       128
+      ]
+     }
+    ],
+    "next_experience": 100,
+    "npc_quest": null,
+    "npc_shop": null,
+    "party": [],
+    "position": [
+     138,
+     135
+    ],
+    "purchase_shop": null,
+    "quests": [
+     {
+      "index": 0,
+      "name": "�Encontrar el 'Rollo de Emperado󠄁𐀗𐄁Ā��󠄁��𐀁��",
+      "state": "complete"
+     },
+     {
+      "index": 1,
+      "name": "Tres Tesoros de Mu",
+      "state": "complete"
+     },
+     {
+      "index": 2,
+      "name": "�Obt�n el 'Estado de H�roe'!",
+      "state": "complete"
+     },
+     {
+      "index": 3,
+      "name": "Secreto de la 'Piedra Oscura'",
+      "state": "complete"
+     },
+     {
+      "index": 4,
+      "name": "Evidencia de Fuerza",
+      "state": "not_started"
+     },
+     {
+      "index": 5,
+      "name": "Inf�ltrate en la zona de la 'Bar���������𐈁�����𐈁��",
+      "state": "not_started"
+     },
+     {
+      "index": 6,
+      "name": "Dentro de la zona de la 'Oscurid�𐀀�𐈁��",
+      "state": "not_started"
+     }
+    ],
+    "repair_mode": false,
+    "safe_zone": true,
+    "scene": "world",
+    "sd": 317,
+    "skills": [
+     22
+    ],
+    "stats": {
+     "agility": 20,
+     "command": 0,
+     "energy": 10,
+     "strength": 28,
+     "vitality": 25
+    },
+    "target": null,
+    "trade": null,
+    "zen": 9000000
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "equip",
+   "slot": 120,
+   "target_slot": 1
+  },
+  "result": {
+   "error": "empty_slot",
+   "message": "inventory slot 120 is empty",
+   "ok": false
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "screenshot",
+   "out": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-06-con-escudo.jpg"
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "height": 720,
+    "path": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-06-con-escudo.jpg",
+    "width": 1280
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "equip",
+   "slot": 2,
+   "target_slot": 120
+  },
+  "result": {
+   "error": "empty_slot",
+   "message": "inventory slot 2 is empty",
+   "ok": false
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "equip",
+   "slot": 3,
+   "target_slot": 124
+  },
+  "result": {
+   "error": "empty_slot",
+   "message": "inventory slot 3 is empty",
+   "ok": false
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "equip",
+   "slot": 4,
+   "target_slot": 128
+  },
+  "result": {
+   "error": "empty_slot",
+   "message": "inventory slot 4 is empty",
+   "ok": false
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "equip",
+   "slot": 5,
+   "target_slot": 132
+  },
+  "result": {
+   "error": "empty_slot",
+   "message": "inventory slot 5 is empty",
+   "ok": false
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "equip",
+   "slot": 6,
+   "target_slot": 136
+  },
+  "result": {
+   "error": "empty_slot",
+   "message": "inventory slot 6 is empty",
+   "ok": false
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "equip",
+   "slot": 0,
+   "target_slot": 140
+  },
+  "result": {
+   "error": "empty_slot",
+   "message": "inventory slot 0 is empty",
+   "ok": false
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "equip",
+   "slot": 1,
+   "target_slot": 144
+  },
+  "result": {
+   "error": "empty_slot",
+   "message": "inventory slot 1 is empty",
+   "ok": false
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "equip",
+   "slot": 7,
+   "target_slot": 148
+  },
+  "result": {
+   "error": "empty_slot",
+   "message": "inventory slot 7 is empty",
+   "ok": false
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "screenshot",
+   "out": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-07-sin-set.jpg"
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "height": 720,
+    "path": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-07-sin-set.jpg",
+    "width": 1280
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "state"
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "account": "test400",
+    "ag": 25,
+    "alive": true,
+    "buffs": [],
+    "character": "test400Dk",
+    "class": 12,
+    "class_name": "Maestro de la espada",
+    "combo": true,
+    "equipment": [
+     {
+      "durability": 168,
+      "height": 4,
+      "level": 0,
+      "max_durability": 168,
+      "name": "Espada Divina de Arcángel",
+      "slot": 0,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 2,
+      "level": 0,
+      "max_durability": 60,
+      "name": "Escudo Dragón",
+      "slot": 1,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Yelmo Caballero Dragón",
+      "slot": 2,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 3,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Armadura Caballero Dragón",
+      "slot": 3,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Pantalones Caballero Dragón",
+      "slot": 4,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Guantes Caballero Dragón",
+      "slot": 5,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Botas Caballero Dragón",
+      "slot": 6,
+      "width": 2
+     },
+     {
+      "durability": 219,
+      "height": 3,
+      "level": 0,
+      "max_durability": 220,
+      "name": "Ala de Tormenta",
+      "slot": 7,
+      "width": 4
+     }
+    ],
+    "experience": 0,
+    "hp": 110,
+    "id": 512,
+    "inventory": [
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 12,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 13,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 14,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 15,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 16,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 17,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 18,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 19,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 20,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 21,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 22,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 23,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 24,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 25,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 26,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 27,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 28,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 29,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 30,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 31,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 32,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 33,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 34,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 35,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Manzana",
+      "slot": 36,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Curación Pequeña",
+      "slot": 37,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Curación",
+      "slot": 38,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Curación Grande",
+      "slot": 39,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Maná Pequeña",
+      "slot": 40,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Maná",
+      "slot": 41,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Maná Grande",
+      "slot": 42,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 2,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Cerveza",
+      "slot": 43,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de SD Pequeña",
+      "slot": 44,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de SD",
+      "slot": 45,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de SD Grande",
+      "slot": 46,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Golpe Furioso",
+      "slot": 47,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Mayor Fortaleza",
+      "slot": 48,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Puñalada de la Muerte",
+      "slot": 49,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Cristal de Destrucción",
+      "slot": 50,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 2,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Cerveza",
+      "slot": 51,
+      "width": 1
+     },
+     {
+      "durability": 30,
+      "height": 1,
+      "level": 0,
+      "max_durability": 30,
+      "name": "Anillo de los Magos",
+      "slot": 52,
+      "width": 1
+     },
+     {
+      "durability": 50,
+      "height": 1,
+      "level": 0,
+      "max_durability": 65,
+      "name": "Anillo de Hielo",
+      "slot": 53,
+      "width": 1
+     },
+     {
+      "durability": 50,
+      "height": 1,
+      "level": 0,
+      "max_durability": 65,
+      "name": "Anillo de Veneno",
+      "slot": 54,
+      "width": 1
+     },
+     {
+      "durability": 50,
+      "height": 1,
+      "level": 0,
+      "max_durability": 65,
+      "name": "Pendiente de Luz",
+      "slot": 55,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Azote Tornado",
+      "slot": 56,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Cuerno de Dinorant",
+      "slot": 59,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Diablillo",
+      "slot": 60,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Angel Guardián",
+      "slot": 62,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Cuerno de Uniria",
+      "slot": 70,
+      "width": 1
+     }
+    ],
+    "level": 1,
+    "level_up_points": 1500,
+    "mana": 20,
+    "map": 0,
+    "map_name": "Valle de las Quests — Capital",
+    "max_ag": 25,
+    "max_hp": 112,
+    "max_mana": 20,
+    "max_sd": 317,
+    "my_shop": {
+     "items": [],
+     "open": false,
+     "title": ""
+    },
+    "nearby": [
+     {
+      "alive": true,
+      "hp_percent": null,
+      "id": 630,
+      "kind": "npc",
+      "level": 0,
+      "monster": 247,
+      "name": "Guardia",
+      "pixel": null,
+      "position": [
+       124,
+       126
+      ]
+     },
+     {
+      "alive": true,
+      "hp_percent": null,
+      "id": 632,
+      "kind": "npc",
+      "level": 0,
+      "monster": 240,
+      "name": "Guardián de Seguridad",
+      "pixel": null,
+      "position": [
+       144,
+       128
+      ]
+     }
+    ],
+    "next_experience": 100,
+    "npc_quest": null,
+    "npc_shop": null,
+    "party": [],
+    "position": [
+     138,
+     135
+    ],
+    "purchase_shop": null,
+    "quests": [
+     {
+      "index": 0,
+      "name": "�Encontrar el 'Rollo de Emperado󠄁𐀗𐄁Ā��󠄁��𐀁��",
+      "state": "complete"
+     },
+     {
+      "index": 1,
+      "name": "Tres Tesoros de Mu",
+      "state": "complete"
+     },
+     {
+      "index": 2,
+      "name": "�Obt�n el 'Estado de H�roe'!",
+      "state": "complete"
+     },
+     {
+      "index": 3,
+      "name": "Secreto de la 'Piedra Oscura'",
+      "state": "complete"
+     },
+     {
+      "index": 4,
+      "name": "Evidencia de Fuerza",
+      "state": "not_started"
+     },
+     {
+      "index": 5,
+      "name": "Inf�ltrate en la zona de la 'Bar���������𐈁�����𐈁��",
+      "state": "not_started"
+     },
+     {
+      "index": 6,
+      "name": "Dentro de la zona de la 'Oscurid�𐀀�𐈁��",
+      "state": "not_started"
+     }
+    ],
+    "repair_mode": false,
+    "safe_zone": true,
+    "scene": "world",
+    "sd": 317,
+    "skills": [
+     22
+    ],
+    "stats": {
+     "agility": 20,
+     "command": 0,
+     "energy": 10,
+     "strength": 28,
+     "vitality": 25
+    },
+    "target": null,
+    "trade": null,
+    "zen": 9000000
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "equip",
+   "slot": 120,
+   "target_slot": 2
+  },
+  "result": {
+   "error": "empty_slot",
+   "message": "inventory slot 120 is empty",
+   "ok": false
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "equip",
+   "slot": 124,
+   "target_slot": 3
+  },
+  "result": {
+   "error": "empty_slot",
+   "message": "inventory slot 124 is empty",
+   "ok": false
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "equip",
+   "slot": 128,
+   "target_slot": 4
+  },
+  "result": {
+   "error": "empty_slot",
+   "message": "inventory slot 128 is empty",
+   "ok": false
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "equip",
+   "slot": 132,
+   "target_slot": 5
+  },
+  "result": {
+   "error": "empty_slot",
+   "message": "inventory slot 132 is empty",
+   "ok": false
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "equip",
+   "slot": 136,
+   "target_slot": 6
+  },
+  "result": {
+   "error": "empty_slot",
+   "message": "inventory slot 136 is empty",
+   "ok": false
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "equip",
+   "slot": 140,
+   "target_slot": 0
+  },
+  "result": {
+   "error": "empty_slot",
+   "message": "inventory slot 140 is empty",
+   "ok": false
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "equip",
+   "slot": 144,
+   "target_slot": 1
+  },
+  "result": {
+   "error": "empty_slot",
+   "message": "inventory slot 144 is empty",
+   "ok": false
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "equip",
+   "slot": 148,
+   "target_slot": 7
+  },
+  "result": {
+   "error": "empty_slot",
+   "message": "inventory slot 148 is empty",
+   "ok": false
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "screenshot",
+   "out": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-08-set-completo.jpg"
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "height": 720,
+    "path": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-08-set-completo.jpg",
+    "width": 1280
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "state"
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "account": "test400",
+    "ag": 25,
+    "alive": true,
+    "buffs": [],
+    "character": "test400Dk",
+    "class": 12,
+    "class_name": "Maestro de la espada",
+    "combo": true,
+    "equipment": [
+     {
+      "durability": 168,
+      "height": 4,
+      "level": 0,
+      "max_durability": 168,
+      "name": "Espada Divina de Arcángel",
+      "slot": 0,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 2,
+      "level": 0,
+      "max_durability": 60,
+      "name": "Escudo Dragón",
+      "slot": 1,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Yelmo Caballero Dragón",
+      "slot": 2,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 3,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Armadura Caballero Dragón",
+      "slot": 3,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Pantalones Caballero Dragón",
+      "slot": 4,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Guantes Caballero Dragón",
+      "slot": 5,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Botas Caballero Dragón",
+      "slot": 6,
+      "width": 2
+     },
+     {
+      "durability": 219,
+      "height": 3,
+      "level": 0,
+      "max_durability": 220,
+      "name": "Ala de Tormenta",
+      "slot": 7,
+      "width": 4
+     }
+    ],
+    "experience": 0,
+    "hp": 110,
+    "id": 512,
+    "inventory": [
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 12,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 13,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 14,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 15,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 16,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 17,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 18,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 19,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 20,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 21,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 22,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 23,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 24,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 25,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 26,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 27,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 28,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 29,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 30,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 31,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 32,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 33,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 34,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 35,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Manzana",
+      "slot": 36,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Curación Pequeña",
+      "slot": 37,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Curación",
+      "slot": 38,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Curación Grande",
+      "slot": 39,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Maná Pequeña",
+      "slot": 40,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Maná",
+      "slot": 41,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Maná Grande",
+      "slot": 42,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 2,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Cerveza",
+      "slot": 43,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de SD Pequeña",
+      "slot": 44,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de SD",
+      "slot": 45,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de SD Grande",
+      "slot": 46,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Golpe Furioso",
+      "slot": 47,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Mayor Fortaleza",
+      "slot": 48,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Puñalada de la Muerte",
+      "slot": 49,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Cristal de Destrucción",
+      "slot": 50,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 2,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Cerveza",
+      "slot": 51,
+      "width": 1
+     },
+     {
+      "durability": 30,
+      "height": 1,
+      "level": 0,
+      "max_durability": 30,
+      "name": "Anillo de los Magos",
+      "slot": 52,
+      "width": 1
+     },
+     {
+      "durability": 50,
+      "height": 1,
+      "level": 0,
+      "max_durability": 65,
+      "name": "Anillo de Hielo",
+      "slot": 53,
+      "width": 1
+     },
+     {
+      "durability": 50,
+      "height": 1,
+      "level": 0,
+      "max_durability": 65,
+      "name": "Anillo de Veneno",
+      "slot": 54,
+      "width": 1
+     },
+     {
+      "durability": 50,
+      "height": 1,
+      "level": 0,
+      "max_durability": 65,
+      "name": "Pendiente de Luz",
+      "slot": 55,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Azote Tornado",
+      "slot": 56,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Cuerno de Dinorant",
+      "slot": 59,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Diablillo",
+      "slot": 60,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Angel Guardián",
+      "slot": 62,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Cuerno de Uniria",
+      "slot": 70,
+      "width": 1
+     }
+    ],
+    "level": 1,
+    "level_up_points": 1500,
+    "mana": 20,
+    "map": 0,
+    "map_name": "Valle de las Quests — Capital",
+    "max_ag": 25,
+    "max_hp": 112,
+    "max_mana": 20,
+    "max_sd": 317,
+    "my_shop": {
+     "items": [],
+     "open": false,
+     "title": ""
+    },
+    "nearby": [
+     {
+      "alive": true,
+      "hp_percent": null,
+      "id": 630,
+      "kind": "npc",
+      "level": 0,
+      "monster": 247,
+      "name": "Guardia",
+      "pixel": null,
+      "position": [
+       122,
+       128
+      ]
+     },
+     {
+      "alive": true,
+      "hp_percent": null,
+      "id": 632,
+      "kind": "npc",
+      "level": 0,
+      "monster": 240,
+      "name": "Guardián de Seguridad",
+      "pixel": null,
+      "position": [
+       144,
+       128
+      ]
+     }
+    ],
+    "next_experience": 100,
+    "npc_quest": null,
+    "npc_shop": null,
+    "party": [],
+    "position": [
+     138,
+     135
+    ],
+    "purchase_shop": null,
+    "quests": [
+     {
+      "index": 0,
+      "name": "�Encontrar el 'Rollo de Emperado󠄁𐀗𐄁Ā��󠄁��𐀁��",
+      "state": "complete"
+     },
+     {
+      "index": 1,
+      "name": "Tres Tesoros de Mu",
+      "state": "complete"
+     },
+     {
+      "index": 2,
+      "name": "�Obt�n el 'Estado de H�roe'!",
+      "state": "complete"
+     },
+     {
+      "index": 3,
+      "name": "Secreto de la 'Piedra Oscura'",
+      "state": "complete"
+     },
+     {
+      "index": 4,
+      "name": "Evidencia de Fuerza",
+      "state": "not_started"
+     },
+     {
+      "index": 5,
+      "name": "Inf�ltrate en la zona de la 'Bar���������𐈁�����𐈁��",
+      "state": "not_started"
+     },
+     {
+      "index": 6,
+      "name": "Dentro de la zona de la 'Oscurid�𐀀�𐈁��",
+      "state": "not_started"
+     }
+    ],
+    "repair_mode": false,
+    "safe_zone": true,
+    "scene": "world",
+    "sd": 317,
+    "skills": [
+     22
+    ],
+    "stats": {
+     "agility": 20,
+     "command": 0,
+     "energy": 10,
+     "strength": 28,
+     "vitality": 25
+    },
+    "target": null,
+    "trade": null,
+    "zen": 9000000
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "screenshot",
+   "out": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-09-caminando.jpg"
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "height": 720,
+    "path": "/home/hatch/workspace/openmu-test/frente2-items-shadow/capturas/base-09-caminando.jpg",
+    "width": 1280
+   }
+  }
+ },
+ {
+  "cmd": {
+   "cmd": "state"
+  },
+  "result": {
+   "ok": true,
+   "result": {
+    "account": "test400",
+    "ag": 25,
+    "alive": true,
+    "buffs": [],
+    "character": "test400Dk",
+    "class": 12,
+    "class_name": "Maestro de la espada",
+    "combo": true,
+    "equipment": [
+     {
+      "durability": 168,
+      "height": 4,
+      "level": 0,
+      "max_durability": 168,
+      "name": "Espada Divina de Arcángel",
+      "slot": 0,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 2,
+      "level": 0,
+      "max_durability": 60,
+      "name": "Escudo Dragón",
+      "slot": 1,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Yelmo Caballero Dragón",
+      "slot": 2,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 3,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Armadura Caballero Dragón",
+      "slot": 3,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Pantalones Caballero Dragón",
+      "slot": 4,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Guantes Caballero Dragón",
+      "slot": 5,
+      "width": 2
+     },
+     {
+      "durability": 90,
+      "height": 2,
+      "level": 0,
+      "max_durability": 90,
+      "name": "Botas Caballero Dragón",
+      "slot": 6,
+      "width": 2
+     },
+     {
+      "durability": 219,
+      "height": 3,
+      "level": 0,
+      "max_durability": 220,
+      "name": "Ala de Tormenta",
+      "slot": 7,
+      "width": 4
+     }
+    ],
+    "experience": 0,
+    "hp": 110,
+    "id": 512,
+    "inventory": [
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 12,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 13,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 14,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 15,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 16,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 17,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 18,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Bendición",
+      "slot": 19,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 20,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 21,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 22,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 23,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 24,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 25,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 26,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Alma",
+      "slot": 27,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 28,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 29,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 30,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 31,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 32,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 33,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 34,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Joya de Vida",
+      "slot": 35,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Manzana",
+      "slot": 36,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Curación Pequeña",
+      "slot": 37,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Curación",
+      "slot": 38,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Curación Grande",
+      "slot": 39,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Maná Pequeña",
+      "slot": 40,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Maná",
+      "slot": 41,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de Maná Grande",
+      "slot": 42,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 2,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Cerveza",
+      "slot": 43,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de SD Pequeña",
+      "slot": 44,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de SD",
+      "slot": 45,
+      "width": 1
+     },
+     {
+      "durability": 3,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Pócima de SD Grande",
+      "slot": 46,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Golpe Furioso",
+      "slot": 47,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Mayor Fortaleza",
+      "slot": 48,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Puñalada de la Muerte",
+      "slot": 49,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Cristal de Destrucción",
+      "slot": 50,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 2,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Cerveza",
+      "slot": 51,
+      "width": 1
+     },
+     {
+      "durability": 30,
+      "height": 1,
+      "level": 0,
+      "max_durability": 30,
+      "name": "Anillo de los Magos",
+      "slot": 52,
+      "width": 1
+     },
+     {
+      "durability": 50,
+      "height": 1,
+      "level": 0,
+      "max_durability": 65,
+      "name": "Anillo de Hielo",
+      "slot": 53,
+      "width": 1
+     },
+     {
+      "durability": 50,
+      "height": 1,
+      "level": 0,
+      "max_durability": 65,
+      "name": "Anillo de Veneno",
+      "slot": 54,
+      "width": 1
+     },
+     {
+      "durability": 50,
+      "height": 1,
+      "level": 0,
+      "max_durability": 65,
+      "name": "Pendiente de Luz",
+      "slot": 55,
+      "width": 1
+     },
+     {
+      "durability": 1,
+      "height": 1,
+      "level": 0,
+      "max_durability": 0,
+      "name": "Orbe de Azote Tornado",
+      "slot": 56,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Cuerno de Dinorant",
+      "slot": 59,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Diablillo",
+      "slot": 60,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Angel Guardián",
+      "slot": 62,
+      "width": 1
+     },
+     {
+      "durability": 255,
+      "height": 1,
+      "level": 0,
+      "max_durability": 255,
+      "name": "Cuerno de Uniria",
+      "slot": 70,
+      "width": 1
+     }
+    ],
+    "level": 1,
+    "level_up_points": 1500,
+    "mana": 20,
+    "map": 0,
+    "map_name": "Valle de las Quests — Capital",
+    "max_ag": 25,
+    "max_hp": 112,
+    "max_mana": 20,
+    "max_sd": 317,
+    "my_shop": {
+     "items": [],
+     "open": false,
+     "title": ""
+    },
+    "nearby": [
+     {
+      "alive": true,
+      "hp_percent": null,
+      "id": 630,
+      "kind": "npc",
+      "level": 0,
+      "monster": 247,
+      "name": "Guardia",
+      "pixel": null,
+      "position": [
+       122,
+       129
+      ]
+     },
+     {
+      "alive": true,
+      "hp_percent": null,
+      "id": 632,
+      "kind": "npc",
+      "level": 0,
+      "monster": 240,
+      "name": "Guardián de Seguridad",
+      "pixel": null,
+      "position": [
+       144,
+       128
+      ]
+     }
+    ],
+    "next_experience": 100,
+    "npc_quest": null,
+    "npc_shop": null,
+    "party": [],
+    "position": [
+     138,
+     135
+    ],
+    "purchase_shop": null,
+    "quests": [
+     {
+      "index": 0,
+      "name": "�Encontrar el 'Rollo de Emperado󠄁𐀗𐄁Ā��󠄁��𐀁��",
+      "state": "complete"
+     },
+     {
+      "index": 1,
+      "name": "Tres Tesoros de Mu",
+      "state": "complete"
+     },
+     {
+      "index": 2,
+      "name": "�Obt�n el 'Estado de H�roe'!",
+      "state": "complete"
+     },
+     {
+      "index": 3,
+      "name": "Secreto de la 'Piedra Oscura'",
+      "state": "complete"
+     },
+     {
+      "index": 4,
+      "name": "Evidencia de Fuerza",
+      "state": "not_started"
+     },
+     {
+      "index": 5,
+      "name": "Inf�ltrate en la zona de la 'Bar���������𐈁�����𐈁��",
+      "state": "not_started"
+     },
+     {
+      "index": 6,
+      "name": "Dentro de la zona de la 'Oscurid�𐀀�𐈁��",
+      "state": "not_started"
+     }
+    ],
+    "repair_mode": false,
+    "safe_zone": true,
+    "scene": "world",
+    "sd": 317,
+    "skills": [
+     22
+    ],
+    "stats": {
+     "agility": 20,
+     "command": 0,
+     "energy": 10,
+     "strength": 28,
+     "vitality": 25
+    },
+    "target": null,
+    "trade": null,
+    "zen": 9000000
+   }
+  }
+ }
+]

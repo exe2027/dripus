@@ -3,7 +3,7 @@ Larva,Larva de la Pradera Baja,slime (variante),comun,Valle de las Quests — Ca
 Spider,Araña del Bosque Viejo,arana_gigante,comun,Valle de las Quests — Capital,8,8,1,14,Teje entre los pinos del noroeste y cobra en veneno.
 Hound,Sabueso de las Colinas,hombre_lobo (cuadrupedo),comun,Valle de las Quests — Capital,12,12,2,24,Perro de guerra asilvestrado de las colinas del noreste.
 BudgeDragon,Dragón Joven de la Ribera,dragon_joven,comun,Valle de las Quests — Capital,16,16,1,12,Cria de dragon que caza en la ribera; aun no vuela lejos.
-SkeletonWarrior,Guerrero Esqueleto de las Ruinas,caballero_esqueleto,comun,Mazmorra del Inframundo + Valle de las Quests — Capital,22,255,3,43,Soldado de la primera guerra que no acepto el descanso.
+SkeletonWarrior,Guerrero Esqueleto de las Ruinas,caballero_esqueleto,comun,Mazmorra del Inframundo + Valle de las Quests — Capital,22,255,3,36,Soldado de la primera guerra que no acepto el descanso.
 HellSpider,Araña de la Cueva Honda,arana_gigante (variante oscura),comun,Valle de las Quests — Capital,28,28,1,12,La cueva del oeste es su despensa; entra quien quiere.
 PoisonBull,Toro del Lago Podrido,minotauro (cuadrupedo),comun,Valle de las Quests — Capital,34,34,1,10,Bebe del lago sureste y su aliento pudre la hierba.
 Gorgon,Sibila de Piedra del Valle,propia (boss),boss,Valle de las Quests — Capital,40,40,1,1,Su mirada dejo estatuas en la esquina sureste; la Capital paga por su cabeza.
@@ -44,13 +44,13 @@ Balrog,Señor Ígneo de las Ruinas de Ceniza,propia (boss),boss,Desierto de Ceni
 Balram,Bruto de la Ladera Ígnea,ogro (variante ignea),comun,Volcán Infernal,255,255,1,14,Defiende la ladera este a garrotazos de basalto.
 DeathBeamKnight,Caballero del Rayo Muerto,caballero_esqueleto (variante oscura),elite,Islas del Cielo,258,258,2,22,"El mismo juramento, podrido: isla noroeste."
 DarkPhoenix,Fénix de la Noche Alta,propia (boss),boss,Islas del Cielo,270,280,2,11,Arde en negro sobre el santuario norte; sus crias guardan la isla noreste.
-SkeletonArcher,Arquero Esqueleto de las Salas Bajas,arquero_esqueleto,comun,Mazmorra del Inframundo,270,270,1,19,Dispara desde la oscuridad de las salas bajas.
+SkeletonArcher,Arquero Esqueleto de las Salas Bajas,arquero_esqueleto,comun,Mazmorra del Inframundo,270,270,1,20,Dispara desde la oscuridad de las salas bajas.
 Soram,Duelista de la Arena Ígnea,caballero_esqueleto (variante duelista),comun,Volcán Infernal,275,275,2,24,Campeon menor de la arena; busca quien lo jubile.
-Ghost,Fantasma de la Cripta,vampiro (variante espectral),comun,Mazmorra del Inframundo,288,288,2,27,No recuerda su nombre; recuerda el tuyo si te quedas.
+Ghost,Fantasma de la Cripta,vampiro (variante espectral),comun,Mazmorra del Inframundo,288,288,2,29,No recuerda su nombre; recuerda el tuyo si te quedas.
 Persona,Máscara del Cráter,propia,elite,Volcán Infernal,295,295,1,12,Una mascara sin rostro al borde del crater; mira sin ojos.
-CursedWizard,Mago Maldito de la Cripta Este,sacerdote (variante oscura),comun,Mazmorra del Inframundo,305,305,1,17,Estudio la muerte hasta que la muerte lo aprobo.
+CursedWizard,Mago Maldito de la Cripta Este,sacerdote (variante oscura),comun,Mazmorra del Inframundo,305,305,1,18,Estudio la muerte hasta que la muerte lo aprobo.
 Balgass,Tirano de la Arena Ígnea,propia (boss),boss,Volcán Infernal,320,320,1,1,El dueno de la arena y de la ladera: todo el volcan le paga tributo.
-EliteSkeleton,Esqueleto de la Guardia Elite,caballero_esqueleto (variante elite),elite,Mazmorra del Inframundo,325,325,2,29,La guardia personal de los reyes sin nombre.
-DeathKnight,Caballero de la Muerte de la Cámara Sellada,caballero_esqueleto (variante mayor),elite,Mazmorra del Inframundo,348,348,1,14,"Juramento roto, camara sellada, espada despierta."
-Shadow,Sombra de la Antesala,vampiro (variante sombra),elite,Mazmorra del Inframundo,368,368,1,14,La antesala del pozo se oscurece cuando ella respira.
+EliteSkeleton,Esqueleto de la Guardia Elite,caballero_esqueleto (variante elite),elite,Mazmorra del Inframundo,325,325,2,30,La guardia personal de los reyes sin nombre.
+DeathKnight,Caballero de la Muerte de la Cámara Sellada,caballero_esqueleto (variante mayor),elite,Mazmorra del Inframundo,348,348,1,15,"Juramento roto, camara sellada, espada despierta."
+Shadow,Sombra de la Antesala,vampiro (variante sombra),elite,Mazmorra del Inframundo,368,368,1,15,La antesala del pozo se oscurece cuando ella respira.
 Kundun,Soberano del Pozo Final,propia (boss final),boss,Mazmorra del Inframundo,400,400,1,1,"El fin de la progresion: tras el, el reset y otra vuelta mas fuerte."

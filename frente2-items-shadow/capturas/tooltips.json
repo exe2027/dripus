@@ -1,0 +1,616 @@
+{
+ "armor+0": {
+  "ok": true,
+  "result": {
+   "lines": [
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    },
+    {
+     "bold": true,
+     "color": 0,
+     "text": "Armadura Caballero Dragón"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "Defensa: 88"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "Durabilidad: [90/90]"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "Requisito de nivel mínimo: 380"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "(falta 379)"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "Requisito de fuerza: 734"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "(falta 706)"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "Requisito de agilidad: 272"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "(falta 252)"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "Puede ser equipado con Caballero de la espada"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    }
+   ]
+  }
+ },
+ "armor+6": {
+  "ok": true,
+  "result": {
+   "lines": [
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    },
+    {
+     "bold": true,
+     "color": 0,
+     "text": "Armadura Caballero Dragón +6"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "Defensa: 106"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "Durabilidad: [98/98]"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "Requisito de nivel mínimo: 380"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "(falta 379)"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "Requisito de fuerza: 825"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "(falta 797)"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "Requisito de agilidad: 304"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "(falta 284)"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "Puede ser equipado con Caballero de la espada"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    }
+   ]
+  }
+ },
+ "armor+9": {
+  "ok": true,
+  "result": {
+   "lines": [
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    },
+    {
+     "bold": true,
+     "color": 3,
+     "text": "Armadura Caballero Dragón +9"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "Defensa: 115"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "Durabilidad: [104/104]"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "Requisito de nivel mínimo: 380"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "(falta 379)"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "Requisito de fuerza: 871"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "(falta 843)"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "Requisito de agilidad: 320"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "(falta 300)"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "Puede ser equipado con Caballero de la espada"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    }
+   ]
+  }
+ },
+ "armor+13": {
+  "ok": true,
+  "result": {
+   "lines": [
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    },
+    {
+     "bold": true,
+     "color": 3,
+     "text": "Armadura Caballero Dragón +13"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "Defensa: 137"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "Durabilidad: [122/122]"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "Requisito de nivel mínimo: 380"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "(falta 379)"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "Requisito de fuerza: 932"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "(falta 904)"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "Requisito de agilidad: 342"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "(falta 322)"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "Puede ser equipado con Caballero de la espada"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    }
+   ]
+  }
+ },
+ "armor+13-excelente-opcion": {
+  "ok": true,
+  "result": {
+   "lines": [
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    },
+    {
+     "bold": true,
+     "color": 4,
+     "text": "Excelente Armadura Caballero Dragón +13"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    },
+    {
+     "bold": false,
+     "color": 1,
+     "text": "Defensa: 176"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "Durabilidad: [137/137]"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "Requisito de nivel mínimo: 380"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "(falta 379)"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "Requisito de fuerza: 1080"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "(falta 1052)"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "Requisito de agilidad: 387"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "(falta 367)"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "Puede ser equipado con Caballero de la espada"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    },
+    {
+     "bold": false,
+     "color": 1,
+     "text": "Suerte (tasa de éxito de Jewel of Soul +25%)"
+    },
+    {
+     "bold": false,
+     "color": 1,
+     "text": "Suerte (tasa de daño crítico +5%)"
+    },
+    {
+     "bold": false,
+     "color": 1,
+     "text": "Defensa adicional +16"
+    },
+    {
+     "bold": false,
+     "color": 1,
+     "text": "Incrementar HP máximo +4%"
+    },
+    {
+     "bold": false,
+     "color": 1,
+     "text": "Disminución de daño +4%"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    }
+   ]
+  }
+ },
+ "sword+13-excelente": {
+  "ok": true,
+  "result": {
+   "lines": [
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    },
+    {
+     "bold": true,
+     "color": 6,
+     "text": "Espada Divina de Arcángel +13"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    },
+    {
+     "bold": false,
+     "color": 1,
+     "text": "Daño con una mano: 337 ~ 347"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "Velocidad de ataque: 45"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "Durabilidad: [200/200]"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "Requisito de fuerza: 670"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "(falta 642)"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "Requisito de agilidad: 245"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "(falta 225)"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "Puede ser equipado con caballero oscuro"
+    },
+    {
+     "bold": false,
+     "color": 5,
+     "text": "Puede ser equipado con Gladiador mágico"
+    },
+    {
+     "bold": false,
+     "color": 5,
+     "text": "Puede ser equipado con señor oscuro"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    },
+    {
+     "bold": false,
+     "color": 1,
+     "text": "Habilidad de corte de ciclón (Mana:9)"
+    },
+    {
+     "bold": false,
+     "color": 1,
+     "text": "Suerte (tasa de éxito de Jewel of Soul +25%)"
+    },
+    {
+     "bold": false,
+     "color": 1,
+     "text": "Suerte (tasa de daño crítico +5%)"
+    },
+    {
+     "bold": false,
+     "color": 1,
+     "text": "Daño adicional +16"
+    },
+    {
+     "bold": false,
+     "color": 1,
+     "text": "Excelente tasa de daño +10%"
+    },
+    {
+     "bold": false,
+     "color": 1,
+     "text": "Aumentar daño +2%"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    }
+   ]
+  }
+ },
+ "wings+13": {
+  "ok": true,
+  "result": {
+   "lines": [
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    },
+    {
+     "bold": true,
+     "color": 3,
+     "text": "Ala de Tormenta +13"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "Defensa: 122"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "Aumenta el daño un 65%"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "Absorbe el 65% del daño"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "aumentar la velocidad"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "Durabilidad: [252/252]"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "Requisito de nivel mínimo: 400"
+    },
+    {
+     "bold": false,
+     "color": 2,
+     "text": "(falta 399)"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "Puede ser equipado con Maestro de la espada"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    },
+    {
+     "bold": false,
+     "color": 1,
+     "text": "Recuperación automática de HP 4%"
+    },
+    {
+     "bold": false,
+     "color": 0,
+     "text": "\n"
+    }
+   ]
+  }
+ }
+}

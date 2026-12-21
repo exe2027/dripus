@@ -1,5 +1,5 @@
 {
- "version": "poblacion-v2-2026-12-18",
+ "version": "poblacion-v3-2026-12-20-avisos-corregidos",
  "mapas": {
   "01-valle-quests-capital": {
    "nombre": "Valle de las Quests — Capital",
@@ -28,18 +28,19 @@
      "cantidad_antes": 14,
      "nueva": false,
      "boss": false,
-     "nombre_dripus": "Larva de la Pradera Baja",
-     "arquetipo": "slime (variante)",
-     "rol": "comun",
-     "lore": "Gusano palido de las praderas del sur; primer bocado del valle.",
      "rect_spawn": [
       109,
       206,
       147,
-      244
+      242
      ],
-     "densidad_por_100_tiles": 1.12,
-     "frac_caminable_rect": 0.975
+     "correccion_avisos": true,
+     "nombre_dripus": "Larva de la Pradera Baja",
+     "arquetipo": "slime (variante)",
+     "rol": "comun",
+     "lore": "Gusano palido de las praderas del sur; primer bocado del valle.",
+     "densidad_por_100_tiles": 1.18,
+     "frac_caminable_rect": 0.974
     },
     {
      "zona": "Bosque noroeste",
@@ -366,7 +367,7 @@
     {
      "zona": "Valle de entrada",
      "x": 128,
-     "y": 205,
+     "y": 183,
      "radio_tiles": 30,
      "monstruo_openmu": "Yeti",
      "cantidad": 17,
@@ -374,16 +375,17 @@
      "cantidad_antes": 14,
      "nueva": false,
      "boss": false,
+     "rect_spawn": [
+      109,
+      164,
+      147,
+      202
+     ],
+     "correccion_avisos": true,
      "nombre_dripus": "Yeti del Valle Blanco",
      "arquetipo": "trol (variante peluda)",
      "rol": "comun",
      "lore": "Dueno del valle de entrada; baja cuando huele fogatas.",
-     "rect_spawn": [
-      109,
-      186,
-      147,
-      224
-     ],
      "densidad_por_100_tiles": 1.12,
      "frac_caminable_rect": 1.0
     },
@@ -437,8 +439,8 @@
     },
     {
      "zona": "Manada errante de Gólem de Hielo del Lago (zona nueva)",
-     "x": 194,
-     "y": 220,
+     "x": 28,
+     "y": 70,
      "radio_tiles": 26,
      "monstruo_openmu": "IceMonster",
      "cantidad": 10,
@@ -446,18 +448,18 @@
      "nivel_sugerido": 70,
      "nueva": true,
      "boss": false,
-     "dist_zona_mas_cercana": 65.5,
-     "dist_npc_portal_llegada": 56.1,
-     "frac_caminable_rect": 0.998,
+     "dist_zona_mas_cercana": 84.4,
+     "dist_npc_portal_llegada": 136.0,
+     "frac_caminable_rect": 0.992,
      "nombre_dripus": "Gólem de Hielo del Lago",
      "arquetipo": "golem_piedra (variante hielo)",
      "rol": "comun",
      "lore": "Bloque del lago congelado que aprendio a caminar.",
      "rect_spawn": [
-      178,
-      204,
-      210,
-      236
+      12,
+      54,
+      44,
+      86
      ],
      "densidad_por_100_tiles": 0.92
     },
@@ -487,8 +489,8 @@
     },
     {
      "zona": "Ladera este",
-     "x": 186,
-     "y": 155,
+     "x": 168,
+     "y": 167,
      "radio_tiles": 30,
      "monstruo_openmu": "Hommerd",
      "cantidad": 14,
@@ -496,23 +498,24 @@
      "cantidad_antes": 12,
      "nueva": false,
      "boss": false,
+     "rect_spawn": [
+      148,
+      147,
+      188,
+      187
+     ],
+     "correccion_avisos": true,
      "nombre_dripus": "Bruto de la Ladera",
      "arquetipo": "ogro (variante)",
      "rol": "comun",
      "lore": "Masa de musculo y piel de foca que defiende la ladera este.",
-     "rect_spawn": [
-      167,
-      136,
-      205,
-      174
-     ],
-     "densidad_por_100_tiles": 0.92,
-     "frac_caminable_rect": 0.371
+     "densidad_por_100_tiles": 0.83,
+     "frac_caminable_rect": 0.841
     },
     {
      "zona": "Manada errante de Bruto de la Ladera (zona nueva)",
-     "x": 28,
-     "y": 70,
+     "x": 196,
+     "y": 226,
      "radio_tiles": 26,
      "monstruo_openmu": "Hommerd",
      "cantidad": 10,
@@ -520,18 +523,18 @@
      "nivel_sugerido": 92,
      "nueva": true,
      "boss": false,
-     "dist_zona_mas_cercana": 84.4,
-     "dist_npc_portal_llegada": 136.0,
-     "frac_caminable_rect": 0.992,
+     "dist_zona_mas_cercana": 65.3,
+     "dist_npc_portal_llegada": 58.0,
+     "frac_caminable_rect": 0.998,
      "nombre_dripus": "Bruto de la Ladera",
      "arquetipo": "ogro (variante)",
      "rol": "comun",
      "lore": "Masa de musculo y piel de foca que defiende la ladera este.",
      "rect_spawn": [
-      12,
-      54,
-      44,
-      86
+      180,
+      210,
+      212,
+      242
      ],
      "densidad_por_100_tiles": 0.92
     },
@@ -640,10 +643,10 @@
     {
      "npc": "Sacerdotisa de la aldea",
      "nombre_dripus": "Miren la Sacerdotisa",
-     "x": 130,
-     "y": 239,
+     "x": 129,
+     "y": 231,
      "nuevo": true,
-     "dist_zona_mas_cercana": 34.1
+     "dist_zona_mas_cercana": 48.0
     }
    ],
    "portales": [
@@ -685,8 +688,8 @@
    "zonas_spawn": [
     {
      "zona": "Arrecife sur",
-     "x": 128,
-     "y": 228,
+     "x": 173,
+     "y": 226,
      "radio_tiles": 32,
      "monstruo_openmu": "Vepar",
      "cantidad": 17,
@@ -694,16 +697,17 @@
      "cantidad_antes": 14,
      "nueva": false,
      "boss": false,
+     "rect_spawn": [
+      153,
+      206,
+      193,
+      246
+     ],
+     "correccion_avisos": true,
      "nombre_dripus": "Cantor del Arrecife Hundido",
      "arquetipo": "vampiro (variante acuatica)",
      "rol": "comun",
      "lore": "Su canto guia barcos... hacia el arrecife.",
-     "rect_spawn": [
-      108,
-      208,
-      148,
-      248
-     ],
      "densidad_por_100_tiles": 1.01,
      "frac_caminable_rect": 1.0
     },
@@ -922,18 +926,18 @@
     {
      "npc": "Herrero del arrecife",
      "nombre_dripus": "Coral el Herrero",
-     "x": 128,
-     "y": 194,
+     "x": 117,
+     "y": 206,
      "nuevo": true,
-     "dist_zona_mas_cercana": 34.0
+     "dist_zona_mas_cercana": 59.5
     },
     {
      "npc": "Guardia del arrecife",
      "nombre_dripus": "Vigía de la Corriente",
-     "x": 128,
-     "y": 200,
+     "x": 123,
+     "y": 205,
      "nuevo": true,
-     "dist_zona_mas_cercana": 28.0
+     "dist_zona_mas_cercana": 54.2
     }
    ],
    "portales": [
@@ -969,8 +973,8 @@
    "zonas_spawn": [
     {
      "zona": "Claro de la aldea",
-     "x": 70,
-     "y": 150,
+     "x": 88,
+     "y": 162,
      "radio_tiles": 30,
      "monstruo_openmu": "ForestMonster",
      "cantidad": 17,
@@ -978,18 +982,19 @@
      "cantidad_antes": 14,
      "nueva": false,
      "boss": false,
+     "rect_spawn": [
+      69,
+      143,
+      107,
+      181
+     ],
+     "correccion_avisos": true,
      "nombre_dripus": "Bestia de la Canopia",
      "arquetipo": "trol (variante musgosa)",
      "rol": "comun",
      "lore": "La selva con patas: musgo, garra y paciencia.",
-     "rect_spawn": [
-      51,
-      131,
-      89,
-      169
-     ],
      "densidad_por_100_tiles": 1.12,
-     "frac_caminable_rect": 1.0
+     "frac_caminable_rect": 0.988
     },
     {
      "zona": "Ribera oeste",
@@ -1067,8 +1072,8 @@
     },
     {
      "zona": "Pantano sureste",
-     "x": 201,
-     "y": 195,
+     "x": 197,
+     "y": 177,
      "radio_tiles": 28,
      "monstruo_openmu": "DeathTree",
      "cantidad": 12,
@@ -1076,18 +1081,19 @@
      "cantidad_antes": 10,
      "nueva": false,
      "boss": false,
+     "rect_spawn": [
+      173,
+      161,
+      221,
+      193
+     ],
+     "correccion_avisos": true,
      "nombre_dripus": "Arbol de los Ahorcados",
      "arquetipo": "propia",
      "rol": "elite",
      "lore": "En el pantano, las ramas bajan solas a buscar cuellos.",
-     "rect_spawn": [
-      183,
-      177,
-      219,
-      213
-     ],
-     "densidad_por_100_tiles": 0.88,
-     "frac_caminable_rect": 0.405
+     "densidad_por_100_tiles": 0.74,
+     "frac_caminable_rect": 0.939
     },
     {
      "zona": "Ruinas del río",
@@ -1115,8 +1121,8 @@
     },
     {
      "zona": "Manada errante de Hombre Lobo de las Ruinas del Rio (zona nueva)",
-     "x": 228,
-     "y": 136,
+     "x": 74,
+     "y": 26,
      "radio_tiles": 26,
      "monstruo_openmu": "Werewolf",
      "cantidad": 10,
@@ -1125,17 +1131,17 @@
      "nueva": true,
      "boss": false,
      "dist_zona_mas_cercana": 64.9,
-     "dist_npc_portal_llegada": 78.6,
+     "dist_npc_portal_llegada": 97.5,
      "frac_caminable_rect": 1.0,
      "nombre_dripus": "Hombre Lobo de las Ruinas del Rio",
      "arquetipo": "hombre_lobo",
      "rol": "comun",
      "lore": "La luna de la selva lo llama por su nombre viejo.",
      "rect_spawn": [
-      212,
-      120,
-      244,
-      152
+      58,
+      10,
+      90,
+      42
      ],
      "densidad_por_100_tiles": 0.92
     },
@@ -1213,10 +1219,10 @@
     {
      "npc": "Guardia de la aldea",
      "nombre_dripus": "Tomás el Vigía",
-     "x": 37,
-     "y": 117,
+     "x": 41,
+     "y": 128,
      "nuevo": true,
-     "dist_zona_mas_cercana": 46.7
+     "dist_zona_mas_cercana": 58.0
     }
    ],
    "portales": [
@@ -1258,8 +1264,8 @@
    "zonas_spawn": [
     {
      "zona": "Campamento sur",
-     "x": 85,
-     "y": 205,
+     "x": 104,
+     "y": 198,
      "radio_tiles": 28,
      "monstruo_openmu": "ChainScorpion",
      "cantidad": 17,
@@ -1267,16 +1273,17 @@
      "cantidad_antes": 14,
      "nueva": false,
      "boss": false,
+     "rect_spawn": [
+      86,
+      180,
+      122,
+      216
+     ],
+     "correccion_avisos": true,
      "nombre_dripus": "Escorpión de Cadenas de Ceniza",
      "arquetipo": "escorpion_gigante",
      "rol": "comun",
      "lore": "Arrastra cadenas de los caravaneros que no llegaron.",
-     "rect_spawn": [
-      67,
-      187,
-      103,
-      223
-     ],
      "densidad_por_100_tiles": 1.24,
      "frac_caminable_rect": 1.0
     },
@@ -1330,8 +1337,8 @@
     },
     {
      "zona": "Patrulla de Goblin Veterano de las Dunas (zona nueva)",
-     "x": 156,
-     "y": 190,
+     "x": 162,
+     "y": 178,
      "radio_tiles": 26,
      "monstruo_openmu": "EliteGoblin",
      "cantidad": 10,
@@ -1339,18 +1346,18 @@
      "nivel_sugerido": 185,
      "nueva": true,
      "boss": false,
-     "dist_zona_mas_cercana": 64.8,
-     "dist_npc_portal_llegada": 88.0,
-     "frac_caminable_rect": 0.995,
+     "dist_zona_mas_cercana": 61.4,
+     "dist_npc_portal_llegada": 86.8,
+     "frac_caminable_rect": 0.959,
      "nombre_dripus": "Goblin Veterano de las Dunas",
      "arquetipo": "goblin (variante elite)",
      "rol": "elite",
      "lore": "Saqueador de dunas con botin de tres caravanas encima.",
      "rect_spawn": [
-      140,
-      174,
-      172,
-      206
+      146,
+      162,
+      178,
+      194
      ],
      "densidad_por_100_tiles": 0.92
     },
@@ -1502,18 +1509,18 @@
     {
      "npc": "Sacerdotisa del campamento",
      "nombre_dripus": "Alba la Sacerdotisa",
-     "x": 51,
-     "y": 221,
+     "x": 57,
+     "y": 218,
      "nuevo": true,
-     "dist_zona_mas_cercana": 37.6
+     "dist_zona_mas_cercana": 51.1
     },
     {
      "npc": "Guardia del campamento",
      "nombre_dripus": "Risco el Guardia",
-     "x": 57,
-     "y": 218,
+     "x": 50,
+     "y": 221,
      "nuevo": true,
-     "dist_zona_mas_cercana": 30.9
+     "dist_zona_mas_cercana": 58.7
     }
    ],
    "portales": [
@@ -1555,8 +1562,8 @@
    "zonas_spawn": [
     {
      "zona": "Isla de llegada",
-     "x": 128,
-     "y": 218,
+     "x": 106,
+     "y": 246,
      "radio_tiles": 34,
      "monstruo_openmu": "Alquamos",
      "cantidad": 14,
@@ -1564,18 +1571,19 @@
      "cantidad_antes": 12,
      "nueva": false,
      "boss": false,
+     "rect_spawn": [
+      88,
+      238,
+      124,
+      254
+     ],
+     "correccion_avisos": true,
      "nombre_dripus": "Vigia Alado de la Isla Baja",
      "arquetipo": "murcielago_gigante (variante)",
      "rol": "comun",
      "lore": "Primer saludo de las islas: garras antes que palabras.",
-     "rect_spawn": [
-      106,
-      196,
-      150,
-      240
-     ],
-     "densidad_por_100_tiles": 0.69,
-     "frac_caminable_rect": 1.0
+     "densidad_por_100_tiles": 2.23,
+     "frac_caminable_rect": 0.963
     },
     {
      "zona": "Isla oeste",
@@ -1627,8 +1635,8 @@
     },
     {
      "zona": "Patrulla de Valquiria de Plata (zona nueva)",
-     "x": 106,
-     "y": 178,
+     "x": 124,
+     "y": 182,
      "radio_tiles": 26,
      "monstruo_openmu": "SilverValkyrie",
      "cantidad": 10,
@@ -1636,18 +1644,18 @@
      "nivel_sugerido": 220,
      "nueva": true,
      "boss": false,
-     "dist_zona_mas_cercana": 45.6,
-     "dist_npc_portal_llegada": 34.2,
-     "frac_caminable_rect": 0.763,
+     "dist_zona_mas_cercana": 62.8,
+     "dist_npc_portal_llegada": 28.6,
+     "frac_caminable_rect": 0.766,
      "nombre_dripus": "Valquiria de Plata",
      "arquetipo": "humanoide alado (variante elite)",
      "rol": "elite",
      "lore": "Armadura de plata viva; la isla este es su ducado.",
      "rect_spawn": [
-      90,
-      162,
-      122,
-      194
+      108,
+      166,
+      140,
+      198
      ],
      "densidad_por_100_tiles": 0.92
     },
@@ -1792,18 +1800,18 @@
     {
      "npc": "Herrero de la isla baja",
      "nombre_dripus": "Forja del Viento",
-     "x": 143,
-     "y": 203,
+     "x": 136,
+     "y": 219,
      "nuevo": true,
-     "dist_zona_mas_cercana": 21.2
+     "dist_zona_mas_cercana": 38.9
     },
     {
      "npc": "Guardia de la isla baja",
      "nombre_dripus": "Centinela del Borde",
-     "x": 137,
-     "y": 202,
+     "x": 142,
+     "y": 218,
      "nuevo": true,
-     "dist_zona_mas_cercana": 18.4
+     "dist_zona_mas_cercana": 40.2
     }
    ],
    "portales": [
@@ -1961,8 +1969,8 @@
     },
     {
      "zona": "Arena de Balgass",
-     "x": 205,
-     "y": 200,
+     "x": 200,
+     "y": 192,
      "radio_tiles": 30,
      "monstruo_openmu": "Soram",
      "cantidad": 14,
@@ -1970,23 +1978,24 @@
      "cantidad_antes": 12,
      "nueva": false,
      "boss": false,
+     "rect_spawn": [
+      181,
+      173,
+      219,
+      211
+     ],
+     "correccion_avisos": true,
      "nombre_dripus": "Duelista de la Arena Ígnea",
      "arquetipo": "caballero_esqueleto (variante duelista)",
      "rol": "comun",
      "lore": "Campeon menor de la arena; busca quien lo jubile.",
-     "rect_spawn": [
-      186,
-      181,
-      224,
-      219
-     ],
      "densidad_por_100_tiles": 0.92,
      "frac_caminable_rect": 1.0
     },
     {
      "zona": "Manada errante de Duelista de la Arena Ígnea (zona nueva)",
-     "x": 178,
-     "y": 50,
+     "x": 66,
+     "y": 212,
      "radio_tiles": 26,
      "monstruo_openmu": "Soram",
      "cantidad": 10,
@@ -1994,25 +2003,25 @@
      "nivel_sugerido": 275,
      "nueva": true,
      "boss": false,
-     "dist_zona_mas_cercana": 65.1,
-     "dist_npc_portal_llegada": 165.5,
-     "frac_caminable_rect": 1.0,
+     "dist_zona_mas_cercana": 65.5,
+     "dist_npc_portal_llegada": 143.1,
+     "frac_caminable_rect": 0.992,
      "nombre_dripus": "Duelista de la Arena Ígnea",
      "arquetipo": "caballero_esqueleto (variante duelista)",
      "rol": "comun",
      "lore": "Campeon menor de la arena; busca quien lo jubile.",
      "rect_spawn": [
-      162,
-      34,
-      194,
-      66
+      50,
+      196,
+      82,
+      228
      ],
      "densidad_por_100_tiles": 0.92
     },
     {
      "zona": "Borde del cráter",
-     "x": 113,
-     "y": 47,
+     "x": 131,
+     "y": 42,
      "radio_tiles": 21,
      "monstruo_openmu": "Persona",
      "cantidad": 12,
@@ -2020,18 +2029,19 @@
      "cantidad_antes": 10,
      "nueva": false,
      "boss": false,
+     "rect_spawn": [
+      111,
+      22,
+      151,
+      62
+     ],
+     "correccion_avisos": true,
      "nombre_dripus": "Máscara del Cráter",
      "arquetipo": "propia",
      "rol": "elite",
      "lore": "Una mascara sin rostro al borde del crater; mira sin ojos.",
-     "rect_spawn": [
-      100,
-      34,
-      126,
-      60
-     ],
-     "densidad_por_100_tiles": 1.65,
-     "frac_caminable_rect": 0.561
+     "densidad_por_100_tiles": 0.71,
+     "frac_caminable_rect": 0.965
     },
     {
      "zona": "Boss: Balgass",
@@ -2083,10 +2093,10 @@
     {
      "npc": "Sacerdotisa de la fortaleza",
      "nombre_dripus": "Ceniza la Sacerdotisa",
-     "x": 217,
-     "y": 242,
+     "x": 220,
+     "y": 249,
      "nuevo": true,
-     "dist_zona_mas_cercana": 43.7
+     "dist_zona_mas_cercana": 60.4
     }
    ],
    "portales": [
@@ -2122,223 +2132,231 @@
    "zonas_spawn": [
     {
      "zona": "Entrada sur",
-     "x": 128,
-     "y": 225,
+     "x": 121,
+     "y": 210,
      "radio_tiles": 25,
      "monstruo_openmu": "SkeletonWarrior",
-     "cantidad": 19,
+     "cantidad": 12,
      "nivel_sugerido": 255,
      "cantidad_antes": 16,
      "nueva": false,
      "boss": false,
-     "nombre_dripus": "Guerrero Esqueleto de las Ruinas",
+     "rect_spawn": [
+      106,
+      202,
+      136,
+      217
+     ],
+     "definicion_clon": "Skeleton Warrior Veterano",
+     "nombre_dripus": "Guerrero Esqueleto Veterano del Inframundo",
+     "correccion_avisos": true,
      "arquetipo": "caballero_esqueleto",
      "rol": "comun",
      "lore": "Soldado de la primera guerra que no acepto el descanso.",
-     "rect_spawn": [
-      112,
-      209,
-      144,
-      241
-     ],
-     "densidad_por_100_tiles": 1.74,
-     "frac_caminable_rect": 0.917
+     "densidad_por_100_tiles": 2.42,
+     "frac_caminable_rect": 0.968
     },
     {
      "zona": "Salas bajas",
-     "x": 60,
-     "y": 180,
+     "x": 72,
+     "y": 169,
      "radio_tiles": 28,
      "monstruo_openmu": "SkeletonArcher",
-     "cantidad": 19,
+     "cantidad": 20,
      "nivel_sugerido": 270,
      "cantidad_antes": 16,
      "nueva": false,
      "boss": false,
+     "rect_spawn": [
+      54,
+      157,
+      90,
+      181
+     ],
+     "correccion_avisos": true,
      "nombre_dripus": "Arquero Esqueleto de las Salas Bajas",
      "arquetipo": "arquero_esqueleto",
      "rol": "comun",
      "lore": "Dispara desde la oscuridad de las salas bajas.",
-     "rect_spawn": [
-      42,
-      162,
-      78,
-      198
-     ],
-     "densidad_por_100_tiles": 1.39,
-     "frac_caminable_rect": 0.387
+     "densidad_por_100_tiles": 2.16,
+     "frac_caminable_rect": 0.84
     },
     {
      "zona": "Cripta oeste",
-     "x": 44,
-     "y": 129,
+     "x": 26,
+     "y": 134,
      "radio_tiles": 25,
      "monstruo_openmu": "Ghost",
-     "cantidad": 17,
+     "cantidad": 18,
      "nivel_sugerido": 288,
      "cantidad_antes": 14,
      "nueva": false,
      "boss": false,
+     "rect_spawn": [
+      8,
+      124,
+      44,
+      144
+     ],
+     "correccion_avisos": true,
      "nombre_dripus": "Fantasma de la Cripta",
      "arquetipo": "vampiro (variante espectral)",
      "rol": "comun",
      "lore": "No recuerda su nombre; recuerda el tuyo si te quedas.",
-     "rect_spawn": [
-      28,
-      113,
-      60,
-      145
-     ],
-     "densidad_por_100_tiles": 1.56,
-     "frac_caminable_rect": 0.375
+     "densidad_por_100_tiles": 2.32,
+     "frac_caminable_rect": 0.869
     },
     {
      "zona": "Manada errante de Fantasma de la Cripta (zona nueva)",
-     "x": 28,
-     "y": 40,
+     "x": 180,
+     "y": 174,
      "radio_tiles": 26,
      "monstruo_openmu": "Ghost",
-     "cantidad": 10,
+     "cantidad": 11,
      "cantidad_antes": 0,
      "nivel_sugerido": 288,
      "nueva": true,
      "boss": false,
-     "dist_zona_mas_cercana": 65.6,
-     "dist_npc_portal_llegada": 217.5,
-     "frac_caminable_rect": 0.823,
+     "dist_zona_mas_cercana": 64.4,
+     "dist_npc_portal_llegada": 75.5,
+     "frac_caminable_rect": 0.821,
      "nombre_dripus": "Fantasma de la Cripta",
      "arquetipo": "vampiro (variante espectral)",
      "rol": "comun",
      "lore": "No recuerda su nombre; recuerda el tuyo si te quedas.",
-     "rect_spawn": [
-      12,
-      24,
-      44,
-      56
-     ],
-     "densidad_por_100_tiles": 0.92
-    },
-    {
-     "zona": "Cripta este",
-     "x": 210,
-     "y": 130,
-     "radio_tiles": 25,
-     "monstruo_openmu": "CursedWizard",
-     "cantidad": 17,
-     "nivel_sugerido": 305,
-     "cantidad_antes": 14,
-     "nueva": false,
-     "boss": false,
-     "nombre_dripus": "Mago Maldito de la Cripta Este",
-     "arquetipo": "sacerdote (variante oscura)",
-     "rol": "comun",
-     "lore": "Estudio la muerte hasta que la muerte lo aprobo.",
-     "rect_spawn": [
-      194,
-      114,
-      226,
-      146
-     ],
-     "densidad_por_100_tiles": 1.56,
-     "frac_caminable_rect": 0.471
-    },
-    {
-     "zona": "Salas de élite",
-     "x": 128,
-     "y": 140,
-     "radio_tiles": 30,
-     "monstruo_openmu": "EliteSkeleton",
-     "cantidad": 19,
-     "nivel_sugerido": 325,
-     "cantidad_antes": 16,
-     "nueva": false,
-     "boss": false,
-     "nombre_dripus": "Esqueleto de la Guardia Elite",
-     "arquetipo": "caballero_esqueleto (variante elite)",
-     "rol": "elite",
-     "lore": "La guardia personal de los reyes sin nombre.",
-     "rect_spawn": [
-      109,
-      121,
-      147,
-      159
-     ],
-     "densidad_por_100_tiles": 1.25,
-     "frac_caminable_rect": 0.512
-    },
-    {
-     "zona": "Patrulla de Esqueleto de la Guardia Elite (zona nueva)",
-     "x": 180,
-     "y": 174,
-     "radio_tiles": 26,
-     "monstruo_openmu": "EliteSkeleton",
-     "cantidad": 10,
-     "cantidad_antes": 0,
-     "nivel_sugerido": 325,
-     "nueva": true,
-     "boss": false,
-     "dist_zona_mas_cercana": 53.3,
-     "dist_npc_portal_llegada": 75.5,
-     "frac_caminable_rect": 0.821,
-     "nombre_dripus": "Esqueleto de la Guardia Elite",
-     "arquetipo": "caballero_esqueleto (variante elite)",
-     "rol": "elite",
-     "lore": "La guardia personal de los reyes sin nombre.",
      "rect_spawn": [
       164,
       158,
       196,
       190
      ],
+     "densidad_por_100_tiles": 1.01
+    },
+    {
+     "zona": "Cripta este",
+     "x": 228,
+     "y": 131,
+     "radio_tiles": 25,
+     "monstruo_openmu": "CursedWizard",
+     "cantidad": 18,
+     "nivel_sugerido": 305,
+     "cantidad_antes": 14,
+     "nueva": false,
+     "boss": false,
+     "rect_spawn": [
+      212,
+      119,
+      244,
+      143
+     ],
+     "correccion_avisos": true,
+     "nombre_dripus": "Mago Maldito de la Cripta Este",
+     "arquetipo": "sacerdote (variante oscura)",
+     "rol": "comun",
+     "lore": "Estudio la muerte hasta que la muerte lo aprobo.",
+     "densidad_por_100_tiles": 2.18,
+     "frac_caminable_rect": 0.89
+    },
+    {
+     "zona": "Salas de élite",
+     "x": 133,
+     "y": 126,
+     "radio_tiles": 30,
+     "monstruo_openmu": "EliteSkeleton",
+     "cantidad": 20,
+     "nivel_sugerido": 325,
+     "cantidad_antes": 16,
+     "nueva": false,
+     "boss": false,
+     "rect_spawn": [
+      117,
+      112,
+      149,
+      140
+     ],
+     "correccion_avisos": true,
+     "nombre_dripus": "Esqueleto de la Guardia Elite",
+     "arquetipo": "caballero_esqueleto (variante elite)",
+     "rol": "elite",
+     "lore": "La guardia personal de los reyes sin nombre.",
+     "densidad_por_100_tiles": 2.09,
+     "frac_caminable_rect": 0.87
+    },
+    {
+     "zona": "Patrulla de Esqueleto de la Guardia Elite (zona nueva)",
+     "x": 220,
+     "y": 40,
+     "radio_tiles": 26,
+     "monstruo_openmu": "EliteSkeleton",
+     "cantidad": 10,
+     "cantidad_antes": 0,
+     "nivel_sugerido": 325,
+     "nueva": true,
+     "boss": false,
+     "dist_zona_mas_cercana": 64.7,
+     "dist_npc_portal_llegada": 213.6,
+     "frac_caminable_rect": 0.803,
+     "nombre_dripus": "Esqueleto de la Guardia Elite",
+     "arquetipo": "caballero_esqueleto (variante elite)",
+     "rol": "elite",
+     "lore": "La guardia personal de los reyes sin nombre.",
+     "rect_spawn": [
+      204,
+      24,
+      236,
+      56
+     ],
      "densidad_por_100_tiles": 0.92
     },
     {
      "zona": "Cámara de los Death Knight",
-     "x": 80,
-     "y": 80,
+     "x": 73,
+     "y": 81,
      "radio_tiles": 25,
      "monstruo_openmu": "DeathKnight",
-     "cantidad": 14,
+     "cantidad": 15,
      "nivel_sugerido": 348,
      "cantidad_antes": 12,
      "nueva": false,
      "boss": false,
+     "rect_spawn": [
+      59,
+      69,
+      87,
+      93
+     ],
+     "correccion_avisos": true,
      "nombre_dripus": "Caballero de la Muerte de la Cámara Sellada",
      "arquetipo": "caballero_esqueleto (variante mayor)",
      "rol": "elite",
      "lore": "Juramento roto, camara sellada, espada despierta.",
-     "rect_spawn": [
-      64,
-      64,
-      96,
-      96
-     ],
-     "densidad_por_100_tiles": 1.29,
-     "frac_caminable_rect": 0.595
+     "densidad_por_100_tiles": 2.07,
+     "frac_caminable_rect": 0.96
     },
     {
      "zona": "Antesala del boss",
      "x": 170,
-     "y": 70,
+     "y": 81,
      "radio_tiles": 23,
      "monstruo_openmu": "Shadow",
-     "cantidad": 14,
+     "cantidad": 15,
      "nivel_sugerido": 368,
      "cantidad_antes": 12,
      "nueva": false,
      "boss": false,
+     "rect_spawn": [
+      156,
+      69,
+      184,
+      93
+     ],
+     "correccion_avisos": true,
      "nombre_dripus": "Sombra de la Antesala",
      "arquetipo": "vampiro (variante sombra)",
      "rol": "elite",
      "lore": "La antesala del pozo se oscurece cuando ella respira.",
-     "rect_spawn": [
-      156,
-      56,
-      184,
-      84
-     ],
-     "densidad_por_100_tiles": 1.66,
-     "frac_caminable_rect": 0.552
+     "densidad_por_100_tiles": 2.07,
+     "frac_caminable_rect": 1.0
     },
     {
      "zona": "Boss final: Kundun",
@@ -2383,18 +2401,18 @@
     {
      "npc": "Herrero de la entrada",
      "nombre_dripus": "Yunque el Herrero",
-     "x": 130,
-     "y": 250,
+     "x": 131,
+     "y": 245,
      "nuevo": true,
-     "dist_zona_mas_cercana": 25.1
+     "dist_zona_mas_cercana": 36.4
     },
     {
      "npc": "Guardia de la entrada",
      "nombre_dripus": "Portero del Pozo",
-     "x": 126,
-     "y": 245,
+     "x": 135,
+     "y": 250,
      "nuevo": true,
-     "dist_zona_mas_cercana": 20.1
+     "dist_zona_mas_cercana": 42.4
     }
    ],
    "portales": [

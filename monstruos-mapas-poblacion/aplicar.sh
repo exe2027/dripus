@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Aplica la poblacion v2 a la BD local de OpenMU. NO correr sin decision
+# Aplica la poblacion v3 (avisos corregidos) + safezone Sumergida a la BD local de OpenMU. NO correr sin decision
 # explicita: exige CONFIRMAR_APLICAR=SI y hace respaldo pg_dump antes.
 # Conexion por variables libpq estandar (PGHOST/PGPORT/PGUSER/PGDATABASE);
 # revisar que apuntan a la BD local correcta antes de confirmar.
@@ -19,10 +19,13 @@ export PGUSER="${PGUSER:-postgres}"
 echo "Destino: $PGUSER@$PGHOST:$PGPORT/$PGDATABASE"
 
 respaldo="respaldo-monsterspawnarea-$(date +%Y%m%d-%H%M%S).sql"
-pg_dump -t 'config."MonsterSpawnArea"' > "$respaldo"
+pg_dump -t 'config."MonsterSpawnArea"' -t 'config."MonsterDefinition"' \
+        -t 'config."MonsterAttribute"' -t 'config."GameMapDefinition"' > "$respaldo"
 echo "Respaldo previo: $respaldo ($(wc -c < "$respaldo") bytes)"
 
 psql -v ON_ERROR_STOP=1 -f aplicar-poblacion.sql
+psql -v ON_ERROR_STOP=1 -f aplicar-safezone-sumergida.sql
 echo "Aplicado. Siguiente: reiniciar servidor OpenMU y validar en cliente"
 echo "serial por mapa (spawns, NPC nuevos, bosses, rendimiento, conectividad)."
 echo "Reversion: psql -v ON_ERROR_STOP=1 -f revertir-poblacion.sql"
+echo "           psql -v ON_ERROR_STOP=1 -f revertir-safezone-sumergida.sql"

@@ -1,0 +1,1773 @@
+[
+ {
+  "vista": "01-llegada",
+  "mapa_esperado": 0,
+  "mapa": 0,
+  "map_name": "Valle de las Quests — Capital",
+  "position": [
+   128,
+   130
+  ],
+  "safe_zone": true,
+  "alive": true,
+  "hp": 849,
+  "nearby_total": 4,
+  "nearby": [
+   {
+    "kind": "npc",
+    "monster": 251,
+    "name": "Hanzo el Herrero",
+    "position": [
+     118,
+     112
+    ],
+    "level": 0
+   },
+   {
+    "kind": "npc",
+    "monster": 226,
+    "name": "Adiestrador",
+    "position": [
+     112,
+     128
+    ],
+    "level": 0
+   },
+   {
+    "kind": "npc",
+    "monster": 247,
+    "name": "Guardia",
+    "position": [
+     133,
+     133
+    ],
+    "level": 0
+   },
+   {
+    "kind": "npc",
+    "monster": 253,
+    "name": "Amy la Chica de las Pócimas",
+    "position": [
+     138,
+     112
+    ],
+    "level": 0
+   }
+  ],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/01-llegada.png"
+ },
+ {
+  "vista": "01-entrada",
+  "mapa_esperado": 0,
+  "mapa": 0,
+  "map_name": "Valle de las Quests — Capital",
+  "position": [
+   128,
+   225
+  ],
+  "safe_zone": false,
+  "alive": true,
+  "hp": 849,
+  "nearby_total": 7,
+  "nearby": [
+   {
+    "kind": "monster",
+    "monster": 12,
+    "name": "Larva",
+    "position": [
+     114,
+     228
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 12,
+    "name": "Larva",
+    "position": [
+     126,
+     222
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 12,
+    "name": "Larva",
+    "position": [
+     133,
+     213
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 12,
+    "name": "Larva",
+    "position": [
+     129,
+     226
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 12,
+    "name": "Larva",
+    "position": [
+     129,
+     228
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 12,
+    "name": "Larva",
+    "position": [
+     137,
+     210
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 12,
+    "name": "Larva",
+    "position": [
+     143,
+     231
+    ],
+    "level": 0
+   }
+  ],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/01-entrada.png"
+ },
+ {
+  "vista": "01-boss",
+  "mapa_esperado": 0,
+  "mapa": 0,
+  "map_name": "Valle de las Quests — Capital",
+  "position": [
+   228,
+   225
+  ],
+  "safe_zone": false,
+  "alive": true,
+  "hp": 799,
+  "nearby_total": 1,
+  "nearby": [
+   {
+    "kind": "monster",
+    "monster": 18,
+    "name": "Gorgona",
+    "position": [
+     227,
+     226
+    ],
+    "level": 0
+   }
+  ],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/01-boss.png"
+ },
+ {
+  "vista": "02-llegada",
+  "mapa_esperado": 2,
+  "mapa": 2,
+  "map_name": "Cumbres Heladas",
+  "position": [
+   128,
+   228
+  ],
+  "safe_zone": true,
+  "alive": true,
+  "hp": 776,
+  "nearby_total": 3,
+  "nearby": [
+   {
+    "kind": "npc",
+    "monster": 251,
+    "name": "Hanzo el Herrero",
+    "position": [
+     120,
+     224
+    ],
+    "level": 0
+   },
+   {
+    "kind": "npc",
+    "monster": 235,
+    "name": "Sebina la Sacerdotisa",
+    "position": [
+     129,
+     231
+    ],
+    "level": 0
+   },
+   {
+    "kind": "npc",
+    "monster": 253,
+    "name": "Amy la Chica de las Pócimas",
+    "position": [
+     138,
+     224
+    ],
+    "level": 0
+   }
+  ],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/02-llegada.png"
+ },
+ {
+  "vista": "02-entrada",
+  "mapa_esperado": 2,
+  "mapa": 2,
+  "map_name": "Cumbres Heladas",
+  "position": [
+   128,
+   183
+  ],
+  "safe_zone": false,
+  "alive": true,
+  "hp": 731,
+  "nearby_total": 8,
+  "nearby": [
+   {
+    "kind": "monster",
+    "monster": 19,
+    "name": "Yeti",
+    "position": [
+     123,
+     175
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 19,
+    "name": "Yeti",
+    "position": [
+     124,
+     189
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 19,
+    "name": "Yeti",
+    "position": [
+     127,
+     186
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 19,
+    "name": "Yeti",
+    "position": [
+     123,
+     197
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 19,
+    "name": "Yeti",
+    "position": [
+     126,
+     197
+    ],
+    "level": 0
+   },
+   {
+    "kind": "npc",
+    "monster": 247,
+    "name": "Guardia",
+    "position": [
+     130,
+     178
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 19,
+    "name": "Yeti",
+    "position": [
+     132,
+     194
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 19,
+    "name": "Yeti",
+    "position": [
+     141,
+     178
+    ],
+    "level": 0
+   }
+  ],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/02-entrada.png"
+ },
+ {
+  "vista": "02-boss",
+  "mapa_esperado": 2,
+  "mapa": 2,
+  "map_name": "Cumbres Heladas",
+  "position": [
+   143,
+   28
+  ],
+  "safe_zone": false,
+  "alive": true,
+  "hp": 708,
+  "nearby_total": 1,
+  "nearby": [
+   {
+    "kind": "monster",
+    "monster": 25,
+    "name": "Reina de Hielo",
+    "position": [
+     147,
+     27
+    ],
+    "level": 3
+   }
+  ],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/02-boss.png"
+ },
+ {
+  "vista": "03-llegada",
+  "mapa_esperado": 7,
+  "mapa": 7,
+  "map_name": "Ciudad Sumergida",
+  "position": [
+   128,
+   238
+  ],
+  "safe_zone": true,
+  "alive": true,
+  "hp": 707,
+  "nearby_total": 0,
+  "nearby": [],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/03-llegada.png"
+ },
+ {
+  "vista": "03-entrada",
+  "mapa_esperado": 7,
+  "mapa": 7,
+  "map_name": "Ciudad Sumergida",
+  "position": [
+   173,
+   226
+  ],
+  "safe_zone": false,
+  "alive": true,
+  "hp": 706,
+  "nearby_total": 5,
+  "nearby": [
+   {
+    "kind": "monster",
+    "monster": 46,
+    "name": "Vepar",
+    "position": [
+     161,
+     215
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 46,
+    "name": "Vepar",
+    "position": [
+     162,
+     233
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 46,
+    "name": "Vepar",
+    "position": [
+     174,
+     212
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 46,
+    "name": "Vepar",
+    "position": [
+     175,
+     227
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 46,
+    "name": "Vepar",
+    "position": [
+     177,
+     225
+    ],
+    "level": 0
+   }
+  ],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/03-entrada.png"
+ },
+ {
+  "vista": "03-boss",
+  "mapa_esperado": 7,
+  "mapa": 7,
+  "map_name": "Ciudad Sumergida",
+  "position": [
+   133,
+   118
+  ],
+  "safe_zone": false,
+  "alive": true,
+  "hp": 704,
+  "nearby_total": 3,
+  "nearby": [
+   {
+    "kind": "monster",
+    "monster": 48,
+    "name": "Rey Lagarto",
+    "position": [
+     132,
+     125
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 49,
+    "name": "Hidra",
+    "position": [
+     129,
+     120
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 45,
+    "name": "Bahamut",
+    "position": [
+     144,
+     124
+    ],
+    "level": 0
+   }
+  ],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/03-boss.png"
+ },
+ {
+  "vista": "04-llegada",
+  "mapa_esperado": 33,
+  "mapa": 33,
+  "map_name": "Selva Oscura",
+  "position": [
+   48,
+   128
+  ],
+  "safe_zone": true,
+  "alive": true,
+  "hp": 702,
+  "nearby_total": 4,
+  "nearby": [
+   {
+    "kind": "npc",
+    "monster": 247,
+    "name": "Guardia",
+    "position": [
+     44,
+     125
+    ],
+    "level": 0
+   },
+   {
+    "kind": "npc",
+    "monster": 235,
+    "name": "Sebina la Sacerdotisa",
+    "position": [
+     40,
+     136
+    ],
+    "level": 0
+   },
+   {
+    "kind": "npc",
+    "monster": 253,
+    "name": "Amy la Chica de las Pócimas",
+    "position": [
+     48,
+     120
+    ],
+    "level": 0
+   },
+   {
+    "kind": "npc",
+    "monster": 251,
+    "name": "Hanzo el Herrero",
+    "position": [
+     56,
+     136
+    ],
+    "level": 0
+   }
+  ],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/04-llegada.png"
+ },
+ {
+  "vista": "04-entrada",
+  "mapa_esperado": 33,
+  "mapa": 33,
+  "map_name": "Selva Oscura",
+  "position": [
+   88,
+   162
+  ],
+  "safe_zone": false,
+  "alive": true,
+  "hp": 702,
+  "nearby_total": 7,
+  "nearby": [
+   {
+    "kind": "monster",
+    "monster": 30,
+    "name": "Monstruo del Bosque",
+    "position": [
+     85,
+     146
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 30,
+    "name": "Monstruo del Bosque",
+    "position": [
+     85,
+     162
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 30,
+    "name": "Monstruo del Bosque",
+    "position": [
+     84,
+     161
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 30,
+    "name": "Monstruo del Bosque",
+    "position": [
+     94,
+     156
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 30,
+    "name": "Monstruo del Bosque",
+    "position": [
+     89,
+     161
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 30,
+    "name": "Monstruo del Bosque",
+    "position": [
+     89,
+     166
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 30,
+    "name": "Monstruo del Bosque",
+    "position": [
+     99,
+     169
+    ],
+    "level": 0
+   }
+  ],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/04-entrada.png"
+ },
+ {
+  "vista": "04-boss",
+  "mapa_esperado": 33,
+  "mapa": 33,
+  "map_name": "Selva Oscura",
+  "position": [
+   208,
+   55
+  ],
+  "safe_zone": false,
+  "alive": true,
+  "hp": 702,
+  "nearby_total": 1,
+  "nearby": [
+   {
+    "kind": "monster",
+    "monster": 295,
+    "name": "Guardián de la Selva",
+    "position": [
+     213,
+     52
+    ],
+    "level": 0
+   }
+  ],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/04-boss.png"
+ },
+ {
+  "vista": "05-llegada",
+  "mapa_esperado": 8,
+  "mapa": 8,
+  "map_name": "Desierto de Ceniza",
+  "position": [
+   60,
+   215
+  ],
+  "safe_zone": true,
+  "alive": true,
+  "hp": 702,
+  "nearby_total": 4,
+  "nearby": [
+   {
+    "kind": "npc",
+    "monster": 247,
+    "name": "Guardia",
+    "position": [
+     50,
+     221
+    ],
+    "level": 0
+   },
+   {
+    "kind": "npc",
+    "monster": 253,
+    "name": "Amy la Chica de las Pócimas",
+    "position": [
+     60,
+     208
+    ],
+    "level": 0
+   },
+   {
+    "kind": "npc",
+    "monster": 235,
+    "name": "Sebina la Sacerdotisa",
+    "position": [
+     57,
+     218
+    ],
+    "level": 0
+   },
+   {
+    "kind": "npc",
+    "monster": 251,
+    "name": "Hanzo el Herrero",
+    "position": [
+     68,
+     222
+    ],
+    "level": 0
+   }
+  ],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/05-llegada.png"
+ },
+ {
+  "vista": "05-entrada",
+  "mapa_esperado": 8,
+  "mapa": 8,
+  "map_name": "Desierto de Ceniza",
+  "position": [
+   104,
+   198
+  ],
+  "safe_zone": false,
+  "alive": true,
+  "hp": 702,
+  "nearby_total": 12,
+  "nearby": [
+   {
+    "kind": "monster",
+    "monster": 27,
+    "name": "Escorpión Cadena",
+    "position": [
+     90,
+     192
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 27,
+    "name": "Escorpión Cadena",
+    "position": [
+     92,
+     213
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 27,
+    "name": "Escorpión Cadena",
+    "position": [
+     100,
+     186
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 27,
+    "name": "Escorpión Cadena",
+    "position": [
+     102,
+     195
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 27,
+    "name": "Escorpión Cadena",
+    "position": [
+     101,
+     204
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 27,
+    "name": "Escorpión Cadena",
+    "position": [
+     105,
+     199
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 27,
+    "name": "Escorpión Cadena",
+    "position": [
+     105,
+     199
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 27,
+    "name": "Escorpión Cadena",
+    "position": [
+     104,
+     199
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 27,
+    "name": "Escorpión Cadena",
+    "position": [
+     105,
+     197
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 27,
+    "name": "Escorpión Cadena",
+    "position": [
+     105,
+     199
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 27,
+    "name": "Escorpión Cadena",
+    "position": [
+     104,
+     194
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 27,
+    "name": "Escorpión Cadena",
+    "position": [
+     105,
+     198
+    ],
+    "level": 0
+   }
+  ],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/05-entrada.png"
+ },
+ {
+  "vista": "05-boss",
+  "mapa_esperado": 8,
+  "mapa": 8,
+  "map_name": "Desierto de Ceniza",
+  "position": [
+   121,
+   42
+  ],
+  "safe_zone": false,
+  "alive": true,
+  "hp": 700,
+  "nearby_total": 1,
+  "nearby": [
+   {
+    "kind": "monster",
+    "monster": 38,
+    "name": "Balrog",
+    "position": [
+     122,
+     40
+    ],
+    "level": 0
+   }
+  ],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/05-boss.png"
+ },
+ {
+  "vista": "06-llegada",
+  "mapa_esperado": 10,
+  "mapa": 10,
+  "map_name": "Islas del Cielo",
+  "position": [
+   128,
+   218
+  ],
+  "safe_zone": true,
+  "alive": true,
+  "hp": 700,
+  "nearby_total": 4,
+  "nearby": [
+   {
+    "kind": "npc",
+    "monster": 235,
+    "name": "Sebina la Sacerdotisa",
+    "position": [
+     118,
+     210
+    ],
+    "level": 0
+   },
+   {
+    "kind": "npc",
+    "monster": 251,
+    "name": "Hanzo el Herrero",
+    "position": [
+     136,
+     219
+    ],
+    "level": 0
+   },
+   {
+    "kind": "npc",
+    "monster": 247,
+    "name": "Guardia",
+    "position": [
+     142,
+     218
+    ],
+    "level": 0
+   },
+   {
+    "kind": "npc",
+    "monster": 253,
+    "name": "Amy la Chica de las Pócimas",
+    "position": [
+     140,
+     224
+    ],
+    "level": 0
+   }
+  ],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/06-llegada.png"
+ },
+ {
+  "vista": "06-entrada",
+  "mapa_esperado": 10,
+  "mapa": 10,
+  "map_name": "Islas del Cielo",
+  "position": [
+   106,
+   246
+  ],
+  "safe_zone": false,
+  "alive": true,
+  "hp": 696,
+  "nearby_total": 10,
+  "nearby": [
+   {
+    "kind": "monster",
+    "monster": 69,
+    "name": "Alquamos",
+    "position": [
+     92,
+     241
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 69,
+    "name": "Alquamos",
+    "position": [
+     93,
+     248
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 69,
+    "name": "Alquamos",
+    "position": [
+     90,
+     245
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 69,
+    "name": "Alquamos",
+    "position": [
+     103,
+     233
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 69,
+    "name": "Alquamos",
+    "position": [
+     103,
+     240
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 69,
+    "name": "Alquamos",
+    "position": [
+     103,
+     248
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 69,
+    "name": "Alquamos",
+    "position": [
+     105,
+     248
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 69,
+    "name": "Alquamos",
+    "position": [
+     114,
+     245
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 69,
+    "name": "Alquamos",
+    "position": [
+     118,
+     251
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 69,
+    "name": "Alquamos",
+    "position": [
+     112,
+     252
+    ],
+    "level": 0
+   }
+  ],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/06-entrada.png"
+ },
+ {
+  "vista": "06-boss",
+  "mapa_esperado": 10,
+  "mapa": 10,
+  "map_name": "Islas del Cielo",
+  "position": [
+   121,
+   30
+  ],
+  "safe_zone": false,
+  "alive": true,
+  "hp": 517,
+  "nearby_total": 1,
+  "nearby": [
+   {
+    "kind": "monster",
+    "monster": 77,
+    "name": "Fénix de la Oscuridad",
+    "position": [
+     126,
+     31
+    ],
+    "level": 0
+   }
+  ],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/06-boss.png"
+ },
+ {
+  "vista": "07-llegada",
+  "mapa_esperado": 38,
+  "mapa": 38,
+  "map_name": "Volcán Infernal",
+  "position": [
+   215,
+   235
+  ],
+  "safe_zone": true,
+  "alive": true,
+  "hp": 517,
+  "nearby_total": 3,
+  "nearby": [
+   {
+    "kind": "npc",
+    "monster": 247,
+    "name": "Guardia",
+    "position": [
+     215,
+     220
+    ],
+    "level": 0
+   },
+   {
+    "kind": "npc",
+    "monster": 251,
+    "name": "Hanzo el Herrero",
+    "position": [
+     208,
+     230
+    ],
+    "level": 0
+   },
+   {
+    "kind": "npc",
+    "monster": 253,
+    "name": "Amy la Chica de las Pócimas",
+    "position": [
+     224,
+     240
+    ],
+    "level": 0
+   }
+  ],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/07-llegada.png"
+ },
+ {
+  "vista": "07-entrada",
+  "mapa_esperado": 38,
+  "mapa": 38,
+  "map_name": "Volcán Infernal",
+  "position": [
+   150,
+   215
+  ],
+  "safe_zone": false,
+  "alive": true,
+  "hp": 499,
+  "nearby_total": 10,
+  "nearby": [
+   {
+    "kind": "monster",
+    "monster": 291,
+    "name": "Gólem de Fuego",
+    "position": [
+     138,
+     212
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 291,
+    "name": "Gólem de Fuego",
+    "position": [
+     138,
+     215
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 291,
+    "name": "Gólem de Fuego",
+    "position": [
+     138,
+     218
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 291,
+    "name": "Gólem de Fuego",
+    "position": [
+     151,
+     214
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 291,
+    "name": "Gólem de Fuego",
+    "position": [
+     150,
+     215
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 291,
+    "name": "Gólem de Fuego",
+    "position": [
+     151,
+     215
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 291,
+    "name": "Gólem de Fuego",
+    "position": [
+     150,
+     216
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 291,
+    "name": "Gólem de Fuego",
+    "position": [
+     154,
+     221
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 291,
+    "name": "Gólem de Fuego",
+    "position": [
+     157,
+     226
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 291,
+    "name": "Gólem de Fuego",
+    "position": [
+     159,
+     216
+    ],
+    "level": 0
+   }
+  ],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/07-entrada.png"
+ },
+ {
+  "vista": "07-boss",
+  "mapa_esperado": 38,
+  "mapa": 38,
+  "map_name": "Volcán Infernal",
+  "position": [
+   198,
+   185
+  ],
+  "safe_zone": false,
+  "alive": false,
+  "hp": 0,
+  "nearby_total": 6,
+  "nearby": [
+   {
+    "kind": "monster",
+    "monster": 317,
+    "name": "Soram",
+    "position": [
+     190,
+     178
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 317,
+    "name": "Soram",
+    "position": [
+     191,
+     192
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 317,
+    "name": "Soram",
+    "position": [
+     197,
+     190
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 317,
+    "name": "Soram",
+    "position": [
+     203,
+     189
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 349,
+    "name": "General de Ceniza",
+    "position": [
+     203,
+     186
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 317,
+    "name": "Soram",
+    "position": [
+     210,
+     193
+    ],
+    "level": 0
+   }
+  ],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/07-boss.png"
+ },
+ {
+  "vista": "08-llegada",
+  "mapa_esperado": 1,
+  "mapa": 0,
+  "map_name": "Valle de las Quests — Capital",
+  "position": [
+   126,
+   128
+  ],
+  "safe_zone": true,
+  "alive": true,
+  "hp": 1110,
+  "nearby_total": 4,
+  "nearby": [
+   {
+    "kind": "npc",
+    "monster": 251,
+    "name": "Hanzo el Herrero",
+    "position": [
+     118,
+     112
+    ],
+    "level": 0
+   },
+   {
+    "kind": "npc",
+    "monster": 226,
+    "name": "Adiestrador",
+    "position": [
+     112,
+     128
+    ],
+    "level": 0
+   },
+   {
+    "kind": "npc",
+    "monster": 247,
+    "name": "Guardia",
+    "position": [
+     133,
+     133
+    ],
+    "level": 0
+   },
+   {
+    "kind": "npc",
+    "monster": 253,
+    "name": "Amy la Chica de las Pócimas",
+    "position": [
+     138,
+     112
+    ],
+    "level": 0
+   }
+  ],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/08-llegada.png"
+ },
+ {
+  "vista": "08-entrada",
+  "mapa_esperado": 1,
+  "mapa": 1,
+  "map_name": "Mazmorra del Inframundo",
+  "position": [
+   121,
+   210
+  ],
+  "safe_zone": false,
+  "alive": true,
+  "hp": 1110,
+  "nearby_total": 12,
+  "nearby": [
+   {
+    "kind": "monster",
+    "monster": 14,
+    "name": "Esqueleto",
+    "position": [
+     111,
+     206
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 14,
+    "name": "Esqueleto",
+    "position": [
+     107,
+     211
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 14,
+    "name": "Esqueleto",
+    "position": [
+     106,
+     212
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 14,
+    "name": "Esqueleto",
+    "position": [
+     107,
+     208
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 14,
+    "name": "Esqueleto",
+    "position": [
+     109,
+     220
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 14,
+    "name": "Esqueleto",
+    "position": [
+     111,
+     203
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 14,
+    "name": "Esqueleto",
+    "position": [
+     124,
+     202
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 14,
+    "name": "Esqueleto",
+    "position": [
+     120,
+     211
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 14,
+    "name": "Esqueleto",
+    "position": [
+     122,
+     209
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 14,
+    "name": "Esqueleto",
+    "position": [
+     131,
+     205
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 14,
+    "name": "Esqueleto",
+    "position": [
+     127,
+     205
+    ],
+    "level": 0
+   },
+   {
+    "kind": "monster",
+    "monster": 14,
+    "name": "Esqueleto",
+    "position": [
+     128,
+     217
+    ],
+    "level": 0
+   }
+  ],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/08-entrada.png"
+ },
+ {
+  "vista": "08-boss",
+  "mapa_esperado": 1,
+  "mapa": 1,
+  "map_name": "Mazmorra del Inframundo",
+  "position": [
+   121,
+   30
+  ],
+  "safe_zone": false,
+  "alive": true,
+  "hp": 985,
+  "nearby_total": 1,
+  "nearby": [
+   {
+    "kind": "monster",
+    "monster": 275,
+    "name": "Señor del Inframundo",
+    "position": [
+     129,
+     29
+    ],
+    "level": 0
+   }
+  ],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/08-boss.png"
+ },
+ {
+  "vista": "03-npc-safezone",
+  "mapa_esperado": 7,
+  "mapa": 7,
+  "map_name": "Ciudad Sumergida",
+  "position": [
+   128,
+   205
+  ],
+  "safe_zone": true,
+  "alive": true,
+  "hp": 985,
+  "nearby_total": 3,
+  "nearby": [
+   {
+    "kind": "npc",
+    "monster": 251,
+    "name": "Hanzo el Herrero",
+    "position": [
+     117,
+     206
+    ],
+    "level": 0
+   },
+   {
+    "kind": "npc",
+    "monster": 247,
+    "name": "Guardia",
+    "position": [
+     123,
+     205
+    ],
+    "level": 0
+   },
+   {
+    "kind": "npc",
+    "monster": 253,
+    "name": "Amy la Chica de las Pócimas",
+    "position": [
+     128,
+     210
+    ],
+    "level": 0
+   }
+  ],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/03-npc-safezone.png"
+ },
+ {
+  "vista": "08-llegada",
+  "mapa_esperado": 1,
+  "mapa": 1,
+  "map_name": "Mazmorra del Inframundo",
+  "position": [
+   128,
+   238
+  ],
+  "safe_zone": true,
+  "alive": true,
+  "hp": 985,
+  "nearby_total": 4,
+  "nearby": [
+   {
+    "kind": "npc",
+    "monster": 235,
+    "name": "Sebina la Sacerdotisa",
+    "position": [
+     118,
+     238
+    ],
+    "level": 0
+   },
+   {
+    "kind": "npc",
+    "monster": 251,
+    "name": "Hanzo el Herrero",
+    "position": [
+     131,
+     245
+    ],
+    "level": 0
+   },
+   {
+    "kind": "npc",
+    "monster": 247,
+    "name": "Guardia",
+    "position": [
+     135,
+     250
+    ],
+    "level": 0
+   },
+   {
+    "kind": "npc",
+    "monster": 237,
+    "name": "Charon",
+    "position": [
+     140,
+     238
+    ],
+    "level": 0
+   }
+  ],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/08-llegada.png"
+ },
+ {
+  "vista": "02-boss",
+  "mapa_esperado": 2,
+  "mapa": 2,
+  "map_name": "Cumbres Heladas",
+  "position": [
+   143,
+   38
+  ],
+  "safe_zone": false,
+  "alive": true,
+  "hp": 985,
+  "nearby_total": 1,
+  "nearby": [
+   {
+    "kind": "monster",
+    "monster": 25,
+    "name": "Reina de Hielo",
+    "position": [
+     144,
+     28
+    ],
+    "level": 3
+   }
+  ],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/02-boss.png"
+ },
+ {
+  "vista": "01-capital-antes-m",
+  "mapa_esperado": 0,
+  "mapa": 0,
+  "map_name": "Valle de las Quests — Capital",
+  "position": [
+   128,
+   126
+  ],
+  "safe_zone": true,
+  "alive": true,
+  "hp": 985,
+  "nearby_total": 4,
+  "nearby": [
+   {
+    "kind": "npc",
+    "monster": 251,
+    "name": "Hanzo el Herrero",
+    "position": [
+     118,
+     112
+    ],
+    "level": 0
+   },
+   {
+    "kind": "npc",
+    "monster": 226,
+    "name": "Adiestrador",
+    "position": [
+     112,
+     128
+    ],
+    "level": 0
+   },
+   {
+    "kind": "npc",
+    "monster": 247,
+    "name": "Guardia",
+    "position": [
+     131,
+     131
+    ],
+    "level": 0
+   },
+   {
+    "kind": "npc",
+    "monster": 253,
+    "name": "Amy la Chica de las Pócimas",
+    "position": [
+     138,
+     112
+    ],
+    "level": 0
+   }
+  ],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/01-capital-antes-m.png"
+ },
+ {
+  "vista": "01-capital-portal-norte",
+  "mapa_esperado": 0,
+  "mapa": 0,
+  "map_name": "Valle de las Quests — Capital",
+  "position": [
+   128,
+   16
+  ],
+  "safe_zone": false,
+  "alive": true,
+  "hp": 985,
+  "nearby_total": 0,
+  "nearby": [],
+  "teleport_ok": true,
+  "captura": "/home/hatch/workspace/openmu-test/monstruos-mapas-poblacion/capturas-frente3/01-capital-portal-norte.png"
+ },
+ {
+  "vista": "portal-capital-cumbres",
+  "move": false,
+  "mapa": 2,
+  "map_name": "Cumbres Heladas",
+  "position": [
+   128,
+   187
+  ],
+  "safe_zone": false
+ }
+]

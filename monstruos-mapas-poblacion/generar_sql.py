@@ -26,6 +26,10 @@ MONSTER = {  # slot -> Designation plantilla (copiado de integrar_servidor.py)
     "BurningLavaGiant": "Burning Lava Giant", "HellHound": "Hell Hound",
     "SkeletonArcher": "Skeleton Archer", "CursedWizard": "Cursed Wizard",
     "EliteSkeleton": "Elite Skeleton", "DeathKnight": "Death Knight",
+    # Kundun no existe como MonsterDefinition en la plantilla OpenMU
+    # (el spawn del boss final nunca se creo): la definicion del boss es
+    # Illusion of Kundun 7 (nv 140, HP 140000), la mas fuerte de la serie.
+    "Kundun": "Illusion of Kundun 7",
 }
 
 
@@ -61,17 +65,60 @@ ids = ",".join(str(m["numero_servidor"]) for m in mapas.values())
 zonas = sum(len(m["zonas_spawn"]) for m in mapas.values())
 npc = sum(len(m["npc"]) for m in mapas.values())
 spawns = sum(z["cantidad"] for m in mapas.values() for z in m["zonas_spawn"])
-designations = sorted({MONSTER.get(z["monstruo_openmu"], z["monstruo_openmu"])
+designations = sorted({z.get("definicion_clon") or
+                       MONSTER.get(z["monstruo_openmu"], z["monstruo_openmu"])
                        for m in mapas.values() for z in m["zonas_spawn"]})
 npc_numbers = sorted({npc_number(n["npc"]) for m in mapas.values() for n in m["npc"]})
 
-L = [f"""-- Dripus poblacion v2: {zonas} zonas, {spawns} spawns, {npc} NPC en los 8 mapas.
+L = [f"""-- Dripus poblacion v3 (avisos corregidos): {zonas} zonas, {spawns} spawns, {npc} NPC en los 8 mapas.
 -- NO aplicado automaticamente: correr via aplicar.sh (respaldo pg_dump previo)
 -- o a mano con psql -v ON_ERROR_STOP=1. Todo va en una transaccion.
 BEGIN;
 -- 1) Respaldo previo de la tabla completa (una vez; si ya existe, se respeta)
 CREATE TABLE IF NOT EXISTS config."MonsterSpawnArea_backup_poblacion_20261218"
     AS TABLE config."MonsterSpawnArea";
+
+-- 1b) Clon escalado Skeleton Warrior Veterano (Mazmorra nv 255 vs Capital
+-- nv 22, misma MonsterDefinition era el aviso): mismo Number/modelo que
+-- Skeleton Warrior, Designation propia y stats de entrada endgame
+-- (nv 75, HP 9000, dano 240-255, defensa 170; referencia Balrog nv66).
+-- Idempotente: si el clon ya existe, solo reaplica los stats.
+INSERT INTO config."MonsterDefinition"
+    ("Id","AttackSkillId","MerchantStoreId","GameConfigurationId","Number","Designation",
+     "MoveRange","AttackRange","ViewRange","MoveDelay","AttackDelay","RespawnDelay",
+     "Attribute","NumberOfMaximumItemDrops","NpcWindow","ObjectKind",
+     "IntelligenceTypeName","IntroducedIn","IsActive")
+SELECT gen_random_uuid(), "AttackSkillId","MerchantStoreId","GameConfigurationId","Number",
+       'Skeleton Warrior Veterano',
+       "MoveRange","AttackRange","ViewRange","MoveDelay","AttackDelay","RespawnDelay",
+       "Attribute","NumberOfMaximumItemDrops","NpcWindow","ObjectKind",
+       "IntelligenceTypeName","IntroducedIn","IsActive"
+FROM config."MonsterDefinition"
+WHERE split_part("Designation",'|',1)='Skeleton Warrior'
+  AND NOT EXISTS (SELECT 1 FROM config."MonsterDefinition"
+                  WHERE split_part("Designation",'|',1)='Skeleton Warrior Veterano');
+INSERT INTO config."MonsterAttribute" ("Id","AttributeDefinitionId","MonsterDefinitionId","Value")
+SELECT gen_random_uuid(), ma."AttributeDefinitionId", clon."Id", ma."Value"
+FROM config."MonsterAttribute" ma
+JOIN config."MonsterDefinition" orig ON orig."Id"=ma."MonsterDefinitionId"
+  AND split_part(orig."Designation",'|',1)='Skeleton Warrior'
+JOIN config."MonsterDefinition" clon
+  ON split_part(clon."Designation",'|',1)='Skeleton Warrior Veterano'
+WHERE NOT EXISTS (SELECT 1 FROM config."MonsterAttribute" x
+                  WHERE x."MonsterDefinitionId"=clon."Id"
+                    AND x."AttributeDefinitionId"=ma."AttributeDefinitionId");
+UPDATE config."MonsterAttribute" ma SET "Value"=v.valor
+FROM config."MonsterDefinition" clon
+JOIN config."AttributeDefinition" a ON true
+JOIN (VALUES ('Level',75),('Maximum Health',9000),
+             ('Minimum Physical Base Damage',240),
+             ('Maximum Physical Base Damage',255),
+             ('Base Defense',170),('Attack Rate (PvM)',340),
+             ('Defense Rate (PvM)',110)) AS v(nombre,valor)
+  ON v.nombre=a."Designation"
+WHERE ma."MonsterDefinitionId"=clon."Id"
+  AND split_part(clon."Designation",'|',1)='Skeleton Warrior Veterano'
+  AND ma."AttributeDefinitionId"=a."Id";
 -- 2) Verificaciones previas: aborta sin tocar nada si algo no resuelve
 DO $$
 BEGIN
@@ -97,7 +144,7 @@ for slug, m in mapas.items():
     num = m["numero_servidor"]
     L.append(f"-- {m['nombre']} (mapa {num}, nv {m['nivel_min']}-{m['nivel_max']})")
     for z in m["zonas_spawn"]:
-        desig = MONSTER.get(z["monstruo_openmu"], z["monstruo_openmu"])
+        desig = z.get("definicion_clon") or MONSTER.get(z["monstruo_openmu"], z["monstruo_openmu"])
         x1, y1, x2, y2 = z["rect_spawn"]
         L.append(
             f"INSERT INTO config.\"MonsterSpawnArea\" (\"Id\",\"MonsterDefinitionId\",\"GameMapId\","
@@ -136,7 +183,7 @@ COMMIT;
 -- Despues: reiniciar el servidor OpenMU y validar en cliente serial por mapa.""")
 open(os.path.join(ROOT, "aplicar-poblacion.sql"), "w", encoding="utf-8").write("\n".join(L) + "\n")
 
-R = f"""-- Reversion de la poblacion v2: restaura los spawns de los 8 mapas desde
+R = f"""-- Reversion de la poblacion v3: restaura los spawns de los 8 mapas desde
 -- config."MonsterSpawnArea_backup_poblacion_20261218" (creada por aplicar).
 BEGIN;
 CREATE TABLE IF NOT EXISTS config."MonsterSpawnArea_backup_antes_revertir_20261218"
@@ -156,6 +203,12 @@ SELECT b."Id", b."MonsterDefinitionId", b."GameMapId", b."X1", b."Y1", b."X2", b
 FROM config."MonsterSpawnArea_backup_poblacion_20261218" b
 JOIN config."GameMapDefinition" m ON m."Id" = b."GameMapId"
 WHERE m."Number" IN ({ids});
+-- Quitar el clon veterano (los spawns restaurados ya no lo referencian)
+DELETE FROM config."MonsterAttribute" ma USING config."MonsterDefinition" d
+WHERE ma."MonsterDefinitionId"=d."Id"
+  AND split_part(d."Designation",'|',1)='Skeleton Warrior Veterano';
+DELETE FROM config."MonsterDefinition"
+WHERE split_part("Designation",'|',1)='Skeleton Warrior Veterano';
 SELECT m."Number", m."Name", count(*) AS filas, sum(s."Quantity") AS cantidad
 FROM config."MonsterSpawnArea" s JOIN config."GameMapDefinition" m ON m."Id" = s."GameMapId"
 WHERE m."Number" IN ({ids}) GROUP BY m."Number", m."Name" ORDER BY m."Number";

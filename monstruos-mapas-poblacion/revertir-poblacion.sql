@@ -1,4 +1,4 @@
--- Reversion de la poblacion v2: restaura los spawns de los 8 mapas desde
+-- Reversion de la poblacion v3: restaura los spawns de los 8 mapas desde
 -- config."MonsterSpawnArea_backup_poblacion_20261218" (creada por aplicar).
 BEGIN;
 CREATE TABLE IF NOT EXISTS config."MonsterSpawnArea_backup_antes_revertir_20261218"
@@ -18,6 +18,12 @@ SELECT b."Id", b."MonsterDefinitionId", b."GameMapId", b."X1", b."Y1", b."X2", b
 FROM config."MonsterSpawnArea_backup_poblacion_20261218" b
 JOIN config."GameMapDefinition" m ON m."Id" = b."GameMapId"
 WHERE m."Number" IN (0,2,7,33,8,10,38,1);
+-- Quitar el clon veterano (los spawns restaurados ya no lo referencian)
+DELETE FROM config."MonsterAttribute" ma USING config."MonsterDefinition" d
+WHERE ma."MonsterDefinitionId"=d."Id"
+  AND split_part(d."Designation",'|',1)='Skeleton Warrior Veterano';
+DELETE FROM config."MonsterDefinition"
+WHERE split_part("Designation",'|',1)='Skeleton Warrior Veterano';
 SELECT m."Number", m."Name", count(*) AS filas, sum(s."Quantity") AS cantidad
 FROM config."MonsterSpawnArea" s JOIN config."GameMapDefinition" m ON m."Id" = s."GameMapId"
 WHERE m."Number" IN (0,2,7,33,8,10,38,1) GROUP BY m."Number", m."Name" ORDER BY m."Number";

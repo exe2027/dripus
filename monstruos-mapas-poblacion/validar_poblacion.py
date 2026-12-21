@@ -54,8 +54,11 @@ for m in mapas.values():
     for z in m["zonas_spawn"]:
         tipos.setdefault(z["monstruo_openmu"], []).append(z)
 check(len(tipos) == 55, f"55 tipos usados (hay {len(tipos)})")
-check(len({z['nombre_dripus'] for zs in tipos.values() for z in zs}) == 55,
-      "55 nombres Dripus unicos, uno por tipo")
+check(len({z['nombre_dripus'] for zs in tipos.values() for z in zs}) == 56,
+      "56 nombres Dripus unicos (55 tipos + variante clon veterana)")
+clones = [z for zs in tipos.values() for z in zs if z.get("definicion_clon")]
+check(len(clones) == 1 and clones[0]["definicion_clon"] == "Skeleton Warrior Veterano",
+      "clon escalado: solo la entrada de Mazmorra usa Skeleton Warrior Veterano")
 check(all(z["lore"] and z["arquetipo"] for zs in tipos.values() for z in zs),
       "cada tipo con lore y arquetipo hibrido")
 orig_tipos = {z["monstruo_openmu"] for d in original.values() for z in d["zonas_spawn"]}
@@ -98,8 +101,9 @@ check(max(m["nivel_max"] for m in mapas.values()) == 400,
 for tipo, zs in tipos.items():
     niveles = [z["nivel_sugerido"] for z in zs]
     if max(niveles) - min(niveles) > 100:
-        avisos.append(f"tipo {tipo} usado entre nv {min(niveles)} y {max(niveles)} con la misma "
-                      f"MonsterDefinition (stats identicos): clonar/escalar al aplicar")
+        con_clon = any(z.get("definicion_clon") for z in zs)
+        check(con_clon, f"tipo {tipo} entre nv {min(niveles)} y {max(niveles)} "
+                        f"con clon escalado (no comparte stats)")
 
 # geometria, densidad, alcanzabilidad y rendimiento estimado por mapa
 rng = random.Random(20261218)
@@ -124,10 +128,30 @@ for slug, m in mapas.items():
     dn_min = min(dist((z["x"], z["y"]), (n["x"], n["y"]))
                  for z in m["zonas_spawn"] for n in m["npc"])
     dl_min = min(dist((z["x"], z["y"]), tuple(m["llegada_segura"])) for z in m["zonas_spawn"])
-    if dn_min < 16:
-        avisos.append(f"{m['nombre']}: zona a {dn_min:.1f} tiles de un NPC (centro preexistente validado; revisar aggro en cliente)")
-    if dl_min < 16:
-        avisos.append(f"{m['nombre']}: zona a {dl_min:.1f} tiles de la llegada segura (preexistente; revisar aggro al llegar)")
+    check(dl_min >= 16, f"{m['nombre']}: centro de zona mas cercano a la llegada "
+                        f"a {dl_min:.1f} tiles (>=16, sin aggro al llegar)")
+    # borde del rectangulo a la llegada y tiles safezone dentro de rects
+    raw_att = open(os.path.join(MAPAS, "integracion",
+                   f"terrain_map{m['numero_servidor']}_server.att"), "rb").read()[3:]
+    def rect_dist(z, px, py):
+        x1, y1, x2, y2 = z["rect_spawn"]
+        return math.hypot(max(x1 - px, 0, px - x2), max(y1 - py, 0, py - y2))
+    rd_min = min(rect_dist(z, *m["llegada_segura"]) for z in m["zonas_spawn"])
+    check(rd_min >= 6, f"{m['nombre']}: borde de rect mas cercano a la llegada "
+                       f"a {rd_min:.1f} tiles (>=6)")
+    safe_en_rect = sum(1 for z in m["zonas_spawn"]
+                       for yy in range(z["rect_spawn"][1], z["rect_spawn"][3] + 1)
+                       for xx in range(z["rect_spawn"][0], z["rect_spawn"][2] + 1)
+                       if raw_att[yy * 256 + xx] == 1)
+    check(safe_en_rect == 0, f"{m['nombre']}: 0 tiles safezone dentro de rects de spawn "
+                             f"(hay {safe_en_rect})")
+    portal_en_rect = [p["portal"] for z in m["zonas_spawn"] for p in m["portales"]
+                      if z["rect_spawn"][0] - 2 <= p["x"] <= z["rect_spawn"][2] + 2
+                      and z["rect_spawn"][1] - 2 <= p["y"] <= z["rect_spawn"][3] + 2]
+    check(not portal_en_rect, f"{m['nombre']}: ningun portal dentro de rects de spawn"
+                              + (f" ({portal_en_rect})" if portal_en_rect else ""))
+    safe_total = raw_att.count(1)
+    check(safe_total > 0, f"{m['nombre']}: tiene safezone ({safe_total} tiles)")
     # simulacion determinista de monstruos visibles (radio 18 tiles)
     puntos = []
     for z in m["zonas_spawn"]:
@@ -151,10 +175,9 @@ for slug, m in mapas.items():
     frac_nuevas = min(z["frac_caminable_rect"] for z in m["zonas_spawn"] if z["nueva"])
     check(frac_nuevas >= 0.65,
           f"{m['nombre']}: zonas nuevas con rectangulo >= 0.65 caminable (min {frac_nuevas})")
-    bajas = [z["zona"] for z in m["zonas_spawn"] if not z["nueva"] and z["frac_caminable_rect"] < 0.6]
-    if bajas:
-        avisos.append(f"{m['nombre']}: {len(bajas)} zonas preexistentes con rectangulo <0.6 caminable "
-                      f"({'; '.join(bajas)}): verificar en cliente que el spawn cae en tiles validos")
+    bajas = [z["zona"] for z in m["zonas_spawn"] if z["frac_caminable_rect"] < 0.65]
+    check(not bajas, f"{m['nombre']}: todas las zonas con rectangulo >=0.65 caminable "
+                     f"(min {frac_min})" + (f" bajas: {bajas}" if bajas else ""))
     check(dz_min >= 34, f"{m['nombre']}: centros de zona no-boss separados >= 34 tiles (min {dz_min:.1f})")
     check(visible_max <= 50, f"{m['nombre']}: max estimado visible r=18: {visible_max} <= 50")
 
@@ -170,6 +193,8 @@ check(len(filas) == 55, f"catalogo-55-tipos.csv con 55 filas (hay {len(filas)})"
 sql = open(os.path.join(ROOT, "aplicar-poblacion.sql"), encoding="utf-8").read()
 check(sql.count('INSERT INTO config."MonsterSpawnArea"') == len(zonas) + len(npc),
       f"SQL: {len(zonas) + len(npc)} inserts (zonas+NPC)")
+check("Skeleton Warrior Veterano" in sql and "MonsterAttribute" in sql,
+      "SQL: crea clon veterano con atributos escalados")
 check(sql.index("MonsterSpawnArea_backup_poblacion_20261218") < sql.index("DELETE FROM"),
       "SQL: respaldo creado antes de cualquier DELETE")
 check(sql.startswith("--") and "BEGIN;" in sql and "COMMIT;" in sql, "SQL en una transaccion")
@@ -179,7 +204,7 @@ check("MonsterSpawnArea_backup_poblacion_20261218" in rev and "antes_revertir" i
 sh = open(os.path.join(ROOT, "aplicar.sh"), encoding="utf-8").read()
 check("CONFIRMAR_APLICAR" in sh and "pg_dump" in sh, "aplicar.sh exige confirmacion y respalda con pg_dump")
 
-out = ["# Validacion poblacion v2 (offline)\n",
+out = ["# Validacion poblacion v3 (offline, avisos corregidos)\n",
        f"Resultado: **{'TODO OK' if not fallos else str(len(fallos)) + ' FALLOS'}** · "
        f"8 mapas · 55 tipos · {len(zonas)} zonas · {spawns} spawns (antes {antes}) · "
        f"{len(npc)} NPC (antes {npc_antes}) · 8 bosses\n",
@@ -193,7 +218,7 @@ out.append(f"\nServidor: {spawns} monstruos + {len(npc)} NPC en total entre los 
            f"(+{round((spawns / antes - 1) * 100)}% vs hoy). Cliente: el maximo visible estimado "
            "queda muy por debajo de 50 entidades por pantalla en todos los mapas; el costo real "
            "(FPS/RAM con la zona mas densa en pantalla) se mide en la pasada serial.")
-out.append("\n## Avisos (no bloquean el plan; se revisan al aplicar / en cliente)\n")
+out.append("\n## Avisos\n")
 out += [f"- {a}" for a in avisos] or ["- ninguno"]
 out.append("\n## Chequeos\n")
 out += lineas

@@ -206,6 +206,67 @@ NPC_NOMBRES_POR_MAPA = {
     ("07-volcan-infernal", "Mercader"): "Ascua la Mercader",
 }
 
+# Correcciones de avisos (frente 3, 20-dic-2026), aplicadas sobre las zonas
+# de diseno antes de ubicar zonas nuevas/NPC. Clave: (slug, zona).
+# - Entradas pegadas a la llegada (Sumergida/Islas/Mazmorra): centro y
+#   rectangulo fuera de la safezone, centro >=26 tiles de la llegada y
+#   borde del rect >=6 tiles; sin tiles safezone dentro del rect.
+# - Rectangulos parciales (frac caminable <0.65: Ladera este, Pantano,
+#   crater y 6 salas de Mazmorra): rectangulo recentrado sobre el nucleo
+#   caminable real de la sala/ladera, frac >=0.84, densidad <=2.42.
+# Valores buscados sobre el .att servidor final (alcanzable desde llegada,
+# separacion entre centros >=34) y verificados por validar_poblacion.py.
+CORRECCIONES = {
+    # Rect de pradera pegado al portal sur (128,246): recortar borde sur.
+    ("01-valle-quests-capital", "Pradera sur (inicio)"):
+        {"x": 128, "y": 225, "rect_spawn": [109, 206, 147, 242]},
+    ("02-cumbres-heladas", "Ladera este"):
+        {"x": 168, "y": 167, "rect_spawn": [148, 147, 188, 187]},
+    ("03-ciudad-sumergida", "Arrecife sur"):
+        {"x": 173, "y": 226, "rect_spawn": [153, 206, 193, 246]},
+    ("04-selva-oscura", "Pantano sureste"):
+        {"x": 197, "y": 177, "rect_spawn": [173, 161, 221, 193]},
+    # Ojo: (128,246) es el portal a la Capital; el rect va al lobulo
+    # suroeste de la isla, sin tocar el portal ni la safezone.
+    ("06-islas-del-cielo", "Isla de llegada"):
+        {"x": 106, "y": 246, "rect_spawn": [88, 238, 124, 254]},
+    ("07-volcan-infernal", "Borde del cráter"):
+        {"x": 131, "y": 42, "rect_spawn": [111, 22, 151, 62]},
+    # Entrada Mazmorra: sala norte de la entrada, fuera de safezone.
+    # Cantidad 19 -> 12 (la sala caminable es chica; 19 = amontonado) y
+    # +1 en las otras 7 zonas no-boss de Mazmorra: total mapa intacto.
+    ("08-mazmorra-inframundo", "Entrada sur"):
+        {"x": 121, "y": 210, "rect_spawn": [106, 202, 136, 217], "cantidad": 12,
+         "definicion_clon": "Skeleton Warrior Veterano",
+         "nombre_dripus": "Guerrero Esqueleto Veterano del Inframundo"},
+    ("08-mazmorra-inframundo", "Salas bajas"):
+        {"x": 72, "y": 169, "rect_spawn": [54, 157, 90, 181], "cantidad": 20},
+    ("08-mazmorra-inframundo", "Cripta oeste"):
+        {"x": 26, "y": 134, "rect_spawn": [8, 124, 44, 144], "cantidad": 18},
+    ("08-mazmorra-inframundo", "Cripta este"):
+        {"x": 228, "y": 131, "rect_spawn": [212, 119, 244, 143], "cantidad": 18},
+    ("08-mazmorra-inframundo", "Salas de élite"):
+        {"x": 133, "y": 126, "rect_spawn": [117, 112, 149, 140], "cantidad": 20},
+    ("08-mazmorra-inframundo", "Cámara de los Death Knight"):
+        {"x": 73, "y": 81, "rect_spawn": [59, 69, 87, 93], "cantidad": 15},
+    ("08-mazmorra-inframundo", "Antesala del boss"):
+        {"x": 170, "y": 81, "rect_spawn": [156, 69, 184, 93], "cantidad": 15},
+    # Entradas con rect solapando safezone (detectado por el validador v3):
+    ("02-cumbres-heladas", "Valle de entrada"):
+        {"x": 128, "y": 183, "rect_spawn": [109, 164, 147, 202]},
+    ("04-selva-oscura", "Claro de la aldea"):
+        {"x": 88, "y": 162, "rect_spawn": [69, 143, 107, 181]},
+    ("05-desierto-ceniza", "Campamento sur"):
+        {"x": 104, "y": 198, "rect_spawn": [86, 180, 122, 216]},
+    ("07-volcan-infernal", "Arena de Balgass"):
+        {"x": 200, "y": 192, "rect_spawn": [181, 173, 219, 211]},
+}
+# +1 compensatorio en la zona nueva de Fantasma (Mazmorra), ver arriba.
+COMPENSA_NUEVA = {("08-mazmorra-inframundo", "Ghost"): 1}
+
+
+_SAFE = {}
+
 
 def caminabilidad(slug):
     """Terreno servidor final (.att integrado, con pasos tallados): es la
@@ -215,6 +276,7 @@ def caminabilidad(slug):
     raw = open(os.path.join(MAPAS, "integracion", f"terrain_map{num}_server.att"), "rb").read()
     assert len(raw) == 65539, (slug, len(raw))
     att = raw[3:]
+    _SAFE[slug] = att
     return [[att[y * 256 + x] in (0, 1) for x in range(256)] for y in range(256)]
 
 
@@ -264,7 +326,7 @@ def dist(a, b):
     return math.hypot(a[0] - b[0], a[1] - b[1])
 
 
-def buscar_zona_nueva(walk, seen, zonas, npc, portales, llegada):
+def buscar_zona_nueva(walk, seen, zonas, npc, portales, llegada, slug=None):
     """Centro caminable Y alcanzable desde la llegada, lejos de todo lo
     existente; relaja de a poco. Score con techo para no irse a esquinas."""
     for min_zona, min_npc, min_frac in [(48, 32, 0.80), (42, 28, 0.75),
@@ -285,6 +347,12 @@ def buscar_zona_nueva(walk, seen, zonas, npc, portales, llegada):
                 f = frac_caminable(walk, x - 16, y - 16, x + 16, y + 16)
                 if f < min_frac:
                     continue
+                att = _SAFE.get(slug)
+                if att is not None and any(
+                        att[yy * 256 + xx] == 1
+                        for yy in range(y - 16, y + 17)
+                        for xx in range(x - 16, x + 17)):
+                    continue  # rect sin tiles safezone
                 score = min(dz, 65) + min(dn, 55) + f * 20 - 0.15 * dist((x, y), (128, 128))
                 if mejor is None or score > mejor[0]:
                     mejor = (score, x, y, dz, dn, f)
@@ -314,7 +382,7 @@ def buscar_npc(walk, seen, ancla, npc, zonas):
 
 
 def main():
-    salida = {"version": "poblacion-v2-2026-12-18", "mapas": {}}
+    salida = {"version": "poblacion-v3-2026-12-20-avisos-corregidos", "mapas": {}}
     for slug, data in spawns.items():
         num, nvmin, nvmax, llegada, lore = MAP_INFO[slug]
         walk = caminabilidad(slug)
@@ -328,6 +396,10 @@ def main():
             nz["radio_tiles"] = z["radio_tiles"] if boss else min(34, round(z["radio_tiles"] * 1.15))
             nz["nueva"] = False
             nz["boss"] = boss
+            correccion = CORRECCIONES.get((slug, z["zona"]))
+            if correccion:
+                nz.update(correccion)
+                nz["correccion_avisos"] = True
             zonas.append(nz)
         npc = []
         for n in data["npc"]:
@@ -337,7 +409,7 @@ def main():
         no_boss = [z for z in zonas if not z["boss"]]
         candidatos = [no_boss[len(no_boss) // 3], no_boss[(2 * len(no_boss)) // 3]]
         for base in candidatos:
-            _, x, y, dz, dn, f = buscar_zona_nueva(walk, seen, zonas, npc, data["portales"], llegada)
+            _, x, y, dz, dn, f = buscar_zona_nueva(walk, seen, zonas, npc, data["portales"], llegada, slug)
             tipo = base["monstruo_openmu"]
             nombre_tipo = CATALOGO[tipo][0]
             prefijo = "Nido" if "Araña" in nombre_tipo or "Escorpión" in nombre_tipo else \
@@ -345,7 +417,8 @@ def main():
             zonas.append({
                 "zona": f"{prefijo} de {nombre_tipo} (zona nueva)",
                 "x": x, "y": y, "radio_tiles": 26, "monstruo_openmu": tipo,
-                "cantidad": 10, "cantidad_antes": 0,
+                "cantidad": 10 + COMPENSA_NUEVA.get((slug, tipo), 0),
+                "cantidad_antes": 0,
                 "nivel_sugerido": max(nvmin, min(nvmax, base["nivel_sugerido"])),
                 "nueva": True, "boss": False,
                 "dist_zona_mas_cercana": round(dz, 1),
@@ -359,11 +432,11 @@ def main():
                         "nuevo": True, "dist_zona_mas_cercana": round(dz, 1)})
         for z in zonas:
             nombre, arq, rol, lore_tipo = CATALOGO[z["monstruo_openmu"]]
-            z["nombre_dripus"] = nombre
+            z.setdefault("nombre_dripus", nombre)
             z["arquetipo"] = arq
             z["rol"] = rol
             z["lore"] = lore_tipo
-            x1, y1, x2, y2 = rect(z)
+            x1, y1, x2, y2 = z.get("rect_spawn") or rect(z)
             z["rect_spawn"] = [x1, y1, x2, y2]
             area = (x2 - x1 + 1) * (y2 - y1 + 1)
             z["densidad_por_100_tiles"] = round(z["cantidad"] / area * 100, 2)
@@ -416,10 +489,11 @@ def escribir_plan(salida):
     npc_total = sum(len(m["npc"]) for m in mapas.values())
     npc_nuevos = sum(1 for m in mapas.values() for n in m["npc"] if n["nuevo"])
     L = []
-    L.append("# Población de los 8 mapas — plan v2 (offline, sin aplicar)\n")
-    L.append("Plan aprobado 2026-12-18. **Nada de esto está aplicado a la BD viva**; "
-             "la aplicación va con `aplicar.sh` (respaldo previo + confirmación explícita) "
-             "y validación en cliente serial después.\n")
+    L.append("# Población de los 8 mapas — plan v3 (avisos corregidos, 20-dic-2026)\n")
+    L.append("Plan aprobado 2026-12-18; v3 corrige los avisos conocidos antes de aplicar. "
+             "La aplicación va con `aplicar.sh` (respaldo previo + confirmación explícita, "
+             "incluye safezone Sumergida) y validación en cliente serial después; el "
+             "resultado aplicado queda en `RESULTADO-FRENTE3.md`.\n")
     L.append("## Resumen\n")
     L.append(f"- 8 mapas 256×256, **55 tipos** usados (los mismos de hoy, con nombre/lore propio), "
              f"**{sum(len(m['zonas_spawn']) for m in mapas.values())} zonas** "
@@ -475,15 +549,20 @@ def escribir_plan(salida):
     L.append("3. Reiniciar servidor, validar en cliente serial por mapa (spawns, NPC nuevos, "
              "bosses, rendimiento, conectividad) y recién ahí darlo por poblado.")
     L.append("4. Reversión: `revertir-poblacion.sql` restaura los spawns de los 8 mapas desde la tabla respaldo.")
-    L.append("\n## Pendientes conocidos (no resueltos en este plan)\n")
-    L.append("- `SkeletonWarrior` se usa en Capital (nv 22) y Mazmorra (nv 255) con la misma "
-             "`MonsterDefinition`: mismos stats en ambos. Al aplicar, conviene clonar la definición "
-             "para la variante veterana de la mazmorra y escalarla; queda como decisión previa a aplicar.")
-    L.append("- Zonas de entrada cercanas a la llegada (Islas del Cielo, Ciudad Sumergida, "
-             "Mazmorra): centros validados en cliente, no se movieron; verificar aggro al llegar "
-             "en la pasada serial.")
-    L.append("- Ciudad Sumergida no tiene safezone (diseño): su herrero/guardia nuevos quedan "
-             "en el arrecife sur, expuestos como el resto del mapa.")
+    L.append("\n## Avisos corregidos en v3 (20-dic-2026)\n")
+    L.append("- `SkeletonWarrior` Capital (nv 22) / Mazmorra (nv 255): la zona de entrada de "
+             "Mazmorra usa el clon `Skeleton Warrior Veterano` (mismo Number/modelo, stats "
+             "escalados nv 75), creado por `aplicar-poblacion.sql`; Capital queda intacto.")
+    L.append("- Entradas pegadas a la llegada (Sumergida, Islas, Mazmorra): centros y "
+             "rectángulos reubicados fuera de safezone (centro ≥26 tiles de la llegada, "
+             "borde del rect ≥6, sin tiles safezone dentro).")
+    L.append("- Rectángulos parciales (<0,65 caminable: Ladera este, Pantano sureste, "
+             "Borde del cráter y 6 salas de Mazmorra): recentrados sobre el núcleo "
+             "caminable real, fracción ≥0,84 en todas las zonas.")
+    L.append("- Ciudad Sumergida sin safezone: safezone nueva centro (128,214) r=25 "
+             "(1.929 tiles) cubriendo llegada y NPC del arrecife, en cliente y servidor "
+             "(`safezone_sumergida.py`).")
+    L.append("\n## Pendientes conocidos\n")
     L.append("- Respawn de bosses: este plan no cambia temporizadores; verificar el mecanismo "
              "de respawn de la plantilla antes de prometer cadencia de boss.")
     L.append("- Nombres Dripus de tipos/NPC: este plan los define; escribirlos en BD/cliente "
