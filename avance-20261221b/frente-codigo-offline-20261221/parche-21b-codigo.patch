@@ -1,0 +1,241 @@
+diff --git a/src/source/App/Control/ControlCommandsWorld.cpp b/src/source/App/Control/ControlCommandsWorld.cpp
+index 6d30835..a7fdc82 100644
+--- a/src/source/App/Control/ControlCommandsWorld.cpp
++++ b/src/source/App/Control/ControlCommandsWorld.cpp
+@@ -372,6 +372,10 @@ public:
+         progress["skill"] = static_cast<int>(m_skill);
+         progress["target"] = m_targetKey;
+         progress["position"] = PositionObject();
++        progress["last_result"] = std::string(Automation::ResultName(m_lastResult));
++        progress["approaching"] = m_approaching;
++        progress["busy"] = m_busy;
++        progress["not_ready"] = m_notReady;
+         return progress.dump();
+     }
+ 
+@@ -384,6 +388,23 @@ public:
+ 
+         const Automation::SkillResult result =
+             Automation::CastSkill(m_skill, m_targetRequired, m_targetKey, true, HuntingDistance);
++        m_lastResult = result;
++        // ExecuteSkill devolviendo 0 en rango (gate de arma/montura, sin ruta
++        // de casteo) repetia NotReady los 15 s del deadline sin diagnostico.
++        // Doce seguidos (3 s a la cadencia de 250 ms) ya no es un transitorio.
++        constexpr int MaxConsecutiveNotReady = 12;
++        if (result == Automation::SkillResult::NotReady && ++m_notReadyStreak >= MaxConsecutiveNotReady)
++        {
++            return Fail(response, ErrorCode::SkillRefused,
++                        "the client kept returning not_ready in range; see last_result/counts");
++        }
++        if (result != Automation::SkillResult::NotReady)
++        {
++            m_notReadyStreak = 0;
++        }
++        m_approaching += result == Automation::SkillResult::Approaching;
++        m_busy += result == Automation::SkillResult::Busy;
++        m_notReady += result == Automation::SkillResult::NotReady;
+ 
+         switch (result)
+         {
+@@ -428,6 +449,11 @@ private:
+     bool m_targetRequired;
+     int m_targetKey;
+     std::chrono::steady_clock::time_point m_lastStep{};
++    Automation::SkillResult m_lastResult = Automation::SkillResult::NotReady;
++    int m_approaching = 0;
++    int m_busy = 0;
++    int m_notReady = 0;
++    int m_notReadyStreak = 0;
+ };
+ 
+ // pickup: walk to a drop and ask for it.
+diff --git a/src/source/Core/Globals/_enum.h b/src/source/Core/Globals/_enum.h
+index 3402a7c..be7fae8 100644
+--- a/src/source/Core/Globals/_enum.h
++++ b/src/source/Core/Globals/_enum.h
+@@ -391,6 +391,7 @@ enum ActionSkillType
+     AT_SKILL_WeaponMasteryBladeMaster = 335,
+     AT_SKILL_DEATHSTAB_STR = 336,
+     AT_SKILL_STRIKE_OF_DESTRUCTION_STR = 337,
++    AT_SKILL_RUBY_JUDGMENT = 344, // Dripus: Ruby Judgment (hueco 339-346 de la plantilla)
+     AT_SKILL_MaximumManaIncrease = 338,
+     AT_SKILL_PvPAttackRate = 347,
+     AT_SKILL_TwoHandedSwordStrengthener = 348,
+diff --git a/src/source/GameLogic/Combat/SkillCast.cpp b/src/source/GameLogic/Combat/SkillCast.cpp
+index 4958eff..427ef83 100644
+--- a/src/source/GameLogic/Combat/SkillCast.cpp
++++ b/src/source/GameLogic/Combat/SkillCast.cpp
+@@ -125,7 +125,23 @@ bool SkillWarrior(CHARACTER* c, const ITEM* p)
+         if (o->CurrentAction >= MONSTER01_ATTACK1 && o->CurrentAction <= MONSTER01_ATTACK2) return false;
+     }
+     auto Skill = CharacterAttribute->Skill[g_MovementSkill.m_iSkill];
+-    if (Skill == AT_SKILL_RIDER
++    // Dripus: los poderes base aprendidos (19/22/23 y afines) castean por esta
++    // rama; antes solo casteaban si el arma equipada los traia como Special
++    // (loop de abajo), y otorgarlos en BD no bastaba: ExecuteSkill devolvia 0
++    // y Automation::CastSkill repetia NotReady hasta el deadline. 344 no
++    // tenia ruta de casteo en el cliente.
++    if (Skill == AT_SKILL_FALLING_SLASH
++        || Skill == AT_SKILL_FALLING_SLASH_STR
++        || Skill == AT_SKILL_LUNGE
++        || Skill == AT_SKILL_LUNGE_STR
++        || Skill == AT_SKILL_UPPERCUT
++        || Skill == AT_SKILL_CYCLONE
++        || Skill == AT_SKILL_CYCLONE_STR
++        || Skill == AT_SKILL_CYCLONE_STR_MG
++        || Skill == AT_SKILL_SLASH
++        || Skill == AT_SKILL_SLASH_STR
++        || Skill == AT_SKILL_RUBY_JUDGMENT
++        || Skill == AT_SKILL_RIDER
+         || Skill == AT_SKILL_FIRE_SLASH
+         || Skill == AT_SKILL_FIRE_SLASH_STR
+         || Skill == AT_SKILL_TWISTING_SLASH
+@@ -340,6 +356,7 @@ void UseSkillWarrior(CHARACTER* c, OBJECT* o)
+         case AT_SKILL_SPACE_SPLIT:
+             break;
+         case AT_SKILL_RUSH:
++        case AT_SKILL_RUBY_JUDGMENT:
+             SetAction(o, PLAYER_ATTACK_RUSH);
+             break;
+         default:
+diff --git a/src/source/GameLogic/Combat/SkillExecution.cpp b/src/source/GameLogic/Combat/SkillExecution.cpp
+index 1aad253..61c49d7 100644
+--- a/src/source/GameLogic/Combat/SkillExecution.cpp
++++ b/src/source/GameLogic/Combat/SkillExecution.cpp
+@@ -342,6 +342,20 @@ int ExecuteSkill(CHARACTER* c, ActionSkillType Skill, float Distance)
+                         case AT_SKILL_PLASMA_STORM_FENRIR:
+                         case AT_SKILL_FIRE_SCREAM:
+                         case AT_SKILL_FIRE_SCREAM_STR:
++                        // Dripus: poderes base aprendidos tambien montado; sin
++                        // esto SkillWarrior ni se llamaba y el casteo era 0.
++                        case AT_SKILL_FALLING_SLASH:
++                        case AT_SKILL_FALLING_SLASH_STR:
++                        case AT_SKILL_LUNGE:
++                        case AT_SKILL_LUNGE_STR:
++                        case AT_SKILL_UPPERCUT:
++                        case AT_SKILL_CYCLONE:
++                        case AT_SKILL_CYCLONE_STR:
++                        case AT_SKILL_CYCLONE_STR_MG:
++                        case AT_SKILL_SLASH:
++                        case AT_SKILL_SLASH_STR:
++                        case AT_SKILL_RUSH:
++                        case AT_SKILL_RUBY_JUDGMENT:
+                             bOk = true;
+                             break;
+                         default:
+diff --git a/src/source/GameLogic/Items/CSItemOption.cpp b/src/source/GameLogic/Items/CSItemOption.cpp
+index 62f356b..0952364 100644
+--- a/src/source/GameLogic/Items/CSItemOption.cpp
++++ b/src/source/GameLogic/Items/CSItemOption.cpp
+@@ -562,6 +562,16 @@ bool CSItemOption::IsNonWeaponSkillOrIsSkillEquipped(ActionSkillType skill)
+         return true;
+     }
+ 
++    // Dripus: un poder base aprendido no exige que el arma lo traiga como
++    // Special (19/22/23 otorgados en BD deben verse y castear).
++    for (int i = 0; i < MAX_SKILL_SLOTS; i++)
++    {
++        if (CharacterAttribute->Skill[i] == skill)
++        {
++            return true;
++        }
++    }
++
+     for (int i = 0; i < 2; i++)
+     {
+         const ITEM* item = CharacterMachine->GetEffectiveEquipment(EQUIPMENT_WEAPON_RIGHT + i);
+diff --git a/src/source/UI/Chat/Chat.cpp b/src/source/UI/Chat/Chat.cpp
+index 0251d2c..eecef48 100644
+--- a/src/source/UI/Chat/Chat.cpp
++++ b/src/source/UI/Chat/Chat.cpp
+@@ -666,11 +666,17 @@ void RenderBooleans()
+         CHAT* ci = &Chat[i];
+         if (ci->IDLifeTime > 0 || ci->LifeTime[0] > 0)
+         {
+-            //. Fit to screen
+-            if (ci->x < 0) ci->x = 0;
+-            if (ci->x >= (int)WindowWidth - ci->Width) ci->x = WindowWidth - ci->Width;
+-            if (ci->y < 0) ci->y = 0;
+-            if (ci->y >= (int)WindowHeight - ci->Height) ci->y = WindowHeight - ci->Height;
++            // Fit to screen, in the 640x480 reference space these coordinates
++            // live in (ScopedScreenStretch): clamping against the physical
++            // WindowWidth/WindowHeight never triggered on the right/bottom
++            // and left long NPC names clipped at the edges.
++            constexpr int BalloonMargin = 8;
++            if (ci->x < BalloonMargin) ci->x = BalloonMargin;
++            if (ci->x > REFERENCE_WIDTH - ci->Width - BalloonMargin)
++                ci->x = std::max(BalloonMargin, REFERENCE_WIDTH - ci->Width - BalloonMargin);
++            if (ci->y < BalloonMargin) ci->y = BalloonMargin;
++            if (ci->y > REFERENCE_HEIGHT - ci->Height - BalloonMargin)
++                ci->y = std::max(BalloonMargin, REFERENCE_HEIGHT - ci->Height - BalloonMargin);
+             RenderBoolean(ci->x, ci->y, ci);
+         }
+     }
+diff --git a/src/source/UI/HUD/SlideTicker.cpp b/src/source/UI/HUD/SlideTicker.cpp
+index a149901..74ed87f 100644
+--- a/src/source/UI/HUD/SlideTicker.cpp
++++ b/src/source/UI/HUD/SlideTicker.cpp
+@@ -486,6 +486,20 @@ void SlideTicker::CreateSlideText()
+     AddSlide(1, 0, pszNewText, 1, m_fHelpSlideSpeed);
+ }
+ 
++namespace
++{
++// Dripus: los tips de la plantilla vivian en el BMD binario y no se pueden
++// corregir sin tocar Data ajena. Los tips
++// propios viven aqui; el BMD solo aporta delay/velocidad si existe.
++const wchar_t* const kDripusTips[] = {
++    L"Dripus: la Gota de Rubi despierta bajo la plaza. Habla con el Herrero para forjar tu equipo.",
++    L"Consejo: aprende tus poderes base con tu clase; no necesitas un arma especial para usarlos.",
++    L"Consejo: el Bosque Elfrico queda al norte. Lleva pociones antes de cruzar el puente.",
++    L"Dripus: cada clase evoluciona con su quest. Revisa tu arbol de poderes al subir de nivel.",
++    L"Consejo: guarda tus alas y armas grandes en el baul; no caben en huecos sueltos del inventario.",
++};
++} // namespace
++
+ void SlideTicker::OpenSlideTextFile(const wchar_t* szFileName)
+ {
+     for (int i = 0; i < SLIDE_LEVEL_MAX; ++i)
+@@ -500,10 +514,16 @@ void SlideTicker::OpenSlideTextFile(const wchar_t* szFileName)
+     const Content::Stream fp = Content::OpenIO(szFileName);
+     if (fp == nullptr)
+     {
+-        wchar_t Text[256];
+-        mu_swprintf(Text, L"%ls - File not exist.", szFileName);
+-        g_ErrorReport.Write(Text);
+-        Core::Platform::ShowFatalError(L"Error", Text);
++        // Sin BMD de la plantilla el ticker sigue con los tips Dripus.
++        m_iLevelCap[0] = 10000;
++        m_iTextNumber[0] = static_cast<int>(std::size(kDripusTips));
++        for (const wchar_t* tip : kDripusTips)
++        {
++            const std::size_t length = wcslen(tip) + 1;
++            auto* copy = new wchar_t[length];
++            wmemcpy(copy, tip, length);
++            m_SlideTextList[0].push_back(copy);
++        }
+         return;
+     }
+ 
+@@ -519,6 +539,21 @@ void SlideTicker::OpenSlideTextFile(const wchar_t* szFileName)
+     SetCreateDelay(SlideHelp.iCreateDelay);
+     m_fHelpSlideSpeed = SlideHelp.fSpeed;
+ 
++    // Textos de la plantilla fuera: cada banda de nivel rota los tips Dripus.
++    for (int i = 0; i < SLIDE_LEVEL_MAX; ++i)
++    {
++        m_iLevelCap[i] = SlideHelp.SlideHelp[i].iLevel;
++        m_iTextNumber[i] = static_cast<int>(std::size(kDripusTips));
++        for (const wchar_t* tip : kDripusTips)
++        {
++            const std::size_t length = wcslen(tip) + 1;
++            auto* copy = new wchar_t[length];
++            wmemcpy(copy, tip, length);
++            m_SlideTextList[i].push_back(copy);
++        }
++    }
++    return;
++
+     for (int i = 0; i < SLIDE_LEVEL_MAX; ++i)
+     {
+         m_iLevelCap[i] = SlideHelp.SlideHelp[i].iLevel;
