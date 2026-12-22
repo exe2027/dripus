@@ -1,0 +1,16 @@
+<rml>
+<head>
+	<title>Cargando</title>
+	<link type="text/rcss" href="loading.rcss"/>
+</head>
+<body>
+	<!-- DRIPUS loading screen: own castle art + Gota de Rubí logo, no MU
+	     artwork (the base loading.rml tiles LSBg01-04.JPG). Same document
+	     contract as the base one: CLoadingScene just shows/hides it. -->
+	<div id="bg"></div>
+	<div id="veil"></div>
+	<img id="logo" src="art/logo-dripus.tga"/>
+	<div id="cargando">Cargando…</div>
+	<div id="lema">La Gota de Rubí te espera</div>
+</body>
+</rml>

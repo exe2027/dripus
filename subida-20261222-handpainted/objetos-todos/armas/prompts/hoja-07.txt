@@ -1,0 +1,17 @@
+Game asset sprite sheet, exactly 4 columns x 4 rows grid of 16 equal square cells, seamless, NO borders, NO text, NO numbers, NO labels. Every cell: flat solid medium grey background #808080 filling the whole cell, ONE single weapon object only, centered diagonally corner-to-corner, complete weapon fully inside cell with clear grey margin on all sides, never touching cell edges, no character, no hand, no person, no armor, no shield. Style: hand-painted stylized dark fantasy MMORPG weapon concept art, diffuse albedo only, flat even lighting, no shadows, no ground, no glow spill on background, thick bold silhouette, chunky readable shapes, painted metal/leather/gem detail, each weapon clearly different in shape and colors as listed row by row left to right, top to bottom:
+1. clawed war gauntlets pair: Black Iron | Violet | Ruby Red | Copper Bands; motif: carved bone over rich hide
+2. clawed war gauntlets pair: Bronze Iron | Brown | Amber Gold | Chain Steel; motif: mine iron and riot trophies
+3. clawed war gauntlets pair: Green-patinated Iron | Red | Magma Orange Garnet | Cyan War Paint; motif: ash-black fist plate
+4. clawed war gauntlets pair: Blue Steel Iron | Turquoise | Emerald Green | Scarlet War Paint; motif: iron tusk guards
+5. clawed war gauntlets pair: Black Iron | Red | Emerald Green | Chain Steel; motif: magma glass set in rough iron
+6. clawed war gauntlets pair: Bronze Iron | Turquoise | Turquoise Stone | Cyan War Paint; motif: shattered chain links as ornament
+7. clawed war gauntlets pair: Green-patinated Iron | Bone White | Ruby Red | Scarlet War Paint; motif: tyrant fist regalia
+8. clawed war gauntlets pair: Blue Steel Iron | Violet | Amber Gold | Gold Trophy Rings; motif: throne-bone carving
+9. clawed war gauntlets pair: Rough Iron Grey | Brown | Magma Orange Garnet | Copper Bands; motif: tyrant guard iron and gold
+10. clawed war gauntlets pair: Bronze Iron | Violet | Magma Orange Garnet | Scarlet War Paint; motif: regal magma glass and bronze
+11. clawed war gauntlets pair: Green-patinated Iron | Brown | Emerald Green | Gold Trophy Rings; motif: divine chain links in gold
+12. clawed war gauntlets pair: Blue Steel Iron | Red | Turquoise Stone | Copper Bands; motif: the eternal riot in war paint and iron
+13. clawed war gauntlets pair: Rough Iron Grey | Turquoise | Ruby Red | Chain Steel; motif: a crown of great tusks
+14. ornate scepter: Midnight Violet | Moon Silver | Moonstone White | Pearl White; motif: midnight velvet with a debt seal
+15. ornate scepter: Crimson | White | Emerald Green | Gold Seals; motif: raven feather layers (motif only)
+16. ornate scepter: Black | Rose | Ruby Red | Silver Crescents; motif: grave silver and price seals

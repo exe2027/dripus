@@ -1,0 +1,22 @@
+id,tipo,clase,nombre,archivo,hoja,cuadrante,ancho,alto,fondo,esquinas_808080,fraccion_fondo,bytes,sha256
+montura-01,montura,,Lobo con armadura,imagenes/montura-01.png,hojas/hoja-01.png,TL,1024,1024,#808080,True,0.5941,703528,3bc4a10ce58d772e662602522df89a20ad2e7018c35c2d6fe61e2c7c12733cae
+montura-02,montura,,Fenrir dragón rojo,imagenes/montura-02.png,hojas/hoja-01.png,TR,1024,1024,#808080,True,0.4916,895379,62eb0316d7f89ce9fe4d01eb1f771216c3eaf9045beb3079960fc9a8ec7ea20c
+montura-03,montura,,Fenrir azul,imagenes/montura-03.png,hojas/hoja-01.png,BL,1024,1024,#808080,True,0.5465,891721,d9cc5d098551d049e79c43e8c05e4a27ce60169f2b8712365a35e23dc15fed64
+montura-04,montura,,Fenrir negro dorado,imagenes/montura-04.png,hojas/hoja-01.png,BR,1024,1024,#808080,True,0.5457,804191,1d1f904488f1ec815762f9f4377a25c4dd2252d3730a475a30330b79280bf67a
+montura-05,montura,,Fenrir violeta,imagenes/montura-05.png,hojas/hoja-02.png,TL,1024,1024,#808080,True,0.5871,746330,a888b09f6c2b38393928ec581c571d7006f2accf6dee23fe713788f8e74383e3
+montura-06,montura,,Oso con armadura,imagenes/montura-06.png,hojas/hoja-02.png,TR,1024,1024,#808080,True,0.5536,763594,13b1f9bab6d3beb8b3be577bddd2ff1b82bfefbdefadf76c965c00409c091195
+montura-07,montura,,Unicornio plata/oro,imagenes/montura-07.png,hojas/hoja-02.png,BL,1024,1024,#808080,True,0.6348,656452,2755e7bfaa18348603a0450ecdc0a5d450b7a5706e7071b54cb3135abf70cd1d
+mascota-shadow-01,mascota,shadow,Cuervo de acero,imagenes/mascota-shadow-01.png,hojas/hoja-02.png,BR,1024,1024,#808080,True,0.8246,327776,391548decdac87180debe916748dae31b58119d864145e448ecccedbbcf90d2e
+mascota-shadow-02,mascota,shadow,Murciélago sombra,imagenes/mascota-shadow-02.png,hojas/hoja-03.png,TL,1024,1024,#808080,True,0.7583,312986,ef3ef04383a03edd721e4728e097c15aab9804917d3b35475ec19e6b7dbd475a
+mascota-dark-01,mascota,dark,Búho de tinta,imagenes/mascota-dark-01.png,hojas/hoja-03.png,TR,1024,1024,#808080,True,0.7617,433932,34007537274ac31dfc2420b26a9a1b7aed0a6baada18299b7e95ae2975a862da
+mascota-dark-02,mascota,dark,Imp con libro,imagenes/mascota-dark-02.png,hojas/hoja-03.png,BL,1024,1024,#808080,True,0.7142,462506,f307f0f67cef4bfb71c603fc431db38e9025b6bcee292b90c8cf84fb2c3ded17
+mascota-elf-01,mascota,elf,Zorro hoja,imagenes/mascota-elf-01.png,hojas/hoja-03.png,BR,1024,1024,#808080,True,0.6847,553063,d85af0388a81cc04f0f1d83b221be87cb0ea50f6101a2c0024e3c6e60483b251
+mascota-elf-02,mascota,elf,Ciervo mini,imagenes/mascota-elf-02.png,hojas/hoja-04.png,TL,1024,1024,#808080,True,0.8028,332285,c7c7f8c036c99a01a04c0febee6365b83c7393e93f1a74444e385e0de8ba6c36
+mascota-ice-01,mascota,ice,Pingüino de cristal,imagenes/mascota-ice-01.png,hojas/hoja-04.png,TR,1024,1024,#808080,True,0.7783,356827,b364b68d572fdbdc33e25df7f239a39c38bb81094de133ab60a3f3e68afd4890
+mascota-ice-02,mascota,ice,Zorro de nieve,imagenes/mascota-ice-02.png,hojas/hoja-04.png,BL,1024,1024,#808080,True,0.7449,316986,ef5dff737e6824590937d829b03ec6c2fdfe8bdf01e632be2938176256cf476d
+mascota-viking-01,mascota,viking,Lobo cachorro,imagenes/mascota-viking-01.png,hojas/hoja-04.png,BR,1024,1024,#808080,True,0.7271,473316,3cd6aa423688a78084acb26e8076a947216e2dcf7e30863dc88d5d4aa484be1a
+mascota-viking-02,mascota,viking,Cuervo vikingo,imagenes/mascota-viking-02.png,hojas/hoja-05.png,TL,1024,1024,#808080,True,0.7831,363582,4a6dabfbc59f59a35855ad705b493119dab9422340f6352257dc047dcc69b2f5
+mascota-orc-01,mascota,orc,Jabalí mini,imagenes/mascota-orc-01.png,hojas/hoja-05.png,TR,1024,1024,#808080,True,0.7156,467801,3e506a42307571d66906076d34e550dd8de06467aba46441e1c59e3c1330c34f
+mascota-orc-02,mascota,orc,Murciélago hueso,imagenes/mascota-orc-02.png,hojas/hoja-05.png,BL,1024,1024,#808080,True,0.7948,345395,5f33ff730fedafe19c83299a4af07564dcc3c09be01ee7bf34df5df9e219cf7f
+mascota-witch-01,mascota,witch,Cuervo bruja,imagenes/mascota-witch-01.png,hojas/hoja-05.png,BR,1024,1024,#808080,True,0.7831,368878,7ab54ef8974a668f7fa1463e856e4d35ee0108409720d0a8477cf04316863e6a
+mascota-witch-02,mascota,witch,Gato negro,imagenes/mascota-witch-02.png,hojas/hoja-06.png,TL,1024,1024,#808080,True,0.8712,183400,e047493a00a4a38d6ee55a1f3ab6c37b95c491f9cab6eb426be61f3b89341d67

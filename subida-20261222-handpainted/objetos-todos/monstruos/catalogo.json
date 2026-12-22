@@ -1,0 +1,722 @@
+[
+  {
+    "id": "capital-valle-monstruo-01",
+    "nombre": "Thornback Boar",
+    "mapa": "Capital / Valle",
+    "mapa_slug": "capital-valle",
+    "tipo": "monstruo",
+    "nivel_sugerido": 1,
+    "archivo": "imagenes/capital-valle-monstruo-01.png"
+  },
+  {
+    "id": "capital-valle-monstruo-02",
+    "nombre": "Mossback Wolf",
+    "mapa": "Capital / Valle",
+    "mapa_slug": "capital-valle",
+    "tipo": "monstruo",
+    "nivel_sugerido": 3,
+    "archivo": "imagenes/capital-valle-monstruo-02.png"
+  },
+  {
+    "id": "capital-valle-monstruo-03",
+    "nombre": "Scarecrow Revenant",
+    "mapa": "Capital / Valle",
+    "mapa_slug": "capital-valle",
+    "tipo": "monstruo",
+    "nivel_sugerido": 5,
+    "archivo": "imagenes/capital-valle-monstruo-03.png"
+  },
+  {
+    "id": "capital-valle-monstruo-04",
+    "nombre": "Riverbank Snapper",
+    "mapa": "Capital / Valle",
+    "mapa_slug": "capital-valle",
+    "tipo": "monstruo",
+    "nivel_sugerido": 7,
+    "archivo": "imagenes/capital-valle-monstruo-04.png"
+  },
+  {
+    "id": "capital-valle-monstruo-05",
+    "nombre": "Briar Goblin Brute",
+    "mapa": "Capital / Valle",
+    "mapa_slug": "capital-valle",
+    "tipo": "monstruo",
+    "nivel_sugerido": 9,
+    "archivo": "imagenes/capital-valle-monstruo-05.png"
+  },
+  {
+    "id": "capital-valle-monstruo-06",
+    "nombre": "Stonefield Golemite",
+    "mapa": "Capital / Valle",
+    "mapa_slug": "capital-valle",
+    "tipo": "monstruo",
+    "nivel_sugerido": 11,
+    "archivo": "imagenes/capital-valle-monstruo-06.png"
+  },
+  {
+    "id": "capital-valle-monstruo-07",
+    "nombre": "Duskwing Bat Fiend",
+    "mapa": "Capital / Valle",
+    "mapa_slug": "capital-valle",
+    "tipo": "monstruo",
+    "nivel_sugerido": 13,
+    "archivo": "imagenes/capital-valle-monstruo-07.png"
+  },
+  {
+    "id": "capital-valle-monstruo-08",
+    "nombre": "Gnarled Treant",
+    "mapa": "Capital / Valle",
+    "mapa_slug": "capital-valle",
+    "tipo": "monstruo",
+    "nivel_sugerido": 15,
+    "archivo": "imagenes/capital-valle-monstruo-08.png"
+  },
+  {
+    "id": "capital-valle-jefe-01",
+    "nombre": "King Thistlehorn, the Briar Stag Lord",
+    "mapa": "Capital / Valle",
+    "mapa_slug": "capital-valle",
+    "tipo": "jefe",
+    "nivel_sugerido": 22,
+    "archivo": "imagenes/capital-valle-jefe-01.png"
+  },
+  {
+    "id": "capital-valle-jefe-02",
+    "nombre": "Hollow Knight of the Valley",
+    "mapa": "Capital / Valle",
+    "mapa_slug": "capital-valle",
+    "tipo": "jefe",
+    "nivel_sugerido": 27,
+    "archivo": "imagenes/capital-valle-jefe-02.png"
+  },
+  {
+    "id": "cumbres-heladas-monstruo-01",
+    "nombre": "Frostfang Wolf",
+    "mapa": "Cumbres Heladas",
+    "mapa_slug": "cumbres-heladas",
+    "tipo": "monstruo",
+    "nivel_sugerido": 20,
+    "archivo": "imagenes/cumbres-heladas-monstruo-01.png"
+  },
+  {
+    "id": "cumbres-heladas-monstruo-02",
+    "nombre": "Ice Shard Imp",
+    "mapa": "Cumbres Heladas",
+    "mapa_slug": "cumbres-heladas",
+    "tipo": "monstruo",
+    "nivel_sugerido": 22,
+    "archivo": "imagenes/cumbres-heladas-monstruo-02.png"
+  },
+  {
+    "id": "cumbres-heladas-monstruo-03",
+    "nombre": "Snowmane Yeti Brute",
+    "mapa": "Cumbres Heladas",
+    "mapa_slug": "cumbres-heladas",
+    "tipo": "monstruo",
+    "nivel_sugerido": 24,
+    "archivo": "imagenes/cumbres-heladas-monstruo-03.png"
+  },
+  {
+    "id": "cumbres-heladas-monstruo-04",
+    "nombre": "Glacier Golem",
+    "mapa": "Cumbres Heladas",
+    "mapa_slug": "cumbres-heladas",
+    "tipo": "monstruo",
+    "nivel_sugerido": 26,
+    "archivo": "imagenes/cumbres-heladas-monstruo-04.png"
+  },
+  {
+    "id": "cumbres-heladas-monstruo-05",
+    "nombre": "Whiteout Harpy",
+    "mapa": "Cumbres Heladas",
+    "mapa_slug": "cumbres-heladas",
+    "tipo": "monstruo",
+    "nivel_sugerido": 28,
+    "archivo": "imagenes/cumbres-heladas-monstruo-05.png"
+  },
+  {
+    "id": "cumbres-heladas-monstruo-06",
+    "nombre": "Frozen Revenant",
+    "mapa": "Cumbres Heladas",
+    "mapa_slug": "cumbres-heladas",
+    "tipo": "monstruo",
+    "nivel_sugerido": 30,
+    "archivo": "imagenes/cumbres-heladas-monstruo-06.png"
+  },
+  {
+    "id": "cumbres-heladas-monstruo-07",
+    "nombre": "Crystal Antler Elk Fiend",
+    "mapa": "Cumbres Heladas",
+    "mapa_slug": "cumbres-heladas",
+    "tipo": "monstruo",
+    "nivel_sugerido": 32,
+    "archivo": "imagenes/cumbres-heladas-monstruo-07.png"
+  },
+  {
+    "id": "cumbres-heladas-monstruo-08",
+    "nombre": "Avalanche Maw Worm",
+    "mapa": "Cumbres Heladas",
+    "mapa_slug": "cumbres-heladas",
+    "tipo": "monstruo",
+    "nivel_sugerido": 34,
+    "archivo": "imagenes/cumbres-heladas-monstruo-08.png"
+  },
+  {
+    "id": "cumbres-heladas-jefe-01",
+    "nombre": "Hrimthara, Frost Giant Queen",
+    "mapa": "Cumbres Heladas",
+    "mapa_slug": "cumbres-heladas",
+    "tipo": "jefe",
+    "nivel_sugerido": 41,
+    "archivo": "imagenes/cumbres-heladas-jefe-01.png"
+  },
+  {
+    "id": "cumbres-heladas-jefe-02",
+    "nombre": "Skarndrax, the Glacier Dragon",
+    "mapa": "Cumbres Heladas",
+    "mapa_slug": "cumbres-heladas",
+    "tipo": "jefe",
+    "nivel_sugerido": 46,
+    "archivo": "imagenes/cumbres-heladas-jefe-02.png"
+  },
+  {
+    "id": "ciudad-sumergida-monstruo-01",
+    "nombre": "Coral Crab Brute",
+    "mapa": "Ciudad Sumergida",
+    "mapa_slug": "ciudad-sumergida",
+    "tipo": "monstruo",
+    "nivel_sugerido": 40,
+    "archivo": "imagenes/ciudad-sumergida-monstruo-01.png"
+  },
+  {
+    "id": "ciudad-sumergida-monstruo-02",
+    "nombre": "Drowned Sailor Husk",
+    "mapa": "Ciudad Sumergida",
+    "mapa_slug": "ciudad-sumergida",
+    "tipo": "monstruo",
+    "nivel_sugerido": 42,
+    "archivo": "imagenes/ciudad-sumergida-monstruo-02.png"
+  },
+  {
+    "id": "ciudad-sumergida-monstruo-03",
+    "nombre": "Lantern Angler Fiend",
+    "mapa": "Ciudad Sumergida",
+    "mapa_slug": "ciudad-sumergida",
+    "tipo": "monstruo",
+    "nivel_sugerido": 44,
+    "archivo": "imagenes/ciudad-sumergida-monstruo-03.png"
+  },
+  {
+    "id": "ciudad-sumergida-monstruo-04",
+    "nombre": "Reef Serpent",
+    "mapa": "Ciudad Sumergida",
+    "mapa_slug": "ciudad-sumergida",
+    "tipo": "monstruo",
+    "nivel_sugerido": 46,
+    "archivo": "imagenes/ciudad-sumergida-monstruo-04.png"
+  },
+  {
+    "id": "ciudad-sumergida-monstruo-05",
+    "nombre": "Barnacle Golem",
+    "mapa": "Ciudad Sumergida",
+    "mapa_slug": "ciudad-sumergida",
+    "tipo": "monstruo",
+    "nivel_sugerido": 48,
+    "archivo": "imagenes/ciudad-sumergida-monstruo-05.png"
+  },
+  {
+    "id": "ciudad-sumergida-monstruo-06",
+    "nombre": "Siren Eel Witch",
+    "mapa": "Ciudad Sumergida",
+    "mapa_slug": "ciudad-sumergida",
+    "tipo": "monstruo",
+    "nivel_sugerido": 50,
+    "archivo": "imagenes/ciudad-sumergida-monstruo-06.png"
+  },
+  {
+    "id": "ciudad-sumergida-monstruo-07",
+    "nombre": "Sunken Knight Revenant",
+    "mapa": "Ciudad Sumergida",
+    "mapa_slug": "ciudad-sumergida",
+    "tipo": "monstruo",
+    "nivel_sugerido": 52,
+    "archivo": "imagenes/ciudad-sumergida-monstruo-07.png"
+  },
+  {
+    "id": "ciudad-sumergida-monstruo-08",
+    "nombre": "Abyssal Jelly Horror",
+    "mapa": "Ciudad Sumergida",
+    "mapa_slug": "ciudad-sumergida",
+    "tipo": "monstruo",
+    "nivel_sugerido": 54,
+    "archivo": "imagenes/ciudad-sumergida-monstruo-08.png"
+  },
+  {
+    "id": "ciudad-sumergida-jefe-01",
+    "nombre": "Thalorax, the Sunken Leviathan",
+    "mapa": "Ciudad Sumergida",
+    "mapa_slug": "ciudad-sumergida",
+    "tipo": "jefe",
+    "nivel_sugerido": 61,
+    "archivo": "imagenes/ciudad-sumergida-jefe-01.png"
+  },
+  {
+    "id": "ciudad-sumergida-jefe-02",
+    "nombre": "Nerithia, Queen of the Drowned City",
+    "mapa": "Ciudad Sumergida",
+    "mapa_slug": "ciudad-sumergida",
+    "tipo": "jefe",
+    "nivel_sugerido": 66,
+    "archivo": "imagenes/ciudad-sumergida-jefe-02.png"
+  },
+  {
+    "id": "selva-oscura-monstruo-01",
+    "nombre": "Venomspitter Frog Fiend",
+    "mapa": "Selva Oscura",
+    "mapa_slug": "selva-oscura",
+    "tipo": "monstruo",
+    "nivel_sugerido": 60,
+    "archivo": "imagenes/selva-oscura-monstruo-01.png"
+  },
+  {
+    "id": "selva-oscura-monstruo-02",
+    "nombre": "Shadow Jaguar Beast",
+    "mapa": "Selva Oscura",
+    "mapa_slug": "selva-oscura",
+    "tipo": "monstruo",
+    "nivel_sugerido": 62,
+    "archivo": "imagenes/selva-oscura-monstruo-02.png"
+  },
+  {
+    "id": "selva-oscura-monstruo-03",
+    "nombre": "Strangler Vine Horror",
+    "mapa": "Selva Oscura",
+    "mapa_slug": "selva-oscura",
+    "tipo": "monstruo",
+    "nivel_sugerido": 64,
+    "archivo": "imagenes/selva-oscura-monstruo-03.png"
+  },
+  {
+    "id": "selva-oscura-monstruo-04",
+    "nombre": "Poison Moth Fiend",
+    "mapa": "Selva Oscura",
+    "mapa_slug": "selva-oscura",
+    "tipo": "monstruo",
+    "nivel_sugerido": 66,
+    "archivo": "imagenes/selva-oscura-monstruo-04.png"
+  },
+  {
+    "id": "selva-oscura-monstruo-05",
+    "nombre": "Swamp Troll",
+    "mapa": "Selva Oscura",
+    "mapa_slug": "selva-oscura",
+    "tipo": "monstruo",
+    "nivel_sugerido": 68,
+    "archivo": "imagenes/selva-oscura-monstruo-05.png"
+  },
+  {
+    "id": "selva-oscura-monstruo-06",
+    "nombre": "Obsidian Ape Brute",
+    "mapa": "Selva Oscura",
+    "mapa_slug": "selva-oscura",
+    "tipo": "monstruo",
+    "nivel_sugerido": 70,
+    "archivo": "imagenes/selva-oscura-monstruo-06.png"
+  },
+  {
+    "id": "selva-oscura-monstruo-07",
+    "nombre": "Blood Orchid Dryad",
+    "mapa": "Selva Oscura",
+    "mapa_slug": "selva-oscura",
+    "tipo": "monstruo",
+    "nivel_sugerido": 72,
+    "archivo": "imagenes/selva-oscura-monstruo-07.png"
+  },
+  {
+    "id": "selva-oscura-monstruo-08",
+    "nombre": "Nightwing Pterosaur Fiend",
+    "mapa": "Selva Oscura",
+    "mapa_slug": "selva-oscura",
+    "tipo": "monstruo",
+    "nivel_sugerido": 74,
+    "archivo": "imagenes/selva-oscura-monstruo-08.png"
+  },
+  {
+    "id": "selva-oscura-jefe-01",
+    "nombre": "Zorathul, the Jungle Tyrant",
+    "mapa": "Selva Oscura",
+    "mapa_slug": "selva-oscura",
+    "tipo": "jefe",
+    "nivel_sugerido": 81,
+    "archivo": "imagenes/selva-oscura-jefe-01.png"
+  },
+  {
+    "id": "selva-oscura-jefe-02",
+    "nombre": "Vexalith, Mother of the Dark Canopy",
+    "mapa": "Selva Oscura",
+    "mapa_slug": "selva-oscura",
+    "tipo": "jefe",
+    "nivel_sugerido": 86,
+    "archivo": "imagenes/selva-oscura-jefe-02.png"
+  },
+  {
+    "id": "desierto-ceniza-monstruo-01",
+    "nombre": "Ash Scorpion",
+    "mapa": "Desierto Ceniza",
+    "mapa_slug": "desierto-ceniza",
+    "tipo": "monstruo",
+    "nivel_sugerido": 80,
+    "archivo": "imagenes/desierto-ceniza-monstruo-01.png"
+  },
+  {
+    "id": "desierto-ceniza-monstruo-02",
+    "nombre": "Dust Devil Djinn",
+    "mapa": "Desierto Ceniza",
+    "mapa_slug": "desierto-ceniza",
+    "tipo": "monstruo",
+    "nivel_sugerido": 82,
+    "archivo": "imagenes/desierto-ceniza-monstruo-02.png"
+  },
+  {
+    "id": "desierto-ceniza-monstruo-03",
+    "nombre": "Bone Jackal",
+    "mapa": "Desierto Ceniza",
+    "mapa_slug": "desierto-ceniza",
+    "tipo": "monstruo",
+    "nivel_sugerido": 84,
+    "archivo": "imagenes/desierto-ceniza-monstruo-03.png"
+  },
+  {
+    "id": "desierto-ceniza-monstruo-04",
+    "nombre": "Cinder Vulture Fiend",
+    "mapa": "Desierto Ceniza",
+    "mapa_slug": "desierto-ceniza",
+    "tipo": "monstruo",
+    "nivel_sugerido": 86,
+    "archivo": "imagenes/desierto-ceniza-monstruo-04.png"
+  },
+  {
+    "id": "desierto-ceniza-monstruo-05",
+    "nombre": "Sand Burrower Worm",
+    "mapa": "Desierto Ceniza",
+    "mapa_slug": "desierto-ceniza",
+    "tipo": "monstruo",
+    "nivel_sugerido": 88,
+    "archivo": "imagenes/desierto-ceniza-monstruo-05.png"
+  },
+  {
+    "id": "desierto-ceniza-monstruo-06",
+    "nombre": "Obsidian Mummy Revenant",
+    "mapa": "Desierto Ceniza",
+    "mapa_slug": "desierto-ceniza",
+    "tipo": "monstruo",
+    "nivel_sugerido": 90,
+    "archivo": "imagenes/desierto-ceniza-monstruo-06.png"
+  },
+  {
+    "id": "desierto-ceniza-monstruo-07",
+    "nombre": "Mirage Serpent",
+    "mapa": "Desierto Ceniza",
+    "mapa_slug": "desierto-ceniza",
+    "tipo": "monstruo",
+    "nivel_sugerido": 92,
+    "archivo": "imagenes/desierto-ceniza-monstruo-07.png"
+  },
+  {
+    "id": "desierto-ceniza-monstruo-08",
+    "nombre": "Ashen Minotaur Brute",
+    "mapa": "Desierto Ceniza",
+    "mapa_slug": "desierto-ceniza",
+    "tipo": "monstruo",
+    "nivel_sugerido": 94,
+    "archivo": "imagenes/desierto-ceniza-monstruo-08.png"
+  },
+  {
+    "id": "desierto-ceniza-jefe-01",
+    "nombre": "Kharzun, the Ash Sphinx",
+    "mapa": "Desierto Ceniza",
+    "mapa_slug": "desierto-ceniza",
+    "tipo": "jefe",
+    "nivel_sugerido": 101,
+    "archivo": "imagenes/desierto-ceniza-jefe-01.png"
+  },
+  {
+    "id": "desierto-ceniza-jefe-02",
+    "nombre": "The Cinder Pharaoh",
+    "mapa": "Desierto Ceniza",
+    "mapa_slug": "desierto-ceniza",
+    "tipo": "jefe",
+    "nivel_sugerido": 106,
+    "archivo": "imagenes/desierto-ceniza-jefe-02.png"
+  },
+  {
+    "id": "islas-cielo-monstruo-01",
+    "nombre": "Storm Hawk Fiend",
+    "mapa": "Islas Cielo",
+    "mapa_slug": "islas-cielo",
+    "tipo": "monstruo",
+    "nivel_sugerido": 100,
+    "archivo": "imagenes/islas-cielo-monstruo-01.png"
+  },
+  {
+    "id": "islas-cielo-monstruo-02",
+    "nombre": "Cloud Jelly Drifter",
+    "mapa": "Islas Cielo",
+    "mapa_slug": "islas-cielo",
+    "tipo": "monstruo",
+    "nivel_sugerido": 103,
+    "archivo": "imagenes/islas-cielo-monstruo-02.png"
+  },
+  {
+    "id": "islas-cielo-monstruo-03",
+    "nombre": "Sky Ray Manta",
+    "mapa": "Islas Cielo",
+    "mapa_slug": "islas-cielo",
+    "tipo": "monstruo",
+    "nivel_sugerido": 106,
+    "archivo": "imagenes/islas-cielo-monstruo-03.png"
+  },
+  {
+    "id": "islas-cielo-monstruo-04",
+    "nombre": "Gale Revenant",
+    "mapa": "Islas Cielo",
+    "mapa_slug": "islas-cielo",
+    "tipo": "monstruo",
+    "nivel_sugerido": 109,
+    "archivo": "imagenes/islas-cielo-monstruo-04.png"
+  },
+  {
+    "id": "islas-cielo-monstruo-05",
+    "nombre": "Floating Rock Golem",
+    "mapa": "Islas Cielo",
+    "mapa_slug": "islas-cielo",
+    "tipo": "monstruo",
+    "nivel_sugerido": 112,
+    "archivo": "imagenes/islas-cielo-monstruo-05.png"
+  },
+  {
+    "id": "islas-cielo-monstruo-06",
+    "nombre": "Thunder Serpent",
+    "mapa": "Islas Cielo",
+    "mapa_slug": "islas-cielo",
+    "tipo": "monstruo",
+    "nivel_sugerido": 115,
+    "archivo": "imagenes/islas-cielo-monstruo-06.png"
+  },
+  {
+    "id": "islas-cielo-monstruo-07",
+    "nombre": "Feathered Gryphon Beast",
+    "mapa": "Islas Cielo",
+    "mapa_slug": "islas-cielo",
+    "tipo": "monstruo",
+    "nivel_sugerido": 118,
+    "archivo": "imagenes/islas-cielo-monstruo-07.png"
+  },
+  {
+    "id": "islas-cielo-monstruo-08",
+    "nombre": "Starfall Imp",
+    "mapa": "Islas Cielo",
+    "mapa_slug": "islas-cielo",
+    "tipo": "monstruo",
+    "nivel_sugerido": 121,
+    "archivo": "imagenes/islas-cielo-monstruo-08.png"
+  },
+  {
+    "id": "islas-cielo-jefe-01",
+    "nombre": "Aurelion, the Storm Dragon",
+    "mapa": "Islas Cielo",
+    "mapa_slug": "islas-cielo",
+    "tipo": "jefe",
+    "nivel_sugerido": 129,
+    "archivo": "imagenes/islas-cielo-jefe-01.png"
+  },
+  {
+    "id": "islas-cielo-jefe-02",
+    "nombre": "Veylana, Queen of Broken Heavens",
+    "mapa": "Islas Cielo",
+    "mapa_slug": "islas-cielo",
+    "tipo": "jefe",
+    "nivel_sugerido": 134,
+    "archivo": "imagenes/islas-cielo-jefe-02.png"
+  },
+  {
+    "id": "volcan-infernal-monstruo-01",
+    "nombre": "Magma Imp",
+    "mapa": "Volcán Infernal",
+    "mapa_slug": "volcan-infernal",
+    "tipo": "monstruo",
+    "nivel_sugerido": 125,
+    "archivo": "imagenes/volcan-infernal-monstruo-01.png"
+  },
+  {
+    "id": "volcan-infernal-monstruo-02",
+    "nombre": "Lava Hound",
+    "mapa": "Volcán Infernal",
+    "mapa_slug": "volcan-infernal",
+    "tipo": "monstruo",
+    "nivel_sugerido": 128,
+    "archivo": "imagenes/volcan-infernal-monstruo-02.png"
+  },
+  {
+    "id": "volcan-infernal-monstruo-03",
+    "nombre": "Basalt Golem",
+    "mapa": "Volcán Infernal",
+    "mapa_slug": "volcan-infernal",
+    "tipo": "monstruo",
+    "nivel_sugerido": 131,
+    "archivo": "imagenes/volcan-infernal-monstruo-03.png"
+  },
+  {
+    "id": "volcan-infernal-monstruo-04",
+    "nombre": "Ember Salamander",
+    "mapa": "Volcán Infernal",
+    "mapa_slug": "volcan-infernal",
+    "tipo": "monstruo",
+    "nivel_sugerido": 134,
+    "archivo": "imagenes/volcan-infernal-monstruo-04.png"
+  },
+  {
+    "id": "volcan-infernal-monstruo-05",
+    "nombre": "Ashwing Demon Bat",
+    "mapa": "Volcán Infernal",
+    "mapa_slug": "volcan-infernal",
+    "tipo": "monstruo",
+    "nivel_sugerido": 137,
+    "archivo": "imagenes/volcan-infernal-monstruo-05.png"
+  },
+  {
+    "id": "volcan-infernal-monstruo-06",
+    "nombre": "Obsidian Hell Knight",
+    "mapa": "Volcán Infernal",
+    "mapa_slug": "volcan-infernal",
+    "tipo": "monstruo",
+    "nivel_sugerido": 140,
+    "archivo": "imagenes/volcan-infernal-monstruo-06.png"
+  },
+  {
+    "id": "volcan-infernal-monstruo-07",
+    "nombre": "Sulfur Serpent",
+    "mapa": "Volcán Infernal",
+    "mapa_slug": "volcan-infernal",
+    "tipo": "monstruo",
+    "nivel_sugerido": 143,
+    "archivo": "imagenes/volcan-infernal-monstruo-07.png"
+  },
+  {
+    "id": "volcan-infernal-monstruo-08",
+    "nombre": "Pyroclast Spider",
+    "mapa": "Volcán Infernal",
+    "mapa_slug": "volcan-infernal",
+    "tipo": "monstruo",
+    "nivel_sugerido": 146,
+    "archivo": "imagenes/volcan-infernal-monstruo-08.png"
+  },
+  {
+    "id": "volcan-infernal-jefe-01",
+    "nombre": "Ignivar, the Magma Colossus",
+    "mapa": "Volcán Infernal",
+    "mapa_slug": "volcan-infernal",
+    "tipo": "jefe",
+    "nivel_sugerido": 154,
+    "archivo": "imagenes/volcan-infernal-jefe-01.png"
+  },
+  {
+    "id": "volcan-infernal-jefe-02",
+    "nombre": "Malachar, Lord of the Infernal Caldera",
+    "mapa": "Volcán Infernal",
+    "mapa_slug": "volcan-infernal",
+    "tipo": "jefe",
+    "nivel_sugerido": 159,
+    "archivo": "imagenes/volcan-infernal-jefe-02.png"
+  },
+  {
+    "id": "mazmorra-inframundo-monstruo-01",
+    "nombre": "Bone Skeleton Warrior",
+    "mapa": "Mazmorra Inframundo",
+    "mapa_slug": "mazmorra-inframundo",
+    "tipo": "monstruo",
+    "nivel_sugerido": 150,
+    "archivo": "imagenes/mazmorra-inframundo-monstruo-01.png"
+  },
+  {
+    "id": "mazmorra-inframundo-monstruo-02",
+    "nombre": "Crypt Ghoul",
+    "mapa": "Mazmorra Inframundo",
+    "mapa_slug": "mazmorra-inframundo",
+    "tipo": "monstruo",
+    "nivel_sugerido": 153,
+    "archivo": "imagenes/mazmorra-inframundo-monstruo-02.png"
+  },
+  {
+    "id": "mazmorra-inframundo-monstruo-03",
+    "nombre": "Soul Lantern Wraith",
+    "mapa": "Mazmorra Inframundo",
+    "mapa_slug": "mazmorra-inframundo",
+    "tipo": "monstruo",
+    "nivel_sugerido": 156,
+    "archivo": "imagenes/mazmorra-inframundo-monstruo-03.png"
+  },
+  {
+    "id": "mazmorra-inframundo-monstruo-04",
+    "nombre": "Chained Prisoner Hulk",
+    "mapa": "Mazmorra Inframundo",
+    "mapa_slug": "mazmorra-inframundo",
+    "tipo": "monstruo",
+    "nivel_sugerido": 159,
+    "archivo": "imagenes/mazmorra-inframundo-monstruo-04.png"
+  },
+  {
+    "id": "mazmorra-inframundo-monstruo-05",
+    "nombre": "Blood Vampire Fiend",
+    "mapa": "Mazmorra Inframundo",
+    "mapa_slug": "mazmorra-inframundo",
+    "tipo": "monstruo",
+    "nivel_sugerido": 162,
+    "archivo": "imagenes/mazmorra-inframundo-monstruo-05.png"
+  },
+  {
+    "id": "mazmorra-inframundo-monstruo-06",
+    "nombre": "Crypt Broodmother Spider",
+    "mapa": "Mazmorra Inframundo",
+    "mapa_slug": "mazmorra-inframundo",
+    "tipo": "monstruo",
+    "nivel_sugerido": 165,
+    "archivo": "imagenes/mazmorra-inframundo-monstruo-06.png"
+  },
+  {
+    "id": "mazmorra-inframundo-monstruo-07",
+    "nombre": "Stone Gargoyle Sentinel",
+    "mapa": "Mazmorra Inframundo",
+    "mapa_slug": "mazmorra-inframundo",
+    "tipo": "monstruo",
+    "nivel_sugerido": 168,
+    "archivo": "imagenes/mazmorra-inframundo-monstruo-07.png"
+  },
+  {
+    "id": "mazmorra-inframundo-monstruo-08",
+    "nombre": "Plague Rat King Beast",
+    "mapa": "Mazmorra Inframundo",
+    "mapa_slug": "mazmorra-inframundo",
+    "tipo": "monstruo",
+    "nivel_sugerido": 171,
+    "archivo": "imagenes/mazmorra-inframundo-monstruo-08.png"
+  },
+  {
+    "id": "mazmorra-inframundo-jefe-01",
+    "nombre": "Mortivane, the Lich King",
+    "mapa": "Mazmorra Inframundo",
+    "mapa_slug": "mazmorra-inframundo",
+    "tipo": "jefe",
+    "nivel_sugerido": 179,
+    "archivo": "imagenes/mazmorra-inframundo-jefe-01.png"
+  },
+  {
+    "id": "mazmorra-inframundo-jefe-02",
+    "nombre": "Xargoth, Warden of the Underworld",
+    "mapa": "Mazmorra Inframundo",
+    "mapa_slug": "mazmorra-inframundo",
+    "tipo": "jefe",
+    "nivel_sugerido": 184,
+    "archivo": "imagenes/mazmorra-inframundo-jefe-02.png"
+  }
+]

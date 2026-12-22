@@ -1,0 +1,17 @@
+Game asset sprite sheet, exactly 4 columns x 4 rows grid of 16 equal square cells, seamless, NO borders, NO text, NO numbers, NO labels. Every cell: flat solid medium grey background #808080 filling the whole cell, ONE single weapon object only, centered diagonally corner-to-corner, complete weapon fully inside cell with clear grey margin on all sides, never touching cell edges, no character, no hand, no person, no armor, no shield. Style: hand-painted stylized dark fantasy MMORPG weapon concept art, diffuse albedo only, flat even lighting, no shadows, no ground, no glow spill on background, thick bold silhouette, chunky readable shapes, painted metal/leather/gem detail, each weapon clearly different in shape and colors as listed row by row left to right, top to bottom:
+1. arcane staff: Violet Black | Crimson Lining | Amethyst Violet | Turquoise Glow; motif: starless black with silver depth
+2. arcane staff: Deep Teal | Copper Thread | Amethyst Violet | Magenta Glow; motif: regal silver regalia
+3. arcane staff: Burgundy | Crimson Lining | Emerald Green | Gold Script; motif: eternal runes in continuous script
+4. arcane staff: Indigo | Bone White Lining | Sapphire Blue | Turquoise Glow; motif: an eye-drop gem that seems to read
+5. arcane staff: Violet Black | Emerald Lining | Ruby Red | Silver Runes; motif: violet void crystal fittings
+6. arcane staff: Silver Grey | Obsidian Trim | Moonstone White | Cyan Glow; motif: the complete first sentence worked into the armor
+7. arcane staff: Silver Grey | Obsidian Trim | Moonstone White | Cyan Glow | escalated mastery glow, brighter trim; motif: first mastery tier, one large glowing gem, brighter trim
+8. arcane staff: Silver Grey | Obsidian Trim | Moonstone White | Cyan Glow | escalated mastery glow, brighter trim; motif: second mastery tier, twin glowing gems, wider ornate guard
+9. arcane staff: Silver Grey | Obsidian Trim | Moonstone White | Cyan Glow | escalated mastery glow, brighter trim; motif: third mastery tier, triple gems, crown-shaped guard, maximal glow trim
+10. recurve bow: Forest Green | Pale Bark | Moonstone White | Copper Leaf; motif: forest leather with leaf tooling
+11. recurve bow: Turquoise | Bronze Bark | Rose Pink | Pearl White; motif: thorn guards along arms and legs
+12. recurve bow: Autumn Orange | Sky Blue | Sapphire Blue | Leaf Gold; motif: moonlit silver-green leaves
+13. recurve bow: Moon Silver | White Linen | Emerald Green | Scarlet Blossom; motif: golden song-leaves
+14. recurve bow: Coral | Rose | Amber Gold | Turquoise Enamel; motif: silver root filigree
+15. recurve bow: Turquoise | White Linen | Amber Gold | Leaf Gold; motif: canopy feathers and song bells
+16. recurve bow: Autumn Orange | Rose | Moonstone White | Scarlet Blossom; motif: a great white feather motif

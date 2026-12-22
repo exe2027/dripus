@@ -1,0 +1,38 @@
+
+/* ===== UI NUEVA 2026-12-22: login animado estilo LoL, hand-painted
+   oscuro/dorado. Entrada suave del panel, fondo con paneo lento,
+   botón ENTRAR carmesí con pulso y hover glow, campos con foco dorado. */
+@keyframes dripus-login-rise {
+	from { transform: translateY(26dp); opacity: 0; }
+	to   { transform: translateY(0dp);  opacity: 1; }
+}
+@keyframes dripus-bg-pan {
+	from { transform: scale(1.06) translateX(-8dp); }
+	to   { transform: scale(1.06) translateX(8dp); }
+}
+@keyframes dripus-btn-pulse {
+	0%   { box-shadow: 0 0 6dp rgba(201, 58, 34, 120), inset 0 1dp 0 rgba(255, 214, 150, 120); }
+	50%  { box-shadow: 0 0 20dp rgba(201, 58, 34, 220), inset 0 1dp 0 rgba(255, 214, 150, 180); }
+	100% { box-shadow: 0 0 6dp rgba(201, 58, 34, 120), inset 0 1dp 0 rgba(255, 214, 150, 120); }
+}
+@keyframes dripus-logo-glow {
+	0%   { opacity: 0.92; }
+	50%  { opacity: 1; }
+	100% { opacity: 0.92; }
+}
+#dripus-backdrop { animation: dripus-bg-pan 24s ease-in-out infinite alternate; }
+#panel { animation: dripus-login-rise 0.7s ease-out; }
+.dripus-logo-img { animation: dripus-logo-glow 3.2s ease-in-out infinite; }
+.login-btn-ok {
+	decorator: linear-gradient(to bottom, #a32414 0%, #7a1508 55%, #4d0d04 100%);
+	border: 2dp #c9a24b;
+	border-radius: 4dp;
+	animation: dripus-btn-pulse 2.2s ease-in-out infinite;
+	transition: transform 0.15s, border-color 0.15s;
+}
+.login-btn-ok .login-btn-label { color: #ffe9b8; letter-spacing: 3dp; }
+.login-btn-ok:hover { border-color: #f0d078; transform: translateY(-1dp); }
+.login-btn-cancel { transition: border-color 0.15s, background-color 0.15s; }
+.login-btn-cancel:hover { border-color: #f0d078; background-color: rgba(42, 32, 14, 235); }
+.login-input { transition: border-color 0.2s, box-shadow 0.2s; }
+.label-account, .label-password { letter-spacing: 1.4dp; }

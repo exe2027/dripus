@@ -1,0 +1,72 @@
+set_id,nombre_dripus,clase_dripus,paleta,rasgo_unico,archivo,hoja,celda,tamano,fondo
+shadow-knight-01,Oathbound Set,Shadow Knight,Obsidian Black | Crimson Cloth | Sapphire Blue | Copper Trim,sworn leather with an oath-drop clasp,imagenes/shadow-knight-01-escudo.png,hojas/hoja-01.webp,1,1024x1024,#808080
+shadow-knight-02,Iron Vigil Set,Shadow Knight,Polished Silver | Emerald Cloth | Topaz Amber | Pearl White,plain watch-plate with riveted seams,imagenes/shadow-knight-02-escudo.png,hojas/hoja-01.webp,2,1024x1024,#808080
+shadow-knight-03,Crimson March Set,Shadow Knight,Antique Bronze | Teal Cloth | Emerald Green | Burnished Gold,red march cloth over campaign plate,imagenes/shadow-knight-03-escudo.png,hojas/hoja-01.webp,3,1024x1024,#808080
+shadow-knight-04,Frontier Warden Set,Shadow Knight,Ivory Steel | Royal Blue Cloth | Ruby Red | Scarlet Enamel,"patched frontier plate, proudly mended",imagenes/shadow-knight-04-escudo.png,hojas/hoja-01.webp,4,1024x1024,#808080
+shadow-knight-05,Dragonhide Guard Set,Shadow Knight,Midnight Blue Steel | Violet Cloth | Amethyst Violet | Turquoise Enamel,overlapping dragon scales,imagenes/shadow-knight-05-escudo.png,hojas/hoja-01.webp,5,1024x1024,#808080
+shadow-knight-06,Bloodsworn Set,Shadow Knight,Polished Silver | Royal Blue Cloth | Amethyst Violet | Burnished Gold,ruby veins running through dark plate,imagenes/shadow-knight-06-escudo.png,hojas/hoja-01.webp,6,1024x1024,#808080
+shadow-knight-07,Night Bastion Set,Shadow Knight,Antique Bronze | Violet Cloth | Sapphire Blue | Scarlet Enamel,tower-like bastion plate,imagenes/shadow-knight-07-escudo.png,hojas/hoja-01.webp,7,1024x1024,#808080
+shadow-knight-08,Ruby Vanguard Set,Shadow Knight,Ivory Steel | Crimson Cloth | Topaz Amber | Turquoise Enamel,one great central ruby,imagenes/shadow-knight-08-escudo.png,hojas/hoja-01.webp,8,1024x1024,#808080
+shadow-knight-09,Sovereign Herald Set,Shadow Knight,Midnight Blue Steel | Emerald Cloth | Emerald Green | Copper Trim,heraldic banner worked into the chest,imagenes/shadow-knight-09-escudo.png,hojas/hoja-01.webp,9,1024x1024,#808080
+shadow-knight-10,Crownless King Set,Shadow Knight,Obsidian Black | Teal Cloth | Ruby Red | Pearl White,a broken crown motif,imagenes/shadow-knight-10-escudo.png,hojas/hoja-01.webp,10,1024x1024,#808080
+shadow-knight-11,Throne of Ash Set,Shadow Knight,Antique Bronze | Emerald Cloth | Ruby Red | Turquoise Enamel,gilded ash inlaid in the plate,imagenes/shadow-knight-11-escudo.png,hojas/hoja-01.webp,11,1024x1024,#808080
+shadow-knight-12,Eclipse Guard Set,Shadow Knight,Ivory Steel | Teal Cloth | Amethyst Violet | Copper Trim,"half black, half gold split plate",imagenes/shadow-knight-12-escudo.png,hojas/hoja-01.webp,12,1024x1024,#808080
+shadow-knight-13,Dropfall Sovereign Set,Shadow Knight,Midnight Blue Steel | Royal Blue Cloth | Sapphire Blue | Pearl White,a giant falling-drop gem,imagenes/shadow-knight-13-escudo.png,hojas/hoja-01.webp,13,1024x1024,#808080
+shadow-knight-14,Ruby Sovereign Set,Shadow Knight,Obsidian Black | Violet Cloth | Topaz Amber | Burnished Gold,full ruby-and-gold regalia,imagenes/shadow-knight-14-escudo.png,hojas/hoja-01.webp,14,1024x1024,#808080
+shadow-knight-15,Eternal Oath Set,Shadow Knight,Polished Silver | Crimson Cloth | Emerald Green | Scarlet Enamel,ruby aura fittings and maximal horns,imagenes/shadow-knight-15-escudo.png,hojas/hoja-01.webp,15,1024x1024,#808080
+shadow-knight-16,Eternal Oath Mastery I Set,Shadow Knight,,,imagenes/shadow-knight-16-escudo.png,hojas/hoja-01.webp,16,1024x1024,#808080
+shadow-knight-17,Eternal Oath Mastery II Set,Shadow Knight,,,imagenes/shadow-knight-17-escudo.png,hojas/hoja-02.webp,1,1024x1024,#808080
+shadow-knight-18,Eternal Oath Mastery III Set,Shadow Knight,,,imagenes/shadow-knight-18-escudo.png,hojas/hoja-02.webp,2,1024x1024,#808080
+shadow-knight-19,Eternal Oath Awakened Set,Shadow Knight,,,imagenes/shadow-knight-19-escudo.png,hojas/hoja-02.webp,3,1024x1024,#808080
+shadow-knight-20,Eternal Oath Frost Eye Set,Shadow Knight,,,imagenes/shadow-knight-20-escudo.png,hojas/hoja-02.webp,4,1024x1024,#808080
+shadow-knight-21,Eternal Oath Silver Oath Set,Shadow Knight,,,imagenes/shadow-knight-21-escudo.png,hojas/hoja-02.webp,5,1024x1024,#808080
+shadow-knight-22,Eternal Oath Beast Crown Set,Shadow Knight,,,imagenes/shadow-knight-22-escudo.png,hojas/hoja-02.webp,6,1024x1024,#808080
+shadow-knight-23,Eternal Oath Brilliant Dawn Set,Shadow Knight,,,imagenes/shadow-knight-23-escudo.png,hojas/hoja-02.webp,7,1024x1024,#808080
+shadow-knight-bk-01,Variante Guerrero 01 Verde Esmeralda Set,Shadow Knight,verde esmeralda,"cuernos grandes, hombreras puntiagudas",imagenes/shadow-knight-bk-01-escudo.png,hojas/hoja-02.webp,8,1024x1024,#808080
+shadow-knight-bk-02,Variante Guerrero 02 Plata Gris Set,Shadow Knight,plata gris,"placa limpia, casco cerrado",imagenes/shadow-knight-bk-02-escudo.png,hojas/hoja-02.webp,9,1024x1024,#808080
+shadow-knight-bk-03,Variante Guerrero 03 Rojo Carmesí Set,Shadow Knight,rojo carmesí,"pinchos, faldón placas",imagenes/shadow-knight-bk-03-escudo.png,hojas/hoja-02.webp,10,1024x1024,#808080
+shadow-knight-bk-04,Variante Guerrero 04 Azul Dorado Set,Shadow Knight,azul dorado,cristales azules hombros,imagenes/shadow-knight-bk-04-escudo.png,hojas/hoja-02.webp,11,1024x1024,#808080
+shadow-knight-bk-05,Variante Guerrero 05 Carmesí Oscuro Set,Shadow Knight,carmesí oscuro,"hombreras anchas, centro dorado",imagenes/shadow-knight-bk-05-escudo.png,hojas/hoja-02.webp,12,1024x1024,#808080
+shadow-knight-bk-06,Variante Guerrero 06 Violeta Oscuro Set,Shadow Knight,violeta oscuro,"pinchos laterales, placa oscura",imagenes/shadow-knight-bk-06-escudo.png,hojas/hoja-02.webp,13,1024x1024,#808080
+shadow-knight-bk-07,Variante Guerrero 07 Azul Dorado Ornamentado Set,Shadow Knight,azul dorado ornamentado,"corona pinchos, pecho dorado",imagenes/shadow-knight-bk-07-escudo.png,hojas/hoja-02.webp,14,1024x1024,#808080
+shadow-knight-bk-08,Variante Guerrero 08 Negro Dorado Set,Shadow Knight,negro dorado,"hombreras enormes, centro rojo",imagenes/shadow-knight-bk-08-escudo.png,hojas/hoja-02.webp,15,1024x1024,#808080
+shadow-knight-bk-09,Variante Guerrero 09 Verde Dorado Set,Shadow Knight,verde dorado,"hombreras hoja, gemas verdes",imagenes/shadow-knight-bk-09-escudo.png,hojas/hoja-02.webp,16,1024x1024,#808080
+shadow-knight-bk-10,Variante Guerrero 10 Negro Verde Neón Set,Shadow Knight,negro verde neón,"cuernos curvos, brillo verde",imagenes/shadow-knight-bk-10-escudo.png,hojas/hoja-03.webp,1,1024x1024,#808080
+shadow-knight-bk-11,Variante Guerrero 11 Rojo Negro Set,Shadow Knight,rojo negro,"pinchos rojos, centro hueso",imagenes/shadow-knight-bk-11-escudo.png,hojas/hoja-03.webp,2,1024x1024,#808080
+shadow-knight-bk-12,Variante Guerrero 12 Azul Turquesa Set,Shadow Knight,azul turquesa,"cristales turquesa, hombreras curvas",imagenes/shadow-knight-bk-12-escudo.png,hojas/hoja-03.webp,3,1024x1024,#808080
+shadow-knight-bk-13,Variante Guerrero 13 Dorado Blanco Set,Shadow Knight,dorado blanco,"alas blancas pecho, ornamentado",imagenes/shadow-knight-bk-13-escudo.png,hojas/hoja-03.webp,4,1024x1024,#808080
+shadow-knight-bk-14,Variante Guerrero 14 Negro Rojo Set,Shadow Knight,negro rojo,"silueta afilada, gemas rojas",imagenes/shadow-knight-bk-14-escudo.png,hojas/hoja-03.webp,5,1024x1024,#808080
+shadow-knight-bk-15,Variante Guerrero 15 Dorado Completo Set,Shadow Knight,dorado completo,"ornamento máximo, faldón largo",imagenes/shadow-knight-bk-15-escudo.png,hojas/hoja-03.webp,6,1024x1024,#808080
+ice-knight-01,Frostbound Set,Ice Knight,Glacier Cyan Crystal | Aurora Violet Cloth | Moonstone White | Burnished Gold,frost-tooled rich leather and pale steel,imagenes/ice-knight-01-escudo.png,hojas/hoja-03.webp,7,1024x1024,#808080
+ice-knight-02,Pale Iron Set,Ice Knight,Pale Silver Steel | Emerald Frost Cloth | Topaz Amber | Pearl White,pale iron with frost etching,imagenes/ice-knight-02-escudo.png,hojas/hoja-03.webp,8,1024x1024,#808080
+ice-knight-03,Glacier Scout Set,Ice Knight,Deep Blue Crystal | Black Frost Cloth | Amethyst Violet | Aurora Green Glow,light glacier crystal,imagenes/ice-knight-03-escudo.png,hojas/hoja-03.webp,9,1024x1024,#808080
+ice-knight-04,Winter Oath Set,Ice Knight,White Rime Enamel | Crimson Duel Cloth | Ice Sapphire Blue | Scarlet Enamel,winter oath knotwork in crystal,imagenes/ice-knight-04-escudo.png,hojas/hoja-03.webp,10,1024x1024,#808080
+ice-knight-05,Rimeguard Set,Ice Knight,Teal Ice Crystal | Gold-trimmed Cloth | Emerald Green | Turquoise Glow,thick rime crystal guards,imagenes/ice-knight-05-escudo.png,hojas/hoja-03.webp,11,1024x1024,#808080
+ice-knight-06,Frozen Duel Set,Ice Knight,Pale Silver Steel | Crimson Duel Cloth | Emerald Green | Aurora Green Glow,duelist crystal with a split crest,imagenes/ice-knight-06-escudo.png,hojas/hoja-03.webp,12,1024x1024,#808080
+ice-knight-07,Aurora Knight Set,Ice Knight,Deep Blue Crystal | Gold-trimmed Cloth | Moonstone White | Scarlet Enamel,aurora light trapped in plate,imagenes/ice-knight-07-escudo.png,hojas/hoja-03.webp,13,1024x1024,#808080
+ice-knight-08,Glacier Duelist Set,Ice Knight,White Rime Enamel | Aurora Violet Cloth | Topaz Amber | Turquoise Glow,full glacier crystal regalia,imagenes/ice-knight-08-escudo.png,hojas/hoja-03.webp,14,1024x1024,#808080
+ice-knight-09,Absolute Rime Set,Ice Knight,Teal Ice Crystal | Emerald Frost Cloth | Amethyst Violet | Burnished Gold,"absolute rime, sharp and clear",imagenes/ice-knight-09-escudo.png,hojas/hoja-03.webp,15,1024x1024,#808080
+ice-knight-10,Throne of Ice Set,Ice Knight,Glacier Cyan Crystal | Black Frost Cloth | Ice Sapphire Blue | Pearl White,throne-crystal facets,imagenes/ice-knight-10-escudo.png,hojas/hoja-03.webp,16,1024x1024,#808080
+ice-knight-11,Winter Sovereign Set,Ice Knight,Deep Blue Crystal | Emerald Frost Cloth | Ice Sapphire Blue | Turquoise Glow,winter sovereign crystal and silver,imagenes/ice-knight-11-escudo.png,hojas/hoja-04.webp,1,1024x1024,#808080
+ice-knight-12,Shattered Glacier Set,Ice Knight,White Rime Enamel | Black Frost Cloth | Emerald Green | Burnished Gold,shattered glacier shards bound in gold,imagenes/ice-knight-12-escudo.png,hojas/hoja-04.webp,2,1024x1024,#808080
+ice-knight-13,Eternal Frost Set,Ice Knight,Teal Ice Crystal | Crimson Duel Cloth | Moonstone White | Pearl White,eternal frost that never dulls,imagenes/ice-knight-13-escudo.png,hojas/hoja-04.webp,3,1024x1024,#808080
+ice-knight-14,Crown of Rime Set,Ice Knight,Glacier Cyan Crystal | Gold-trimmed Cloth | Topaz Amber | Aurora Green Glow,a rime crown over the helm,imagenes/ice-knight-14-escudo.png,hojas/hoja-04.webp,4,1024x1024,#808080
+ice-knight-15,Absolute Zero Set,Ice Knight,Pale Silver Steel | Aurora Violet Cloth | Amethyst Violet | Scarlet Enamel,pure crystal at absolute zero,imagenes/ice-knight-15-escudo.png,hojas/hoja-04.webp,5,1024x1024,#808080
+ice-knight-16,Absolute Zero Mastery I Set,Ice Knight,,,imagenes/ice-knight-16-escudo.png,hojas/hoja-04.webp,6,1024x1024,#808080
+ice-knight-17,Absolute Zero Mastery II Set,Ice Knight,,,imagenes/ice-knight-17-escudo.png,hojas/hoja-04.webp,7,1024x1024,#808080
+viking-01,Clan Iron Set,Viking,Clan Iron Grey | Brown Bear Fur | Turquoise Stone | Gold Clan Rings,clan iron with knot engraving,imagenes/viking-01-escudo.png,hojas/hoja-04.webp,8,1024x1024,#808080
+viking-02,Fur and Fang Set,Viking,Blackened Iron | Red Dyed Fur | Sapphire Blue | Copper Knots,rich fur and fang trophies,imagenes/viking-02-escudo.png,hojas/hoja-04.webp,9,1024x1024,#808080
+viking-03,Northroad Set,Viking,Polished Silver Iron | Black Fur | Ruby Red | Bronze Rivets,northroad traveler leathers and iron,imagenes/viking-03-escudo.png,hojas/hoja-04.webp,10,1024x1024,#808080
+viking-04,Bloodraid Set,Viking,Bronze Iron | White Wolf Fur | Amber Gold | Scarlet Standard Cloth,red raid cloth and scarred iron,imagenes/viking-04-escudo.png,hojas/hoja-04.webp,11,1024x1024,#808080
+viking-05,Iron Wolf Set,Viking,Blue Steel Iron | Green Dyed Fur | Emerald Green | Bone White Carving,an iron wolf worked into the chest (motif only),imagenes/viking-05-escudo.png,hojas/hoja-04.webp,12,1024x1024,#808080
+viking-06,Storm Clan Set,Viking,Blackened Iron | White Wolf Fur | Emerald Green | Bronze Rivets,storm-grey iron and lightning knots,imagenes/viking-06-escudo.png,hojas/hoja-04.webp,13,1024x1024,#808080
+viking-07,Night Pack Set,Viking,Polished Silver Iron | Green Dyed Fur | Turquoise Stone | Scarlet Standard Cloth,night-dark fur and pack marks,imagenes/viking-07-escudo.png,hojas/hoja-04.webp,14,1024x1024,#808080
+viking-08,Wolf Emperor Set,Viking,Bronze Iron | Brown Bear Fur | Sapphire Blue | Bone White Carving,wolf-emperor bronze and fur regalia,imagenes/viking-08-escudo.png,hojas/hoja-04.webp,15,1024x1024,#808080
+viking-09,Emperor's Guard Set,Viking,Blue Steel Iron | Red Dyed Fur | Ruby Red | Gold Clan Rings,imperial guard iron and gold,imagenes/viking-09-escudo.png,hojas/hoja-04.webp,16,1024x1024,#808080
+viking-10,Red Banner Set,Viking,Clan Iron Grey | Black Fur | Amber Gold | Copper Knots,a red standard worked into the back plate,imagenes/viking-10-escudo.png,hojas/hoja-05.webp,1,1024x1024,#808080
+viking-11,Throne of Fangs Set,Viking,Polished Silver Iron | Red Dyed Fur | Amber Gold | Bone White Carving,fang trophies of the throne,imagenes/viking-11-escudo.png,hojas/hoja-05.webp,2,1024x1024,#808080
+viking-12,Winter Wolf Set,Viking,Bronze Iron | Black Fur | Emerald Green | Gold Clan Rings,white winter fur and pale iron,imagenes/viking-12-escudo.png,hojas/hoja-05.webp,3,1024x1024,#808080
+viking-13,Clan Sovereign Set,Viking,Blue Steel Iron | White Wolf Fur | Turquoise Stone | Copper Knots,sovereign of all clans regalia,imagenes/viking-13-escudo.png,hojas/hoja-05.webp,4,1024x1024,#808080
+viking-14,Pack Eternal Set,Viking,Clan Iron Grey | Green Dyed Fur | Sapphire Blue | Bronze Rivets,the eternal pack in bronze relief,imagenes/viking-14-escudo.png,hojas/hoja-05.webp,5,1024x1024,#808080
+viking-15,Wolf God-Emperor Set,Viking,Blackened Iron | Brown Bear Fur | Ruby Red | Scarlet Standard Cloth,"god-emperor wolf regalia, maximal fur and gold",imagenes/viking-15-escudo.png,hojas/hoja-05.webp,6,1024x1024,#808080
+viking-16,Wolf God-Emperor Mastery I Set,Viking,,,imagenes/viking-16-escudo.png,hojas/hoja-05.webp,7,1024x1024,#808080

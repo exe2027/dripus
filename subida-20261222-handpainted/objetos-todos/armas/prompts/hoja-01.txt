@@ -1,0 +1,17 @@
+Game asset sprite sheet, exactly 4 columns x 4 rows grid of 16 equal square cells, seamless, NO borders, NO text, NO numbers, NO labels. Every cell: flat solid medium grey background #808080 filling the whole cell, ONE single weapon object only, centered diagonally corner-to-corner, complete weapon fully inside cell with clear grey margin on all sides, never touching cell edges, no character, no hand, no person, no armor, no shield. Style: hand-painted stylized dark fantasy MMORPG weapon concept art, diffuse albedo only, flat even lighting, no shadows, no ground, no glow spill on background, thick bold silhouette, chunky readable shapes, painted metal/leather/gem detail, each weapon clearly different in shape and colors as listed row by row left to right, top to bottom:
+1. greatsword: Obsidian Black | Crimson | Sapphire Blue | Copper Trim; motif: sworn leather with an oath-drop clasp
+2. greatsword: Polished Silver | Emerald | Topaz Amber | Pearl White; motif: plain watch-plate with riveted seams
+3. greatsword: Antique Bronze | Teal | Emerald Green | Burnished Gold; motif: red march cloth over campaign plate
+4. greatsword: Ivory Steel | Royal Blue | Ruby Red | Scarlet Enamel; motif: patched frontier plate, proudly mended
+5. greatsword: Midnight Blue Steel | Violet | Amethyst Violet | Turquoise Enamel; motif: overlapping dragon scales
+6. greatsword: Polished Silver | Royal Blue | Amethyst Violet | Burnished Gold; motif: ruby veins running through dark plate
+7. greatsword: Antique Bronze | Violet | Sapphire Blue | Scarlet Enamel; motif: tower-like bastion plate
+8. greatsword: Ivory Steel | Crimson | Topaz Amber | Turquoise Enamel; motif: one great central ruby
+9. greatsword: Midnight Blue Steel | Emerald | Emerald Green | Copper Trim; motif: heraldic banner worked into the chest
+10. greatsword: Obsidian Black | Teal | Ruby Red | Pearl White; motif: a broken crown motif
+11. greatsword: Antique Bronze | Emerald | Ruby Red | Turquoise Enamel; motif: gilded ash inlaid in the plate
+12. greatsword: Ivory Steel | Teal | Amethyst Violet | Copper Trim; motif: half black, half gold split plate
+13. greatsword: Midnight Blue Steel | Royal Blue | Sapphire Blue | Pearl White; motif: a giant falling-drop gem
+14. greatsword: Obsidian Black | Violet | Topaz Amber | Burnished Gold; motif: full ruby-and-gold regalia
+15. greatsword: Polished Silver | Crimson | Emerald Green | Scarlet Enamel; motif: ruby aura fittings and maximal horns
+16. greatsword: Polished Silver | Crimson | Emerald Green | Scarlet Enamel | escalated mastery glow, brighter trim; motif: escalated mastery version, larger gem, brighter glow trim

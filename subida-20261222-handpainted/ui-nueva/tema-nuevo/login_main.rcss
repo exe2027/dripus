@@ -1,0 +1,7 @@
+/* DRIPUS: botones piedra/dorado, sin captions en inglés. */
+#panel { font-family: "token(font-body)"; }
+.btn-icon { border: 2dp #8a6d2f; background-color: rgba(13,16,22,235); }
+.btn-icon-caption { display: none; }
+#btn_menu { left: 0; top: 0; }
+#btn_credit { top: 0; right: 0dp; }
+.btn-credit-deco, .btn-credit-icon { display: none; }

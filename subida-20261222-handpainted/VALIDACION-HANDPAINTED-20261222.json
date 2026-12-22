@@ -1,0 +1,41 @@
+{
+ "fecha": "2026-12-22",
+ "ropa_sola_png_por_tipo": {
+  "cascos": 140,
+  "guantes": 140,
+  "armaduras": 140,
+  "pantalones": 140,
+  "botas": 140
+ },
+ "ropa_total": 700,
+ "objetos_png_por_categoria": {
+  "armas": 140,
+  "escudos": 71,
+  "alas": 45,
+  "monturas-mascotas": 21,
+  "monstruos": 80,
+  "npc-props": 32,
+  "mapa-extra": 64,
+  "items": 80
+ },
+ "objetos_total": 533,
+ "mapas_objetos_png": 64,
+ "piloto_viking_glb_pintado": 5,
+ "piloto_viking_texturas": 5,
+ "gran_total_catalogado": 1297,
+ "archivos_texto_subidos": 219,
+ "exclusiones": [
+  "MuMain/",
+  "Data/ Webzen",
+  "secretos/credenciales",
+  "binarios GLB/PNG/ZIP/MP4 (snapshot GitHub solo UTF-8; quedan en local/Kaggle con manifiesto)"
+ ],
+ "defectos_conocidos": [
+  "22 imagenes ropa truncadas en borde regenerar con margen",
+  "piloto viking espaldas planas; flotantes/material corregidos en notebook v2, confirmar primera corrida Kaggle v2",
+  "brillo +13 quema a blanco, bajar",
+  "interfaz completa instalada, captura paneles pendiente cliente",
+  "casas geometria plantilla, sin colision nueva",
+  "objetos masa origen 400-512px escalado 1024, regenerar elegidas para textura final"
+ ]
+}

@@ -1,0 +1,243 @@
+# Dripus — subida hand-painted 2026-12-22
+
+Verificado y validado en disco antes de subir. Todo el arte catalogado es hand-painted (difusa, Metallic 0 / Roughness 0.85 en pipeline v2).
+
+- Ropa sola: 700 PNG (140 por tipo: {'cascos': 140, 'guantes': 140, 'armaduras': 140, 'pantalones': 140, 'botas': 140})
+- Objetos todos: 533 PNG {'armas': 140, 'escudos': 71, 'alas': 45, 'monturas-mascotas': 21, 'monstruos': 80, 'npc-props': 32, 'mapa-extra': 64, 'items': 80}
+- Objetos mapa bioma: 64 PNG
+- Gran total catalogado: 1297
+- Piloto viking pintado: 5 GLB + 5 texturas (aprobado por usuario)
+- Barra delgada aprobada en cliente; interfaz completa mismo estilo instalada, captura paneles pendiente.
+- Viking +13 en cliente; brillo quema a blanco, pendiente bajar.
+- Camara 3D orbital F9, Mu Editor F12 en build.
+
+## Exclusiones deliberadas
+- Sin MuMain, sin Data/Webzen, sin secretos ni credenciales.
+- Snapshot GitHub solo admite UTF-8 (<=2000 archivos, <=16 MiB): binarios GLB/PNG/ZIP/MP4 no van en este commit; quedan en local y zips Kaggle, reconstruibles con notebooks/scripts/catalogos subidos.
+
+## Defectos honestos
+- 22 imagenes ropa truncadas en borde regenerar con margen
+- piloto viking espaldas planas; flotantes/material corregidos en notebook v2, confirmar primera corrida Kaggle v2
+- brillo +13 quema a blanco, bajar
+- interfaz completa instalada, captura paneles pendiente cliente
+- casas geometria plantilla, sin colision nueva
+- objetos masa origen 400-512px escalado 1024, regenerar elegidas para textura final
+
+## Archivos de texto subidos
+- alas-catalogo/RESULTADO.md
+- alas-catalogo/catalogo.csv
+- alas-catalogo/catalogo.json
+- alas-catalogo/generar_catalogo.py
+- alas-catalogo/media-generation-hand-painted-diffuse-only-medieval-dark-1797927099.json
+- camara-3d/RESULTADO.md
+- camara-3d/capturar_camara.py
+- login-rediseno/PLAN-ANIMACIONES.md
+- login-rediseno/RESULTADO.md
+- mapas-nuevos-20261222/RESULTADO-casas-arboles.md
+- mapas-nuevos-20261222/RESULTADO-sin-mu.md
+- mapas-nuevos-20261222/RESULTADO-suelos.md
+- mapas-nuevos-20261222/kaggle-objetos/PROTOCOLO.md
+- mapas-nuevos-20261222/kaggle-objetos/RESULTADO.md
+- mapas-nuevos-20261222/kaggle-objetos/catalogo.csv
+- mapas-nuevos-20261222/kaggle-objetos/catalogo.json
+- mapas-nuevos-20261222/kaggle-objetos/dripus-objetos-mapa-kaggle.ipynb
+- mapas-nuevos-20261222/kaggle-objetos/hojas/media-generation-create-one-square-2x2-contact-sheet-with-1797930906.json
+- mapas-nuevos-20261222/kaggle-objetos/qa-64.json
+- monturas/media-generation-stylized-hand-painted-low-to-mid-poly-ga-1797918156.json
+- monturas/media-generation-stylized-hand-painted-low-to-mid-poly-ga-1797918209.json
+- monturas/media-generation-stylized-hand-painted-low-to-mid-poly-ga-1797918249.json
+- monturas/media-generation-stylized-hand-painted-low-to-mid-poly-ga-1797918250.json
+- monturas/media-generation-stylized-hand-painted-low-to-mid-poly-ga-1797918472.json
+- monturas/media-generation-stylized-hand-painted-low-to-mid-poly-ga-1797918473.json
+- mu-editor/RESULTADO.md
+- objetos-todos/INVENTARIO.json
+- objetos-todos/RESULTADO.md
+- objetos-todos/alas/RESULTADO.md
+- objetos-todos/alas/catalogo.csv
+- objetos-todos/alas/catalogo.json
+- objetos-todos/alas/hojas/media-generation-square-image-divided-into-an-exact-4-col-1797931172.json
+- objetos-todos/alas/hojas/media-generation-square-image-divided-into-an-exact-4-col-1797931174.json
+- objetos-todos/alas/hojas/media-generation-square-image-exact-4-columns-x-4-rows-gr-1797931197.json
+- objetos-todos/alas/piloto/media-generation-square-image-divided-into-an-exact-2-col-1797931154.json
+- objetos-todos/armas/RESULTADO.md
+- objetos-todos/armas/catalogo.csv
+- objetos-todos/armas/catalogo.json
+- objetos-todos/armas/procesar.py
+- objetos-todos/armas/prompts/hoja-01.txt
+- objetos-todos/armas/prompts/hoja-02.txt
+- objetos-todos/armas/prompts/hoja-03.txt
+- objetos-todos/armas/prompts/hoja-04.txt
+- objetos-todos/armas/prompts/hoja-05.txt
+- objetos-todos/armas/prompts/hoja-06.txt
+- objetos-todos/armas/prompts/hoja-07.txt
+- objetos-todos/armas/prompts/hoja-08.txt
+- objetos-todos/armas/prompts/hoja-09.txt
+- objetos-todos/escudos/RESULTADO.md
+- objetos-todos/escudos/catalogo.csv
+- objetos-todos/escudos/catalogo.json
+- objetos-todos/escudos/procesar.py
+- objetos-todos/items/RESULTADO.md
+- objetos-todos/items/catalogo.csv
+- objetos-todos/items/catalogo.json
+- objetos-todos/items/hojas/media-generation-strict-uniform-grid-sprite-sheet-exactly-1797931170.json
+- objetos-todos/items/hojas/media-generation-strict-uniform-grid-sprite-sheet-exactly-1797931171.json
+- objetos-todos/items/hojas/media-generation-strict-uniform-grid-sprite-sheet-exactly-1797931173.json
+- objetos-todos/items/procesar.py
+- objetos-todos/mapa-extra/RESULTADO.md
+- objetos-todos/mapa-extra/catalogo.csv
+- objetos-todos/mapa-extra/catalogo.json
+- objetos-todos/mapa-extra/hojas/media-generation-a-single-square-4x4-grid-contact-sheet-o-1797931168.json
+- objetos-todos/mapa-extra/hojas/media-generation-a-single-square-4x4-grid-contact-sheet-o-1797931189.json
+- objetos-todos/mapa-extra/hojas/media-generation-a-single-square-4x4-grid-contact-sheet-o-1797931190.json
+- objetos-todos/mapa-extra/procesar.py
+- objetos-todos/monstruos/RESULTADO.md
+- objetos-todos/monstruos/catalogo.csv
+- objetos-todos/monstruos/catalogo.json
+- objetos-todos/monstruos/hojas/media-generation-square-creature-sprite-sheet-exactly-5-c-1797931178.json
+- objetos-todos/monstruos/hojas/media-generation-square-creature-sprite-sheet-exactly-5-c-1797931181.json
+- objetos-todos/monstruos/hojas/media-generation-square-creature-sprite-sheet-exactly-5-c-1797931204.json
+- objetos-todos/monstruos/procesar.py
+- objetos-todos/monturas-mascotas/RESULTADO.md
+- objetos-todos/monturas-mascotas/catalogo.csv
+- objetos-todos/monturas-mascotas/catalogo.json
+- objetos-todos/monturas-mascotas/hojas/media-generation-create-one-square-image-that-is-a-strict-1797931174.json
+- objetos-todos/monturas-mascotas/hojas/media-generation-create-one-square-image-that-is-a-strict-1797931175.json
+- objetos-todos/monturas-mascotas/hojas/media-generation-create-one-square-image-that-is-a-strict-1797931187.json
+- objetos-todos/monturas-mascotas/hojas/media-generation-create-one-square-image-that-is-a-strict-1797931188.json
+- objetos-todos/monturas-mascotas/hojas/media-generation-create-one-square-image-that-is-a-strict-1797931198.json
+- objetos-todos/monturas-mascotas/piloto/media-generation-create-one-square-image-that-is-a-strict-1797931155.json
+- objetos-todos/monturas-mascotas/procesar.py
+- objetos-todos/npc-props/RESULTADO.md
+- objetos-todos/npc-props/catalogo.csv
+- objetos-todos/npc-props/catalogo.json
+- objetos-todos/npc-props/procesar.py
+- personajes-7-base-vs-set/RESULTADO.md
+- personajes-7-base-vs-set/armar_hoja.py
+- reemplazo-continuo/RESULTADO-objetos.md
+- reemplazo-continuo/RESULTADO.md
+- reemplazo-continuo/montaje.py
+- reemplazo-continuo/respaldo-tema-antes/character_info.rcss
+- reemplazo-continuo/respaldo-tema-antes/chat_input.rcss
+- reemplazo-continuo/respaldo-tema-antes/chat_log.rcss
+- reemplazo-continuo/respaldo-tema-antes/corner_minimap.rcss
+- reemplazo-continuo/respaldo-tema-antes/docked_panel_frame.rcss
+- reemplazo-continuo/respaldo-tema-antes/item_grid.rcss
+- reemplazo-continuo/respaldo-tema-antes/item_help.rcss
+- reemplazo-continuo/respaldo-tema-antes/mini_map.rcss
+- reemplazo-continuo/respaldo-tema-antes/my_inventory.rcss
+- reemplazo-continuo/respaldo-tema-antes/npc_shop.rcss
+- reemplazo-continuo/respaldo-tema-antes/purchase_shop.rcss
+- reemplazo-continuo/respaldo-tema-antes/tooltip.rcss
+- sets-masa/ropa-sola/proceso-3d/PROTOCOLO.md
+- sets-masa/ropa-sola/proceso-3d/RESULTADO.md
+- sets-masa/ropa-sola/proceso-3d/dripus-ropa-sola-kaggle.ipynb
+- sets-masa/ropa-sola/proceso-3d/piloto-pintado/RESULTADO.md
+- sets-masa/ropa-sola/proceso-3d/piloto-pintado/componentes-soldados.json
+- sets-masa/ropa-sola/proceso-3d/piloto-pintado/registro.json
+- sets-masa/ropa-sola/proceso-3d/piloto-pintado/render_piloto.py
+- sets-masa/ropa-sola/proceso-3d/piloto-pintado/stats-render.json
+- sets-masa/ropa-sola/proceso-3d/pintar_ropa.py
+- sets-masa/ropa-sola/proceso-3d/prep_crops.py
+- sets-masa/ropa-sola/proceso-3d/qa-700.json
+- sets-vip/FICHA-VIP.md
+- sets-vip/media-generation-stylized-hand-painted-diffuse-only-medie-1797920226.json
+- sets-vip/media-generation-stylized-hand-painted-diffuse-only-medie-1797920227.json
+- sets-vip/media-generation-stylized-hand-painted-diffuse-only-medie-1797920228.json
+- sets-vip/media-generation-stylized-hand-painted-diffuse-only-medie-1797920306.json
+- sets-vip/media-generation-stylized-hand-painted-diffuse-only-medie-1797920307.json
+- sets-vip/media-generation-stylized-hand-painted-diffuse-only-medie-1797920366.json
+- sets-vip/media-generation-stylized-hand-painted-diffuse-only-medie-1797920381.json
+- sets-vip/media-generation-stylized-hand-painted-diffuse-only-medie-1797920424.json
+- sets-vip/media-generation-stylized-hand-painted-diffuse-only-medie-1797922345.json
+- sets-vip/media-generation-stylized-hand-painted-diffuse-only-medie-1797922386.json
+- sets-vip/media-generation-stylized-hand-painted-low-to-mid-poly-ga-1797920081.json
+- sets-vip/media-generation-stylized-hand-painted-low-to-mid-poly-ga-1797920147.json
+- ui-nueva/RESULTADO-barra-delgada.md
+- ui-nueva/RESULTADO-barra-entera.md
+- ui-nueva/RESULTADO-barra.md
+- ui-nueva/RESULTADO-correccion.md
+- ui-nueva/RESULTADO-interfaz-completa.md
+- ui-nueva/RESULTADO.md
+- ui-nueva/art/generar_panel_piedra.py
+- ui-nueva/art/generar_ui_nueva.py
+- ui-nueva/capturar_barra.py
+- ui-nueva/capturar_barra_delgada.py
+- ui-nueva/capturar_barra_entera.py
+- ui-nueva/capturar_login.py
+- ui-nueva/capturar_ui.py
+- ui-nueva/media-generation-hand-painted-medieval-dark-fantasy-mmorp-1797924142.json
+- ui-nueva/media-generation-hand-painted-medieval-dark-fantasy-mmorp-1797925947.json
+- ui-nueva/media-generation-ultra-wide-hand-painted-medieval-dark-fa-1797929917.json
+- ui-nueva/media-generation-ultra-wide-slim-hand-painted-medieval-da-1797931043.json
+- ui-nueva/respaldo-tema/README.md
+- ui-nueva/respaldo-tema/art/generar_arte.py
+- ui-nueva/respaldo-tema/char_sel_main.rcss
+- ui-nueva/respaldo-tema/char_sel_main.rml
+- ui-nueva/respaldo-tema/chat_input.rcss
+- ui-nueva/respaldo-tema/chat_log.rcss
+- ui-nueva/respaldo-tema/corner_minimap.rcss
+- ui-nueva/respaldo-tema/loading.rcss
+- ui-nueva/respaldo-tema/loading.rml
+- ui-nueva/respaldo-tema/login.rcss
+- ui-nueva/respaldo-tema/login.rml
+- ui-nueva/respaldo-tema/login_main.rcss
+- ui-nueva/respaldo-tema/login_scene.rcss
+- ui-nueva/respaldo-tema/login_scene.rml
+- ui-nueva/respaldo-tema/main_frame.rcss
+- ui-nueva/respaldo-tema/main_frame_top.rml
+- ui-nueva/respaldo-tema/mini_map.rcss
+- ui-nueva/respaldo-tema/move_command.rcss
+- ui-nueva/respaldo-tema/my_inventory.rcss
+- ui-nueva/respaldo-tema/server_select.rcss
+- ui-nueva/respaldo-tema/server_select.rml
+- ui-nueva/respaldo-tema/theme.ini
+- ui-nueva/respaldo-tema/tokens.ini
+- ui-nueva/respaldo-tema/tooltip.rcss
+- ui-nueva/respaldo-tema/workspace.rcss
+- ui-nueva/resultados-captura.json
+- ui-nueva/snippets/append_all.py
+- ui-nueva/snippets/char_sel-add.rcss
+- ui-nueva/snippets/login-add.rcss
+- ui-nueva/snippets/main_frame-add.rcss
+- ui-nueva/snippets/misc-add.txt
+- ui-nueva/tema-nuevo/README.md
+- ui-nueva/tema-nuevo/art/generar_arte.py
+- ui-nueva/tema-nuevo/char_make.rcss
+- ui-nueva/tema-nuevo/char_sel_main.rcss
+- ui-nueva/tema-nuevo/char_sel_main.rml
+- ui-nueva/tema-nuevo/character_info.rcss
+- ui-nueva/tema-nuevo/chat_input.rcss
+- ui-nueva/tema-nuevo/chat_log.rcss
+- ui-nueva/tema-nuevo/corner_minimap.rcss
+- ui-nueva/tema-nuevo/docked_panel_frame.rcss
+- ui-nueva/tema-nuevo/item_grid.rcss
+- ui-nueva/tema-nuevo/item_help.rcss
+- ui-nueva/tema-nuevo/loading.rcss
+- ui-nueva/tema-nuevo/loading.rml
+- ui-nueva/tema-nuevo/login.rcss
+- ui-nueva/tema-nuevo/login.rml
+- ui-nueva/tema-nuevo/login_main.rcss
+- ui-nueva/tema-nuevo/login_scene.rcss
+- ui-nueva/tema-nuevo/login_scene.rml
+- ui-nueva/tema-nuevo/main_frame.rcss
+- ui-nueva/tema-nuevo/main_frame_top.rcss
+- ui-nueva/tema-nuevo/main_frame_top.rml
+- ui-nueva/tema-nuevo/mini_map.rcss
+- ui-nueva/tema-nuevo/move_command.rcss
+- ui-nueva/tema-nuevo/my_inventory.rcss
+- ui-nueva/tema-nuevo/npc_shop.rcss
+- ui-nueva/tema-nuevo/purchase_shop.rcss
+- ui-nueva/tema-nuevo/server_select.rcss
+- ui-nueva/tema-nuevo/server_select.rml
+- ui-nueva/tema-nuevo/theme.ini
+- ui-nueva/tema-nuevo/tokens.ini
+- ui-nueva/tema-nuevo/tooltip.rcss
+- ui-nueva/tema-nuevo/workspace.rcss
+- video-login-jugando/RESULTADO.md
+- video-login-jugando/montar_video.py
+- viking01-cliente-plus13/RESULTADO.md
+- viking01-cliente-plus13/corrida.py
+- viking01-cliente-plus13/media-generation-hand-painted-medieval-viking-armor-chara-1797934698.json
+- viking01-cliente-plus13/overlay/Data/Models/ModelFiles.json
+- viking01-cliente-plus13/resultados.json
+- viking01-cliente-plus13/skinning_viking.py

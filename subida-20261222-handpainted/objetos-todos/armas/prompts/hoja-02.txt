@@ -1,0 +1,17 @@
+Game asset sprite sheet, exactly 4 columns x 4 rows grid of 16 equal square cells, seamless, NO borders, NO text, NO numbers, NO labels. Every cell: flat solid medium grey background #808080 filling the whole cell, ONE single weapon object only, centered diagonally corner-to-corner, complete weapon fully inside cell with clear grey margin on all sides, never touching cell edges, no character, no hand, no person, no armor, no shield. Style: hand-painted stylized dark fantasy MMORPG weapon concept art, diffuse albedo only, flat even lighting, no shadows, no ground, no glow spill on background, thick bold silhouette, chunky readable shapes, painted metal/leather/gem detail, each weapon clearly different in shape and colors as listed row by row left to right, top to bottom:
+1. greatsword: Polished Silver | Crimson | Emerald Green | Scarlet Enamel | escalated mastery glow, brighter trim; motif: second mastery tier, twin glowing gems, wider ornate guard
+2. greatsword: Polished Silver | Crimson | Emerald Green | Scarlet Enamel | escalated mastery glow, brighter trim; motif: third mastery tier, triple gems, crown-shaped guard, maximal glow trim
+3. greatsword: Polished Silver | Crimson | Emerald Green | Scarlet Enamel | escalated mastery glow, brighter trim; motif: awakened form, radiant wing-shaped guard, luminous core gem
+4. greatsword: Polished Silver | Crimson | Emerald Green | Scarlet Enamel | escalated mastery glow, brighter trim; motif: pale frost-blue eye gem in guard, icy rim
+5. greatsword: Polished Silver | Crimson | Emerald Green | Scarlet Enamel | escalated mastery glow, brighter trim; motif: bright silver oath-knot guard, white gem
+6. greatsword: Polished Silver | Crimson | Emerald Green | Scarlet Enamel | escalated mastery glow, brighter trim; motif: beast fang crown guard, fur-wrapped grip
+7. greatsword: Polished Silver | Crimson | Emerald Green | Scarlet Enamel | escalated mastery glow, brighter trim; motif: radiant dawn-gold guard, sun-ray pommel
+8. arcane staff: Violet Black | Obsidian Trim | Sapphire Blue | Gold Script; motif: rich scholar cloth with silver clasps
+9. arcane staff: Silver Grey | Copper Thread | Ruby Red | Turquoise Glow; motif: ink-dark runes stitched in thread
+10. arcane staff: Deep Teal | Crimson Lining | Moonstone White | Silver Runes; motif: violet geometric theorem patterns
+11. arcane staff: Burgundy | Bone White Lining | Amethyst Violet | Cyan Glow; motif: luminous soul-writing across the chest
+12. arcane staff: Indigo | Emerald Lining | Emerald Green | Magenta Glow; motif: tomb obsidian and grave silver
+13. arcane staff: Silver Grey | Bone White Lining | Emerald Green | Silver Runes; motif: layered black feathers
+14. arcane staff: Deep Teal | Emerald Lining | Sapphire Blue | Cyan Glow; motif: floating page motifs on the chest
+15. arcane staff: Burgundy | Obsidian Trim | Ruby Red | Magenta Glow; motif: souls held inside the central gem
+16. arcane staff: Indigo | Copper Thread | Moonstone White | Gold Script; motif: eight wound-marks in a ring

@@ -1,0 +1,17 @@
+Game asset sprite sheet, exactly 4 columns x 4 rows grid of 16 equal square cells, seamless, NO borders, NO text, NO numbers, NO labels. Every cell: flat solid medium grey background #808080 filling the whole cell, ONE single weapon object only, centered diagonally corner-to-corner, complete weapon fully inside cell with clear grey margin on all sides, never touching cell edges, no character, no hand, no person, no armor, no shield. Style: hand-painted stylized dark fantasy MMORPG weapon concept art, diffuse albedo only, flat even lighting, no shadows, no ground, no glow spill on background, thick bold silhouette, chunky readable shapes, painted metal/leather/gem detail, each weapon clearly different in shape and colors as listed row by row left to right, top to bottom:
+1. ice crystal sword: Deep Blue Crystal | Black Frost | Amethyst Violet | Aurora Green Glow; motif: light glacier crystal
+2. ice crystal sword: White Rime Enamel | Crimson Duel | Ice Sapphire Blue | Scarlet Enamel; motif: winter oath knotwork in crystal
+3. ice crystal sword: Teal Ice Crystal | Gold-trimmed | Emerald Green | Turquoise Glow; motif: thick rime crystal guards
+4. ice crystal sword: Pale Silver Steel | Crimson Duel | Emerald Green | Aurora Green Glow; motif: duelist crystal with a split crest
+5. ice crystal sword: Deep Blue Crystal | Gold-trimmed | Moonstone White | Scarlet Enamel; motif: aurora light trapped in plate
+6. ice crystal sword: White Rime Enamel | Aurora Violet | Topaz Amber | Turquoise Glow; motif: full glacier crystal regalia
+7. ice crystal sword: Teal Ice Crystal | Emerald Frost | Amethyst Violet | Burnished Gold; motif: absolute rime, sharp and clear
+8. ice crystal sword: Glacier Cyan Crystal | Black Frost | Ice Sapphire Blue | Pearl White; motif: throne-crystal facets
+9. ice crystal sword: Deep Blue Crystal | Emerald Frost | Ice Sapphire Blue | Turquoise Glow; motif: winter sovereign crystal and silver
+10. ice crystal sword: White Rime Enamel | Black Frost | Emerald Green | Burnished Gold; motif: shattered glacier shards bound in gold
+11. ice crystal sword: Teal Ice Crystal | Crimson Duel | Moonstone White | Pearl White; motif: eternal frost that never dulls
+12. ice crystal sword: Glacier Cyan Crystal | Gold-trimmed | Topaz Amber | Aurora Green Glow; motif: a rime crown over the helm
+13. ice crystal sword: Pale Silver Steel | Aurora Violet | Amethyst Violet | Scarlet Enamel; motif: pure crystal at absolute zero
+14. ice crystal sword: Pale Silver Steel | Aurora Violet | Amethyst Violet | Scarlet Enamel | escalated mastery glow, brighter trim; motif: first mastery tier, one large glowing gem, brighter trim
+15. ice crystal sword: Pale Silver Steel | Aurora Violet | Amethyst Violet | Scarlet Enamel | escalated mastery glow, brighter trim; motif: second mastery tier, twin glowing gems, wider ornate guard
+16. battle axe: Clan Iron Grey | Brown Bear | Turquoise Stone | Gold Clan Rings; motif: clan iron with knot engraving

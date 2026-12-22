@@ -1,0 +1,17 @@
+Game asset sprite sheet, exactly 4 columns x 4 rows grid of 16 equal square cells, seamless, NO borders, NO text, NO numbers, NO labels. Every cell: flat solid medium grey background #808080 filling the whole cell, ONE single weapon object only, centered diagonally corner-to-corner, complete weapon fully inside cell with clear grey margin on all sides, never touching cell edges, no character, no hand, no person, no armor, no shield. Style: hand-painted stylized dark fantasy MMORPG weapon concept art, diffuse albedo only, flat even lighting, no shadows, no ground, no glow spill on background, thick bold silhouette, chunky readable shapes, painted metal/leather/gem detail, each weapon clearly different in shape and colors as listed row by row left to right, top to bottom:
+1. greatsword: azul dorado; motif: blue crystals set in crossguard
+2. greatsword: carmesí oscuro; motif: wide guard, golden center gem
+3. greatsword: violeta oscuro; motif: side spikes on guard, dark blade plate
+4. greatsword: azul dorado ornamentado; motif: spike crown guard, golden center
+5. greatsword: negro dorado; motif: huge guard, red center gem
+6. greatsword: verde dorado; motif: leaf-shaped guard, green gems
+7. greatsword: negro verde neón; motif: curved horn guard, neon green glow edge
+8. greatsword: rojo negro; motif: red spikes, bone center grip
+9. greatsword: azul turquesa; motif: turquoise crystals, curved guard
+10. greatsword: dorado blanco; motif: white wing guard, ornate gold
+11. greatsword: negro rojo; motif: razor sharp silhouette, red gems
+12. greatsword: dorado completo; motif: maximal ornament, long layered fuller
+13. EMPTY cell: plain flat solid grey #808080, nothing at all
+14. EMPTY cell: plain flat solid grey #808080, nothing at all
+15. EMPTY cell: plain flat solid grey #808080, nothing at all
+16. EMPTY cell: plain flat solid grey #808080, nothing at all

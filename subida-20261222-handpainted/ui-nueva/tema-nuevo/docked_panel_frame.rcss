@@ -1,0 +1,147 @@
+/* Shared forged-dialog frame for the right-docked single-document window family:
+   character_info, my_quest_info, pet_info, party_info -- all read as one visual family on screen
+   (same right-hand docking slots), so their modern-theme chrome should match, not diverge by
+   window. Link this BEFORE the window's own .rcss.
+
+   Reuses base.rcss's already-shared .modern-shell-edge/.modern-groove/.modern-header-rail-px/
+   .modern-joint-px/.modern-header-text-px/.modern-header-title-px/.modern-icon-btn-px directly
+   (every consumer here already links base.rcss) rather than re-declaring them; each window's RML
+   applies the shared classes directly. Only the PAINT that base.rcss's shared classes don't
+   already cover (the #panel gradient/border/box-shadow body, and the header-rail's own
+   fill/border/box-shadow + accent line) lives here -- these four windows share this one
+   forged-dialog recipe so they render as one family. */
+
+#panel {
+	position: absolute;
+	transform-origin: left top;
+	width: 190px;
+	height: 429px;
+	font-family: "token(font-body)";
+	border-radius: token(radius-sm)px;
+	background-color: #080a08;
+	decorator: linear-gradient(to bottom, #11130f 0%, #080a08 100%);
+	border-width: 1px;
+	border-color: token(border-frame);
+	box-shadow:
+		0 11px 30px rgba(0, 0, 0, 158),
+		0 2px 5px rgba(0, 0, 0, 217),
+		inset 0 0 0 1px #090a08,
+		inset 0 0 0 3px rgba(120, 115, 90, 190);
+}
+
+.frame-piece { display: none; }
+
+/* Header-rail paint -- position comes from base.rcss's .modern-header-rail-px, applied alongside
+   this class in the RML; each window's own class (e.g. .chainfo-header-rail) only needs to override
+   top/height when it differs from this default (38px tall, matching CMyInventory/CSysMenuWin). */
+.docked-header-rail-fill {
+	background-color: token(metal-dark);
+	decorator:
+		linear-gradient(to bottom, rgba(205, 184, 129, 13), transparent 31%),
+		linear-gradient(to bottom, token(metal-rail), #171813 45%, token(metal-rail-dark));
+	border-width: 1px;
+	border-color: token(border-rail);
+	border-bottom-color: #171812;
+	box-shadow:
+		inset 0 1px 0 rgba(235, 218, 169, 18),
+		inset 0 -1px 0 #000000,
+		0 2px 4px rgba(0, 0, 0, 133);
+}
+/* Nested inside .docked-header-rail-fill so left/right/bottom resolve against it. */
+.docked-rail-accent {
+	position: absolute;
+	left: -1px;
+	right: -1px;
+	bottom: 2px;
+	height: 1px;
+	pointer-events: none;
+	opacity: 0.35;
+	decorator: linear-gradient(to right,
+		transparent,
+		token(metal-warm-edge) 30%,
+		#84754e 50%,
+		token(metal-warm-edge) 70%,
+		transparent);
+}
+
+/* The outer edge and the inner groove in reference px, as the inventory's own (my_inventory.rcss's
+   .inv-shell-edge/.inv-groove): this panel is scaled as a whole, so base.rcss's dp lengths were
+   scaled a second time and the edge stood about twice as far out, which made these windows read
+   larger than the inventory beside them. */
+#panel .modern-shell-edge {
+	left: -3px;
+	right: -3px;
+	top: -3px;
+	bottom: -3px;
+	border-radius: token(radius-sm)px;
+	border-width: 1px;
+	box-shadow:
+		inset 1px 0 0 rgba(130, 121, 91, 110),
+		inset -1px 0 0 rgba(0, 0, 0, 204),
+		inset 0 1px 0 rgba(151, 139, 101, 90),
+		inset 0 -1px 0 rgba(0, 0, 0, 230);
+}
+#panel .modern-groove {
+	left: 4px;
+	right: 4px;
+	top: 4px;
+	bottom: 4px;
+	border-width: 1px;
+	box-shadow:
+		inset 0 0 0 1px rgba(121, 112, 83, 40),
+		inset 0 0 12px rgba(0, 0, 0, 153);
+}
+
+/* A theme's data-fit="fill" slot sizes #panel (class fill-placement), its border included. */
+#panel.fill-placement { box-sizing: border-box; }
+
+/* ===== UI NUEVA 2026-12-22: marco de paneles acoplados oscuro/dorado. */
+@keyframes dripus-dock-in {
+	from { opacity: 0; transform: translateX(12px); }
+	to   { opacity: 1; transform: translateX(0px); }
+}
+#panel { animation: dripus-dock-in 0.25s ease-out; }
+.docked-header-rail-fill {
+	decorator: linear-gradient(to bottom, #3a2a0e 0%, #171106 100%);
+	border-color: #c9a24b;
+}
+
+/* ===== INTERFAZ COMPLETA 2026-12-22: marco acoplado (personaje y familia) piedra/dorado.
+   El panel entero es el ninepatch hand-painted; la cabecera sigue el
+   riel cálido de la barra. Alcanza a personaje, misiones, mascota,
+   grupo y diálogos NPC que comparten este marco. */
+@spritesheet dock-panel-sheet { src: art/panel-piedra.tga;
+	dock-panel: 0px 0px 256px 256px;
+	dock-panel-inner: 20px 20px 216px 216px; }
+#panel {
+	decorator: ninepatch(dock-panel, dock-panel-inner);
+	background-color: #171008;
+	border-width: 0;
+	border-radius: 3px;
+	box-shadow: 0 12px 34px rgba(0,0,0,225);
+}
+.docked-header-rail-fill {
+	decorator: linear-gradient(to bottom, #453214 0%, #2a1c0a 45%, #171106 100%);
+	background-color: #211609;
+	border: 1px #c9a24b;
+	border-bottom-color: #0b0704;
+	box-shadow: inset 0 1px 0 rgba(240,208,128,90), inset 0 -1px 0 #000000,
+		0 2px 5px rgba(0,0,0,170);
+}
+.docked-rail-accent { opacity: 0.85; }
+#panel .modern-shell-edge {
+	border-color: rgba(20,14,7,242);
+	box-shadow: inset 1px 0 0 rgba(201,162,75,80), inset -1px 0 0 rgba(0,0,0,210),
+		inset 0 1px 0 rgba(240,208,128,70), inset 0 -1px 0 rgba(0,0,0,230);
+}
+#panel .modern-groove {
+	border-color: #241809;
+	box-shadow: inset 0 0 0 1px rgba(201,162,75,45), inset 0 0 14px rgba(0,0,0,180);
+}
+#panel .modern-header-title-px { color: #f0d078; }
+#panel .modern-header-eyebrow-px { color: #a08c5a; }
+#panel .modern-joint-px {
+	background-color: #241809;
+	border-color: #c9a24b;
+	box-shadow: inset 0 0 0 2px #0b0704, 0 0 6px rgba(201,162,75,90);
+}

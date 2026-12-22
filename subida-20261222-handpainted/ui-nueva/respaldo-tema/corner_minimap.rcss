@@ -1,0 +1,76 @@
+/* DRIPUS corner minimap: the mockup's circular map, top-right under the
+   corner buttons, gold ring on dark stone. The circle is 176px (CMiniMap
+   builds the map/marker quads in that box); #clip crops the turned map to
+   the circle, #ring draws the frame over the crop edge. */
+
+@spritesheet cmm-hero-sheet { src: "../../../mini_map_ui_cha.tga"; cmm-hero: 0px 0px 17.5px 17.5px; }
+@spritesheet cmm-npc-sheet { src: "../../../mini_map_ui_npc.tga"; cmm-npc: 0px 0px 17.5px 17.5px; }
+@spritesheet cmm-portal-sheet { src: "../../../mini_map_ui_portal.tga"; cmm-portal: 0px 0px 17.5px 17.5px; }
+
+body { pointer-events: none; }
+
+#panel {
+	position: absolute;
+	top: 58dp;
+	right: 14dp;
+	width: 176px;
+	height: 176px;
+	pointer-events: none;
+}
+
+#clip {
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 176px;
+	height: 176px;
+	border-radius: 88px;
+	overflow: hidden;
+	clip: always;
+	background-color: rgba(6, 9, 15, 220);
+	pointer-events: none;
+}
+
+/* The world's map texture, 800 map pixels square, placed by its matrix. */
+#map {
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 800px;
+	height: 800px;
+	transform-origin: left top;
+	pointer-events: none;
+}
+
+.marker {
+	position: absolute;
+	width: 12px;
+	height: 12px;
+	decorator: image(cmm-npc);
+	pointer-events: none;
+}
+.marker.portal { width: 16px; height: 16px; decorator: image(cmm-portal); }
+
+/* The hero arrow, fixed at the circle's centre (the map moves under it). */
+#hero {
+	position: absolute;
+	left: 80px;
+	top: 80px;
+	width: 16px;
+	height: 16px;
+	decorator: image(cmm-hero);
+	pointer-events: none;
+}
+
+#ring {
+	position: absolute;
+	left: -3px;
+	top: -3px;
+	width: 176px;
+	height: 176px;
+	border-radius: 91px;
+	border-width: 3px;
+	border-color: token(accent-gold);
+	box-shadow: 0 6px 18px rgba(0, 0, 0, 170), inset 0 0 0 2px token(metal-outer);
+	pointer-events: none;
+}

@@ -1,0 +1,17 @@
+Game asset sprite sheet, exactly 4 columns x 4 rows grid of 16 equal square cells, seamless, NO borders, NO text, NO numbers, NO labels. Every cell: flat solid medium grey background #808080 filling the whole cell, ONE single weapon object only, centered diagonally corner-to-corner, complete weapon fully inside cell with clear grey margin on all sides, never touching cell edges, no character, no hand, no person, no armor, no shield. Style: hand-painted stylized dark fantasy MMORPG weapon concept art, diffuse albedo only, flat even lighting, no shadows, no ground, no glow spill on background, thick bold silhouette, chunky readable shapes, painted metal/leather/gem detail, each weapon clearly different in shape and colors as listed row by row left to right, top to bottom:
+1. ornate scepter: Teal | Gold-tooled | Onyx Black | Scarlet Ribbon; motif: blood-red pact ribbons
+2. ornate scepter: Burgundy | Turquoise | Amethyst Violet | Turquoise Glow; motif: crimson court velvet
+3. ornate scepter: Crimson | Gold-tooled | Amethyst Violet | Silver Crescents; motif: collector seals and ledger clasps
+4. ornate scepter: Black | Turquoise | Moonstone White | Scarlet Ribbon; motif: moonless black with silver depth
+5. ornate scepter: Teal | Moon Silver | Emerald Green | Turquoise Glow; motif: blood sovereign velvet and gold
+6. ornate scepter: Burgundy | White | Ruby Red | Pearl White; motif: void court onyx and violet
+7. ornate scepter: Midnight Violet | Rose | Onyx Black | Gold Seals; motif: starless queen regalia
+8. ornate scepter: Black | White | Onyx Black | Turquoise Glow; motif: eternal debt seals in gold
+9. ornate scepter: Teal | Rose | Amethyst Violet | Pearl White; motif: raven throne feather regalia
+10. ornate scepter: Burgundy | Gold-tooled | Moonstone White | Gold Seals; motif: void regent onyx and moon silver
+11. ornate scepter: Midnight Violet | Turquoise | Emerald Green | Silver Crescents; motif: mother-of-debts seal regalia
+12. ornate scepter: Crimson | Moon Silver | Ruby Red | Scarlet Ribbon; motif: the final price, maximal moon silver and onyx
+13. ornate scepter: Crimson | Moon Silver | Ruby Red | Scarlet Ribbon | escalated mastery glow, brighter trim; motif: first mastery tier, one large glowing gem, brighter trim
+14. greatsword: verde esmeralda; motif: large horn-shaped crossguard, spiked pommel
+15. greatsword: plata gris; motif: clean polished blade, closed helm-shaped pommel
+16. greatsword: rojo carmesí; motif: spiked guard, layered plate fuller

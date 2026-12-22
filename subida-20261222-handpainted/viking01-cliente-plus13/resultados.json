@@ -1,0 +1,70 @@
+{
+ "main_sha_antes": "97904d912f5fe1a3",
+ "main_sha_nuevo": "97904d912f5fe1a3",
+ "nombres_overlay": "skills renombradas: 10\nnpc 241 renombrado: 1",
+ "mas13": {
+  "scene": "world",
+  "map_name": "Valle de las Quests — Capital",
+  "position": [
+   124,
+   116
+  ],
+  "hp": 910,
+  "equipment": [
+   {
+    "durability": 80,
+    "height": 2,
+    "level": 13,
+    "max_durability": 122,
+    "name": "Yelmo Caballero Dragón +13",
+    "slot": 2,
+    "width": 2
+   },
+   {
+    "durability": 82,
+    "height": 3,
+    "level": 13,
+    "max_durability": 122,
+    "name": "Armadura Caballero Dragón +13",
+    "slot": 3,
+    "width": 2
+   },
+   {
+    "durability": 81,
+    "height": 2,
+    "level": 13,
+    "max_durability": 122,
+    "name": "Pantalones Caballero Dragón +13",
+    "slot": 4,
+    "width": 2
+   },
+   {
+    "durability": 80,
+    "height": 2,
+    "level": 13,
+    "max_durability": 122,
+    "name": "Guantes Caballero Dragón +13",
+    "slot": 5,
+    "width": 2
+   },
+   {
+    "durability": 79,
+    "height": 2,
+    "level": 13,
+    "max_durability": 122,
+    "name": "Botas Caballero Dragón +13",
+    "slot": 6,
+    "width": 2
+   },
+   {
+    "durability": 49,
+    "height": 1,
+    "level": 0,
+    "max_durability": 65,
+    "name": "Pendiente de Fuego",
+    "slot": 9,
+    "width": 1
+   }
+  ]
+ }
+}

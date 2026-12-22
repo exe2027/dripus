@@ -1,0 +1,60 @@
+/* DRIPUS loading screen: own night-castle art (art/bg-login, composed from
+   the concept-video anchor) under a dark veil, gold logo centred, Spanish
+   loading text. Replaces the base 4-tile MU wallpaper for this theme. */
+
+body {
+	width: 100%;
+	height: 100%;
+	margin: 0;
+	background-color: #05070a;
+	pointer-events: none;
+}
+
+#bg {
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	decorator: image(art/bg-login.tga cover);
+}
+
+#veil {
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(5, 7, 10, 110);
+}
+
+#logo {
+	position: absolute;
+	left: 30%;
+	top: 22%;
+	width: 40%;
+}
+
+#cargando {
+	position: absolute;
+	left: 0;
+	top: 68%;
+	width: 100%;
+	text-align: center;
+	font-family: "token(font-body)";
+	font-size: 28dp;
+	letter-spacing: 6dp;
+	color: token(text-warm);
+}
+
+#lema {
+	position: absolute;
+	left: 0;
+	top: 76%;
+	width: 100%;
+	text-align: center;
+	font-family: "token(font-body)";
+	font-size: 15dp;
+	letter-spacing: 2dp;
+	color: token(text-muted);
+}

@@ -1,0 +1,35 @@
+
+/* ===== UI NUEVA 2026-12-22: HUD LoL hand-painted. Orbes con respiración
+   de brillo, slots con hover glow y seleccionado pulsante, barra XP
+   dorada, bandas con borde superior dorado y sombra profunda. */
+@keyframes dripus-orb-breathe {
+	0%   { box-shadow: 0 4dp 16dp rgba(0,0,0,220), 0 0 0 2dp #5e4718, 0 0 12dp rgba(201,162,75,90), inset 0 10dp 14dp rgba(255,255,255,60), inset 0 -14dp 18dp rgba(0,0,0,190); }
+	50%  { box-shadow: 0 4dp 16dp rgba(0,0,0,220), 0 0 0 2dp #8a6d2f, 0 0 26dp rgba(232,200,115,170), inset 0 10dp 14dp rgba(255,255,255,90), inset 0 -14dp 18dp rgba(0,0,0,190); }
+	100% { box-shadow: 0 4dp 16dp rgba(0,0,0,220), 0 0 0 2dp #5e4718, 0 0 12dp rgba(201,162,75,90), inset 0 10dp 14dp rgba(255,255,255,60), inset 0 -14dp 18dp rgba(0,0,0,190); }
+}
+@keyframes dripus-slot-sel {
+	0%   { box-shadow: 0 0 4dp rgba(240,208,128,120), inset 0 0 8dp rgba(240,208,128,60); }
+	50%  { box-shadow: 0 0 14dp rgba(240,208,128,230), inset 0 0 12dp rgba(240,208,128,110); }
+	100% { box-shadow: 0 0 4dp rgba(240,208,128,120), inset 0 0 8dp rgba(240,208,128,60); }
+}
+#bar_hp, #bar_mp { animation: dripus-orb-breathe 3.6s ease-in-out infinite; }
+#bar_mp { animation-delay: 1.8s; }
+#item_slots .selected, #skill_slots .selected, .skill-cell.selected {
+	border: 2dp #f0d078;
+	animation: dripus-slot-sel 1.6s ease-in-out infinite;
+}
+#item_slot_0:hover, #item_slot_1:hover, #item_slot_2:hover, #item_slot_3:hover,
+#skill_slot_0:hover, #skill_slot_1:hover, #skill_slot_2:hover, #skill_slot_3:hover,
+#skill_slot_4:hover, #current_skill_slot:hover, .skill-cell:hover {
+	border-color: #f0d078;
+	box-shadow: 0 0 12dp rgba(232, 200, 115, 180), inset 0 0 10dp rgba(232, 200, 115, 70);
+}
+.slot-hotkey-label, .skill-hotkey-label { color: #ffe9b8; }
+#exp_track {
+	border: 1dp #8a6d2f;
+	border-radius: 4dp;
+	box-shadow: inset 0 1dp 3dp rgba(0,0,0,220), 0 0 8dp rgba(201,162,75,70);
+}
+#exp_fill { border-radius: 3dp; }
+.cooldown-wipe { background-color: rgba(10, 10, 18, 165); border-top: 2dp #f0d078; }
+.gauge-num { font-size: calc(15dp * var(--text-scale, 1)); }

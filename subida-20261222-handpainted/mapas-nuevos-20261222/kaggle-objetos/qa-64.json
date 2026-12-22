@@ -1,0 +1,1026 @@
+[
+ {
+  "id": "capital-casa-01",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   127,
+   127,
+   127
+  ],
+  "margen_px": 130,
+  "cobertura": 0.3105,
+  "sha256": "347df2f87924436cfb65d4531213e86e62f53235e7158a9a03f5c9efd53d97cf"
+ },
+ {
+  "id": "capital-casa-02",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   127,
+   127,
+   127
+  ],
+  "margen_px": 77,
+  "cobertura": 0.3978,
+  "sha256": "f6e036f967daea0a0d93b73f17df2b9de58f526299d7e44abfe00c8252f63d57"
+ },
+ {
+  "id": "capital-arbol-01",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   128,
+   128,
+   128
+  ],
+  "margen_px": 90,
+  "cobertura": 0.3594,
+  "sha256": "7f38aa9b522b49b9d368d5f8d19f172ac4d67fbecd4f6534c54b93319b953cb8"
+ },
+ {
+  "id": "capital-arbol-02",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   127,
+   127,
+   127
+  ],
+  "margen_px": 75,
+  "cobertura": 0.1746,
+  "sha256": "0aca97f8556136031692738a2d3695157c57e4394e0aae63f14d0b37db3081b2"
+ },
+ {
+  "id": "capital-fuente",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   128,
+   128,
+   128
+  ],
+  "margen_px": 126,
+  "cobertura": 0.3181,
+  "sha256": "65c58bca705f940fc586db86a90f92a21d42016ae9a2c3fbc2c0b74d1926243b"
+ },
+ {
+  "id": "capital-estatua",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   128,
+   128,
+   128
+  ],
+  "margen_px": 85,
+  "cobertura": 0.1705,
+  "sha256": "66c6263ba326408d355dfcebdfe764e488b96c98d5f6aa5b4a11e675c5e46f1b"
+ },
+ {
+  "id": "capital-prop-01",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   128,
+   128,
+   128
+  ],
+  "margen_px": 83,
+  "cobertura": 0.1083,
+  "sha256": "42e470e862fcac590798a767ad874abe5611c80c8208585d00b42644bb2d3f79"
+ },
+ {
+  "id": "capital-prop-02",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   128,
+   128,
+   128
+  ],
+  "margen_px": 124,
+  "cobertura": 0.3083,
+  "sha256": "5dfe42fe693167711bb78e0925ffdc7ce58726eb5d3f27e9341f1688a6fbb46f"
+ },
+ {
+  "id": "cumbres-casa-01",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   128,
+   128,
+   128
+  ],
+  "margen_px": 133,
+  "cobertura": 0.34,
+  "sha256": "60f8fb4fb509444e35e6e1dcf96dd130d7559b67510727ac6b06515743b65e44"
+ },
+ {
+  "id": "cumbres-casa-02",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   134,
+   134,
+   134
+  ],
+  "margen_px": 79,
+  "cobertura": 0.2796,
+  "sha256": "d2fc6da7600f700e2c30cfa7af7cab4c4aa05dfcd175d550c430906254d95ce6"
+ },
+ {
+  "id": "cumbres-arbol-01",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   128,
+   128,
+   128
+  ],
+  "margen_px": 89,
+  "cobertura": 0.2021,
+  "sha256": "adcc0fe8373c6d64fe70b3647757558e6e643ea5e0fe33e061e27cd25fe0b10d"
+ },
+ {
+  "id": "cumbres-arbol-02",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   128,
+   128,
+   128
+  ],
+  "margen_px": 78,
+  "cobertura": 0.1987,
+  "sha256": "73b98e3dd24bb8e0fa6765c5577b7ce208f59fc64f2e1d4c427e1c4cd288e61f"
+ },
+ {
+  "id": "cumbres-fuente",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   128,
+   128,
+   128
+  ],
+  "margen_px": 103,
+  "cobertura": 0.3426,
+  "sha256": "9bcb57c4c6a003b0d38a178369508dfaedc684e66cfbb450c0b68000667b62fa"
+ },
+ {
+  "id": "cumbres-estatua",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   128,
+   128,
+   128
+  ],
+  "margen_px": 49,
+  "cobertura": 0.2309,
+  "sha256": "96b42cfab6aa4c61389a6c9f31d29151709f00bc5609cca32dda165da85cb7e0"
+ },
+ {
+  "id": "cumbres-prop-01",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   128,
+   128,
+   128
+  ],
+  "margen_px": 72,
+  "cobertura": 0.2197,
+  "sha256": "1065ddc5b5169faf355b1fb3e858df50134fa37c267e5db252426735a47ee66b"
+ },
+ {
+  "id": "cumbres-prop-02",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   129,
+   129,
+   129
+  ],
+  "margen_px": 82,
+  "cobertura": 0.2429,
+  "sha256": "ca41e8cd16fc702fd5f31b5a7b1355eda0d05c6e2413796cc5b9983123b09504"
+ },
+ {
+  "id": "sumergida-casa-01",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   128,
+   128,
+   128
+  ],
+  "margen_px": 126,
+  "cobertura": 0.272,
+  "sha256": "ce64e0d5017fe7c57f5923b0d62701eda3b8113fbdcc395df9544eb96ddf6a95"
+ },
+ {
+  "id": "sumergida-casa-02",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   128,
+   128,
+   128
+  ],
+  "margen_px": 56,
+  "cobertura": 0.2444,
+  "sha256": "82044e5f16f53092d1b9141b93bb612931505670261c89e9fc1097ca3673c00c"
+ },
+ {
+  "id": "sumergida-arbol-01",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   127,
+   127,
+   127
+  ],
+  "margen_px": 81,
+  "cobertura": 0.2578,
+  "sha256": "f3aaa69e8bac93614cd9f2ac72095af7f7447408aad96991ada6c9f6cb4d49ea"
+ },
+ {
+  "id": "sumergida-arbol-02",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   127,
+   127,
+   127
+  ],
+  "margen_px": 90,
+  "cobertura": 0.3192,
+  "sha256": "4a617045349cd4b2b20ccced992336838a1720a933ddf2e876ebd6bca6e1dbfc"
+ },
+ {
+  "id": "sumergida-fuente",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   127,
+   127,
+   127
+  ],
+  "margen_px": 62,
+  "cobertura": 0.3691,
+  "sha256": "324f4e18aab55a58f7489b919f97b2a8534c0fb3c9e64bfef6894a1a23044823"
+ },
+ {
+  "id": "sumergida-estatua",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   127,
+   127,
+   127
+  ],
+  "margen_px": 32,
+  "cobertura": 0.2135,
+  "sha256": "cd4d4e5a933cbf8d0c439ff396986ed5f54ecb0fbbc078fb86ede4d72d14bd2f"
+ },
+ {
+  "id": "sumergida-prop-01",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   127,
+   127,
+   127
+  ],
+  "margen_px": 61,
+  "cobertura": 0.2817,
+  "sha256": "560eae2386b742c194a4eb30192b3e2104a59f0e685b76ad1fd323216ce014ff"
+ },
+ {
+  "id": "sumergida-prop-02",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   128,
+   128,
+   128
+  ],
+  "margen_px": 57,
+  "cobertura": 0.3494,
+  "sha256": "54ed28457ebf88e8a5e2d8fbc49940b2db65ce2362e3eb7741f05cd2e9b77d55"
+ },
+ {
+  "id": "selva-casa-01",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   127,
+   127,
+   127
+  ],
+  "margen_px": 64,
+  "cobertura": 0.3322,
+  "sha256": "fafa5f75b82acd4bc0994fc1da71b33b76bffd3e47ca7a248acc893d77d04dc3"
+ },
+ {
+  "id": "selva-casa-02",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   127,
+   127,
+   127
+  ],
+  "margen_px": 24,
+  "cobertura": 0.3957,
+  "sha256": "1b8485f757a11b40726990463d20af9c9ace4e7293b83587e9c36a0609e01160"
+ },
+ {
+  "id": "selva-arbol-01",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   126,
+   126,
+   126
+  ],
+  "margen_px": 12,
+  "cobertura": 0.4748,
+  "sha256": "c0503f1b2b5088d0c3b1093d71d986309f2326acc838bd47026916f3a7744541"
+ },
+ {
+  "id": "selva-arbol-02",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   127,
+   127,
+   127
+  ],
+  "margen_px": 73,
+  "cobertura": 0.3008,
+  "sha256": "27faaf00f2f6916fc32d43c9f1c6f80fe1cc7d38df69524598389096d5f6fca0"
+ },
+ {
+  "id": "selva-fuente",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   128,
+   128,
+   128
+  ],
+  "margen_px": 55,
+  "cobertura": 0.4651,
+  "sha256": "8e9cd7562a8d57069e3be1c833c52fc40f1b78b9059d0f4b9045277f3aaabb34"
+ },
+ {
+  "id": "selva-estatua",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   127,
+   127,
+   127
+  ],
+  "margen_px": 90,
+  "cobertura": 0.2635,
+  "sha256": "0534adc43f14d560b1807bc822caede996d0f69d3470e3a237f54d697c8d52e0"
+ },
+ {
+  "id": "selva-prop-01",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   127,
+   127,
+   127
+  ],
+  "margen_px": 53,
+  "cobertura": 0.191,
+  "sha256": "e4732cfa20479cb9391e8e0808c4f17631c233f601c08b63544320e6c6444622"
+ },
+ {
+  "id": "selva-prop-02",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   127,
+   127,
+   127
+  ],
+  "margen_px": 46,
+  "cobertura": 0.304,
+  "sha256": "7203c71b8f3a8cd959ceaf948323ad75485e42356b0bd9c3b4211b2e516d6a98"
+ },
+ {
+  "id": "desierto-casa-01",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   127,
+   127,
+   127
+  ],
+  "margen_px": 41,
+  "cobertura": 0.4324,
+  "sha256": "440498a6f623e8ee19ae2539e2169d2a873bcd6d94f138ba524b60d58276c947"
+ },
+ {
+  "id": "desierto-casa-02",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   128,
+   128,
+   128
+  ],
+  "margen_px": 72,
+  "cobertura": 0.4709,
+  "sha256": "43e2fa9fab7f6d17bde82006f72e8c1ad483404aa3dcbbba7c65d781a42c2b39"
+ },
+ {
+  "id": "desierto-arbol-01",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   127,
+   127,
+   126
+  ],
+  "margen_px": 67,
+  "cobertura": 0.2511,
+  "sha256": "b4a240d333a5a77dad7ace023e0e03c09bd780a16d13652ff78c45474bb1b71a"
+ },
+ {
+  "id": "desierto-arbol-02",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   128,
+   128,
+   128
+  ],
+  "margen_px": 75,
+  "cobertura": 0.2674,
+  "sha256": "089173e9e6b6fbc8502e6a71e75605dc6676f0a26ce828e05adf3ca73700a908"
+ },
+ {
+  "id": "desierto-fuente",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   128,
+   128,
+   128
+  ],
+  "margen_px": 99,
+  "cobertura": 0.3371,
+  "sha256": "c72a9794206e07a5ffc426d54da237d8a3c70d0027e4470e26b4c41a364530f5"
+ },
+ {
+  "id": "desierto-estatua",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   128,
+   128,
+   128
+  ],
+  "margen_px": 88,
+  "cobertura": 0.261,
+  "sha256": "bb00fd0e134430b75b21505fb1b5f9cc7afec15eabc21fad20fffd72f36de5a9"
+ },
+ {
+  "id": "desierto-prop-01",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   128,
+   128,
+   128
+  ],
+  "margen_px": 109,
+  "cobertura": 0.3405,
+  "sha256": "fe44e9c6ba1dffbed2bdfc0e9acaae996b764582b41d596c96aca28142147db9"
+ },
+ {
+  "id": "desierto-prop-02",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   128,
+   128,
+   128
+  ],
+  "margen_px": 83,
+  "cobertura": 0.2,
+  "sha256": "8980f33ba438691bd6d8cebbe0e566a461d79606988d23bc10019c76f9e20d24"
+ },
+ {
+  "id": "islas-casa-01",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   126,
+   126,
+   126
+  ],
+  "margen_px": 81,
+  "cobertura": 0.2125,
+  "sha256": "1d9157d82df3daf8ab202ed9014a3e4feba8580768fd911deee2283e55a42131"
+ },
+ {
+  "id": "islas-casa-02",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   126,
+   126,
+   126
+  ],
+  "margen_px": 24,
+  "cobertura": 0.1813,
+  "sha256": "9637cd37bc5d6166b37b1270533069fad439ddc3fcf6fcbf6fb299d1fb0260b1"
+ },
+ {
+  "id": "islas-arbol-01",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   126,
+   126,
+   126
+  ],
+  "margen_px": 63,
+  "cobertura": 0.2881,
+  "sha256": "8815ac49ebdea2edfaa92b8f9623d68d2e065ef159d003367a07899778b9f216"
+ },
+ {
+  "id": "islas-arbol-02",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   129,
+   129,
+   129
+  ],
+  "margen_px": 88,
+  "cobertura": 0.1551,
+  "sha256": "771a8cbf6a05a61b4d6f1c739190982bd22adf07018c36aacba590d7966946ee"
+ },
+ {
+  "id": "islas-fuente",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   128,
+   128,
+   128
+  ],
+  "margen_px": 71,
+  "cobertura": 0.3378,
+  "sha256": "4cdcfa264bd1fa88451424c7e5aa18af6e0c16ec12e4b66bfe99653cb4f92afe"
+ },
+ {
+  "id": "islas-estatua",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   128,
+   128,
+   128
+  ],
+  "margen_px": 19,
+  "cobertura": 0.2632,
+  "sha256": "c27a58ebd4a96a938fd890b08d8df0f958d674d7da4391f45e06721966642993"
+ },
+ {
+  "id": "islas-prop-01",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   127,
+   127,
+   127
+  ],
+  "margen_px": 32,
+  "cobertura": 0.2917,
+  "sha256": "5cca02b12dc419c91c991b172a08ad3c509fce727f1eda328c4f084371215d8d"
+ },
+ {
+  "id": "islas-prop-02",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   128,
+   128,
+   128
+  ],
+  "margen_px": 21,
+  "cobertura": 0.2596,
+  "sha256": "268cad83255ffe21a75b8394ce96b9366eba96768006d17624688b3201042be1"
+ },
+ {
+  "id": "volcan-casa-01",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   127,
+   127,
+   127
+  ],
+  "margen_px": 63,
+  "cobertura": 0.4114,
+  "sha256": "a2798eff5bcb3b3e5f8d0f8a6cdbd8206d86a40f52e55aac87a619492ed937a5"
+ },
+ {
+  "id": "volcan-casa-02",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   128,
+   128,
+   128
+  ],
+  "margen_px": 55,
+  "cobertura": 0.453,
+  "sha256": "a7a13b84d495cc8f05ceb7956e188e56b6c0bb68060b30ea9636a8cab3c1250f"
+ },
+ {
+  "id": "volcan-arbol-01",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   127,
+   127,
+   127
+  ],
+  "margen_px": 37,
+  "cobertura": 0.4228,
+  "sha256": "7eaae0136dbfe937df2f2a00199bdeeaad7a349bb8abaacab27e9aa7f10ea259"
+ },
+ {
+  "id": "volcan-arbol-02",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   127,
+   129,
+   128
+  ],
+  "margen_px": 45,
+  "cobertura": 0.2732,
+  "sha256": "bcc3132f6a9e9f67a8fec9a91884b565c866dc467fdbbdd031da6f7e280ea9bf"
+ },
+ {
+  "id": "volcan-fuente",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   127,
+   127,
+   127
+  ],
+  "margen_px": 107,
+  "cobertura": 0.377,
+  "sha256": "42114655108631280b04beeb166a4c764f81c6ec634d3c825f3b29d0859f8760"
+ },
+ {
+  "id": "volcan-estatua",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   127,
+   127,
+   127
+  ],
+  "margen_px": 58,
+  "cobertura": 0.3318,
+  "sha256": "b6272ab7fd920e136bb821d746893fd3b8793186b422ce0f70bb9bbf1a059518"
+ },
+ {
+  "id": "volcan-prop-01",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   126,
+   126,
+   126
+  ],
+  "margen_px": 100,
+  "cobertura": 0.3911,
+  "sha256": "acb34b84a5ca539ed4d18cb2bebba7a6fc20dd3abcc45ab09f3df61d6c51b895"
+ },
+ {
+  "id": "volcan-prop-02",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   126,
+   126,
+   126
+  ],
+  "margen_px": 58,
+  "cobertura": 0.3213,
+  "sha256": "1549de700603073f7f2b2ba2a8e71b75c291fb221e6b7a8e22fcc9a930314657"
+ },
+ {
+  "id": "mazmorra-casa-01",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   127,
+   127,
+   127
+  ],
+  "margen_px": 107,
+  "cobertura": 0.3392,
+  "sha256": "aa67894b21c52c1f00d943803b53458082da7b9f8b1a6f948ddd75f2c62c1345"
+ },
+ {
+  "id": "mazmorra-casa-02",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   126,
+   126,
+   127
+  ],
+  "margen_px": 43,
+  "cobertura": 0.2418,
+  "sha256": "3065dcb993126fc09907faed58282f4b0dc5f4810b1b052cd19536b5c065ead0"
+ },
+ {
+  "id": "mazmorra-arbol-01",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   126,
+   126,
+   126
+  ],
+  "margen_px": 93,
+  "cobertura": 0.2332,
+  "sha256": "dce42eae105a02655a015370a5c15f06720ae5e065dbf9ce73da8d51961c8ee6"
+ },
+ {
+  "id": "mazmorra-arbol-02",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   128,
+   128,
+   128
+  ],
+  "margen_px": 116,
+  "cobertura": 0.3002,
+  "sha256": "a82dcfd1b3505b9c99c0cdfce7c12ee99c6259b9e868864173960f80497171a7"
+ },
+ {
+  "id": "mazmorra-fuente",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   127,
+   127,
+   127
+  ],
+  "margen_px": 125,
+  "cobertura": 0.292,
+  "sha256": "2c0fc1437630b6d63f5c3b9237846153dcd9efb090391a73eea889dc6290aed4"
+ },
+ {
+  "id": "mazmorra-estatua",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   127,
+   127,
+   127
+  ],
+  "margen_px": 57,
+  "cobertura": 0.2475,
+  "sha256": "3e580b3ca0deb8dd3b915fa8609317c346970802b58d6ce739a2d22cb77236de"
+ },
+ {
+  "id": "mazmorra-prop-01",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   126,
+   126,
+   126
+  ],
+  "margen_px": 138,
+  "cobertura": 0.2559,
+  "sha256": "7c7fea0a81d43dfdf302e62c14ccfcc5b960fb9a31785f06839c00051bec56e7"
+ },
+ {
+  "id": "mazmorra-prop-02",
+  "ok": true,
+  "tam": [
+   1024,
+   1024
+  ],
+  "fondo": [
+   128,
+   128,
+   128
+  ],
+  "margen_px": 59,
+  "cobertura": 0.3386,
+  "sha256": "e6e1d818a26ad42009bcb6973f9207308a50a7f0bc2c9e6ac0f01094b81f03f4"
+ }
+]

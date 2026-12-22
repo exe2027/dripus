@@ -1,0 +1,9 @@
+corner_minimap: #ring borde 4px dorado + sombra + gema via box-shadow; #clip borde interior
+tooltip: panel borde dorado 2dp, radio 6dp, padding 6/8, sombra, fondo oscuro degradado (sin tapar zss? reemplazar decorator por gradiente + borde)
+chat_log: backdrop degradado oscuro/dorado borde, líneas con sombra texto
+chat_input: revisar
+my_inventory: .equip-slot borde dorado hover, .bg-panel degradado piedra, rail dorado, botones hover
+workspace/main_frame_top: botones superiores piedra/dorado hover glow, abierto carmesí
+server_select: panel/botones animados
+loading: barra dorada animada
+character_info + shop: fork desde modern si audit lo permite

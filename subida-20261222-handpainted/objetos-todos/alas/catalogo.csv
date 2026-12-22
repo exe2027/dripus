@@ -1,0 +1,46 @@
+id,nombre_dripus,tipo,colores,forma,material,clase_sugerida,tier_sugerido,archivo,hoja,celda,fila,columna,defecto
+ala-01,Alas del Juramento Carmesí,alas,rojo oscuro/negro,"plumas grandes en capas, puntas de garra",pluma y hueso oscuro,Shadow Knight,4,imagenes/ala-01.png,1,1,1,1,"par separado, sin montura central visible"
+ala-02,Alas del Eclipse Rojo,alas,negro/rojo,"plumas afiladas simétricas, núcleo central",pluma oscura,Shadow Knight,5,imagenes/ala-02.png,1,2,1,2,sin defecto mayor
+ala-03,Alas del Titán Verde,alas,verde esmeralda/dorado,plumas anchas con armazón dorado central,pluma y metal dorado,Orc Brute,4,imagenes/ala-03.png,1,3,1,3,sin defecto mayor
+ala-04,Alas del Crepúsculo Azul,alas,azul oscuro/violeta/rojo,plumas largas degradadas,pluma,Dark Sage,4,imagenes/ala-04.png,1,4,1,4,"puntas muy largas, cerca del borde inferior de la celda"
+ala-05,Alas del Rey Seráfico,alas,blanco/dorado,plumas blancas con centro dorado ornamentado,pluma y oro,Viking,5,imagenes/ala-05.png,1,5,2,1,plumas inferiores blancas fragmentadas tras normalizar fondo
+ala-06,Alas del Avatar Violeta,alas,violeta/negro,membrana de murciélago con garras,membrana,Witch,4,imagenes/ala-06.png,1,6,2,2,sin defecto mayor
+ala-07,Alas del Shogun de Jade,alas,verde azulado/dorado,plumas en abanico por capas,pluma y jade,Ice Knight,4,imagenes/ala-07.png,1,7,2,3,sin defecto mayor
+ala-08,Alas del Rey Glacial,alas,azul hielo/blanco,cristales verticales estrechos,cristal de hielo,Ice Knight,5,imagenes/ala-08.png,1,8,2,4,"par separado, sin montura central visible"
+ala-09,Alas del Rey Dorado,alas,dorado,plumas doradas densas en abanico,pluma dorada,Viking,4,imagenes/ala-09.png,1,9,3,1,sin defecto mayor
+ala-10,Alas del Dragón Verde,alas,verde azulado,membrana de dragón con dedos óseos,membrana de dragón,Orc Brute,3,imagenes/ala-10.png,1,10,3,2,"montura con cabeza de dragón, puede leerse como criatura"
+ala-11,Alas del Arcángel Lavanda,alas,lavanda/violeta,plumas suaves en capas,pluma,Elf Huntress,5,imagenes/ala-11.png,1,11,3,3,sin defecto mayor
+ala-12,Alas de Cristal Dorado,alas,dorado/blanco,cristales-pluma radiantes,cristal dorado,Elf Huntress,4,imagenes/ala-12.png,1,12,3,4,sin defecto mayor
+ala-13,Alas del Fénix Prisma,alas,multicolor rojo/azul/dorado,plumas de fénix en abanico,pluma ígnea,Universal,5,imagenes/ala-13.png,1,13,4,1,sin defecto mayor
+ala-14,Alas del Fénix Solar,alas,naranja/dorado,plumas de llama ascendentes,pluma de fuego,Universal,5,imagenes/ala-14.png,1,14,4,2,sin defecto mayor
+ala-15,Alas del Caballero Caído,alas,bronce oscuro/negro,"esqueléticas, huesos finos",hueso y bronce,Shadow Knight,3,imagenes/ala-15.png,1,15,4,3,montura con calavera central
+ala-16,Alas de la Flor Carmesí,alas,rojo/blanco/dorado,ornamentales con flores y filigrana,pluma y filigrana,Elf Huntress,5,imagenes/ala-16.png,1,16,4,4,sin defecto mayor
+ala-17,Alas del Ángel Blanco,alas,blanco,plumas blancas clásicas desplegadas,pluma,Elf Huntress,3,imagenes/ala-17.png,2,1,1,1,sin defecto mayor
+ala-18,Alas del Cuervo Carmesí,alas,rojo/negro,plumas de cuervo con ojo central,pluma,Witch,5,imagenes/ala-18.png,2,2,1,2,sin defecto mayor
+ala-19,Alas de la Mariposa Ámbar,alas,beige/ámbar,mariposa de cuatro lóbulos,membrana de mariposa,Elf Huntress,2,imagenes/ala-19.png,2,3,1,3,cuerpo fino de mariposa en el centro
+ala-20,Manto de la Polilla Fúnebre,capa,marrón oscuro/negro,capa corta tipo polilla,tela oscura,Dark Sage,2,imagenes/ala-20.png,2,4,1,4,sin defecto mayor
+ala-21,Alas del Conquistador Glacial,alas,azul hielo/blanco,cristales de hielo ramificados,hielo,Ice Knight,3,imagenes/ala-21.png,2,5,2,1,sin defecto mayor
+ala-22,Alas del Juicio Dual,alas,violeta/blanco,plumas asimétricas luz/sombra (vista con personaje),pluma,Dark Sage,5,imagenes/ala-22.png,2,6,2,2,sin defecto mayor
+ala-23,Alas Celestiales de Marfil,alas,marfil/dorado,plumas clásicas,pluma,Viking,3,imagenes/ala-23.png,2,7,2,3,sin defecto mayor
+ala-24,Alas del Avatar Ígneo,alas,rojo/naranja,membrana de murciélago de fuego,membrana ígnea,Orc Brute,5,imagenes/ala-24.png,2,8,2,4,sin defecto mayor
+ala-25,Alas de la Mariposa Orbe,alas,violeta/blanco,mariposa grande con orbes,membrana luminosa,Witch,3,imagenes/ala-25.png,2,9,3,1,sin defecto mayor
+ala-26,Alas de la Estrella Caída,alas,violeta/blanco,puntas radiales tipo estrella/araña,cristal violeta,Dark Sage,3,imagenes/ala-26.png,2,10,3,2,centro tipo araña
+ala-27,Manto del Dominio Azul,capa,azul/blanco,capa larga con hombreras de hielo (vista con personaje),tela y hielo,Ice Knight,2,imagenes/ala-27.png,2,11,3,3,sin defecto mayor
+ala-28,Alas Violeta Imperiales,alas,violeta/morado,plumas grandes desplegadas,pluma,Witch,2,imagenes/ala-28.png,2,12,3,4,sin defecto mayor
+ala-29,Manto del Árbitro Carmesí,capa,rojo/dorado,capa larga ceremonial con cadenas,tela bordada,Viking,2,imagenes/ala-29.png,2,13,4,1,sin defecto mayor
+ala-30,Manto del Límite,capa,rojo oscuro,capa estrecha puntiaguda,tela oscura,Dark Sage,4,imagenes/ala-30.png,2,14,4,2,"capa muy estrecha, poca presencia"
+ala-31,Manto de la Trascendencia,capa,rojo/dorado,capa larga con mini alas superiores,tela bordada,Dark Sage,5,imagenes/ala-31.png,2,15,4,3,sin defecto mayor
+ala-32,Alas del Conquistador de Hueso,alas,negro/dorado,huesos y placas ornamentadas,hueso y oro,Orc Brute,2,imagenes/ala-32.png,2,16,4,4,sin defecto mayor
+ala-33,Alas del Desengaño Verde,alas,verde/blanco,cuchillas-pluma afiladas,pluma cristalina,Elf Huntress,1,imagenes/ala-33.png,3,1,1,1,"pequeña separación central, monturas laterales no unidas"
+ala-34,Alas del Destino Rosa,alas,rosa/violeta/blanco,mariposa-pluma suave,pluma luminosa,Witch,1,imagenes/ala-34.png,3,2,1,2,"pequeña separación central, monturas laterales no unidas"
+ala-35,Alas del Conquistador Ancestral,alas,gris/dorado,huesos grandes en capas,hueso y oro,Orc Brute,1,imagenes/ala-35.png,3,3,1,3,sin defecto mayor
+ala-36,Manto de Luz Azul,capa,azul celeste luminoso,capa de energía translúcida,energía luminosa,Ice Knight,1,imagenes/ala-36.png,3,4,1,4,"capa translúcida, bordes difusos por energía"
+ala-37,Manto del Juramento Dorado,capa,dorado/ámbar,capa ceremonial dorada con hombreras ornamentadas,tela bordada y oro,Viking,1,imagenes/ala-37.png,3,5,2,1,cuello/hombreras sugieren prenda vestida (sin cuerpo)
+ala-38,Manto del Oráculo Bicolor,capa,blanco/negro,capa larga bicolor con filigrana oscura,tela bordada,Dark Sage,1,imagenes/ala-38.png,3,6,2,2,sin defecto mayor
+ala-39,Manto del Ángel de Marfil,capa,blanco/dorado,capa luminosa con plumas en los hombros,tela y pluma,Universal,4,imagenes/ala-39.png,3,7,2,3,cuello/hombreras sugieren prenda vestida (sin cuerpo)
+ala-40,Manto del Señor de la Brasa,capa,rojo oscuro/dorado,capa estrecha roja con broche dorado,tela oscura bordada,Shadow Knight,2,imagenes/ala-40.png,3,8,2,4,sin defecto mayor
+ala-41,Alas de Lava Negra,alas,negro/rojo lava,membrana ígnea con venas de lava,membrana volcánica,Shadow Knight,1,imagenes/ala-41.png,3,9,3,1,pequeña separación central
+ala-42,Alas del Zafiro Glacial,alas,azul hielo/blanco,plumas-cristal anchas desplegadas,cristal de hielo,Ice Knight,4,imagenes/ala-42.png,3,10,3,2,pequeña separación central
+ala-43,Alas de la Rosa Carmesí,alas,rosa/rojo,plumas largas afiladas degradadas,pluma luminosa,Witch,3,imagenes/ala-43.png,3,11,3,3,pequeña separación central
+ala-44,Alas del Juicio Dorado,alas,dorado/blanco,plumas doradas ornamentadas con ojos de gema,pluma dorada y gemas,Viking,5,imagenes/ala-44.png,3,12,3,4,pequeña separación central
+ala-45,Alas del Origen Ígneo,alas,naranja/rojo/dorado,plumas de fuego enormes en abanico,pluma de fuego,Universal,5,imagenes/ala-45.png,3,13,4,1,pequeña separación central

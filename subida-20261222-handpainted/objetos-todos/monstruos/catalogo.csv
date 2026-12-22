@@ -1,0 +1,81 @@
+id,nombre,mapa,tipo,nivel_sugerido,archivo
+capital-valle-monstruo-01,Thornback Boar,Capital / Valle,monstruo,1,imagenes/capital-valle-monstruo-01.png
+capital-valle-monstruo-02,Mossback Wolf,Capital / Valle,monstruo,3,imagenes/capital-valle-monstruo-02.png
+capital-valle-monstruo-03,Scarecrow Revenant,Capital / Valle,monstruo,5,imagenes/capital-valle-monstruo-03.png
+capital-valle-monstruo-04,Riverbank Snapper,Capital / Valle,monstruo,7,imagenes/capital-valle-monstruo-04.png
+capital-valle-monstruo-05,Briar Goblin Brute,Capital / Valle,monstruo,9,imagenes/capital-valle-monstruo-05.png
+capital-valle-monstruo-06,Stonefield Golemite,Capital / Valle,monstruo,11,imagenes/capital-valle-monstruo-06.png
+capital-valle-monstruo-07,Duskwing Bat Fiend,Capital / Valle,monstruo,13,imagenes/capital-valle-monstruo-07.png
+capital-valle-monstruo-08,Gnarled Treant,Capital / Valle,monstruo,15,imagenes/capital-valle-monstruo-08.png
+capital-valle-jefe-01,"King Thistlehorn, the Briar Stag Lord",Capital / Valle,jefe,22,imagenes/capital-valle-jefe-01.png
+capital-valle-jefe-02,Hollow Knight of the Valley,Capital / Valle,jefe,27,imagenes/capital-valle-jefe-02.png
+cumbres-heladas-monstruo-01,Frostfang Wolf,Cumbres Heladas,monstruo,20,imagenes/cumbres-heladas-monstruo-01.png
+cumbres-heladas-monstruo-02,Ice Shard Imp,Cumbres Heladas,monstruo,22,imagenes/cumbres-heladas-monstruo-02.png
+cumbres-heladas-monstruo-03,Snowmane Yeti Brute,Cumbres Heladas,monstruo,24,imagenes/cumbres-heladas-monstruo-03.png
+cumbres-heladas-monstruo-04,Glacier Golem,Cumbres Heladas,monstruo,26,imagenes/cumbres-heladas-monstruo-04.png
+cumbres-heladas-monstruo-05,Whiteout Harpy,Cumbres Heladas,monstruo,28,imagenes/cumbres-heladas-monstruo-05.png
+cumbres-heladas-monstruo-06,Frozen Revenant,Cumbres Heladas,monstruo,30,imagenes/cumbres-heladas-monstruo-06.png
+cumbres-heladas-monstruo-07,Crystal Antler Elk Fiend,Cumbres Heladas,monstruo,32,imagenes/cumbres-heladas-monstruo-07.png
+cumbres-heladas-monstruo-08,Avalanche Maw Worm,Cumbres Heladas,monstruo,34,imagenes/cumbres-heladas-monstruo-08.png
+cumbres-heladas-jefe-01,"Hrimthara, Frost Giant Queen",Cumbres Heladas,jefe,41,imagenes/cumbres-heladas-jefe-01.png
+cumbres-heladas-jefe-02,"Skarndrax, the Glacier Dragon",Cumbres Heladas,jefe,46,imagenes/cumbres-heladas-jefe-02.png
+ciudad-sumergida-monstruo-01,Coral Crab Brute,Ciudad Sumergida,monstruo,40,imagenes/ciudad-sumergida-monstruo-01.png
+ciudad-sumergida-monstruo-02,Drowned Sailor Husk,Ciudad Sumergida,monstruo,42,imagenes/ciudad-sumergida-monstruo-02.png
+ciudad-sumergida-monstruo-03,Lantern Angler Fiend,Ciudad Sumergida,monstruo,44,imagenes/ciudad-sumergida-monstruo-03.png
+ciudad-sumergida-monstruo-04,Reef Serpent,Ciudad Sumergida,monstruo,46,imagenes/ciudad-sumergida-monstruo-04.png
+ciudad-sumergida-monstruo-05,Barnacle Golem,Ciudad Sumergida,monstruo,48,imagenes/ciudad-sumergida-monstruo-05.png
+ciudad-sumergida-monstruo-06,Siren Eel Witch,Ciudad Sumergida,monstruo,50,imagenes/ciudad-sumergida-monstruo-06.png
+ciudad-sumergida-monstruo-07,Sunken Knight Revenant,Ciudad Sumergida,monstruo,52,imagenes/ciudad-sumergida-monstruo-07.png
+ciudad-sumergida-monstruo-08,Abyssal Jelly Horror,Ciudad Sumergida,monstruo,54,imagenes/ciudad-sumergida-monstruo-08.png
+ciudad-sumergida-jefe-01,"Thalorax, the Sunken Leviathan",Ciudad Sumergida,jefe,61,imagenes/ciudad-sumergida-jefe-01.png
+ciudad-sumergida-jefe-02,"Nerithia, Queen of the Drowned City",Ciudad Sumergida,jefe,66,imagenes/ciudad-sumergida-jefe-02.png
+selva-oscura-monstruo-01,Venomspitter Frog Fiend,Selva Oscura,monstruo,60,imagenes/selva-oscura-monstruo-01.png
+selva-oscura-monstruo-02,Shadow Jaguar Beast,Selva Oscura,monstruo,62,imagenes/selva-oscura-monstruo-02.png
+selva-oscura-monstruo-03,Strangler Vine Horror,Selva Oscura,monstruo,64,imagenes/selva-oscura-monstruo-03.png
+selva-oscura-monstruo-04,Poison Moth Fiend,Selva Oscura,monstruo,66,imagenes/selva-oscura-monstruo-04.png
+selva-oscura-monstruo-05,Swamp Troll,Selva Oscura,monstruo,68,imagenes/selva-oscura-monstruo-05.png
+selva-oscura-monstruo-06,Obsidian Ape Brute,Selva Oscura,monstruo,70,imagenes/selva-oscura-monstruo-06.png
+selva-oscura-monstruo-07,Blood Orchid Dryad,Selva Oscura,monstruo,72,imagenes/selva-oscura-monstruo-07.png
+selva-oscura-monstruo-08,Nightwing Pterosaur Fiend,Selva Oscura,monstruo,74,imagenes/selva-oscura-monstruo-08.png
+selva-oscura-jefe-01,"Zorathul, the Jungle Tyrant",Selva Oscura,jefe,81,imagenes/selva-oscura-jefe-01.png
+selva-oscura-jefe-02,"Vexalith, Mother of the Dark Canopy",Selva Oscura,jefe,86,imagenes/selva-oscura-jefe-02.png
+desierto-ceniza-monstruo-01,Ash Scorpion,Desierto Ceniza,monstruo,80,imagenes/desierto-ceniza-monstruo-01.png
+desierto-ceniza-monstruo-02,Dust Devil Djinn,Desierto Ceniza,monstruo,82,imagenes/desierto-ceniza-monstruo-02.png
+desierto-ceniza-monstruo-03,Bone Jackal,Desierto Ceniza,monstruo,84,imagenes/desierto-ceniza-monstruo-03.png
+desierto-ceniza-monstruo-04,Cinder Vulture Fiend,Desierto Ceniza,monstruo,86,imagenes/desierto-ceniza-monstruo-04.png
+desierto-ceniza-monstruo-05,Sand Burrower Worm,Desierto Ceniza,monstruo,88,imagenes/desierto-ceniza-monstruo-05.png
+desierto-ceniza-monstruo-06,Obsidian Mummy Revenant,Desierto Ceniza,monstruo,90,imagenes/desierto-ceniza-monstruo-06.png
+desierto-ceniza-monstruo-07,Mirage Serpent,Desierto Ceniza,monstruo,92,imagenes/desierto-ceniza-monstruo-07.png
+desierto-ceniza-monstruo-08,Ashen Minotaur Brute,Desierto Ceniza,monstruo,94,imagenes/desierto-ceniza-monstruo-08.png
+desierto-ceniza-jefe-01,"Kharzun, the Ash Sphinx",Desierto Ceniza,jefe,101,imagenes/desierto-ceniza-jefe-01.png
+desierto-ceniza-jefe-02,The Cinder Pharaoh,Desierto Ceniza,jefe,106,imagenes/desierto-ceniza-jefe-02.png
+islas-cielo-monstruo-01,Storm Hawk Fiend,Islas Cielo,monstruo,100,imagenes/islas-cielo-monstruo-01.png
+islas-cielo-monstruo-02,Cloud Jelly Drifter,Islas Cielo,monstruo,103,imagenes/islas-cielo-monstruo-02.png
+islas-cielo-monstruo-03,Sky Ray Manta,Islas Cielo,monstruo,106,imagenes/islas-cielo-monstruo-03.png
+islas-cielo-monstruo-04,Gale Revenant,Islas Cielo,monstruo,109,imagenes/islas-cielo-monstruo-04.png
+islas-cielo-monstruo-05,Floating Rock Golem,Islas Cielo,monstruo,112,imagenes/islas-cielo-monstruo-05.png
+islas-cielo-monstruo-06,Thunder Serpent,Islas Cielo,monstruo,115,imagenes/islas-cielo-monstruo-06.png
+islas-cielo-monstruo-07,Feathered Gryphon Beast,Islas Cielo,monstruo,118,imagenes/islas-cielo-monstruo-07.png
+islas-cielo-monstruo-08,Starfall Imp,Islas Cielo,monstruo,121,imagenes/islas-cielo-monstruo-08.png
+islas-cielo-jefe-01,"Aurelion, the Storm Dragon",Islas Cielo,jefe,129,imagenes/islas-cielo-jefe-01.png
+islas-cielo-jefe-02,"Veylana, Queen of Broken Heavens",Islas Cielo,jefe,134,imagenes/islas-cielo-jefe-02.png
+volcan-infernal-monstruo-01,Magma Imp,Volcán Infernal,monstruo,125,imagenes/volcan-infernal-monstruo-01.png
+volcan-infernal-monstruo-02,Lava Hound,Volcán Infernal,monstruo,128,imagenes/volcan-infernal-monstruo-02.png
+volcan-infernal-monstruo-03,Basalt Golem,Volcán Infernal,monstruo,131,imagenes/volcan-infernal-monstruo-03.png
+volcan-infernal-monstruo-04,Ember Salamander,Volcán Infernal,monstruo,134,imagenes/volcan-infernal-monstruo-04.png
+volcan-infernal-monstruo-05,Ashwing Demon Bat,Volcán Infernal,monstruo,137,imagenes/volcan-infernal-monstruo-05.png
+volcan-infernal-monstruo-06,Obsidian Hell Knight,Volcán Infernal,monstruo,140,imagenes/volcan-infernal-monstruo-06.png
+volcan-infernal-monstruo-07,Sulfur Serpent,Volcán Infernal,monstruo,143,imagenes/volcan-infernal-monstruo-07.png
+volcan-infernal-monstruo-08,Pyroclast Spider,Volcán Infernal,monstruo,146,imagenes/volcan-infernal-monstruo-08.png
+volcan-infernal-jefe-01,"Ignivar, the Magma Colossus",Volcán Infernal,jefe,154,imagenes/volcan-infernal-jefe-01.png
+volcan-infernal-jefe-02,"Malachar, Lord of the Infernal Caldera",Volcán Infernal,jefe,159,imagenes/volcan-infernal-jefe-02.png
+mazmorra-inframundo-monstruo-01,Bone Skeleton Warrior,Mazmorra Inframundo,monstruo,150,imagenes/mazmorra-inframundo-monstruo-01.png
+mazmorra-inframundo-monstruo-02,Crypt Ghoul,Mazmorra Inframundo,monstruo,153,imagenes/mazmorra-inframundo-monstruo-02.png
+mazmorra-inframundo-monstruo-03,Soul Lantern Wraith,Mazmorra Inframundo,monstruo,156,imagenes/mazmorra-inframundo-monstruo-03.png
+mazmorra-inframundo-monstruo-04,Chained Prisoner Hulk,Mazmorra Inframundo,monstruo,159,imagenes/mazmorra-inframundo-monstruo-04.png
+mazmorra-inframundo-monstruo-05,Blood Vampire Fiend,Mazmorra Inframundo,monstruo,162,imagenes/mazmorra-inframundo-monstruo-05.png
+mazmorra-inframundo-monstruo-06,Crypt Broodmother Spider,Mazmorra Inframundo,monstruo,165,imagenes/mazmorra-inframundo-monstruo-06.png
+mazmorra-inframundo-monstruo-07,Stone Gargoyle Sentinel,Mazmorra Inframundo,monstruo,168,imagenes/mazmorra-inframundo-monstruo-07.png
+mazmorra-inframundo-monstruo-08,Plague Rat King Beast,Mazmorra Inframundo,monstruo,171,imagenes/mazmorra-inframundo-monstruo-08.png
+mazmorra-inframundo-jefe-01,"Mortivane, the Lich King",Mazmorra Inframundo,jefe,179,imagenes/mazmorra-inframundo-jefe-01.png
+mazmorra-inframundo-jefe-02,"Xargoth, Warden of the Underworld",Mazmorra Inframundo,jefe,184,imagenes/mazmorra-inframundo-jefe-02.png

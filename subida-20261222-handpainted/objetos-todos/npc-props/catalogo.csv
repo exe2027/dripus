@@ -1,0 +1,33 @@
+id,nombre,slug,archivo,hoja,fila,columna,tamano_px,fondo,estilo,margen_min_px_celda_512,notas
+1,yunque,yunque,imagenes/npc-prop-01.png,1,1,1,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",41,
+2,forja,forja,imagenes/npc-prop-02.png,1,1,2,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",25,"fuelle lateral con forma de bolsa/cofre, legible pero imperfecto"
+3,mesa herrero con herramientas,mesa-herrero,imagenes/npc-prop-03.png,1,1,3,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",36,
+4,mostrador tienda,mostrador-tienda,imagenes/npc-prop-04.png,1,1,4,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",26,
+5,estantería pociones,estanteria-pociones,imagenes/npc-prop-05.png,1,2,1,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",25,"etiquetas de pociones en blanco, sin texto"
+6,estantería libros,estanteria-libros,imagenes/npc-prop-06.png,1,2,2,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",27,
+7,caldero alquimia,caldero-alquimia,imagenes/npc-prop-07.png,1,2,3,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",42,
+8,mesa encantamiento,mesa-encantamiento,imagenes/npc-prop-08.png,1,2,4,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",24,
+9,altar bendición,altar-bendicion,imagenes/npc-prop-09.png,1,3,1,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",40,"motivo dorado decorativo en el paño, sin símbolo religioso ni texto"
+10,puesto mercado,puesto-mercado,imagenes/npc-prop-10.png,1,3,2,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",26,
+11,barril cerveza/taverna,barril-cerveza,imagenes/npc-prop-11.png,1,3,3,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",78,
+12,mesa taverna,mesa-taverna,imagenes/npc-prop-12.png,1,3,4,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",19,
+13,cama posada,cama-posada,imagenes/npc-prop-13.png,1,4,1,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",19,
+14,baúl banco,baul-banco,imagenes/npc-prop-14.png,1,4,2,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",52,
+15,caja fuerte gremio,caja-fuerte-gremio,imagenes/npc-prop-15.png,1,4,3,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",47,
+16,tablón misiones,tablon-misiones,imagenes/npc-prop-16.png,1,4,4,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",25,
+17,cartel tienda (sin texto),cartel-tienda,imagenes/npc-prop-17.png,2,1,1,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",18,"jarra tallada como pictograma, sin texto"
+18,farola ciudad,farola-ciudad,imagenes/npc-prop-18.png,2,1,2,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",12,
+19,pozo,pozo,imagenes/npc-prop-19.png,2,1,3,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",21,
+20,carro mercancías,carro-mercancias,imagenes/npc-prop-20.png,2,1,4,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",4,
+21,jaula mascotas,jaula-mascotas,imagenes/npc-prop-21.png,2,2,1,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",18,"percha interior visible; jaula vacía, sin animal"
+22,establo mini,establo-mini,imagenes/npc-prop-22.png,2,2,2,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",28,briznas de paja sueltas en la base
+23,puesto armas,puesto-armas,imagenes/npc-prop-23.png,2,2,3,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",23,
+24,puesto armaduras,puesto-armaduras,imagenes/npc-prop-24.png,2,2,4,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",21,"escudo con león heráldico dorado, sin texto"
+25,horno pan,horno-pan,imagenes/npc-prop-25.png,2,3,1,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",35,
+26,telar sastre,telar-sastre,imagenes/npc-prop-26.png,2,3,2,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",27,
+27,mesa joyero,mesa-joyero,imagenes/npc-prop-27.png,2,3,3,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",35,
+28,atril mago,atril-mago,imagenes/npc-prop-28.png,2,3,4,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",28,
+29,jaula pájaro mensajero,jaula-pajaro-mensajero,imagenes/npc-prop-29.png,2,4,1,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",15,
+30,campana torre,campana-torre,imagenes/npc-prop-30.png,2,4,2,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",26,
+31,reloj plaza,reloj-plaza,imagenes/npc-prop-31.png,2,4,3,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",10,"esfera con marcas de hora, sin números"
+32,buzón correo,buzon-correo,imagenes/npc-prop-32.png,2,4,4,1024x1024,#808080,"hand-painted diffuse-only, luz plana, vista 3/4, sin texto ni personas",24,

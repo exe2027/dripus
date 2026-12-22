@@ -1,0 +1,174 @@
+{
+ "total_nuevo": 533,
+ "categorias": {
+  "armas": {
+   "esperado": 140,
+   "png": 140,
+   "ok_1024": 140,
+   "malos": [],
+   "zips": [
+    {
+     "zip": "dripus-armas-140.zip",
+     "mb": 55.2,
+     "entradas": 142,
+     "testzip": null
+    }
+   ],
+   "piloto": [
+    "dark-sage-01-arma.png",
+    "elf-huntress-01-arma.png",
+    "shadow-knight-01-arma.png",
+    "viking-01-arma.png"
+   ]
+  },
+  "escudos": {
+   "esperado": 71,
+   "png": 71,
+   "ok_1024": 71,
+   "malos": [],
+   "zips": [
+    {
+     "zip": "dripus-escudos-71.zip",
+     "mb": 57.1,
+     "entradas": 89,
+     "testzip": null
+    }
+   ],
+   "piloto": [
+    "ice-knight-10-escudo-piloto.png",
+    "piloto-2x2.webp",
+    "shadow-knight-08-escudo-piloto.png",
+    "shadow-knight-bk-08-escudo-piloto.png",
+    "viking-08-escudo-piloto.png"
+   ]
+  },
+  "alas": {
+   "esperado": 45,
+   "png": 45,
+   "ok_1024": 45,
+   "malos": [],
+   "zips": [
+    {
+     "zip": "dripus-alas-45.zip",
+     "mb": 28.5,
+     "entradas": 53,
+     "testzip": null
+    }
+   ],
+   "piloto": [
+    "media-generation-square-image-divided-into-an-e-0-458f98c2-76a5-4f2c-98e5-ec8e88495a2d.webp",
+    "media-generation-square-image-divided-into-an-exact-2-col-1797931154.json",
+    "piloto-2x2.jpg"
+   ]
+  },
+  "monturas-mascotas": {
+   "esperado": 21,
+   "png": 21,
+   "ok_1024": 21,
+   "malos": [],
+   "zips": [
+    {
+     "zip": "dripus-monturas-mascotas-21.zip",
+     "mb": 29.4,
+     "entradas": 34,
+     "testzip": null
+    }
+   ],
+   "piloto": [
+    "media-generation-create-one-square-image-that-i-0-4d77372d-1de2-4d4f-83a0-728a07f7234d.webp",
+    "media-generation-create-one-square-image-that-is-a-strict-1797931155.json",
+    "piloto-2x2.png"
+   ]
+  },
+  "monstruos": {
+   "esperado": 80,
+   "png": 80,
+   "ok_1024": 80,
+   "malos": [],
+   "zips": [
+    {
+     "zip": "dripus-monstruos-80.zip",
+     "mb": 48.9,
+     "entradas": 85,
+     "testzip": null
+    }
+   ],
+   "piloto": [
+    "capital-valle-jefe-01.png",
+    "capital-valle-jefe-02.png",
+    "cumbres-heladas-jefe-01.png",
+    "cumbres-heladas-jefe-02.png",
+    "piloto-jefes-2x2.png"
+   ]
+  },
+  "npc-props": {
+   "esperado": 32,
+   "png": 32,
+   "ok_1024": 32,
+   "malos": [],
+   "zips": [
+    {
+     "zip": "dripus-npc-props-32.zip",
+     "mb": 32.9,
+     "entradas": 47,
+     "testzip": null
+    }
+   ],
+   "piloto": [
+    "piloto-01.png",
+    "piloto-02.png",
+    "piloto-03.png",
+    "piloto-04.png",
+    "piloto-hoja-2x2.png",
+    "piloto-hoja-2x2.webp"
+   ]
+  },
+  "mapa-extra": {
+   "esperado": 64,
+   "png": 64,
+   "ok_1024": 64,
+   "malos": [],
+   "zips": [
+    {
+     "zip": "dripus-mapa-extra-64.zip",
+     "mb": 49.3,
+     "entradas": 80,
+     "testzip": null
+    }
+   ],
+   "piloto": [
+    "capital-barril-caja.png",
+    "capital-cofre.png",
+    "capital-puente.png",
+    "capital-puerta-portal.png",
+    "piloto-capital-2x2.png"
+   ]
+  },
+  "items": {
+   "esperado": 80,
+   "png": 80,
+   "ok_1024": 80,
+   "malos": [],
+   "zips": [
+    {
+     "zip": "dripus-items-80.zip",
+     "mb": 46.0,
+     "entradas": 104,
+     "testzip": null
+    }
+   ],
+   "piloto": [
+    "piloto-01.png",
+    "piloto-02.png",
+    "piloto-03.png",
+    "piloto-04.png",
+    "piloto-2x2.png"
+   ]
+  }
+ },
+ "no_duplicado": {
+  "ropa_sola": 700,
+  "mapas_bioma": 64
+ },
+ "nota": "533 nuevos + 764 ya hechos = 1297 objetos catalogados"
+}

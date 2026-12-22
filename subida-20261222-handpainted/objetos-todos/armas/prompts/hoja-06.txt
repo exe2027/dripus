@@ -1,0 +1,17 @@
+Game asset sprite sheet, exactly 4 columns x 4 rows grid of 16 equal square cells, seamless, NO borders, NO text, NO numbers, NO labels. Every cell: flat solid medium grey background #808080 filling the whole cell, ONE single weapon object only, centered diagonally corner-to-corner, complete weapon fully inside cell with clear grey margin on all sides, never touching cell edges, no character, no hand, no person, no armor, no shield. Style: hand-painted stylized dark fantasy MMORPG weapon concept art, diffuse albedo only, flat even lighting, no shadows, no ground, no glow spill on background, thick bold silhouette, chunky readable shapes, painted metal/leather/gem detail, each weapon clearly different in shape and colors as listed row by row left to right, top to bottom:
+1. battle axe: Blackened Iron | Red Dyed | Sapphire Blue | Copper Knots; motif: rich fur and fang trophies
+2. battle axe: Polished Silver Iron | Black | Ruby Red | Bronze Rivets; motif: northroad traveler leathers and iron
+3. battle axe: Bronze Iron | White Wolf | Amber Gold | Scarlet Standard; motif: red raid cloth and scarred iron
+4. battle axe: Blue Steel Iron | Green Dyed | Emerald Green | Bone White Carving; motif: an iron wolf worked into the chest (motif only)
+5. battle axe: Blackened Iron | White Wolf | Emerald Green | Bronze Rivets; motif: storm-grey iron and lightning knots
+6. battle axe: Polished Silver Iron | Green Dyed | Turquoise Stone | Scarlet Standard; motif: night-dark fur and pack marks
+7. battle axe: Bronze Iron | Brown Bear | Sapphire Blue | Bone White Carving; motif: wolf-emperor bronze and fur regalia
+8. battle axe: Blue Steel Iron | Red Dyed | Ruby Red | Gold Clan Rings; motif: imperial guard iron and gold
+9. battle axe: Clan Iron Grey | Black | Amber Gold | Copper Knots; motif: a red standard worked into the back plate
+10. battle axe: Polished Silver Iron | Red Dyed | Amber Gold | Bone White Carving; motif: fang trophies of the throne
+11. battle axe: Bronze Iron | Black | Emerald Green | Gold Clan Rings; motif: white winter fur and pale iron
+12. battle axe: Blue Steel Iron | White Wolf | Turquoise Stone | Copper Knots; motif: sovereign of all clans regalia
+13. battle axe: Clan Iron Grey | Green Dyed | Sapphire Blue | Bronze Rivets; motif: the eternal pack in bronze relief
+14. battle axe: Blackened Iron | Brown Bear | Ruby Red | Scarlet Standard; motif: god-emperor wolf regalia, maximal fur and gold
+15. battle axe: Blackened Iron | Brown Bear | Ruby Red | Scarlet Standard | escalated mastery glow, brighter trim; motif: first mastery tier, one large glowing gem, brighter trim
+16. clawed war gauntlets pair: Rough Iron Grey | Bone White | Turquoise Stone | Gold Trophy Rings; motif: a broken chain worn as a trophy

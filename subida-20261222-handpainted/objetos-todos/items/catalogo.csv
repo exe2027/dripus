@@ -1,0 +1,81 @@
+id,categoria,nombre,archivo,hoja,fila,columna,ancho,alto,fondo
+evento-01,evento,Trofeo,imagenes/evento-01.png,hojas/hoja-01.png,1,1,1024,1024,#808080
+evento-02,evento,Caja de evento,imagenes/evento-02.png,hojas/hoja-01.png,1,2,1024,1024,#808080
+evento-03,evento,Llave dorada de evento,imagenes/evento-03.png,hojas/hoja-01.png,1,3,1024,1024,#808080
+evento-04,evento,Moneda de evento,imagenes/evento-04.png,hojas/hoja-01.png,1,4,1024,1024,#808080
+evento-05,evento,Huevo dorado,imagenes/evento-05.png,hojas/hoja-01.png,1,5,1024,1024,#808080
+evento-06,evento,Calabaza de Halloween,imagenes/evento-06.png,hojas/hoja-01.png,2,1,1024,1024,#808080
+evento-07,evento,Árbol de Navidad mini,imagenes/evento-07.png,hojas/hoja-01.png,2,2,1024,1024,#808080
+evento-08,evento,Corazón,imagenes/evento-08.png,hojas/hoja-01.png,2,3,1024,1024,#808080
+evento-09,evento,Estrella caída,imagenes/evento-09.png,hojas/hoja-01.png,2,4,1024,1024,#808080
+evento-10,evento,Medalla,imagenes/evento-10.png,hojas/hoja-01.png,2,5,1024,1024,#808080
+evento-11,evento,Corona de evento,imagenes/evento-11.png,hojas/hoja-01.png,3,1,1024,1024,#808080
+evento-12,evento,Cofre del tesoro,imagenes/evento-12.png,hojas/hoja-01.png,3,2,1024,1024,#808080
+evento-13,evento,Mapa del tesoro,imagenes/evento-13.png,hojas/hoja-01.png,3,3,1024,1024,#808080
+evento-14,evento,Brújula,imagenes/evento-14.png,hojas/hoja-01.png,3,4,1024,1024,#808080
+evento-15,evento,Reloj de arena,imagenes/evento-15.png,hojas/hoja-01.png,3,5,1024,1024,#808080
+evento-16,evento,Gema de aniversario,imagenes/evento-16.png,hojas/hoja-01.png,4,1,1024,1024,#808080
+evento-17,evento,Pastel de cumpleaños,imagenes/evento-17.png,hojas/hoja-01.png,4,2,1024,1024,#808080
+evento-18,evento,Caja de fuegos artificiales,imagenes/evento-18.png,hojas/hoja-01.png,4,3,1024,1024,#808080
+evento-19,evento,Banderín de festival,imagenes/evento-19.png,hojas/hoja-01.png,4,4,1024,1024,#808080
+evento-20,evento,Tambor de festival,imagenes/evento-20.png,hojas/hoja-01.png,4,5,1024,1024,#808080
+evento-21,evento,Máscara de carnaval,imagenes/evento-21.png,hojas/hoja-02.png,1,1,1024,1024,#808080
+evento-22,evento,Linterna de festival,imagenes/evento-22.png,hojas/hoja-02.png,1,2,1024,1024,#808080
+evento-23,evento,Copo de cristal,imagenes/evento-23.png,hojas/hoja-02.png,1,3,1024,1024,#808080
+evento-24,evento,Sol mini,imagenes/evento-24.png,hojas/hoja-02.png,1,4,1024,1024,#808080
+joyas-01,joyas,Anillo de rubí,imagenes/joyas-01.png,hojas/hoja-02.png,1,5,1024,1024,#808080
+joyas-02,joyas,Anillo de zafiro,imagenes/joyas-02.png,hojas/hoja-02.png,2,1,1024,1024,#808080
+joyas-03,joyas,Anillo de esmeralda,imagenes/joyas-03.png,hojas/hoja-02.png,2,2,1024,1024,#808080
+joyas-04,joyas,Anillo de amatista,imagenes/joyas-04.png,hojas/hoja-02.png,2,3,1024,1024,#808080
+joyas-05,joyas,Anillo de topacio,imagenes/joyas-05.png,hojas/hoja-02.png,2,4,1024,1024,#808080
+joyas-06,joyas,Anillo de diamante,imagenes/joyas-06.png,hojas/hoja-02.png,2,5,1024,1024,#808080
+joyas-07,joyas,Collar de rubí,imagenes/joyas-07.png,hojas/hoja-02.png,3,1,1024,1024,#808080
+joyas-08,joyas,Collar de zafiro,imagenes/joyas-08.png,hojas/hoja-02.png,3,2,1024,1024,#808080
+joyas-09,joyas,Collar de esmeralda,imagenes/joyas-09.png,hojas/hoja-02.png,3,3,1024,1024,#808080
+joyas-10,joyas,Collar de perlas,imagenes/joyas-10.png,hojas/hoja-02.png,3,4,1024,1024,#808080
+joyas-11,joyas,Collar de amatista,imagenes/joyas-11.png,hojas/hoja-02.png,3,5,1024,1024,#808080
+joyas-12,joyas,Pendientes de rubí,imagenes/joyas-12.png,hojas/hoja-02.png,4,1,1024,1024,#808080
+joyas-13,joyas,Pendientes de zafiro,imagenes/joyas-13.png,hojas/hoja-02.png,4,2,1024,1024,#808080
+joyas-14,joyas,Pendientes de esmeralda,imagenes/joyas-14.png,hojas/hoja-02.png,4,3,1024,1024,#808080
+joyas-15,joyas,Pendientes de perla,imagenes/joyas-15.png,hojas/hoja-02.png,4,4,1024,1024,#808080
+joyas-16,joyas,Pendientes de diamante,imagenes/joyas-16.png,hojas/hoja-02.png,4,5,1024,1024,#808080
+pociones-01,pociones,Poción de vida pequeña,imagenes/pociones-01.png,hojas/hoja-03.png,1,1,1024,1024,#808080
+pociones-02,pociones,Poción de vida mediana,imagenes/pociones-02.png,hojas/hoja-03.png,1,2,1024,1024,#808080
+pociones-03,pociones,Poción de vida grande,imagenes/pociones-03.png,hojas/hoja-03.png,1,3,1024,1024,#808080
+pociones-04,pociones,Poción de maná pequeña,imagenes/pociones-04.png,hojas/hoja-03.png,1,4,1024,1024,#808080
+pociones-05,pociones,Poción de maná mediana,imagenes/pociones-05.png,hojas/hoja-03.png,1,5,1024,1024,#808080
+pociones-06,pociones,Poción de maná grande,imagenes/pociones-06.png,hojas/hoja-03.png,2,1,1024,1024,#808080
+pociones-07,pociones,Poción antídoto,imagenes/pociones-07.png,hojas/hoja-03.png,2,2,1024,1024,#808080
+pociones-08,pociones,Poción de velocidad,imagenes/pociones-08.png,hojas/hoja-03.png,2,3,1024,1024,#808080
+pociones-09,pociones,Poción de fuerza,imagenes/pociones-09.png,hojas/hoja-03.png,2,4,1024,1024,#808080
+pociones-10,pociones,Poción de defensa,imagenes/pociones-10.png,hojas/hoja-03.png,2,5,1024,1024,#808080
+pociones-11,pociones,Poción de experiencia,imagenes/pociones-11.png,hojas/hoja-03.png,3,1,1024,1024,#808080
+pociones-12,pociones,Poción de resurrección,imagenes/pociones-12.png,hojas/hoja-03.png,3,2,1024,1024,#808080
+pociones-13,pociones,Poción de invisibilidad,imagenes/pociones-13.png,hojas/hoja-03.png,3,3,1024,1024,#808080
+pociones-14,pociones,Poción de regeneración,imagenes/pociones-14.png,hojas/hoja-03.png,3,4,1024,1024,#808080
+pociones-15,pociones,Poción de sabiduría,imagenes/pociones-15.png,hojas/hoja-03.png,3,5,1024,1024,#808080
+pociones-16,pociones,Elixir de restauración total,imagenes/pociones-16.png,hojas/hoja-03.png,4,1,1024,1024,#808080
+materiales-01,materiales,Lingote de cobre,imagenes/materiales-01.png,hojas/hoja-03.png,4,2,1024,1024,#808080
+materiales-02,materiales,Lingote de hierro,imagenes/materiales-02.png,hojas/hoja-03.png,4,3,1024,1024,#808080
+materiales-03,materiales,Lingote de plata,imagenes/materiales-03.png,hojas/hoja-03.png,4,4,1024,1024,#808080
+materiales-04,materiales,Lingote de oro,imagenes/materiales-04.png,hojas/hoja-03.png,4,5,1024,1024,#808080
+materiales-05,materiales,Rubí bruto,imagenes/materiales-05.png,hojas/hoja-04.png,1,1,1024,1024,#808080
+materiales-06,materiales,Zafiro bruto,imagenes/materiales-06.png,hojas/hoja-04.png,1,2,1024,1024,#808080
+materiales-07,materiales,Esmeralda bruta,imagenes/materiales-07.png,hojas/hoja-04.png,1,3,1024,1024,#808080
+materiales-08,materiales,Amatista bruta,imagenes/materiales-08.png,hojas/hoja-04.png,1,4,1024,1024,#808080
+materiales-09,materiales,Cuero,imagenes/materiales-09.png,hojas/hoja-04.png,1,5,1024,1024,#808080
+materiales-10,materiales,Hueso,imagenes/materiales-10.png,hojas/hoja-04.png,2,1,1024,1024,#808080
+materiales-11,materiales,Escama de dragón,imagenes/materiales-11.png,hojas/hoja-04.png,2,2,1024,1024,#808080
+materiales-12,materiales,Pluma,imagenes/materiales-12.png,hojas/hoja-04.png,2,3,1024,1024,#808080
+materiales-13,materiales,Hierba roja,imagenes/materiales-13.png,hojas/hoja-04.png,2,4,1024,1024,#808080
+materiales-14,materiales,Hierba azul,imagenes/materiales-14.png,hojas/hoja-04.png,2,5,1024,1024,#808080
+materiales-15,materiales,Hierba dorada,imagenes/materiales-15.png,hojas/hoja-04.png,3,1,1024,1024,#808080
+materiales-16,materiales,Llave de bronce,imagenes/materiales-16.png,hojas/hoja-04.png,3,2,1024,1024,#808080
+materiales-17,materiales,Llave de plata,imagenes/materiales-17.png,hojas/hoja-04.png,3,3,1024,1024,#808080
+materiales-18,materiales,Llave de oro,imagenes/materiales-18.png,hojas/hoja-04.png,3,4,1024,1024,#808080
+materiales-19,materiales,Libro de hechizos,imagenes/materiales-19.png,hojas/hoja-04.png,3,5,1024,1024,#808080
+materiales-20,materiales,Gema de bendición,imagenes/materiales-20.png,hojas/hoja-04.png,4,1,1024,1024,#808080
+materiales-21,materiales,Gema del alma,imagenes/materiales-21.png,hojas/hoja-04.png,4,2,1024,1024,#808080
+materiales-22,materiales,Gema del caos,imagenes/materiales-22.png,hojas/hoja-04.png,4,3,1024,1024,#808080
+materiales-23,materiales,Gema de creación,imagenes/materiales-23.png,hojas/hoja-04.png,4,4,1024,1024,#808080
+materiales-24,materiales,Piedra de reset,imagenes/materiales-24.png,hojas/hoja-04.png,4,5,1024,1024,#808080

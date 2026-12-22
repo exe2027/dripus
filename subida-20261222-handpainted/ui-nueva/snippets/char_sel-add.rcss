@@ -1,0 +1,29 @@
+
+/* ===== UI NUEVA 2026-12-22: selección animada estilo LoL. Logo y
+   subtítulo entran suaves, botones con hover glow y pulso en Conectar. */
+@keyframes dripus-sel-drop {
+	from { transform: translateY(-18dp); opacity: 0; }
+	to   { transform: translateY(0dp);   opacity: 1; }
+}
+@keyframes dripus-connect-pulse {
+	0%   { box-shadow: 0 0 6dp rgba(232, 200, 115, 110), inset 0 1dp 0 rgba(255, 230, 170, 140); }
+	50%  { box-shadow: 0 0 22dp rgba(232, 200, 115, 230), inset 0 1dp 0 rgba(255, 230, 170, 200); }
+	100% { box-shadow: 0 0 6dp rgba(232, 200, 115, 110), inset 0 1dp 0 rgba(255, 230, 170, 140); }
+}
+#dripus_title_img { animation: dripus-sel-drop 0.8s ease-out; }
+#dripus_subtitle { animation: dripus-sel-drop 0.8s ease-out 0.15s; }
+.btn-icon {
+	decorator: linear-gradient(to bottom, #232b3a 0%, #10141c 60%, #070a10 100%);
+	transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s;
+}
+.btn-icon:hover {
+	border-color: #f0d078;
+	transform: translateY(-2dp);
+	box-shadow: 0 6dp 16dp rgba(0, 0, 0, 220), 0 0 14dp rgba(232, 200, 115, 160);
+}
+#btn_connect {
+	decorator: linear-gradient(to bottom, #6e4d12 0%, #3a2a0e 60%, #1c1406 100%);
+	animation: dripus-connect-pulse 2.2s ease-in-out infinite;
+}
+#btn_connect.disabled { animation: none; }
+.btn-icon-caption { letter-spacing: 1dp; font-effect: outline(1px #000000); }

@@ -1,0 +1,17 @@
+Game asset sprite sheet, exactly 4 columns x 4 rows grid of 16 equal square cells, seamless, NO borders, NO text, NO numbers, NO labels. Every cell: flat solid medium grey background #808080 filling the whole cell, ONE single weapon object only, centered diagonally corner-to-corner, complete weapon fully inside cell with clear grey margin on all sides, never touching cell edges, no character, no hand, no person, no armor, no shield. Style: hand-painted stylized dark fantasy MMORPG weapon concept art, diffuse albedo only, flat even lighting, no shadows, no ground, no glow spill on background, thick bold silhouette, chunky readable shapes, painted metal/leather/gem detail, each weapon clearly different in shape and colors as listed row by row left to right, top to bottom:
+1. recurve bow: Moon Silver | Pale Bark | Rose Pink | Turquoise Enamel; motif: a crown of living branches
+2. recurve bow: Coral | Bronze Bark | Sapphire Blue | Copper Leaf; motif: ancient blossom enamel
+3. recurve bow: Forest Green | Sky Blue | Emerald Green | Pearl White; motif: mithril guard regalia
+4. recurve bow: Autumn Orange | Bronze Bark | Emerald Green | Turquoise Enamel; motif: canopy-queen leaf regalia
+5. recurve bow: Moon Silver | Sky Blue | Amber Gold | Copper Leaf; motif: starwood with star inlay
+6. recurve bow: Coral | White Linen | Moonstone White | Pearl White; motif: millennial root carving
+7. recurve bow: Forest Green | Rose | Rose Pink | Leaf Gold; motif: full-moon silver regalia
+8. recurve bow: Turquoise | Pale Bark | Sapphire Blue | Scarlet Blossom; motif: the eternal tree worked in mithril and leaf
+9. recurve bow: Turquoise | Pale Bark | Sapphire Blue | Scarlet Blossom | escalated mastery glow, brighter trim; motif: first mastery tier, one large glowing gem, brighter trim
+10. recurve bow: Turquoise | Pale Bark | Sapphire Blue | Scarlet Blossom | escalated mastery glow, brighter trim; motif: second mastery tier, twin glowing gems, wider ornate guard
+11. recurve bow: Turquoise | Pale Bark | Sapphire Blue | Scarlet Blossom | escalated mastery glow, brighter trim; motif: third mastery tier, triple gems, crown-shaped guard, maximal glow trim
+12. recurve bow: Turquoise | Pale Bark | Sapphire Blue | Scarlet Blossom | escalated mastery glow, brighter trim; motif: awakened form, radiant wing-shaped guard, luminous core gem
+13. recurve bow: Turquoise | Pale Bark | Sapphire Blue | Scarlet Blossom | escalated mastery glow, brighter trim; motif: pale frost-blue eye gem in guard, icy rim
+14. recurve bow: Turquoise | Pale Bark | Sapphire Blue | Scarlet Blossom | escalated mastery glow, brighter trim; motif: bright silver oath-knot guard, white gem
+15. ice crystal sword: Glacier Cyan Crystal | Aurora Violet | Moonstone White | Burnished Gold; motif: frost-tooled rich leather and pale steel
+16. ice crystal sword: Pale Silver Steel | Emerald Frost | Topaz Amber | Pearl White; motif: pale iron with frost etching
