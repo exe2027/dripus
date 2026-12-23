@@ -1,0 +1,3243 @@
+[
+ {
+  "categoria": "armas",
+  "archivo": "dark-sage-01-arma.webp.b64",
+  "original_png": "dark-sage-01-arma.png",
+  "webp_bytes": 54360,
+  "sha256_webp": "e5939b6b9697001fec483874960faccf88bb5e6fdb22d3804ae52a4d563b08c5"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "dark-sage-02-arma.webp.b64",
+  "original_png": "dark-sage-02-arma.png",
+  "webp_bytes": 52570,
+  "sha256_webp": "c7dd8e83f64af1fdd8ea58068b2df5f749b0076cee6113b9d01d03099ef0fb51"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "dark-sage-03-arma.webp.b64",
+  "original_png": "dark-sage-03-arma.png",
+  "webp_bytes": 55630,
+  "sha256_webp": "6ac531354a8ec9b9e2868027eaa78fa7c09fe3d145b15e884d8d84ff27cbf601"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "dark-sage-04-arma.webp.b64",
+  "original_png": "dark-sage-04-arma.png",
+  "webp_bytes": 58594,
+  "sha256_webp": "a89661e24f32203678d01f8dab139bd59090808c4afdd3c7cd50ea24df26acc1"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "dark-sage-05-arma.webp.b64",
+  "original_png": "dark-sage-05-arma.png",
+  "webp_bytes": 62160,
+  "sha256_webp": "bd8d2d40b0821c25d244f7823067cb537cac316526db18b92a8a356db9c9ffb8"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "dark-sage-06-arma.webp.b64",
+  "original_png": "dark-sage-06-arma.png",
+  "webp_bytes": 53948,
+  "sha256_webp": "942f417b1bfe2ddb7961c5769c0768d49734b3b484ffb7976356b48594ff78b4"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "dark-sage-07-arma.webp.b64",
+  "original_png": "dark-sage-07-arma.png",
+  "webp_bytes": 58530,
+  "sha256_webp": "fdc8873ab44f1496b36811a981761834aa1f74c0d74b32e886c8852c6fb85796"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "dark-sage-08-arma.webp.b64",
+  "original_png": "dark-sage-08-arma.png",
+  "webp_bytes": 55624,
+  "sha256_webp": "0b70e47efb37b738eaba950021ae9771def50eae93856f44f6d2fa315401bb95"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "dark-sage-09-arma.webp.b64",
+  "original_png": "dark-sage-09-arma.png",
+  "webp_bytes": 62880,
+  "sha256_webp": "6faffdff161ff1464e5a02a19a623842493501427d92a813c9725af02d5c932f"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "dark-sage-10-arma.webp.b64",
+  "original_png": "dark-sage-10-arma.png",
+  "webp_bytes": 36960,
+  "sha256_webp": "27e1600470c74550ad60c90c20e2db14f01b0078e0b531a16a1bf8632b07d24d"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "dark-sage-11-arma.webp.b64",
+  "original_png": "dark-sage-11-arma.png",
+  "webp_bytes": 36994,
+  "sha256_webp": "170ce30fe69c17f803f4e83e7ec5d3432879a0e4a4b581a332e21d37e4be91cf"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "dark-sage-12-arma.webp.b64",
+  "original_png": "dark-sage-12-arma.png",
+  "webp_bytes": 40148,
+  "sha256_webp": "3e8368b0a9b68c0314c09a2845c369851388f44a4acb2848747708dc5e66be2e"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "dark-sage-13-arma.webp.b64",
+  "original_png": "dark-sage-13-arma.png",
+  "webp_bytes": 29150,
+  "sha256_webp": "0f198f5dcd6a649fe5964db4db6791e07585c1c0cd8bdacda2810707eb581f2a"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "dark-sage-14-arma.webp.b64",
+  "original_png": "dark-sage-14-arma.png",
+  "webp_bytes": 44386,
+  "sha256_webp": "96e146ffe0ec19e83f8f680c42cfe94bd1e7cf9e1025e28548f7748a7eaa679b"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "dark-sage-15-arma.webp.b64",
+  "original_png": "dark-sage-15-arma.png",
+  "webp_bytes": 33156,
+  "sha256_webp": "601eed495903e85b785cac830cc2d0e9c0cf4bad438b1c3aa7ef480c28413028"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "dark-sage-16-arma.webp.b64",
+  "original_png": "dark-sage-16-arma.png",
+  "webp_bytes": 38008,
+  "sha256_webp": "9f71cce92565aed26cd3fd1794f1efb0d2d0fc1d99dbe3624bef029512e28ee1"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "dark-sage-17-arma.webp.b64",
+  "original_png": "dark-sage-17-arma.png",
+  "webp_bytes": 41370,
+  "sha256_webp": "d9a3aed4b55fc506eb7f176c7869a69bd1d0df79f4f2ed066ac1c250604a2372"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "dark-sage-18-arma.webp.b64",
+  "original_png": "dark-sage-18-arma.png",
+  "webp_bytes": 47084,
+  "sha256_webp": "625928253ed87a679d0149afaad06334bf8103e66b39de6834a825864c99dd9f"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "elf-huntress-01-arma.webp.b64",
+  "original_png": "elf-huntress-01-arma.png",
+  "webp_bytes": 30244,
+  "sha256_webp": "17daad455f2d9085600bed9dd8b903e99d6f6849146fc72d4dfa211bda865235"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "elf-huntress-02-arma.webp.b64",
+  "original_png": "elf-huntress-02-arma.png",
+  "webp_bytes": 40794,
+  "sha256_webp": "53abe6fd7a257a25923cb8d528babc0facecb851d224d893d8f475768a5c28cd"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "elf-huntress-03-arma.webp.b64",
+  "original_png": "elf-huntress-03-arma.png",
+  "webp_bytes": 34472,
+  "sha256_webp": "3687c441a5e676e0f9c882b0f08938ff7316f58d8458ca303f2cfe3426dedead"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "elf-huntress-04-arma.webp.b64",
+  "original_png": "elf-huntress-04-arma.png",
+  "webp_bytes": 35444,
+  "sha256_webp": "c0eff44eb47ebe0c8aef75b39f57da2302d5b177c731760e2fcb74a1abd27aa8"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "elf-huntress-05-arma.webp.b64",
+  "original_png": "elf-huntress-05-arma.png",
+  "webp_bytes": 33608,
+  "sha256_webp": "08dd8d8e4ade7f440bda541555406276dfa92f5da3ed17a063e50fef518a6772"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "elf-huntress-06-arma.webp.b64",
+  "original_png": "elf-huntress-06-arma.png",
+  "webp_bytes": 39590,
+  "sha256_webp": "63a054f048bf4cd5563ee98292524ca231f4e771136444f35a329feb58941c9a"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "elf-huntress-07-arma.webp.b64",
+  "original_png": "elf-huntress-07-arma.png",
+  "webp_bytes": 37902,
+  "sha256_webp": "2e6304b58eeffa6ec59c1d4622d5e0c8df97e015b055c4cd28c9a2d93b6714da"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "elf-huntress-08-arma.webp.b64",
+  "original_png": "elf-huntress-08-arma.png",
+  "webp_bytes": 31756,
+  "sha256_webp": "7d2be3006f3ccc3229e3547e82c978101b504e735443da32a34b05502c300f30"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "elf-huntress-09-arma.webp.b64",
+  "original_png": "elf-huntress-09-arma.png",
+  "webp_bytes": 31036,
+  "sha256_webp": "ed02f94e8badd9939cbe35ecc1f977be0a29a636ad831e5a9b2fd5989ab4d953"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "elf-huntress-10-arma.webp.b64",
+  "original_png": "elf-huntress-10-arma.png",
+  "webp_bytes": 28500,
+  "sha256_webp": "e04f0226f8574992ff72831a288d27679173f2a4eb2d8edc73f60bfe1cff0c31"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "elf-huntress-11-arma.webp.b64",
+  "original_png": "elf-huntress-11-arma.png",
+  "webp_bytes": 34866,
+  "sha256_webp": "dce0b826f18e38ae9d4888c4fbab7696c6dbfed4483295f9e6b8fc0c12936ef7"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "elf-huntress-12-arma.webp.b64",
+  "original_png": "elf-huntress-12-arma.png",
+  "webp_bytes": 29506,
+  "sha256_webp": "03fe5047c26ca0d313954f1aa7de7b785a75e0e567164f4429e4e44f7065f0be"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "elf-huntress-13-arma.webp.b64",
+  "original_png": "elf-huntress-13-arma.png",
+  "webp_bytes": 23290,
+  "sha256_webp": "c0f32663a326ff3745f6cebdeb128e7d164e0934b9fd3c20c635fa3bf1aa82b6"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "elf-huntress-14-arma.webp.b64",
+  "original_png": "elf-huntress-14-arma.png",
+  "webp_bytes": 33212,
+  "sha256_webp": "72c83a9e47e0daee2d64e84297e4c2fe2bb4e4358c970ad7291c8758a0dcb5a9"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "elf-huntress-15-arma.webp.b64",
+  "original_png": "elf-huntress-15-arma.png",
+  "webp_bytes": 37068,
+  "sha256_webp": "19985419cb0d130a5c6c4eeceeb365e5799f1b71c89a205bd15cf83dc18bdfcb"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "elf-huntress-16-arma.webp.b64",
+  "original_png": "elf-huntress-16-arma.png",
+  "webp_bytes": 35394,
+  "sha256_webp": "891774682edad4c69f266a870e98b2eaeeb70e3f02c36adf8fe6dcdc5d9ec85a"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "elf-huntress-17-arma.webp.b64",
+  "original_png": "elf-huntress-17-arma.png",
+  "webp_bytes": 40188,
+  "sha256_webp": "1edd86022134fedb6b9cd57ccfb51d9e47ef4bd99599e83ca6bc380928c99266"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "elf-huntress-18-arma.webp.b64",
+  "original_png": "elf-huntress-18-arma.png",
+  "webp_bytes": 41556,
+  "sha256_webp": "9f9c12197a645dff8119673c26a58edecf117d60c3ef44fe378cacc6d57aabdc"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "elf-huntress-19-arma.webp.b64",
+  "original_png": "elf-huntress-19-arma.png",
+  "webp_bytes": 55342,
+  "sha256_webp": "5d3ec3231b39c813a02bfa9aafe4546c3c77702a79d77c20cf666b13d41269f0"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "elf-huntress-20-arma.webp.b64",
+  "original_png": "elf-huntress-20-arma.png",
+  "webp_bytes": 33360,
+  "sha256_webp": "1882f96643b0af99a3785c8c04ec94c1059ea575c38fb17a5e1215e0c7ac0bd9"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "elf-huntress-21-arma.webp.b64",
+  "original_png": "elf-huntress-21-arma.png",
+  "webp_bytes": 36392,
+  "sha256_webp": "a68ca2447b70b6067ad7ce5940f246f0583000a21b1121d49a3ac006027e3918"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "ice-knight-01-arma.webp.b64",
+  "original_png": "ice-knight-01-arma.png",
+  "webp_bytes": 45144,
+  "sha256_webp": "dbb4d872d8b49b56c3825f29b5fc2d336484c9992ace963531d049d8caf62ca5"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "ice-knight-02-arma.webp.b64",
+  "original_png": "ice-knight-02-arma.png",
+  "webp_bytes": 37178,
+  "sha256_webp": "a63746bcac483efed3eade111fb612653c90bab544e7d0bd38f678fb84765b01"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "ice-knight-03-arma.webp.b64",
+  "original_png": "ice-knight-03-arma.png",
+  "webp_bytes": 40272,
+  "sha256_webp": "7301a799896fdddf62b531ecf19694ef6faf317c92e5a3a7052b50969e8bdb79"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "ice-knight-04-arma.webp.b64",
+  "original_png": "ice-knight-04-arma.png",
+  "webp_bytes": 51452,
+  "sha256_webp": "54f68ca2ec77c8e6373af881c4746efe4da8386e10dfafb5656010ab8661a3c3"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "ice-knight-05-arma.webp.b64",
+  "original_png": "ice-knight-05-arma.png",
+  "webp_bytes": 48714,
+  "sha256_webp": "9a66421c2b1e6081e6383c7e8c66b06b2c9998dfa843c0aa165b1430dfd809f9"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "ice-knight-06-arma.webp.b64",
+  "original_png": "ice-knight-06-arma.png",
+  "webp_bytes": 38704,
+  "sha256_webp": "0edfcc728da9c4171e9ea8c8e5657d0cf4677b7e315ad7798afed5b62c0f9150"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "ice-knight-07-arma.webp.b64",
+  "original_png": "ice-knight-07-arma.png",
+  "webp_bytes": 45616,
+  "sha256_webp": "fe2550ad89068dbbf3766e841272c7d654bba8617c8b83a2cfb6c247f4c6feb6"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "ice-knight-08-arma.webp.b64",
+  "original_png": "ice-knight-08-arma.png",
+  "webp_bytes": 57786,
+  "sha256_webp": "712dbcde640cfccec7778a9023e57a71cb5e8faf7abed2f226e65983ad83ab5b"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "ice-knight-09-arma.webp.b64",
+  "original_png": "ice-knight-09-arma.png",
+  "webp_bytes": 49112,
+  "sha256_webp": "10ce2e910d78c1f3e431ee6f12271478d4b042e1847eb4aabe131f40e753abc3"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "ice-knight-10-arma.webp.b64",
+  "original_png": "ice-knight-10-arma.png",
+  "webp_bytes": 55220,
+  "sha256_webp": "435f22e676fbf47924a5e2a2ca4290520a8021811441633279ad4a27ee2cc4cd"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "ice-knight-11-arma.webp.b64",
+  "original_png": "ice-knight-11-arma.png",
+  "webp_bytes": 52188,
+  "sha256_webp": "04bc0ca5d2654566b9e867bc0c8960213e7e32e5abfd8a9fe746942d2300ea89"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "ice-knight-12-arma.webp.b64",
+  "original_png": "ice-knight-12-arma.png",
+  "webp_bytes": 55368,
+  "sha256_webp": "be34dcbfdfc3d7be6b5843c8815de0a21b9719e8d4fbbefc15d9d80551520e1b"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "ice-knight-13-arma.webp.b64",
+  "original_png": "ice-knight-13-arma.png",
+  "webp_bytes": 45106,
+  "sha256_webp": "209321e148302345104b00636a81cf35e502a2d2f7effb4ce98516b32b3718f7"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "ice-knight-14-arma.webp.b64",
+  "original_png": "ice-knight-14-arma.png",
+  "webp_bytes": 47140,
+  "sha256_webp": "669508a392e241466ae012c90705a7aa4d10c28f1bc22174d9612b46f61800e2"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "ice-knight-15-arma.webp.b64",
+  "original_png": "ice-knight-15-arma.png",
+  "webp_bytes": 40310,
+  "sha256_webp": "b2fd1a8b7712d14a3b17a5ac6c47aab45d553902b313d7b850d72f459944f64a"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "ice-knight-16-arma.webp.b64",
+  "original_png": "ice-knight-16-arma.png",
+  "webp_bytes": 56330,
+  "sha256_webp": "639388c4e58ba91384e9ffd29db57180aab72d16439f81ac176551f8f44f0c50"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "ice-knight-17-arma.webp.b64",
+  "original_png": "ice-knight-17-arma.png",
+  "webp_bytes": 61964,
+  "sha256_webp": "8ac100520c21f5f36449c0194acdbb0e4bc75e7cfd85e4e4f656d33a9b675ccb"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "orc-brute-01-arma.webp.b64",
+  "original_png": "orc-brute-01-arma.png",
+  "webp_bytes": 62076,
+  "sha256_webp": "6bac952120541ed998a58f7f34ef65ad60b1aed22cd92ae40106f31513218057"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "orc-brute-02-arma.webp.b64",
+  "original_png": "orc-brute-02-arma.png",
+  "webp_bytes": 58778,
+  "sha256_webp": "670d6c393cc1809f66de57195a9bdb142563b3509564695b174cc6a2fd41ed5a"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "orc-brute-03-arma.webp.b64",
+  "original_png": "orc-brute-03-arma.png",
+  "webp_bytes": 61048,
+  "sha256_webp": "b4ba89f75e82b98e6b06bf5b1e3a511625b3bed4fec4381e2be8c619847ce6a4"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "orc-brute-04-arma.webp.b64",
+  "original_png": "orc-brute-04-arma.png",
+  "webp_bytes": 57724,
+  "sha256_webp": "5b34a83a9e5c184695f594b46c57b0da5798d907cf46134c3aa3f2af884eda94"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "orc-brute-05-arma.webp.b64",
+  "original_png": "orc-brute-05-arma.png",
+  "webp_bytes": 70376,
+  "sha256_webp": "c022c1ef850c76e0f7a0e309fc008d2c89d24c38280f6648f9b03394dddb0a98"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "orc-brute-06-arma.webp.b64",
+  "original_png": "orc-brute-06-arma.png",
+  "webp_bytes": 59782,
+  "sha256_webp": "b32627c55ee6f0310cf588b3a07a171d754f8913f4987b0b7821df247bdc500b"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "orc-brute-07-arma.webp.b64",
+  "original_png": "orc-brute-07-arma.png",
+  "webp_bytes": 68258,
+  "sha256_webp": "2ee1cc15a484d1f4678d10dd5fa034fc22382f4edbff07042a7004378a59298e"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "orc-brute-08-arma.webp.b64",
+  "original_png": "orc-brute-08-arma.png",
+  "webp_bytes": 66502,
+  "sha256_webp": "9a6565fad370a50d69642aa79b0bbf4b85d08933e8cefa875b2a1e1b81e6c25c"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "orc-brute-09-arma.webp.b64",
+  "original_png": "orc-brute-09-arma.png",
+  "webp_bytes": 73704,
+  "sha256_webp": "5aa5da399c0ae23ec7441689ff31c8e1f95e3311249b09ca0d20407a5a7acbe2"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "orc-brute-10-arma.webp.b64",
+  "original_png": "orc-brute-10-arma.png",
+  "webp_bytes": 54060,
+  "sha256_webp": "981447fe2ce961a6ceb87993daa7bcdbd1a035fa825337812d9b826f8412162d"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "orc-brute-11-arma.webp.b64",
+  "original_png": "orc-brute-11-arma.png",
+  "webp_bytes": 59810,
+  "sha256_webp": "76ee3ec144aebd5b72e3ebd1da1c70aaff894c2ae26053e8ac46b5dd90289f01"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "orc-brute-12-arma.webp.b64",
+  "original_png": "orc-brute-12-arma.png",
+  "webp_bytes": 71884,
+  "sha256_webp": "ea1f011b380699ef472cd08bf90b8438348cb7fdc5f06e126d68b29a52c6404c"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "orc-brute-13-arma.webp.b64",
+  "original_png": "orc-brute-13-arma.png",
+  "webp_bytes": 62698,
+  "sha256_webp": "de4cade5c37474bee6bf9256628a30a787294e6479fc34488cb8849165bf579d"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "orc-brute-14-arma.webp.b64",
+  "original_png": "orc-brute-14-arma.png",
+  "webp_bytes": 60782,
+  "sha256_webp": "38668266c5cec28ebd6c0fc29a9940cd34a81f750d192af2016bc7ba57eda22e"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-01-arma.webp.b64",
+  "original_png": "shadow-knight-01-arma.png",
+  "webp_bytes": 27338,
+  "sha256_webp": "755891bc3e75386fbd8f7fac939555fa7c9af57024a38d8d42dcce23781f5637"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-02-arma.webp.b64",
+  "original_png": "shadow-knight-02-arma.png",
+  "webp_bytes": 36980,
+  "sha256_webp": "f8a4441167eb313831828b199b6ffdfa41a599e2734c9ce9b379b4e005cdc73b"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-03-arma.webp.b64",
+  "original_png": "shadow-knight-03-arma.png",
+  "webp_bytes": 44510,
+  "sha256_webp": "739aea13e5a0b3353ec68840c3e287b5eb4a48ab2b255ef3c636faf1fb722115"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-04-arma.webp.b64",
+  "original_png": "shadow-knight-04-arma.png",
+  "webp_bytes": 35726,
+  "sha256_webp": "2f7fbd7d41016e7096c36d869a3fba42eec6d0dea1f9f1115a7fa2024b9fa6ab"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-05-arma.webp.b64",
+  "original_png": "shadow-knight-05-arma.png",
+  "webp_bytes": 44218,
+  "sha256_webp": "38760d9711214a36384eb48c876a9d5cc951f3b4bb4b4385bc5b68c846fffd50"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-06-arma.webp.b64",
+  "original_png": "shadow-knight-06-arma.png",
+  "webp_bytes": 47978,
+  "sha256_webp": "963cfc0e2f109053c86a837b0f540383f31b5d628feb1247541660cbf07e7ca5"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-07-arma.webp.b64",
+  "original_png": "shadow-knight-07-arma.png",
+  "webp_bytes": 43034,
+  "sha256_webp": "3866ba8c71c190515ef9ec30cef64686918b4ccae6893d200e8dae5a10ca480b"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-08-arma.webp.b64",
+  "original_png": "shadow-knight-08-arma.png",
+  "webp_bytes": 46638,
+  "sha256_webp": "9e69c54059c38fe24d3ec6b5d27b8bc540bd4b5efa015943a87c3b1bd8b38d06"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-09-arma.webp.b64",
+  "original_png": "shadow-knight-09-arma.png",
+  "webp_bytes": 44866,
+  "sha256_webp": "7c1a5d7690b3df80aca952303cf07d188bc02d9aee497c188ac0675c37362343"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-10-arma.webp.b64",
+  "original_png": "shadow-knight-10-arma.png",
+  "webp_bytes": 37540,
+  "sha256_webp": "cf0f6c2068df5a0b8297ea60f0a55a892b3ce0214db6bd70b2d58d930d03671e"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-11-arma.webp.b64",
+  "original_png": "shadow-knight-11-arma.png",
+  "webp_bytes": 46518,
+  "sha256_webp": "e395549a11ab9acc7577d0a4f3f9de2d87b1706b7c13d9c8a0f39dbf91ca99a6"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-12-arma.webp.b64",
+  "original_png": "shadow-knight-12-arma.png",
+  "webp_bytes": 40086,
+  "sha256_webp": "91b1ae61b50853964369de0b49f7ca23268025e1d56425487493eaf5ca09cc25"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-13-arma.webp.b64",
+  "original_png": "shadow-knight-13-arma.png",
+  "webp_bytes": 39408,
+  "sha256_webp": "7c2670cb20d873f7d9946146e3651bb8184f6200c544fadc6321102c183bbe01"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-14-arma.webp.b64",
+  "original_png": "shadow-knight-14-arma.png",
+  "webp_bytes": 52008,
+  "sha256_webp": "6144799ef85b74a8f8d4b064c7ee5bd2e953313b29146067de4adf7f2ab18899"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-15-arma.webp.b64",
+  "original_png": "shadow-knight-15-arma.png",
+  "webp_bytes": 56846,
+  "sha256_webp": "bf58a2971a30cffaab0753afa9be039d9ded5a4fe6af7be5b9b848a058249de5"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-16-arma.webp.b64",
+  "original_png": "shadow-knight-16-arma.png",
+  "webp_bytes": 68346,
+  "sha256_webp": "13c310824825b3d4314da19904c6384f6fb82e19b6b95e9058d01cb942e770ad"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-17-arma.webp.b64",
+  "original_png": "shadow-knight-17-arma.png",
+  "webp_bytes": 50322,
+  "sha256_webp": "9f72a7287cff92df6ce9b83542ba50c14a06f0963800d729ebc8734eabd3cb25"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-18-arma.webp.b64",
+  "original_png": "shadow-knight-18-arma.png",
+  "webp_bytes": 66520,
+  "sha256_webp": "9dba26274c0fdd31e214c51c09903b37039aa50456e6c6af9ba6bce84336dafc"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-19-arma.webp.b64",
+  "original_png": "shadow-knight-19-arma.png",
+  "webp_bytes": 61326,
+  "sha256_webp": "b9b2ed9ed53ce00c0baff06603084b097ca75c77aef10d7a361c993c5b4ce32e"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-20-arma.webp.b64",
+  "original_png": "shadow-knight-20-arma.png",
+  "webp_bytes": 43598,
+  "sha256_webp": "25d297f476d551dfb9f89b7b1b02efee90f58ef35c22684bf48bccc25bd2b808"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-21-arma.webp.b64",
+  "original_png": "shadow-knight-21-arma.png",
+  "webp_bytes": 41842,
+  "sha256_webp": "f4f04da18d3a90dca713d439e68aa7d67743c625c649c10abbb09e0bfa7c28dd"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-22-arma.webp.b64",
+  "original_png": "shadow-knight-22-arma.png",
+  "webp_bytes": 47780,
+  "sha256_webp": "ca6d164d30bfa8651cc262e0553e040848a42a6aa596134a449eabf287b9c17b"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-23-arma.webp.b64",
+  "original_png": "shadow-knight-23-arma.png",
+  "webp_bytes": 51032,
+  "sha256_webp": "b9a3f699742569f78e5603aea66bfb0928b1c3524e8bbad61a8c3fae0fc9438e"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-bk-01-arma.webp.b64",
+  "original_png": "shadow-knight-bk-01-arma.png",
+  "webp_bytes": 41010,
+  "sha256_webp": "b283f95bcae3b040ecf06179381f5ae6b56a26ddf9779ccfb5e127c2956b728a"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-bk-02-arma.webp.b64",
+  "original_png": "shadow-knight-bk-02-arma.png",
+  "webp_bytes": 32914,
+  "sha256_webp": "d1c7c1cd885e2ad9269692b9038da56e708fb684dc1a1b1210f9a77d1cea5135"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-bk-03-arma.webp.b64",
+  "original_png": "shadow-knight-bk-03-arma.png",
+  "webp_bytes": 38868,
+  "sha256_webp": "ad51e4aba0c9013c10a6686ba764ed0b5b94ca018dd5001d236bd14ade1e8a5c"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-bk-04-arma.webp.b64",
+  "original_png": "shadow-knight-bk-04-arma.png",
+  "webp_bytes": 48402,
+  "sha256_webp": "0b9461e7a2db14368b925290d1ba86ae048fbf893150042a5425187f5d8b570f"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-bk-05-arma.webp.b64",
+  "original_png": "shadow-knight-bk-05-arma.png",
+  "webp_bytes": 42328,
+  "sha256_webp": "932d737477d9b58885015d7412b3b234a3f1f0cae20003b66d192f7740adf058"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-bk-06-arma.webp.b64",
+  "original_png": "shadow-knight-bk-06-arma.png",
+  "webp_bytes": 37848,
+  "sha256_webp": "82d36a52ac8a8b965d2d46fabd03f256ab3b0630c1fc39a623f2056f96b05de6"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-bk-07-arma.webp.b64",
+  "original_png": "shadow-knight-bk-07-arma.png",
+  "webp_bytes": 55540,
+  "sha256_webp": "2256bf638c1fddd44a25f90cfe4c0bc31570dc0522f2b0429f504287989b4029"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-bk-08-arma.webp.b64",
+  "original_png": "shadow-knight-bk-08-arma.png",
+  "webp_bytes": 45876,
+  "sha256_webp": "f60deaee734f5459e7bb07812123d8a59fbed8342254eff69b30d71378ccccb4"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-bk-09-arma.webp.b64",
+  "original_png": "shadow-knight-bk-09-arma.png",
+  "webp_bytes": 43310,
+  "sha256_webp": "1bea5039584f9593cf30eec70f5dc8d3837dbb07e1bfbd9b779bdc798f7970e6"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-bk-10-arma.webp.b64",
+  "original_png": "shadow-knight-bk-10-arma.png",
+  "webp_bytes": 43008,
+  "sha256_webp": "87467fb968a57d9f85163acc871c5a4a8b142d1defb8a4f76f1caaca567756ef"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-bk-11-arma.webp.b64",
+  "original_png": "shadow-knight-bk-11-arma.png",
+  "webp_bytes": 41680,
+  "sha256_webp": "36f32f728c17f4ed3b87973141a338cab54292fc285ca1a49b7d344b8917d168"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-bk-12-arma.webp.b64",
+  "original_png": "shadow-knight-bk-12-arma.png",
+  "webp_bytes": 49244,
+  "sha256_webp": "19480a4d4884320bfe4b4258fba8e8b03d609b95c16013bfdd6a838cb87d35cc"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-bk-13-arma.webp.b64",
+  "original_png": "shadow-knight-bk-13-arma.png",
+  "webp_bytes": 54524,
+  "sha256_webp": "93fd48d72a40191366c8f9862ff4a2223dbba0698ca875459fa6698baeaa4fc5"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-bk-14-arma.webp.b64",
+  "original_png": "shadow-knight-bk-14-arma.png",
+  "webp_bytes": 26372,
+  "sha256_webp": "16b1cfd17c1b8d8e9827eb5f8d2856299177e954a487abfd7fc1fed9e63d1954"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "shadow-knight-bk-15-arma.webp.b64",
+  "original_png": "shadow-knight-bk-15-arma.png",
+  "webp_bytes": 63252,
+  "sha256_webp": "04c419bfd6612ebbb633deae3fbe2efdd5cc5d8e75121befac099fe70cad67e0"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "viking-01-arma.webp.b64",
+  "original_png": "viking-01-arma.png",
+  "webp_bytes": 41148,
+  "sha256_webp": "2cfb52af174068891140fc723dbbecf18fe318066677dc01e16d78b8af932abe"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "viking-02-arma.webp.b64",
+  "original_png": "viking-02-arma.png",
+  "webp_bytes": 57082,
+  "sha256_webp": "05d9014b198146e335d0ac6a3f668861215dbbbc0b7899e36aa862967b19946b"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "viking-03-arma.webp.b64",
+  "original_png": "viking-03-arma.png",
+  "webp_bytes": 42680,
+  "sha256_webp": "fcfd6f5cf07a6a9c7ba15818fb77453a39320b1117289fc23c851d702da58354"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "viking-04-arma.webp.b64",
+  "original_png": "viking-04-arma.png",
+  "webp_bytes": 50354,
+  "sha256_webp": "f5059c1b3d20aeb447d9b416dc4dcf314b24ab8d8c9a173915db16b7f040ef51"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "viking-05-arma.webp.b64",
+  "original_png": "viking-05-arma.png",
+  "webp_bytes": 52736,
+  "sha256_webp": "46ff319e416f106a4ee3d0920121eee3084b28f8b1f238e287a62bde61de1c7b"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "viking-06-arma.webp.b64",
+  "original_png": "viking-06-arma.png",
+  "webp_bytes": 50096,
+  "sha256_webp": "7ca67cb5f5e2a01502de5beb5e62cca652a5a5c254ec14396ee77e07a345f7d5"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "viking-07-arma.webp.b64",
+  "original_png": "viking-07-arma.png",
+  "webp_bytes": 48208,
+  "sha256_webp": "6de81b419996058f49a42cea789541743f6b762e1e6c4a3e5e58f71709084e6f"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "viking-08-arma.webp.b64",
+  "original_png": "viking-08-arma.png",
+  "webp_bytes": 51388,
+  "sha256_webp": "92e3e5a04f44530e23ff46468d5f577c073f189f17377861fb885e793de8e7ac"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "viking-09-arma.webp.b64",
+  "original_png": "viking-09-arma.png",
+  "webp_bytes": 48388,
+  "sha256_webp": "32611d3283cb7ca8f0938123b8b7a53983cea433ae573e65a7c01f374929bdb3"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "viking-10-arma.webp.b64",
+  "original_png": "viking-10-arma.png",
+  "webp_bytes": 43214,
+  "sha256_webp": "6e93003a8723d05243c0b7d016315f11d31c4de2bb48ad33757dabe70f48e46c"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "viking-11-arma.webp.b64",
+  "original_png": "viking-11-arma.png",
+  "webp_bytes": 51266,
+  "sha256_webp": "c90d21c2402cbdfd8f9eeff2b602824748959db02ba2157bbef48031f5aa0ff1"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "viking-12-arma.webp.b64",
+  "original_png": "viking-12-arma.png",
+  "webp_bytes": 62696,
+  "sha256_webp": "4e25420c1529c9ae805ab86d5aa14a01e0ee00853dda62e5b9255a44485afcbc"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "viking-13-arma.webp.b64",
+  "original_png": "viking-13-arma.png",
+  "webp_bytes": 65024,
+  "sha256_webp": "c904adffd9a5999dc0abe84aba93c314ce80838d894c936c59bb5c06b41e6e51"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "viking-14-arma.webp.b64",
+  "original_png": "viking-14-arma.png",
+  "webp_bytes": 40970,
+  "sha256_webp": "f3b7d04577ca006d65f3f01f6d76a22c984070471374c0a2180358a600615254"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "viking-15-arma.webp.b64",
+  "original_png": "viking-15-arma.png",
+  "webp_bytes": 66846,
+  "sha256_webp": "2a070a61d39eb2b9a41a8728de846180b46f5b134586dc57a61462aadc871b12"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "viking-16-arma.webp.b64",
+  "original_png": "viking-16-arma.png",
+  "webp_bytes": 70524,
+  "sha256_webp": "c92e2b0bf0cfed40af277609e535bf3ba85f91896d5094442057bfdf2462f371"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "witch-01-arma.webp.b64",
+  "original_png": "witch-01-arma.png",
+  "webp_bytes": 37834,
+  "sha256_webp": "faa360b6bd377e962a562075d6c2ee0b8324457700b68581cc177b4f997e73da"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "witch-02-arma.webp.b64",
+  "original_png": "witch-02-arma.png",
+  "webp_bytes": 45346,
+  "sha256_webp": "e2ec275d0e4184914567f2009062f141964e94b4afff409b149889f1860c4bb5"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "witch-03-arma.webp.b64",
+  "original_png": "witch-03-arma.png",
+  "webp_bytes": 45736,
+  "sha256_webp": "010666b4f4ee35d11d46985e4eb052bd124abe91d223d448b24ef413a710a4c9"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "witch-04-arma.webp.b64",
+  "original_png": "witch-04-arma.png",
+  "webp_bytes": 53820,
+  "sha256_webp": "c33acfdee1f83b29cb187eff5171d41fb8d8bbd32c9f5aae73ab0fc08d1c2280"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "witch-05-arma.webp.b64",
+  "original_png": "witch-05-arma.png",
+  "webp_bytes": 50332,
+  "sha256_webp": "3805a4bb095e4bd07175595abe92c362dcadb8fd34dad754d0c00d0b693d49c4"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "witch-06-arma.webp.b64",
+  "original_png": "witch-06-arma.png",
+  "webp_bytes": 52992,
+  "sha256_webp": "9a1bc45e210646f3b75f9b43781b016d61027cfa6dc7c07dc2dfd7e27c44b34a"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "witch-07-arma.webp.b64",
+  "original_png": "witch-07-arma.png",
+  "webp_bytes": 49252,
+  "sha256_webp": "abec42e5d20d0f1f366afe55b081dbe30ea76525ab919325b801c0b95616200b"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "witch-08-arma.webp.b64",
+  "original_png": "witch-08-arma.png",
+  "webp_bytes": 50372,
+  "sha256_webp": "a37e86bb1c864a3f57e1f09b7913ae78c10a6e8fa1ed991a09c71aa9b8aec9e2"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "witch-09-arma.webp.b64",
+  "original_png": "witch-09-arma.png",
+  "webp_bytes": 44208,
+  "sha256_webp": "bf9164c6cb3fd084c8c6a838bb7d202605cf48760e59daaa2a1f4decfb0ae31b"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "witch-10-arma.webp.b64",
+  "original_png": "witch-10-arma.png",
+  "webp_bytes": 56608,
+  "sha256_webp": "7f42908c641722efc2ac15f5434a9f7a1e92422f24409672e9bb72124df2cb74"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "witch-11-arma.webp.b64",
+  "original_png": "witch-11-arma.png",
+  "webp_bytes": 56770,
+  "sha256_webp": "864dbf29f3d99d978dc1ccdbaf5c1419be342df1a3a08e23a416aaee212ad161"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "witch-12-arma.webp.b64",
+  "original_png": "witch-12-arma.png",
+  "webp_bytes": 48642,
+  "sha256_webp": "6baecea8881b1c93feb2b470f4b775a8da55345195fe54cf0066040be3bc238c"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "witch-13-arma.webp.b64",
+  "original_png": "witch-13-arma.png",
+  "webp_bytes": 51702,
+  "sha256_webp": "447a7ad8e9feba8b7ef18ded0820e8ee1c84e62339c3cc9c51fa1466f3005f35"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "witch-14-arma.webp.b64",
+  "original_png": "witch-14-arma.png",
+  "webp_bytes": 51856,
+  "sha256_webp": "bcf619948138055f42cfbe088c374ed40d8ce9ded315544870057ab6d068b4c6"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "witch-15-arma.webp.b64",
+  "original_png": "witch-15-arma.png",
+  "webp_bytes": 58228,
+  "sha256_webp": "55ac70f3d9da8f48dc26936a3db5b24ddc2342638109498a1448d4509788147f"
+ },
+ {
+  "categoria": "armas",
+  "archivo": "witch-16-arma.webp.b64",
+  "original_png": "witch-16-arma.png",
+  "webp_bytes": 59212,
+  "sha256_webp": "960fbc2c581a503579fc3c091b4a972be8bde2dd526f1f9789b4c053fcffdd9f"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "ice-knight-01-escudo.webp.b64",
+  "original_png": "ice-knight-01-escudo.png",
+  "webp_bytes": 69010,
+  "sha256_webp": "c793a599e9866d9c83da3a6193069372ac19ee2cae050c339815749aeb87e611"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "ice-knight-02-escudo.webp.b64",
+  "original_png": "ice-knight-02-escudo.png",
+  "webp_bytes": 63324,
+  "sha256_webp": "8145a87e7b9e463172a440d6794456600fda1beb5388a4cecd23e8940cc4b2fa"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "ice-knight-03-escudo.webp.b64",
+  "original_png": "ice-knight-03-escudo.png",
+  "webp_bytes": 61956,
+  "sha256_webp": "0f0f471254852dbaff625f737c998c3d71cd197ddb99c10847e04c270afdb8a8"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "ice-knight-04-escudo.webp.b64",
+  "original_png": "ice-knight-04-escudo.png",
+  "webp_bytes": 72402,
+  "sha256_webp": "ba8da105f6ebb5295f6ce7ca49cf22d924bb996d5355e985db3628211807a17c"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "ice-knight-05-escudo.webp.b64",
+  "original_png": "ice-knight-05-escudo.png",
+  "webp_bytes": 74100,
+  "sha256_webp": "15306cbb04d637e04c635b6340cc44f9220b9c1f4d817503e9ea3cf4dbb78e10"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "ice-knight-06-escudo.webp.b64",
+  "original_png": "ice-knight-06-escudo.png",
+  "webp_bytes": 51024,
+  "sha256_webp": "f9d3ff4c95a017fb427182ded63db279a65631816dd8a1c2508fdbf4a5810afd"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "ice-knight-07-escudo.webp.b64",
+  "original_png": "ice-knight-07-escudo.png",
+  "webp_bytes": 59856,
+  "sha256_webp": "78e28cd3dd75f7b73327928b4d3588c7b4b74673ac1057843aae85543bddc559"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "ice-knight-08-escudo.webp.b64",
+  "original_png": "ice-knight-08-escudo.png",
+  "webp_bytes": 68270,
+  "sha256_webp": "4ce6dae0d463b41c054faf17f7d888574cbcb7a547f9b720ce8c6a0b369a978f"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "ice-knight-09-escudo.webp.b64",
+  "original_png": "ice-knight-09-escudo.png",
+  "webp_bytes": 73152,
+  "sha256_webp": "623af52fef25dfb27b42147b5a9b273f5fc516c56c93acaf24def9f6e61852a3"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "ice-knight-10-escudo.webp.b64",
+  "original_png": "ice-knight-10-escudo.png",
+  "webp_bytes": 82866,
+  "sha256_webp": "2cf8b99c51653c7c9e4451ce77be4443b58b42ad64c2160ccf323c3396074564"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "ice-knight-11-escudo.webp.b64",
+  "original_png": "ice-knight-11-escudo.png",
+  "webp_bytes": 87092,
+  "sha256_webp": "5d0330dbf3f60c1024f552fb25f9dde60e6f8d9b45f0dfd289c22b73881e18fe"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "ice-knight-12-escudo.webp.b64",
+  "original_png": "ice-knight-12-escudo.png",
+  "webp_bytes": 79260,
+  "sha256_webp": "b9d7e173131675e6310e43f86df69af5088be40ecc774eb542718bd82ef483e1"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "ice-knight-13-escudo.webp.b64",
+  "original_png": "ice-knight-13-escudo.png",
+  "webp_bytes": 78280,
+  "sha256_webp": "8cbaeeee2a4195a71921d8431fef9d71e2a202a4aa9a4987f2bccef59a850c5b"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "ice-knight-14-escudo.webp.b64",
+  "original_png": "ice-knight-14-escudo.png",
+  "webp_bytes": 75836,
+  "sha256_webp": "aa3d28c8542d5bbdce968a190e891e60116cbe03b0825764eb38c69e38f9270d"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "ice-knight-15-escudo.webp.b64",
+  "original_png": "ice-knight-15-escudo.png",
+  "webp_bytes": 63458,
+  "sha256_webp": "83e465a96ad0cc40815380263f25e3a3b8de6510a41189c41e8846d57dd0b5f5"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "ice-knight-16-escudo.webp.b64",
+  "original_png": "ice-knight-16-escudo.png",
+  "webp_bytes": 91728,
+  "sha256_webp": "0929f9b89d4db06efba5e625137eb28bf06b3d7b24a93e2f9ffb3ad4fdc9ce45"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "ice-knight-17-escudo.webp.b64",
+  "original_png": "ice-knight-17-escudo.png",
+  "webp_bytes": 100190,
+  "sha256_webp": "994fa3bcbcbbc707dc2347e6403669cee62e139400e059ab24b40d9d65f7deb7"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-01-escudo.webp.b64",
+  "original_png": "shadow-knight-01-escudo.png",
+  "webp_bytes": 36322,
+  "sha256_webp": "adfb8d64ead2460d65379f23cad5ba221f2b6acdbe278c1189ea3567f4860313"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-02-escudo.webp.b64",
+  "original_png": "shadow-knight-02-escudo.png",
+  "webp_bytes": 45698,
+  "sha256_webp": "fee8ae62b88b63bd3ad9fca7820e007cc2bf7d1c55beefe03c364d11933bfe5b"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-03-escudo.webp.b64",
+  "original_png": "shadow-knight-03-escudo.png",
+  "webp_bytes": 54698,
+  "sha256_webp": "3f7d7577a90c52f8b2df122e6224054f986170551371b09c286e25c8a980a303"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-04-escudo.webp.b64",
+  "original_png": "shadow-knight-04-escudo.png",
+  "webp_bytes": 56490,
+  "sha256_webp": "2c9d305266f3b2c4add277f8f808a4acc7e03d85319e4f56510f193fc81b830d"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-05-escudo.webp.b64",
+  "original_png": "shadow-knight-05-escudo.png",
+  "webp_bytes": 62232,
+  "sha256_webp": "0b3385797830de0c864ccf0639e4f1fbafa036a0b36dfb79cd6d8779647e9e33"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-06-escudo.webp.b64",
+  "original_png": "shadow-knight-06-escudo.png",
+  "webp_bytes": 65580,
+  "sha256_webp": "95ceb971260cf7ceee5a569aa4b1002448cdb0d740b7de6649e7ae57e789586c"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-07-escudo.webp.b64",
+  "original_png": "shadow-knight-07-escudo.png",
+  "webp_bytes": 46988,
+  "sha256_webp": "0352842e08c1a0b1f5a1ea652400579b111ebaeab2a5aeda500b47e5dc8e3aa6"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-08-escudo.webp.b64",
+  "original_png": "shadow-knight-08-escudo.png",
+  "webp_bytes": 64186,
+  "sha256_webp": "416d6deda8f8f09e4c36b43df19383bdcbd602f98a9baee39345909930ee6c83"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-09-escudo.webp.b64",
+  "original_png": "shadow-knight-09-escudo.png",
+  "webp_bytes": 46494,
+  "sha256_webp": "ae4f42c0700c09c9a344d21df91ad0ae729d90c0018ceb02cac7de9f7ea0c30b"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-10-escudo.webp.b64",
+  "original_png": "shadow-knight-10-escudo.png",
+  "webp_bytes": 35086,
+  "sha256_webp": "fe320d711f06698cae1a29ffa5e0e6bf61776a9bcb53d29d5d14626f4c3b87ec"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-11-escudo.webp.b64",
+  "original_png": "shadow-knight-11-escudo.png",
+  "webp_bytes": 64458,
+  "sha256_webp": "3700a268a339e425d8ad526ef41aa8e7b0cb1368c6359ce793e1f607295ad543"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-12-escudo.webp.b64",
+  "original_png": "shadow-knight-12-escudo.png",
+  "webp_bytes": 46368,
+  "sha256_webp": "25f5578a3ab4079d464291cc600f0806dc5f427373e9d1709e0c54d56e4cea72"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-13-escudo.webp.b64",
+  "original_png": "shadow-knight-13-escudo.png",
+  "webp_bytes": 46510,
+  "sha256_webp": "54ae213134c5083dab342a3b1d7a826ab0729cb251c8882b2cbbf7e6bc6ff3c2"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-14-escudo.webp.b64",
+  "original_png": "shadow-knight-14-escudo.png",
+  "webp_bytes": 64454,
+  "sha256_webp": "bb42a52089e81ee98cb186455f68503ceccd18f1e69e171167448b2f69964215"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-15-escudo.webp.b64",
+  "original_png": "shadow-knight-15-escudo.png",
+  "webp_bytes": 69546,
+  "sha256_webp": "6e0987db19838fe5891ae541d253aceb033630c9930e0b51d7512f9376979699"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-16-escudo.webp.b64",
+  "original_png": "shadow-knight-16-escudo.png",
+  "webp_bytes": 79028,
+  "sha256_webp": "cc13714989a1c82859cea697377d8cd65325fc4666d8a129ffea3c007a81b026"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-17-escudo.webp.b64",
+  "original_png": "shadow-knight-17-escudo.png",
+  "webp_bytes": 79722,
+  "sha256_webp": "9425544aceffbe63f59177908e98159bbdafbad2a67df58f54a7d2029d95e499"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-18-escudo.webp.b64",
+  "original_png": "shadow-knight-18-escudo.png",
+  "webp_bytes": 95222,
+  "sha256_webp": "3dcec9fa065ee99dfb2f579844bdf7c70c1af4d44a7c63cdb3adc1c449006f2b"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-19-escudo.webp.b64",
+  "original_png": "shadow-knight-19-escudo.png",
+  "webp_bytes": 97016,
+  "sha256_webp": "6bdf545b5be7de49baa95ddd138ba07d0a25476630c0fe71e1fefef8d8e8e797"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-20-escudo.webp.b64",
+  "original_png": "shadow-knight-20-escudo.png",
+  "webp_bytes": 85642,
+  "sha256_webp": "94be8bfb44143a21cf5e2ae01c193ad21f8a60e3d7024fc44553c85ec5dca2bb"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-21-escudo.webp.b64",
+  "original_png": "shadow-knight-21-escudo.png",
+  "webp_bytes": 66404,
+  "sha256_webp": "bc8cf55d4bf2e7fb81c415b5e7bac20a820e59f19b8594cb73b3471ec7007fa9"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-22-escudo.webp.b64",
+  "original_png": "shadow-knight-22-escudo.png",
+  "webp_bytes": 63844,
+  "sha256_webp": "b447b72948887ec316818845e5215c801b3cfa6024c564a2e9898fd93d0e9f90"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-23-escudo.webp.b64",
+  "original_png": "shadow-knight-23-escudo.png",
+  "webp_bytes": 81582,
+  "sha256_webp": "66717ff006451c8b3592333511a905edbfcba0ef9a347708c2e18a860db974e6"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-bk-01-escudo.webp.b64",
+  "original_png": "shadow-knight-bk-01-escudo.png",
+  "webp_bytes": 75542,
+  "sha256_webp": "3402a6264ccfe06dca7ca7eaa56ee7eb3062a68f3f9afcc5d30b7fa8fee2ff1c"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-bk-02-escudo.webp.b64",
+  "original_png": "shadow-knight-bk-02-escudo.png",
+  "webp_bytes": 40042,
+  "sha256_webp": "21c68f36a82593a62e88b8ce9a399977c9e244a45934605cf15db696fdda737e"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-bk-03-escudo.webp.b64",
+  "original_png": "shadow-knight-bk-03-escudo.png",
+  "webp_bytes": 59822,
+  "sha256_webp": "cef0baaaad55066e9eba42edf713cc317999a25561f60a0ddc3d884e8d986bbb"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-bk-04-escudo.webp.b64",
+  "original_png": "shadow-knight-bk-04-escudo.png",
+  "webp_bytes": 84400,
+  "sha256_webp": "c5da940f504997a4d069bc410ae47be0a251e077aef417f9a34bcab91d625677"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-bk-05-escudo.webp.b64",
+  "original_png": "shadow-knight-bk-05-escudo.png",
+  "webp_bytes": 52082,
+  "sha256_webp": "90507d3a411d19e349962d944fab71289608c57fd3693a10bc0cc44e59476567"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-bk-06-escudo.webp.b64",
+  "original_png": "shadow-knight-bk-06-escudo.png",
+  "webp_bytes": 57168,
+  "sha256_webp": "40e72a108af3001df393c039447e00e592c5709132692ee41beb566455f4120c"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-bk-07-escudo.webp.b64",
+  "original_png": "shadow-knight-bk-07-escudo.png",
+  "webp_bytes": 82034,
+  "sha256_webp": "00228b3d56a740c683caa5b66f1bd5d066224fd470360f06dcde5be534fcc2cd"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-bk-08-escudo.webp.b64",
+  "original_png": "shadow-knight-bk-08-escudo.png",
+  "webp_bytes": 98218,
+  "sha256_webp": "e8d8a150c43f59be53399ecfc67bf860965ec40b557300dc25843995d778d154"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-bk-09-escudo.webp.b64",
+  "original_png": "shadow-knight-bk-09-escudo.png",
+  "webp_bytes": 70196,
+  "sha256_webp": "538fe2857f91ce650071fd2d561c771601a9efc6bc331169718043a4b59ef8af"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-bk-10-escudo.webp.b64",
+  "original_png": "shadow-knight-bk-10-escudo.png",
+  "webp_bytes": 54932,
+  "sha256_webp": "d7d946f769b2c924744ee95e9509a17b0bfd9228fd0da541588f98cb4485e3d6"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-bk-11-escudo.webp.b64",
+  "original_png": "shadow-knight-bk-11-escudo.png",
+  "webp_bytes": 56888,
+  "sha256_webp": "af87079dfdebdb17fcb92abfb0fa9c0e98fba1bcfd2ccc60b6e4414fafb22f16"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-bk-12-escudo.webp.b64",
+  "original_png": "shadow-knight-bk-12-escudo.png",
+  "webp_bytes": 79348,
+  "sha256_webp": "b8a15acec6f23261561cf8ffcde2ea573ef1a674466b35027c4205c846d71392"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-bk-13-escudo.webp.b64",
+  "original_png": "shadow-knight-bk-13-escudo.png",
+  "webp_bytes": 67462,
+  "sha256_webp": "7a737ee2113e0e5a96dd1d88de3100611b001a5b24068f71d1d65b64d0339adf"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-bk-14-escudo.webp.b64",
+  "original_png": "shadow-knight-bk-14-escudo.png",
+  "webp_bytes": 45538,
+  "sha256_webp": "69c3b0daa289292f8bd045605e37acaf117b9a069fa0e57e4887d8b829236558"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "shadow-knight-bk-15-escudo.webp.b64",
+  "original_png": "shadow-knight-bk-15-escudo.png",
+  "webp_bytes": 98340,
+  "sha256_webp": "48ec621e3f59e87cd0a9440cd84e76d8327c29e71cb62bb9ece459433524a8cd"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "viking-01-escudo.webp.b64",
+  "original_png": "viking-01-escudo.png",
+  "webp_bytes": 91622,
+  "sha256_webp": "99c6081e9e2cfa97c302ab803925ffb7928c37b92e29a063abea1063f74c8df6"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "viking-02-escudo.webp.b64",
+  "original_png": "viking-02-escudo.png",
+  "webp_bytes": 81322,
+  "sha256_webp": "77759f2be200dd220ae94843203d3a537cf0f27d4cfcc223a6aedd8e5e722550"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "viking-03-escudo.webp.b64",
+  "original_png": "viking-03-escudo.png",
+  "webp_bytes": 80598,
+  "sha256_webp": "e670277a09f0dcbebc226af1b6d61f8866c030cc87de60ed30fd93b6c48c63bc"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "viking-04-escudo.webp.b64",
+  "original_png": "viking-04-escudo.png",
+  "webp_bytes": 86650,
+  "sha256_webp": "ca2f788fb79909cf637b634dd4b3039c177e88d15510295e20d726505b0532ea"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "viking-05-escudo.webp.b64",
+  "original_png": "viking-05-escudo.png",
+  "webp_bytes": 84216,
+  "sha256_webp": "adfabdc27b133cfe0f75d8193914f2185ff47bae7f9e8ca94d7db04073e8a9a0"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "viking-06-escudo.webp.b64",
+  "original_png": "viking-06-escudo.png",
+  "webp_bytes": 73914,
+  "sha256_webp": "807e676e3ea4f95a3ee6b2d1fb643df11292eaa64c96d6ff986b893adeafe3de"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "viking-07-escudo.webp.b64",
+  "original_png": "viking-07-escudo.png",
+  "webp_bytes": 80724,
+  "sha256_webp": "24e83914a3cb5b93f06134f86359f99880d37044408bbe8c1f583b97b9889d18"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "viking-08-escudo.webp.b64",
+  "original_png": "viking-08-escudo.png",
+  "webp_bytes": 101184,
+  "sha256_webp": "4e1bdcef977f41660b9151cc4ce66487bc5d3d2dc4be4473be0385ef28a6b0dc"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "viking-09-escudo.webp.b64",
+  "original_png": "viking-09-escudo.png",
+  "webp_bytes": 104626,
+  "sha256_webp": "8a27de96bd1b02f6dab79e08cdbf34cf5616d3006b0fb99ad6f1b57c1512c28c"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "viking-10-escudo.webp.b64",
+  "original_png": "viking-10-escudo.png",
+  "webp_bytes": 87924,
+  "sha256_webp": "22d07d290d040f023a407a04344441b14839a25bff6147705423e795dfe2847f"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "viking-11-escudo.webp.b64",
+  "original_png": "viking-11-escudo.png",
+  "webp_bytes": 95472,
+  "sha256_webp": "0dc00129a18993e8a3db2eb1e303e2130e267406b2554315f6eba255b552520f"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "viking-12-escudo.webp.b64",
+  "original_png": "viking-12-escudo.png",
+  "webp_bytes": 99472,
+  "sha256_webp": "62923f53e4783c962f369fc5318b59cb96c2fb6066b3a76191e51af2a098d66d"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "viking-13-escudo.webp.b64",
+  "original_png": "viking-13-escudo.png",
+  "webp_bytes": 111306,
+  "sha256_webp": "e305ff89885d6d7a97d830b96cbf407939a0a0fc9c49b7036252e0e0d679eef7"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "viking-14-escudo.webp.b64",
+  "original_png": "viking-14-escudo.png",
+  "webp_bytes": 68938,
+  "sha256_webp": "bfd02884368f4368f9e9e35a34420db053fb228d130ccb12b9e2cf765585fe88"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "viking-15-escudo.webp.b64",
+  "original_png": "viking-15-escudo.png",
+  "webp_bytes": 86446,
+  "sha256_webp": "6eb97f010f1af299cbe2e37a0491308e42a1d7760ab4c3574451a3f9e17f26d9"
+ },
+ {
+  "categoria": "escudos",
+  "archivo": "viking-16-escudo.webp.b64",
+  "original_png": "viking-16-escudo.png",
+  "webp_bytes": 125740,
+  "sha256_webp": "12ea6052c1023c7f57429918057fe07404d1c72be5ecd93d09ae636cfb3c5d51"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-01.webp.b64",
+  "original_png": "ala-01.png",
+  "webp_bytes": 59606,
+  "sha256_webp": "c79d0c4d9ddd8a87feefb7e13b648c829b0919f948dd91bede8847bc03872b07"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-02.webp.b64",
+  "original_png": "ala-02.png",
+  "webp_bytes": 58288,
+  "sha256_webp": "4817990945ce4b5893c2bc78f33885a06ffae5a23843fe6db1494ce76cc363ce"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-03.webp.b64",
+  "original_png": "ala-03.png",
+  "webp_bytes": 59268,
+  "sha256_webp": "d6588fe1c10c7b608f08a43b5e2e0682721756d9f2ac1c09efbbce143540c52d"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-04.webp.b64",
+  "original_png": "ala-04.png",
+  "webp_bytes": 68072,
+  "sha256_webp": "cd63df42cfba12efd62dce90380c8d061db388e21359161439c8912645907cd5"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-05.webp.b64",
+  "original_png": "ala-05.png",
+  "webp_bytes": 59582,
+  "sha256_webp": "9efa9f3ad9328c184fd9a52ef749ca0b9010ec016e719691a88d80f83b647e28"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-06.webp.b64",
+  "original_png": "ala-06.png",
+  "webp_bytes": 50916,
+  "sha256_webp": "e1bdac2ebe50b00eb904c9293fd6c7936f129bb546271f4a9a7051b1ef5509f8"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-07.webp.b64",
+  "original_png": "ala-07.png",
+  "webp_bytes": 80006,
+  "sha256_webp": "c72ab3e069e246f14283ff9d66a4c34984ee0a5ee46af502a00c2715fd541021"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-08.webp.b64",
+  "original_png": "ala-08.png",
+  "webp_bytes": 42736,
+  "sha256_webp": "a4d7dfdcc8a80a1e7c457258ba7d9f34f0536c33a7d5b20c54fae24cdf603600"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-09.webp.b64",
+  "original_png": "ala-09.png",
+  "webp_bytes": 75290,
+  "sha256_webp": "5d75eacdf282b0556ae01ee8338f75c8bebac5305684cb2c43d21521bd587474"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-10.webp.b64",
+  "original_png": "ala-10.png",
+  "webp_bytes": 57470,
+  "sha256_webp": "04da5f13565e6b4e52e365850ed296d6bb9545e20d31692cd1c942fd5b19f9ee"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-11.webp.b64",
+  "original_png": "ala-11.png",
+  "webp_bytes": 59000,
+  "sha256_webp": "1b467b073c6ffb539a41d1592315cdeff15d55fa53cd027ace777da59e925b16"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-12.webp.b64",
+  "original_png": "ala-12.png",
+  "webp_bytes": 73616,
+  "sha256_webp": "46ef308183769fdb924c602ac7873af39cbe1957b603d93fa7ff90282ebb7a64"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-13.webp.b64",
+  "original_png": "ala-13.png",
+  "webp_bytes": 97302,
+  "sha256_webp": "520134d3b6900fc86ebbfdbd3104d05c0daeb2b568955ec78b92e12c3e8da1cd"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-14.webp.b64",
+  "original_png": "ala-14.png",
+  "webp_bytes": 66870,
+  "sha256_webp": "6815a735d86cec9440b24be3cba4cd3cfca47562472a32817adc2e16f08398fa"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-15.webp.b64",
+  "original_png": "ala-15.png",
+  "webp_bytes": 59994,
+  "sha256_webp": "1ce9f3330c11e671398487ecb6078f6043a01c38f807fb7aa9677339a06228e5"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-16.webp.b64",
+  "original_png": "ala-16.png",
+  "webp_bytes": 95794,
+  "sha256_webp": "5ecfdbe8276c72fef7f86b5c11ab15cea68ea5369bd5d90e564df52b3766feb7"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-17.webp.b64",
+  "original_png": "ala-17.png",
+  "webp_bytes": 40202,
+  "sha256_webp": "01a720ef018b5d937a1b078305950111e45fdc43b18e85294d6234ee357e3bef"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-18.webp.b64",
+  "original_png": "ala-18.png",
+  "webp_bytes": 59460,
+  "sha256_webp": "f25e96f6dd0d7d4d198a457b4124a14ed69fbe613b2aca4315c07b0d2e13744c"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-19.webp.b64",
+  "original_png": "ala-19.png",
+  "webp_bytes": 51656,
+  "sha256_webp": "65381d5789f272cda534a6b188d91615bbc517b614f332802f1fe43e7a7c15dd"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-20.webp.b64",
+  "original_png": "ala-20.png",
+  "webp_bytes": 39494,
+  "sha256_webp": "ce7166701241b5395534b1a0850e5160a621fded9a4d1f39517a913bab059303"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-21.webp.b64",
+  "original_png": "ala-21.png",
+  "webp_bytes": 58414,
+  "sha256_webp": "de9a55e53bd1e1452770fabf2b39c15ab85a2c02d07314c902d7ba1038ff7d5e"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-22.webp.b64",
+  "original_png": "ala-22.png",
+  "webp_bytes": 51332,
+  "sha256_webp": "6d8d3275d2aefefe41b352ca6df8a51459e844111bac5d2731627273ec8dcc0d"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-23.webp.b64",
+  "original_png": "ala-23.png",
+  "webp_bytes": 63924,
+  "sha256_webp": "75b78c6b482207e43256296ac97e4fc10cebc1fc0b80a0c3eed566ae9c8e5998"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-24.webp.b64",
+  "original_png": "ala-24.png",
+  "webp_bytes": 66506,
+  "sha256_webp": "1af26bef217a58aa8973e544f85dfa57da48a834b7dccd1eb95c42b8396e225d"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-25.webp.b64",
+  "original_png": "ala-25.png",
+  "webp_bytes": 80488,
+  "sha256_webp": "246fa7974d9cc498332129088d6144ae5bef775586fcbf95436fc393042b9ae4"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-26.webp.b64",
+  "original_png": "ala-26.png",
+  "webp_bytes": 86326,
+  "sha256_webp": "ecd10b902a52a122556f39eb68e17f0a4d023996a79b65053abec2a4e4a3b034"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-27.webp.b64",
+  "original_png": "ala-27.png",
+  "webp_bytes": 63028,
+  "sha256_webp": "9a8b39b26a4441f33773f3123ee6fe40ab3468675f81e6578207094d056f43ca"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-28.webp.b64",
+  "original_png": "ala-28.png",
+  "webp_bytes": 68402,
+  "sha256_webp": "01dcc1b01ce28c96ea6416a2ce4f0c28c838ea4ca6e369846771b959dbe43c41"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-29.webp.b64",
+  "original_png": "ala-29.png",
+  "webp_bytes": 58142,
+  "sha256_webp": "b34208f20c879c2f029a53a108ff7cd14eb4ffa51e22b675bd742a717dbd703f"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-30.webp.b64",
+  "original_png": "ala-30.png",
+  "webp_bytes": 18262,
+  "sha256_webp": "78e652e6b847a17eedcd8d8988ec690b77e82ba839070ceadf15d872f7e1bf9f"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-31.webp.b64",
+  "original_png": "ala-31.png",
+  "webp_bytes": 48292,
+  "sha256_webp": "c96184a218ccb44d775183409b6cb4c9da8dad2b6f95d112bd2b5500187e1139"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-32.webp.b64",
+  "original_png": "ala-32.png",
+  "webp_bytes": 81976,
+  "sha256_webp": "814a6ab985581d5bc1baf27daec7923616783ae07ae51225066a0ad511c4ace4"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-33.webp.b64",
+  "original_png": "ala-33.png",
+  "webp_bytes": 73456,
+  "sha256_webp": "3ef622a96653c5c01da676fe28f725bc335e56e1378c32908c69cf84f4defc1b"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-34.webp.b64",
+  "original_png": "ala-34.png",
+  "webp_bytes": 79224,
+  "sha256_webp": "d05541ca686cc48689c9d68e956b33cb05298cafd48fc94e25bd7edf7268bf9f"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-35.webp.b64",
+  "original_png": "ala-35.png",
+  "webp_bytes": 83704,
+  "sha256_webp": "60de4f04e2fbf71911c48ddde5cbd7b55c19539e5c649b2ad42f858f7abcd0d3"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-36.webp.b64",
+  "original_png": "ala-36.png",
+  "webp_bytes": 53782,
+  "sha256_webp": "889f3f15ccc73a816e0543a2f167585d05b275403f09f1921af1452e8f288a3c"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-37.webp.b64",
+  "original_png": "ala-37.png",
+  "webp_bytes": 67218,
+  "sha256_webp": "c95ad603133f87506b0b05a9e3a5e10057ff14db7d61683f9768572b336cc0dd"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-38.webp.b64",
+  "original_png": "ala-38.png",
+  "webp_bytes": 51364,
+  "sha256_webp": "7473413102c52351433b3b27228bb9be8ec820439ca2583f3cbcb140e320f279"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-39.webp.b64",
+  "original_png": "ala-39.png",
+  "webp_bytes": 72464,
+  "sha256_webp": "2586c7170cc485d88c27d6d3034839432937c1613354b0108de1088a93cd674d"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-40.webp.b64",
+  "original_png": "ala-40.png",
+  "webp_bytes": 31082,
+  "sha256_webp": "1bc6c1adcdff5a19332574637e9567d658dd2421865ed4c3f6a98d6106ccf857"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-41.webp.b64",
+  "original_png": "ala-41.png",
+  "webp_bytes": 64400,
+  "sha256_webp": "d5c517c774fb2e4c2c1378a601580d375c9587e2bea3759bfdc494c02c82c2f3"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-42.webp.b64",
+  "original_png": "ala-42.png",
+  "webp_bytes": 74436,
+  "sha256_webp": "69f8ab20726527b3f3531dbd234a0b8f28d6fd9a0a12f79b8e3613a5fa058840"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-43.webp.b64",
+  "original_png": "ala-43.png",
+  "webp_bytes": 59956,
+  "sha256_webp": "75522ee7e832429263303a66fd4896b54efa51b0bb0b8a5ee677583a0d45b4ec"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-44.webp.b64",
+  "original_png": "ala-44.png",
+  "webp_bytes": 91832,
+  "sha256_webp": "bf46e3b3d953504ed9a56418e9166cccf68cfc1ece276b7fecc0dbd2b36ac094"
+ },
+ {
+  "categoria": "alas",
+  "archivo": "ala-45.webp.b64",
+  "original_png": "ala-45.png",
+  "webp_bytes": 90912,
+  "sha256_webp": "d73eda18cc11e986200bc26e93242e18aca5640584330a1a6c54db9936a3dcdd"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-001-bull-fighter.webp.b64",
+  "original_png": "monstruo-001-bull-fighter.png",
+  "webp_bytes": 49788,
+  "sha256_webp": "730a5736bcc83d403c6c69aef608dadef46a717ac0b47190637f66e81d9b3fc1"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-002-hound.webp.b64",
+  "original_png": "monstruo-002-hound.png",
+  "webp_bytes": 38188,
+  "sha256_webp": "e099831beeb853f00e07e31c2294315a1cbee2284f8d944089ffdb8dd76c30f2"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-003-budge-dragon.webp.b64",
+  "original_png": "monstruo-003-budge-dragon.png",
+  "webp_bytes": 47512,
+  "sha256_webp": "b585257e6acc66bce5f39909a2e6c993406a751b3ecfd8ce90b02b31cd232aa4"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-004-spider.webp.b64",
+  "original_png": "monstruo-004-spider.png",
+  "webp_bytes": 57186,
+  "sha256_webp": "e0cc91559a08fd902b026f18a22f931783b268c8171102c5982eb3f573e1275d"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-005-lich.webp.b64",
+  "original_png": "monstruo-005-lich.png",
+  "webp_bytes": 58374,
+  "sha256_webp": "87b3b798eada851aebfdf4413cfc55c9d75c09046e411e8cdc4bb9d76a210f3e"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-006-giant.webp.b64",
+  "original_png": "monstruo-006-giant.png",
+  "webp_bytes": 51742,
+  "sha256_webp": "a0c60b17d6eb2a0c6c0eed5182defbfebe034a8aab03a83b96b40a77c2dcda27"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-007-dark-knight.webp.b64",
+  "original_png": "monstruo-007-dark-knight.png",
+  "webp_bytes": 45966,
+  "sha256_webp": "ed6892b6ebaa71080525aec1491b906c43f50aaba1d7c0ceeb05d9516eb3029b"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-008-ghost.webp.b64",
+  "original_png": "monstruo-008-ghost.png",
+  "webp_bytes": 30598,
+  "sha256_webp": "d134779597cf085ddf4ba1001faf88b5058803d09ce964dd2f0b02b0af4275c2"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-009-larva.webp.b64",
+  "original_png": "monstruo-009-larva.png",
+  "webp_bytes": 51160,
+  "sha256_webp": "ea1af50f67b19c3b5d83d89de9bef4c14be0adc865e040dd2f0ce8baaef66866"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-010-hell-spider.webp.b64",
+  "original_png": "monstruo-010-hell-spider.png",
+  "webp_bytes": 58880,
+  "sha256_webp": "ece1a18f52631158be0c529f9e11865f4804450b41945923ad3a119a249b8f1a"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-011-cyclops.webp.b64",
+  "original_png": "monstruo-011-cyclops.png",
+  "webp_bytes": 49188,
+  "sha256_webp": "c9fb38cec70503e0bb1cbf98124b7af88f4d78d9b518472865b7e3ddef30dd17"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-012-gorgon.webp.b64",
+  "original_png": "monstruo-012-gorgon.png",
+  "webp_bytes": 62768,
+  "sha256_webp": "847a895f022f6bc4ff637e28ae2d53a807eab269bfd343b31b99b16ce6116e9c"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-013-yeti.webp.b64",
+  "original_png": "monstruo-013-yeti.png",
+  "webp_bytes": 57666,
+  "sha256_webp": "57c69f36fc167146bdb11158a00e4ec3203086dc9a840ed834b605b3e008ae22"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-014-elite-yeti.webp.b64",
+  "original_png": "monstruo-014-elite-yeti.png",
+  "webp_bytes": 68354,
+  "sha256_webp": "5c031e64a4ebce0c35703d4cfe03c1026074110979be352eb9c2ef167268f1ce"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-015-assassin.webp.b64",
+  "original_png": "monstruo-015-assassin.png",
+  "webp_bytes": 45136,
+  "sha256_webp": "13e6151e014c7d42a3dbef24f7fc3c9c634f866354da0034a75bbb2b1826389c"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-016-ice-monster.webp.b64",
+  "original_png": "monstruo-016-ice-monster.png",
+  "webp_bytes": 66894,
+  "sha256_webp": "fb77525879051b24b739d28a5547ae79dff34b9c62c67dd321bbe7f28dd2e25c"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-017-hommerd.webp.b64",
+  "original_png": "monstruo-017-hommerd.png",
+  "webp_bytes": 52598,
+  "sha256_webp": "42b45f36ce0c90c3572558403a567ec96e86560b09644712dc1f451b6775e2b2"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-018-worm.webp.b64",
+  "original_png": "monstruo-018-worm.png",
+  "webp_bytes": 66320,
+  "sha256_webp": "39852228219eefdf45ae6bc70d814367d201407f69c96cda4233a6ea796c437a"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-019-ice-queen.webp.b64",
+  "original_png": "monstruo-019-ice-queen.png",
+  "webp_bytes": 51178,
+  "sha256_webp": "c6f846f78d38371899137df078c39e1539010565e676b80ba385c529dcb6fd33"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-020-goblin.webp.b64",
+  "original_png": "monstruo-020-goblin.png",
+  "webp_bytes": 45850,
+  "sha256_webp": "9994e950626ae03b3f99979dd271b0d31364d3377c458abe35e3499e5d73aa65"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-021-chain-scorpion.webp.b64",
+  "original_png": "monstruo-021-chain-scorpion.png",
+  "webp_bytes": 53802,
+  "sha256_webp": "7ef61748e5850cd6cf1febd3c06e4d225c603e6e35437199b78ebba150fd1c7f"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-022-beetle-monster.webp.b64",
+  "original_png": "monstruo-022-beetle-monster.png",
+  "webp_bytes": 30760,
+  "sha256_webp": "afa826c79d06f71966021eca319e4fcce77e778a7be7af2cc4ddb377e8e27f0e"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-023-hunter.webp.b64",
+  "original_png": "monstruo-023-hunter.png",
+  "webp_bytes": 53784,
+  "sha256_webp": "ee36f2e56507849dca37e9cea6f2c933b0d9078edf8433015ca4a70ac653edd8"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-024-forest-monster.webp.b64",
+  "original_png": "monstruo-024-forest-monster.png",
+  "webp_bytes": 65954,
+  "sha256_webp": "f4ac3f23e369a85bb8a541ea4cae9c0744992895e8dfc55ac010180de706c5ce"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-025-agon.webp.b64",
+  "original_png": "monstruo-025-agon.png",
+  "webp_bytes": 56736,
+  "sha256_webp": "3a7c4f2e903882f089a68952536174de07eeb4570f8022cd3ac157a9dfc008d3"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-026-stone-golem.webp.b64",
+  "original_png": "monstruo-026-stone-golem.png",
+  "webp_bytes": 65546,
+  "sha256_webp": "b776bb2fbfaa9c1574022b7880bd3ff38d7e12774eec1262eeec31d926d4868f"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-027-shadow.webp.b64",
+  "original_png": "monstruo-027-shadow.png",
+  "webp_bytes": 35892,
+  "sha256_webp": "3d8c6492bad7a8357a2f38e7f9c10373e73292e291fb3a1849e0b52c6e087004"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-028-devil.webp.b64",
+  "original_png": "monstruo-028-devil.png",
+  "webp_bytes": 40966,
+  "sha256_webp": "e8d1f95d83c5d2acaab4bff22193aec93f545199b8626186d93bd3852ec6c150"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-029-balrog.webp.b64",
+  "original_png": "monstruo-029-balrog.png",
+  "webp_bytes": 69566,
+  "sha256_webp": "7445cde141d50e90b1581bb0a8364b5ee00ddb140e26b4b07131d0e65bacb844"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-030-death-knight.webp.b64",
+  "original_png": "monstruo-030-death-knight.png",
+  "webp_bytes": 51106,
+  "sha256_webp": "f2e2b9e9d124d0d7151809efbbe076d02aac4f52bbf2856426fab07cf9b682ca"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-031-death-cow.webp.b64",
+  "original_png": "monstruo-031-death-cow.png",
+  "webp_bytes": 49192,
+  "sha256_webp": "8c1cabf2c2ed5407f283d3c0e9b40c68b2c9407366ea24d95595d4d2feafb4d2"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-032-dragon.webp.b64",
+  "original_png": "monstruo-032-dragon.png",
+  "webp_bytes": 57664,
+  "sha256_webp": "b9f73cba404e1ffa24d34e8ae93a0e14c421b9bc8cd49f5bed7aef352fef8fd4"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-033-bahamut.webp.b64",
+  "original_png": "monstruo-033-bahamut.png",
+  "webp_bytes": 82302,
+  "sha256_webp": "b5681f5e6639a6414aa09814446af01f547b7411f61f8d57b7ef27c3b0070cad"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-034-vepar.webp.b64",
+  "original_png": "monstruo-034-vepar.png",
+  "webp_bytes": 59476,
+  "sha256_webp": "3c580bd2f82a47ea2dafec86cbc7e1c7cafd3f3f28f85dc20757a4388762b58e"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-035-valkyrie.webp.b64",
+  "original_png": "monstruo-035-valkyrie.png",
+  "webp_bytes": 48574,
+  "sha256_webp": "175de4a7bd962ae93e25eaf7d4dcc5ed14a1a9f0b990e678bced4caf545c6084"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-036-lizard.webp.b64",
+  "original_png": "monstruo-036-lizard.png",
+  "webp_bytes": 56590,
+  "sha256_webp": "2a47a591c8011cffb06367256b115a54461b8139600cde409e848589b18bf411"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-037-hydra.webp.b64",
+  "original_png": "monstruo-037-hydra.png",
+  "webp_bytes": 88052,
+  "sha256_webp": "1d0ad5b9457f5065c3d8ac8d8a9cab230d0c8d33b00c27b906b4507d675c4c6a"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-038-sea-worm.webp.b64",
+  "original_png": "monstruo-038-sea-worm.png",
+  "webp_bytes": 65988,
+  "sha256_webp": "4b1dbf665be6562b473e1da06df736586451a53b6603c9fd896d5e6328d6355d"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-039-titan.webp.b64",
+  "original_png": "monstruo-039-titan.png",
+  "webp_bytes": 71920,
+  "sha256_webp": "b660b74eddab222afe3062e24fa9b8650f40078b0705824382d8de75bb2936ac"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-040-soldier.webp.b64",
+  "original_png": "monstruo-040-soldier.png",
+  "webp_bytes": 47388,
+  "sha256_webp": "3d72d44c9985afb35a855af4fae86ebc452725ff98442a0235a6749889a0ad39"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-041-golden-wheel.webp.b64",
+  "original_png": "monstruo-041-golden-wheel.png",
+  "webp_bytes": 136432,
+  "sha256_webp": "255c30b6bf07d51364fd66d1b0d3a433f56ccaff74d776c64725d156e8ee9f55"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-042-tantallos.webp.b64",
+  "original_png": "monstruo-042-tantallos.png",
+  "webp_bytes": 105756,
+  "sha256_webp": "3a24ce6866cf9fb627fb8b60229255f1553ce4d0e05b6da188be8345a1a6b673"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-043-bloody-wolf.webp.b64",
+  "original_png": "monstruo-043-bloody-wolf.png",
+  "webp_bytes": 44988,
+  "sha256_webp": "a7c00814813451aeba5d9fbd37c531dbce67ca2297404bd97463a7adf29aa0e6"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-044-beam-knight.webp.b64",
+  "original_png": "monstruo-044-beam-knight.png",
+  "webp_bytes": 43526,
+  "sha256_webp": "4ebaa79adf9e4e52d96d6924ba3494b57b721c85eb66b2510faa08b3aa531201"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-045-mutant.webp.b64",
+  "original_png": "monstruo-045-mutant.png",
+  "webp_bytes": 60580,
+  "sha256_webp": "60dbf7f6864c91f5c58b8e4069de0b2a0cda69b75733adda1b18b56a64b51c4b"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-046-orc-archer.webp.b64",
+  "original_png": "monstruo-046-orc-archer.png",
+  "webp_bytes": 40486,
+  "sha256_webp": "f8ca48c0c7819dae60dd06d1be2c071077003e286822c4edd828fc8e2846e255"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-047-orc.webp.b64",
+  "original_png": "monstruo-047-orc.png",
+  "webp_bytes": 48890,
+  "sha256_webp": "48d724c4dc12610067571397c1bc735e31af29971ab1bf129b352f3aece86208"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-048-cursed-king.webp.b64",
+  "original_png": "monstruo-048-cursed-king.png",
+  "webp_bytes": 61592,
+  "sha256_webp": "3a8d3236cd17607906e6b6fe6b0385b43ffbd550c1f56165804e54ad3a96073f"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-049-molt.webp.b64",
+  "original_png": "monstruo-049-molt.png",
+  "webp_bytes": 46082,
+  "sha256_webp": "6b60a205fb51c532daa87abfe1ed795efa82c8ad85b0a59e2377e89f75af8f50"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-050-alquamos.webp.b64",
+  "original_png": "monstruo-050-alquamos.png",
+  "webp_bytes": 55016,
+  "sha256_webp": "4ab0b7231c298d203f0f586b9fb73199d2d2cfb550699eae84517cb60dc6abcd"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-051-queen-rainer.webp.b64",
+  "original_png": "monstruo-051-queen-rainer.png",
+  "webp_bytes": 58012,
+  "sha256_webp": "03228f4bd48a110a704661a3c9bfd082c12941e4ba34e984a1a66c6c9ecf4255"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-052-crust.webp.b64",
+  "original_png": "monstruo-052-crust.png",
+  "webp_bytes": 47690,
+  "sha256_webp": "b087ae6ec07ffc01f9c3ffe7af7c35f76f2028532900795b0e7756c88d96235b"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-053-phantom-knight.webp.b64",
+  "original_png": "monstruo-053-phantom-knight.png",
+  "webp_bytes": 39962,
+  "sha256_webp": "8f3cafacf7cbb1369b0b0996379293f1a74257d4e5e60328df056a1f878f6fbc"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-054-drakan.webp.b64",
+  "original_png": "monstruo-054-drakan.png",
+  "webp_bytes": 50990,
+  "sha256_webp": "728143467f070328d04aabaf0945de49b22296a1455caf52e30ede2d1be5cf91"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-055-dark-phoenix-shield.webp.b64",
+  "original_png": "monstruo-055-dark-phoenix-shield.png",
+  "webp_bytes": 59862,
+  "sha256_webp": "81a48041e22a044253badee2e0ae7926f885d4f7afffb8fe645cf6ebf9654665"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-056-dark-skull-soldier.webp.b64",
+  "original_png": "monstruo-056-dark-skull-soldier.png",
+  "webp_bytes": 45756,
+  "sha256_webp": "306255962626ae99a33e4f47272a3f77d700155f9c250449e363e7e8b92504cc"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-057-giant-ogre.webp.b64",
+  "original_png": "monstruo-057-giant-ogre.png",
+  "webp_bytes": 40876,
+  "sha256_webp": "0ffb9e46b06d272204ddbb055dc2d6d910d79eaebed8077d7323a8bd91adc098"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-058-red-skeleton-knight.webp.b64",
+  "original_png": "monstruo-058-red-skeleton-knight.png",
+  "webp_bytes": 47638,
+  "sha256_webp": "d8ff52e267df360565d7afd41753f0eeb26526c5eb7b128f3e3b34a15e092581"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-059-magic-skeleton.webp.b64",
+  "original_png": "monstruo-059-magic-skeleton.png",
+  "webp_bytes": 52652,
+  "sha256_webp": "6621708016ae7d941e8bcd347ebde1c435cdf424cc0396e50384c44056c95b51"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-060-castle-gate.webp.b64",
+  "original_png": "monstruo-060-castle-gate.png",
+  "webp_bytes": 64924,
+  "sha256_webp": "bdcf99cff1040eb7fa5920e5469074936b8a0f670d644f842c784895e9bd7fdb"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-061-statue-of-saint.webp.b64",
+  "original_png": "monstruo-061-statue-of-saint.png",
+  "webp_bytes": 31898,
+  "sha256_webp": "cff2918b0c9cd40fa2a8a22b4cd0ce49a38abdd790ef02c08f551a851e880ab9"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-062-death-angel.webp.b64",
+  "original_png": "monstruo-062-death-angel.png",
+  "webp_bytes": 56152,
+  "sha256_webp": "4f9986f0ad24bc79c68b34afc3c905d31979ce02885d6b0d4018b20eb7510bbb"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-063-death-centurion.webp.b64",
+  "original_png": "monstruo-063-death-centurion.png",
+  "webp_bytes": 45406,
+  "sha256_webp": "f573a0ad41017d9519acba0814bd5f55a132a1c7638dc33efe6058da1e7f2032"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-064-blood-soldier.webp.b64",
+  "original_png": "monstruo-064-blood-soldier.png",
+  "webp_bytes": 38454,
+  "sha256_webp": "33cb2e5b14733b499bcf62c3b741f93f8593d8d934016cb5b515bf5608c77b78"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-065-aegis.webp.b64",
+  "original_png": "monstruo-065-aegis.png",
+  "webp_bytes": 58086,
+  "sha256_webp": "cd988a3b7c25b9f1f69efd83d2e7e2aa03cc3715a5f1fda72c668d7709d47b04"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-066-necron.webp.b64",
+  "original_png": "monstruo-066-necron.png",
+  "webp_bytes": 44020,
+  "sha256_webp": "1cec1452dab0ff104e9bfd67e06ea2af3211db026260c0153796bb8e6842108e"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-067-bali.webp.b64",
+  "original_png": "monstruo-067-bali.png",
+  "webp_bytes": 62810,
+  "sha256_webp": "b977c07feb957804ecfa8eb698a4440dd85528da77657782c65f14c572fd6853"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-068-shriker.webp.b64",
+  "original_png": "monstruo-068-shriker.png",
+  "webp_bytes": 54830,
+  "sha256_webp": "73512bee9c65d0410036603683086647f22050e9a5f9f3fcb4d71776d2efa7c0"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-069-chaoscastle-knight.webp.b64",
+  "original_png": "monstruo-069-chaoscastle-knight.png",
+  "webp_bytes": 49228,
+  "sha256_webp": "79ce34c7ab8b6adb13fac0226f25c74fe96fd7f78d99322f48dd3b1da2dd3d0d"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-070-chaoscastle-elf.webp.b64",
+  "original_png": "monstruo-070-chaoscastle-elf.png",
+  "webp_bytes": 38626,
+  "sha256_webp": "61be8b06d1bb527f5f0361dd6baa29c354b7f4b0d716386b22e12898747557ac"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-071-illusion-of-kundun.webp.b64",
+  "original_png": "monstruo-071-illusion-of-kundun.png",
+  "webp_bytes": 53046,
+  "sha256_webp": "959fa1e6c744223cb4e62c969aaa4df6d9a2183f92585fd1c83ca8d51dc41def"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-072-castle-gate1.webp.b64",
+  "original_png": "monstruo-072-castle-gate1.png",
+  "webp_bytes": 64528,
+  "sha256_webp": "f1f8670809fab7e39c00343ec0c1464c15f7cecc70378d453dd18baa4129cdde"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-073-life-stone.webp.b64",
+  "original_png": "monstruo-073-life-stone.png",
+  "webp_bytes": 39096,
+  "sha256_webp": "e4ab6558959c43c0c70309d4ab1b4fd175a570835639fb77e37b301e464f88af"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-074-guardian-statue.webp.b64",
+  "original_png": "monstruo-074-guardian-statue.png",
+  "webp_bytes": 33026,
+  "sha256_webp": "e49d882c8938acdd485a60d0b457f5ab9280e042709f513c3769544b25490852"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-075-battle-guard1.webp.b64",
+  "original_png": "monstruo-075-battle-guard1.png",
+  "webp_bytes": 46806,
+  "sha256_webp": "da7c44e91adb23729b87161e9e4eaf8305a7998627836848c37e1b2be8cf3a12"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-076-battle-guard2.webp.b64",
+  "original_png": "monstruo-076-battle-guard2.png",
+  "webp_bytes": 40440,
+  "sha256_webp": "91fadf8a086ecbe4581e0892d7633ed23b75dc37a2816297d78499a9a644b287"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-077-canon-tower.webp.b64",
+  "original_png": "monstruo-077-canon-tower.png",
+  "webp_bytes": 53192,
+  "sha256_webp": "a9810cd9939c8f1789f366d92ac6bd20f5eb5cedbe68b91ef8d2c19d6e0932bb"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-078-lizard-warrior.webp.b64",
+  "original_png": "monstruo-078-lizard-warrior.png",
+  "webp_bytes": 43728,
+  "sha256_webp": "28102618e21745cd94bdadfb44bad84f9b352ac9f48a38eb8cb1f396a659fde3"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-079-fire-golem.webp.b64",
+  "original_png": "monstruo-079-fire-golem.png",
+  "webp_bytes": 63302,
+  "sha256_webp": "19137b5d30173beddf69ec5c2c8ff35738cbe2f37de30df0bda9882a9eb2bed7"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-080-queen-bee.webp.b64",
+  "original_png": "monstruo-080-queen-bee.png",
+  "webp_bytes": 51632,
+  "sha256_webp": "d6840e2d24715dc7e62bceea21c935b4c7051ce50f2d7196a28c94b871a8fb1e"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-081-poison-golem.webp.b64",
+  "original_png": "monstruo-081-poison-golem.png",
+  "webp_bytes": 65550,
+  "sha256_webp": "7e46e39c2cd9045fc2cee8fc9cfc83773d13e52dac92dd466f9e5f8f9109843e"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-082-axe-hero.webp.b64",
+  "original_png": "monstruo-082-axe-hero.png",
+  "webp_bytes": 56976,
+  "sha256_webp": "ca8c0dc4d249090425b4c394047edc264e6455904b3f0eac24e7c2c4fc64608f"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-083-erohim.webp.b64",
+  "original_png": "monstruo-083-erohim.png",
+  "webp_bytes": 126806,
+  "sha256_webp": "d1d5e880412755ff40753b2815dafe3a96d9f9f7629f610f370ff49eed9e251f"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-084-witch-queen.webp.b64",
+  "original_png": "monstruo-084-witch-queen.png",
+  "webp_bytes": 100750,
+  "sha256_webp": "24adb2677296589588ad1007b517e05ae384f59777bfdf12c451bbda11811a15"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-085-golden-stone-golem.webp.b64",
+  "original_png": "monstruo-085-golden-stone-golem.png",
+  "webp_bytes": 63670,
+  "sha256_webp": "4a9ff38eaf0e7af62aa9c2e5884c82fc7047c7f02193a65dd923357a2600d6cc"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-086-death-rider.webp.b64",
+  "original_png": "monstruo-086-death-rider.png",
+  "webp_bytes": 47088,
+  "sha256_webp": "0ffa68eebcf79deb9e2d2e6e93883d34af693ff42171c02f150b3399ec5926cd"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-087-forest-orc.webp.b64",
+  "original_png": "monstruo-087-forest-orc.png",
+  "webp_bytes": 59110,
+  "sha256_webp": "1d92c413dd28b272385f4f4fef5a6a39bf753a925626a519529d2c30746ea069"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-088-death-tree.webp.b64",
+  "original_png": "monstruo-088-death-tree.png",
+  "webp_bytes": 45242,
+  "sha256_webp": "21147da555c17cd31d5d174aded166946dd0239c6a33d81c7c446abfa188b3fe"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-089-hell-maine.webp.b64",
+  "original_png": "monstruo-089-hell-maine.png",
+  "webp_bytes": 49924,
+  "sha256_webp": "b75fd685c80c92b7c6d763ce193f0dcee864c66e2f4e56c3b9c9fe10259bb1e9"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-090-scout.webp.b64",
+  "original_png": "monstruo-090-scout.png",
+  "webp_bytes": 45232,
+  "sha256_webp": "c2c1e5296a8b46586d720809744e6a40f3beedff64edee6121c86c42a3db2577"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-091-solam.webp.b64",
+  "original_png": "monstruo-091-solam.png",
+  "webp_bytes": 31412,
+  "sha256_webp": "7b7aadfb389e3fa7801e1481fcc81e10886d18b24d50b49fc0a620bb6fc149c3"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-092-valam.webp.b64",
+  "original_png": "monstruo-092-valam.png",
+  "webp_bytes": 41642,
+  "sha256_webp": "b0b309f6d8f9c3aa5f011a489278654a2b628064970c4961e85417bc21466d95"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-093-werewolf-hero.webp.b64",
+  "original_png": "monstruo-093-werewolf-hero.png",
+  "webp_bytes": 36930,
+  "sha256_webp": "c1bcd1a0cd840a0a7ee94a16af5318b58704c39bc4d9eb352dad2598667b83be"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-094-balram.webp.b64",
+  "original_png": "monstruo-094-balram.png",
+  "webp_bytes": 41642,
+  "sha256_webp": "d1d49c5e92179d5459dd6a657c23db9be474d940a80a8660125f66d673711ab3"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-095-soram.webp.b64",
+  "original_png": "monstruo-095-soram.png",
+  "webp_bytes": 37074,
+  "sha256_webp": "cdbab41dcf26fcc3195ccd1e6af874e73a63288a142272a18959734fe5199167"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-096-dark-elf-1.webp.b64",
+  "original_png": "monstruo-096-dark-elf-1.png",
+  "webp_bytes": 43440,
+  "sha256_webp": "3c4c42a58bbdbf7afd9bb750c42cf24d018b16557f087d6f6f5e7ee3b97d23b3"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-097-death-spirit.webp.b64",
+  "original_png": "monstruo-097-death-spirit.png",
+  "webp_bytes": 43236,
+  "sha256_webp": "b13c9e919da0f2cc893ae15b7ee69d3922dcaa46b03114027f288bbd3cbc497f"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-098-ballista.webp.b64",
+  "original_png": "monstruo-098-ballista.png",
+  "webp_bytes": 47700,
+  "sha256_webp": "b6b17c2acfa66cfd5b99aa3016ad7af47621c9a6db0f28dc48e357adbcad2a97"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-099-balgass.webp.b64",
+  "original_png": "monstruo-099-balgass.png",
+  "webp_bytes": 51904,
+  "sha256_webp": "6bf760e22457ea06cf1b5576e201f4bea45928929a0ecbfc0c870993b3c5740a"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-100-berserk.webp.b64",
+  "original_png": "monstruo-100-berserk.png",
+  "webp_bytes": 49802,
+  "sha256_webp": "0a35313a5a563a74a053926d6496b050cac08985299ec72841b6d46c0f20965b"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-101-splinter-wolf.webp.b64",
+  "original_png": "monstruo-101-splinter-wolf.png",
+  "webp_bytes": 43688,
+  "sha256_webp": "87c3046dc5f7be38b4429500b96b121e1cb2b972dbccaa3ee057c672b24f84ad"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-102-iron-rider.webp.b64",
+  "original_png": "monstruo-102-iron-rider.png",
+  "webp_bytes": 42304,
+  "sha256_webp": "5198e4fc4973bf707bc52ed9c649ee38b0489fc71c36c850d401d73724dc33d9"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-103-satyros.webp.b64",
+  "original_png": "monstruo-103-satyros.png",
+  "webp_bytes": 34210,
+  "sha256_webp": "264e49b18fff90497c6f91ff1228f941b8753d80585baef36df36041d26025f5"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-104-blade-hunter.webp.b64",
+  "original_png": "monstruo-104-blade-hunter.png",
+  "webp_bytes": 38784,
+  "sha256_webp": "f5bb6f2c21042be4efab28ceb25dd921518ad878480767b8c805ee41feafd2c8"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-105-kentauros.webp.b64",
+  "original_png": "monstruo-105-kentauros.png",
+  "webp_bytes": 50312,
+  "sha256_webp": "ddb0e8c3335006562f8d870a3675bdf8e4c2dc0e79e6aa818077b925e3015ffa"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-106-gigantis.webp.b64",
+  "original_png": "monstruo-106-gigantis.png",
+  "webp_bytes": 47802,
+  "sha256_webp": "45d3df813761d1baf4111bd5dce03d31db2afca35e66dbfe52a4386ac8468d06"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-107-genocider.webp.b64",
+  "original_png": "monstruo-107-genocider.png",
+  "webp_bytes": 66644,
+  "sha256_webp": "85f32852cb59219875be27a9f820b675879f06df60b34697dffaacc2a2c1fe7a"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-108-persona.webp.b64",
+  "original_png": "monstruo-108-persona.png",
+  "webp_bytes": 56784,
+  "sha256_webp": "1270968c3820fc29012461b6047e6c7d81e740a260d8587ebd98a844010cd05c"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-109-twin-tail.webp.b64",
+  "original_png": "monstruo-109-twin-tail.png",
+  "webp_bytes": 58150,
+  "sha256_webp": "cefb89b583e3e131eead80519240758150fbc67a333eeec53dbf1c2028d46f8c"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-110-dreadfear.webp.b64",
+  "original_png": "monstruo-110-dreadfear.png",
+  "webp_bytes": 55404,
+  "sha256_webp": "7b4ac5e3dd40d4c353f8cb0480f1e0b16f64434c27ad76800e8485953b162b27"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-111-dark-skull-soldier-5.webp.b64",
+  "original_png": "monstruo-111-dark-skull-soldier-5.png",
+  "webp_bytes": 50860,
+  "sha256_webp": "ea5a3e9b9c294c5a78c29367cd18a54f487314eaa23183e3cd218f627d0e7248"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-112-maya-hand-left.webp.b64",
+  "original_png": "monstruo-112-maya-hand-left.png",
+  "webp_bytes": 43696,
+  "sha256_webp": "9af8bc66345734f0be390cfc377472d26268d0e9dd8916d33af37a953c5b8dfa"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-113-maya-hand-right.webp.b64",
+  "original_png": "monstruo-113-maya-hand-right.png",
+  "webp_bytes": 44582,
+  "sha256_webp": "c998d54bc0acb74a63ccae9939c18fb6d2e501ad174aa7d39203d5e61b01a7c6"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-114-maya.webp.b64",
+  "original_png": "monstruo-114-maya.png",
+  "webp_bytes": 76130,
+  "sha256_webp": "45041ad41cd5e31cbbb815831e1eb96a146e8fd5ce43ff1468931781b8c72d41"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-115-pouch-of-blessing.webp.b64",
+  "original_png": "monstruo-115-pouch-of-blessing.png",
+  "webp_bytes": 60926,
+  "sha256_webp": "cc7f5e1c90c88b076fdaa667b076cbfb34b41ec10a2652c41adb6152a84cab16"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-116-illusion-sorcerer-spirit-lightning.webp.b64",
+  "original_png": "monstruo-116-illusion-sorcerer-spirit-lightning.png",
+  "webp_bytes": 44610,
+  "sha256_webp": "3e5ac02c4ab5c28cc1c9aea6301ea8b7074ea232a1e8093a3be39808c9001b9b"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-117-illusion-sorcerer-spirit-ice.webp.b64",
+  "original_png": "monstruo-117-illusion-sorcerer-spirit-ice.png",
+  "webp_bytes": 51690,
+  "sha256_webp": "69e1d6501cca586328f62a45e69bfe751519e3badf3a12bce564dbdba543eff0"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-118-illusion-sorcerer-spirit-poison.webp.b64",
+  "original_png": "monstruo-118-illusion-sorcerer-spirit-poison.png",
+  "webp_bytes": 42096,
+  "sha256_webp": "ca75aa007dd11adcdcd5e688512b48e1cd01dbe4284e336fad3d54e055a13c0d"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-119-dark-elf.webp.b64",
+  "original_png": "monstruo-119-dark-elf.png",
+  "webp_bytes": 47308,
+  "sha256_webp": "7a48287cfee3e58d4b30997c9efcb62f05e87953da0cc879f3b56b5f158d32c0"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-120-lunar-rabbit.webp.b64",
+  "original_png": "monstruo-120-lunar-rabbit.png",
+  "webp_bytes": 43558,
+  "sha256_webp": "efa5f2479dbb53d39d7dc93adff2c80bdfff19a6f46c4724ef055544adb58dcb"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-121-rabbit.webp.b64",
+  "original_png": "monstruo-121-rabbit.png",
+  "webp_bytes": 42142,
+  "sha256_webp": "5beb4468555edc4f86f39fff547e22e301baf292150b2c81de13db8cbe77df39"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-122-butterfly.webp.b64",
+  "original_png": "monstruo-122-butterfly.png",
+  "webp_bytes": 56482,
+  "sha256_webp": "0d59c677e00ec5b880900f8f3825a8ce319a9d5aebbf997b0fabc77e0fbb93be"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-123-hideous-rabbit.webp.b64",
+  "original_png": "monstruo-123-hideous-rabbit.png",
+  "webp_bytes": 49602,
+  "sha256_webp": "0c08d02fac53b938afa85827f35756a4930ef52e25dd1b5dbff8700ef840cda8"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-124-werewolf2.webp.b64",
+  "original_png": "monstruo-124-werewolf2.png",
+  "webp_bytes": 37558,
+  "sha256_webp": "562b324b4f6bfeabe114b8a476787b475fb12baf91d5cf3be2c241a28a0eaf4b"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-125-cursed-lich.webp.b64",
+  "original_png": "monstruo-125-cursed-lich.png",
+  "webp_bytes": 91378,
+  "sha256_webp": "268c2614f04a33d0c5bf68ab5cf1cc284511d8eebb980ad7436bd5c649b9fd16"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-126-totem-golem.webp.b64",
+  "original_png": "monstruo-126-totem-golem.png",
+  "webp_bytes": 121094,
+  "sha256_webp": "dcc54e073d42a2bb48a03590bb7c84cb656e8af9a9b7dbeee16424f507b7a28f"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-127-grizzly.webp.b64",
+  "original_png": "monstruo-127-grizzly.png",
+  "webp_bytes": 54432,
+  "sha256_webp": "def3ad35aec0cb1c960d6c7ec855f3de9f50747eda80b492f35550140a223012"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-128-captain-grizzly.webp.b64",
+  "original_png": "monstruo-128-captain-grizzly.png",
+  "webp_bytes": 58060,
+  "sha256_webp": "cf8023577edf24d9aa7e2d89b6159fe754a90b99a7d75fce907a70ee25c7bb3d"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-129-sapiunus.webp.b64",
+  "original_png": "monstruo-129-sapiunus.png",
+  "webp_bytes": 48114,
+  "sha256_webp": "f8779b63b8320bc2866ff58f804d459004f7aca8de3d3b8a6c7d16c83697a5f0"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-130-sapiduo.webp.b64",
+  "original_png": "monstruo-130-sapiduo.png",
+  "webp_bytes": 57306,
+  "sha256_webp": "d6c689a640422a18d64189d2c1ffe5addf29331225fbf8fa0eaac72e0b9b1966"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-131-sapitres.webp.b64",
+  "original_png": "monstruo-131-sapitres.png",
+  "webp_bytes": 63762,
+  "sha256_webp": "927a252891eabb82577fa180b60a2d8805a0c6681679f22895d7b2749c639713"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-132-shadow-pawn.webp.b64",
+  "original_png": "monstruo-132-shadow-pawn.png",
+  "webp_bytes": 30450,
+  "sha256_webp": "540dd63ccc29b75b33dde05715b280d91bfe773c7ed5757ceda2b27c6dd74ef7"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-133-shadow-knight.webp.b64",
+  "original_png": "monstruo-133-shadow-knight.png",
+  "webp_bytes": 42524,
+  "sha256_webp": "5524de1ef12cc60aab715116a87a26e988bbc2ed61d42a0ab49285b83632ee30"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-134-shadow-look.webp.b64",
+  "original_png": "monstruo-134-shadow-look.png",
+  "webp_bytes": 43720,
+  "sha256_webp": "1230a01d12980205a257d559cd0d26ce8fb0f7de8352aa8d458c5cf07d2c9745"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-135-napin.webp.b64",
+  "original_png": "monstruo-135-napin.png",
+  "webp_bytes": 41936,
+  "sha256_webp": "5b9d8d078521dc16cd9713720ba4f8f0a5c63f70aeca76cd81f64043bfe75b8a"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-136-ghost-napin.webp.b64",
+  "original_png": "monstruo-136-ghost-napin.png",
+  "webp_bytes": 28676,
+  "sha256_webp": "8cd4d006818f8b9d2212b744377a896f73d2e5c7db4389a1e7ea95997af618b5"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-137-blaze-napin.webp.b64",
+  "original_png": "monstruo-137-blaze-napin.png",
+  "webp_bytes": 52032,
+  "sha256_webp": "120cc6d4d17f259b3d0bffda3bbe8f3fd9b410c6774cb9e7b71d77e1ecc9390f"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-138-ice-walker.webp.b64",
+  "original_png": "monstruo-138-ice-walker.png",
+  "webp_bytes": 41178,
+  "sha256_webp": "9967960764215d34bea53034c3a97c83aa7cd155010b2093571b75fd6e6b28d9"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-139-giant-mammoth.webp.b64",
+  "original_png": "monstruo-139-giant-mammoth.png",
+  "webp_bytes": 49798,
+  "sha256_webp": "dbd07e42e0a316ec1cf073a744a78e58081bf42ff44307f1108932dc84775498"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-140-ice-giant.webp.b64",
+  "original_png": "monstruo-140-ice-giant.png",
+  "webp_bytes": 60330,
+  "sha256_webp": "ebf1679b900ca09cc4f6a09a2a37af163abe47c49d1876b1a0613fb18bc285e1"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-141-coolutin.webp.b64",
+  "original_png": "monstruo-141-coolutin.png",
+  "webp_bytes": 31346,
+  "sha256_webp": "d6ae71ef3e1cf325ca27bce5f9c36ae81a6b2d85615dbf811232ac1cca06b582"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-142-iron-knight.webp.b64",
+  "original_png": "monstruo-142-iron-knight.png",
+  "webp_bytes": 51782,
+  "sha256_webp": "5f01ddf6134ff68f62a161296b867ef648121298c397890dc1993c0043902e37"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-143-selupan.webp.b64",
+  "original_png": "monstruo-143-selupan.png",
+  "webp_bytes": 52506,
+  "sha256_webp": "15e9bcd002cab1e390e6150002153150a7cde71bdf474f24fc80733a868fd00c"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-144-spider-eggs-1.webp.b64",
+  "original_png": "monstruo-144-spider-eggs-1.png",
+  "webp_bytes": 47850,
+  "sha256_webp": "da80d0e2bfcba3690ed2f0d8b883c57394c96a2148e5baf8cc9f45f8c878cbe5"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-145-spider-eggs-2.webp.b64",
+  "original_png": "monstruo-145-spider-eggs-2.png",
+  "webp_bytes": 58006,
+  "sha256_webp": "891d6e181ec7f8c70f90a5fe9f1fa977e02554c67eba5c00fbc4297e05dd3f58"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-146-spider-eggs-3.webp.b64",
+  "original_png": "monstruo-146-spider-eggs-3.png",
+  "webp_bytes": 60030,
+  "sha256_webp": "62e3614853036bdcd4f4f1114e58f2b77c7ec8a5c5174aa2d95df5e932afe35b"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-147-fire-flame-ghost.webp.b64",
+  "original_png": "monstruo-147-fire-flame-ghost.png",
+  "webp_bytes": 36788,
+  "sha256_webp": "03f20b6556f7cf6eef1c977157c0b9877472d900f2d5a2c71ee6af3b7ac4ce13"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-148-evil-goblin.webp.b64",
+  "original_png": "monstruo-148-evil-goblin.png",
+  "webp_bytes": 48076,
+  "sha256_webp": "faa858e024fd830a8d100644b1e363ee6341a56edb12e25a56a8d23f79cd5fa0"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-149-cursed-santa.webp.b64",
+  "original_png": "monstruo-149-cursed-santa.png",
+  "webp_bytes": 65010,
+  "sha256_webp": "543f31eac4635914c1f526ecbb6ba958b9e3690cdf4a94f5bcf068c834d9cb54"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-150-xmas2008-snowman.webp.b64",
+  "original_png": "monstruo-150-xmas2008-snowman.png",
+  "webp_bytes": 50582,
+  "sha256_webp": "87732bf26d5f4df8dd8124dd04e4b76065e73cf6e0043196824a068d95f48e9d"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-151-zombie-fighter.webp.b64",
+  "original_png": "monstruo-151-zombie-fighter.png",
+  "webp_bytes": 48612,
+  "sha256_webp": "97729050d110def26ea101bcf993883893f36defbaa88a0daafd507d604e00b5"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-152-gladiator.webp.b64",
+  "original_png": "monstruo-152-gladiator.png",
+  "webp_bytes": 42080,
+  "sha256_webp": "4c27e0c0c4db88b693af6b0574d8dc5b505f8d9320af439183afb9d82975e857"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-153-slaugtherer.webp.b64",
+  "original_png": "monstruo-153-slaugtherer.png",
+  "webp_bytes": 54590,
+  "sha256_webp": "881dc5843d01b6203169303cf3eda5f94f963b35705c94735f773e5679d586dd"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-154-blood-assassin.webp.b64",
+  "original_png": "monstruo-154-blood-assassin.png",
+  "webp_bytes": 47634,
+  "sha256_webp": "03a90ef6ac9f2f307e720cb816f28b959c4be31e7ab9d391e190358d53e7f019"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-155-cruel-blood-assassin.webp.b64",
+  "original_png": "monstruo-155-cruel-blood-assassin.png",
+  "webp_bytes": 38802,
+  "sha256_webp": "2a916c66b01bf8e54ee8254fd5a70353d13a5494e4a5b98d79927116b85fe34c"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-156-burning-lava-giant.webp.b64",
+  "original_png": "monstruo-156-burning-lava-giant.png",
+  "webp_bytes": 70764,
+  "sha256_webp": "b1ae43b053ba852ee1f874549c836d7e70bcb202140a092a0ba70884407bbd12"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-157-lava-giant.webp.b64",
+  "original_png": "monstruo-157-lava-giant.png",
+  "webp_bytes": 63348,
+  "sha256_webp": "851e06e8a911d49f851c65d703412e92d6310f3b383450ebdf7a950b4e60c532"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-158-gayion.webp.b64",
+  "original_png": "monstruo-158-gayion.png",
+  "webp_bytes": 54164,
+  "sha256_webp": "7c11c0834e4653c7429cff3a8e100b0d41846cae7a579183a3fe0032c5f1c9d9"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-159-jerry.webp.b64",
+  "original_png": "monstruo-159-jerry.png",
+  "webp_bytes": 51420,
+  "sha256_webp": "f8ef5532c156bd1ec137236c43a7830f8ec5002a149b41e15b1de0ebe63295cc"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-160-raymond.webp.b64",
+  "original_png": "monstruo-160-raymond.png",
+  "webp_bytes": 49860,
+  "sha256_webp": "4b1ac13ad669ff041d3dd4033413a745c8101f63346f28e611ae6dc49f4d1bba"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-161-lucas.webp.b64",
+  "original_png": "monstruo-161-lucas.png",
+  "webp_bytes": 53834,
+  "sha256_webp": "244f065b1325fb3357f3b88a7977baf55d253b2a2aa963a9160ce181b147db20"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-162-fred.webp.b64",
+  "original_png": "monstruo-162-fred.png",
+  "webp_bytes": 47122,
+  "sha256_webp": "f1d5d4ebe72e05c294cd44dda837f7d77dc20ef74e359b71edb99ff1f318dbb1"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-163-hammerize.webp.b64",
+  "original_png": "monstruo-163-hammerize.png",
+  "webp_bytes": 53546,
+  "sha256_webp": "68452ea84f76c9c8f8c8cb493cf28d3d6811cce61976aefedec77373bc8ddeb1"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-164-dual-berserker.webp.b64",
+  "original_png": "monstruo-164-dual-berserker.png",
+  "webp_bytes": 55772,
+  "sha256_webp": "b7cb167066d1f4c7c0e251e43e8dc233902b3d3e1542e8d24453d4c519ff5b6e"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-165-devil-lord.webp.b64",
+  "original_png": "monstruo-165-devil-lord.png",
+  "webp_bytes": 57848,
+  "sha256_webp": "076f721663ca34687f7a438fdf017e62658038d71581b9e06a2c8300a87f2315"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-166-quarter-master.webp.b64",
+  "original_png": "monstruo-166-quarter-master.png",
+  "webp_bytes": 43260,
+  "sha256_webp": "aa78c29b0a6fbe41b28a963dd605bdb87b77a903a07be99fe99b063d86fcb34e"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-167-combat-instructor.webp.b64",
+  "original_png": "monstruo-167-combat-instructor.png",
+  "webp_bytes": 68364,
+  "sha256_webp": "f7920606cd53d483760024d9215fbd77005defdb88d96505e7d55275d86d5c23"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-168-aticles-head.webp.b64",
+  "original_png": "monstruo-168-aticles-head.png",
+  "webp_bytes": 77718,
+  "sha256_webp": "f1739b9798c900d7acf64f2a6e9ec1912496626c17b7549133f435e1e27a2f30"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-169-dark-ghost.webp.b64",
+  "original_png": "monstruo-169-dark-ghost.png",
+  "webp_bytes": 38404,
+  "sha256_webp": "3ae783cba3967015cadedde8f0b386f0959cf8a693f76450ecdda3439c96fa59"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-170-banshee.webp.b64",
+  "original_png": "monstruo-170-banshee.png",
+  "webp_bytes": 46048,
+  "sha256_webp": "fd55835a1ec11f4af76dba96361ce561d1d13ae2f77bfa159013fd2e0c009ab9"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-171-head-mounter.webp.b64",
+  "original_png": "monstruo-171-head-mounter.png",
+  "webp_bytes": 48688,
+  "sha256_webp": "df5af09af445f25e2b1e26a9cd721000c65914e4cfa2a719d2e0c064e2f6c756"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-172-defender.webp.b64",
+  "original_png": "monstruo-172-defender.png",
+  "webp_bytes": 48616,
+  "sha256_webp": "5dda9e7344527188daa12fafa15a91941f143bee92df7ae5d28892d8626717e8"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-173-forsaker.webp.b64",
+  "original_png": "monstruo-173-forsaker.png",
+  "webp_bytes": 38776,
+  "sha256_webp": "6c7bd727a480236927a4a78c2d2b14bcc4cd6fed43d9e8b8ca9d63f5645a16a0"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-174-ocelot.webp.b64",
+  "original_png": "monstruo-174-ocelot.png",
+  "webp_bytes": 36756,
+  "sha256_webp": "0a7b9d3a0498055a058d0cf7d1e5374365aa77d8bdb0d48cf8711046ab51e4a8"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-175-eric.webp.b64",
+  "original_png": "monstruo-175-eric.png",
+  "webp_bytes": 46228,
+  "sha256_webp": "5512882d348f125725f6d3b3f20502c4e83ce8d799d21e88fb86e7c0a833da76"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-176-evil-gate.webp.b64",
+  "original_png": "monstruo-176-evil-gate.png",
+  "webp_bytes": 59812,
+  "sha256_webp": "760e593a0a7a1164fc61b25e3394a742bc8dedef0926c60c65144ae7c14ad0f6"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-177-lion-gate.webp.b64",
+  "original_png": "monstruo-177-lion-gate.png",
+  "webp_bytes": 72372,
+  "sha256_webp": "3fc935825304275999c5fea9faa443c296096a897e320f9e723faf3dcd5671af"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-178-statue.webp.b64",
+  "original_png": "monstruo-178-statue.png",
+  "webp_bytes": 33632,
+  "sha256_webp": "1ded2ed43ad6149189dc0830443e829866b516edc5111849d8b0b5dc03d6b668"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-179-star-gate.webp.b64",
+  "original_png": "monstruo-179-star-gate.png",
+  "webp_bytes": 57400,
+  "sha256_webp": "82fabcce571220264762d360333f6214be11800b40baa13054860bb2a7cc97ba"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-180-rush-gate.webp.b64",
+  "original_png": "monstruo-180-rush-gate.png",
+  "webp_bytes": 55818,
+  "sha256_webp": "8580180622d20f3e052b3d02e5c802e31f4451db146bc0df461e45266e044077"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-181-terrible-butcher.webp.b64",
+  "original_png": "monstruo-181-terrible-butcher.png",
+  "webp_bytes": 49012,
+  "sha256_webp": "c5adb2e2c5cae327e5e79c11f1c467236e6b003413a1b957393a79a9c6b50b93"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-182-mad-butcher.webp.b64",
+  "original_png": "monstruo-182-mad-butcher.png",
+  "webp_bytes": 38918,
+  "sha256_webp": "0f2a1cc22ba8e9c17783e59d6f74060788fbff975be76836b00ba7c84ee5d684"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-183-doppelganger.webp.b64",
+  "original_png": "monstruo-183-doppelganger.png",
+  "webp_bytes": 33892,
+  "sha256_webp": "22b8781c03b29944b87af15ce9c8f510b64921e255aec50dbc6276065aabf670"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-184-bloody-orc.webp.b64",
+  "original_png": "monstruo-184-bloody-orc.png",
+  "webp_bytes": 47966,
+  "sha256_webp": "9b04f90b7f76856a572cc0b5f7c1e7b3577b80e0bd674e2084e535c3c3a809d7"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-185-bloody-death-rider.webp.b64",
+  "original_png": "monstruo-185-bloody-death-rider.png",
+  "webp_bytes": 53054,
+  "sha256_webp": "986dd6c9fe90c531c9b8cf99afa46ec165dffb9eee4e21aefc1413232aa8a5f0"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-186-bloody-golem.webp.b64",
+  "original_png": "monstruo-186-bloody-golem.png",
+  "webp_bytes": 51936,
+  "sha256_webp": "66a2c609ebb88bf98d32414e1fd0d3e7fe2688ccad15b16eef9f4dddfdc32bed"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-187-bloody-witch-queen.webp.b64",
+  "original_png": "monstruo-187-bloody-witch-queen.png",
+  "webp_bytes": 52498,
+  "sha256_webp": "e273d86c7fa7b3270ef4d6d4f7661d3a6e9d00c12e859c47750363db4cdffca6"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-188-berserker-warrior.webp.b64",
+  "original_png": "monstruo-188-berserker-warrior.png",
+  "webp_bytes": 53118,
+  "sha256_webp": "70a3d94464f90a22c81dee8937d480fba26ebd8b9cd48a7dfe9ebdd75115e00f"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-189-kentauros-warrior.webp.b64",
+  "original_png": "monstruo-189-kentauros-warrior.png",
+  "webp_bytes": 48988,
+  "sha256_webp": "a5ec9b49b57e68fcc04b78dba4c91f639d0d6461aefc85b9eb1558161581a1db"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-190-gigantis-warrior.webp.b64",
+  "original_png": "monstruo-190-gigantis-warrior.png",
+  "webp_bytes": 62584,
+  "sha256_webp": "8257b1d72926a9ec432ffef807ed8404590cdf21cef7d5ccba310f441dda289a"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-191-sapi-queen.webp.b64",
+  "original_png": "monstruo-191-sapi-queen.png",
+  "webp_bytes": 48260,
+  "sha256_webp": "434cc6f5f4a956ea590a2ed858c4e50b6602b31bd38bbed7b44e02d84ce6df4c"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-192-ice-napin.webp.b64",
+  "original_png": "monstruo-192-ice-napin.png",
+  "webp_bytes": 32874,
+  "sha256_webp": "62f4a03ac4aa1ab4f20122901c35e51b52bfad32143ea24a669808e05dd674fd"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-193-shadow-master.webp.b64",
+  "original_png": "monstruo-193-shadow-master.png",
+  "webp_bytes": 62600,
+  "sha256_webp": "00f2c1a36c30f41b6561a1fa396fbec10d03f38bb5841ae116fbbc7cf845cc16"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-194-medusa.webp.b64",
+  "original_png": "monstruo-194-medusa.png",
+  "webp_bytes": 68524,
+  "sha256_webp": "4cec0c025815b0b80b55886c6d32f160c7fd9e09ff5f46aff4c586a5896f3cd3"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-195-dark-mammoth.webp.b64",
+  "original_png": "monstruo-195-dark-mammoth.png",
+  "webp_bytes": 51216,
+  "sha256_webp": "ecd636b9eedff7aef954583a8d25f75e43910b84cb19fec5ed1133f727eb1156"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-196-dark-giant.webp.b64",
+  "original_png": "monstruo-196-dark-giant.png",
+  "webp_bytes": 51964,
+  "sha256_webp": "2a682e5ed854351502dfc6de01e3589764ac50ec4e07e3f8aa078f3fa223dbd9"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-197-dark-coolutin.webp.b64",
+  "original_png": "monstruo-197-dark-coolutin.png",
+  "webp_bytes": 46920,
+  "sha256_webp": "49a5302c90dbd9f2d0ce265f2d6e6ccc79cd286161fcc25757bedc43805cc8e8"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-198-dark-iron-knight.webp.b64",
+  "original_png": "monstruo-198-dark-iron-knight.png",
+  "webp_bytes": 46828,
+  "sha256_webp": "9b4f734b70f1cff6ec0c7fff6a015767ca80ed79d81df5aee7e8f555e4b890b9"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-199-venomous-chain-scorpion.webp.b64",
+  "original_png": "monstruo-199-venomous-chain-scorpion.png",
+  "webp_bytes": 49792,
+  "sha256_webp": "c398bc741d639d3c51a0de1594f72e92a93fe07e5dabb3472dbc23d4233dd34c"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-200-bone-scorpion.webp.b64",
+  "original_png": "monstruo-200-bone-scorpion.png",
+  "webp_bytes": 50604,
+  "sha256_webp": "00a42aa19abce0d9127bdd33d124c3ee6776f5e456c3fae22ed66bf334b97651"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-201-orcus.webp.b64",
+  "original_png": "monstruo-201-orcus.png",
+  "webp_bytes": 65542,
+  "sha256_webp": "0a17b7ae82385cc54643dd1157453c052f6e2e259671eb7523f799859f081956"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-202-gollock.webp.b64",
+  "original_png": "monstruo-202-gollock.png",
+  "webp_bytes": 57368,
+  "sha256_webp": "6cb087945120e95cc0359c3e67dd9da97a154ae1bb550672acc28c683b05ada1"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-203-crypta.webp.b64",
+  "original_png": "monstruo-203-crypta.png",
+  "webp_bytes": 52716,
+  "sha256_webp": "4241ddcd57383a49660246b950bb7819d3ee858c06ccea8fdaf315f5cc217208"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-204-crypos.webp.b64",
+  "original_png": "monstruo-204-crypos.png",
+  "webp_bytes": 49724,
+  "sha256_webp": "2d751b283dd79ae6adb00c86e824f854f288158d0ad8cc0ad7133550d83c06ea"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-205-condra.webp.b64",
+  "original_png": "monstruo-205-condra.png",
+  "webp_bytes": 57916,
+  "sha256_webp": "500466111ecfb7914dad4d417f34fea97a0e9bf7c684d9782223adb80aece75a"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-206-nacondra.webp.b64",
+  "original_png": "monstruo-206-nacondra.png",
+  "webp_bytes": 58552,
+  "sha256_webp": "d574efcd7700242bae151b54805ce12791c82316240c0f10c40e649ffaab8b22"
+ },
+ {
+  "categoria": "monstruos207",
+  "archivo": "monstruo-207-cursedtemple-statue.webp.b64",
+  "original_png": "monstruo-207-cursedtemple-statue.png",
+  "webp_bytes": 65522,
+  "sha256_webp": "7752ba7e1ddf6e59c4712b365d55b300f46e57de087f2b748ffe34504521b76b"
+ }
+]
