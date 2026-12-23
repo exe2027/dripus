@@ -146,3 +146,13 @@ Si una pieza parece de otro juego (brillante, limpia, anime, sci-fi, MU clásico
 - Orden: caminos, zonas y objetos tienen sentido; nada cuadrado/desordenado a la vista.
 - Consistencia: la misma rareza, el mismo dorado y la misma tipografía en todas las pantallas.
 - Si una pieza no cumple, se corrige la imagen o el montaje; no se declara lista por informe.
+
+## Estilo hand-painted aprobado (2026-12-23)
+
+Sebastián comparó la textura actual de placas de acero oscuro con oro contra una piloto más hand-painted y ordenó usar el estilo de la piloto.
+
+- Referencia visual: `cliente-overlay/tema-interfaz-dripus/art/texturas/placas-acero-oscuro-oro-hand-painted-piloto.png`.
+- Acabado obligatorio para texturas e imágenes nuevas de mundo, personajes, sets, monstruos y props: pincelada visible y segura, formas grandes simplificadas, luces y sombras pintadas y estilizadas, biseles exagerados, poco ruido fotográfico, nada de fotorrealismo.
+- Las texturas hechas antes del 2026-12-23 quedan como estilo anterior, no finales: se repintan por tandas en este acabado, empezando por lo más visible (suelos/muros de la plaza y materiales de sets).
+- La interfaz aprobada mantiene su diseño piedra/oro/rubí y su distribución; si se repinta, debe quedar coherente con este acabado.
+- Nada de esto cuenta como montado sin captura del cliente real y juicio de Sebastián.
