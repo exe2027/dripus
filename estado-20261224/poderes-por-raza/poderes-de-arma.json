@@ -1,0 +1,1338 @@
+[
+ {
+  "grupo": 0,
+  "numero_item": 3,
+  "arma_plantilla": "Katache",
+  "poder_numero": 20,
+  "poder_nombre": "Oathbound Slash",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Viking",
+   "Ice Knight"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Oathbound Slash — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 4,
+  "arma_plantilla": "SwordOfAssassin",
+  "poder_numero": 21,
+  "poder_nombre": "Ember Fist",
+  "clase_duena_poder": "Orc Brute",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Viking",
+   "Ice Knight"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Ember Fist — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 5,
+  "arma_plantilla": "Blade",
+  "poder_numero": 22,
+  "poder_nombre": "Cyclone Guard",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Dark Sage",
+   "Elf Huntress",
+   "Viking",
+   "Ice Knight"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Cyclone Guard — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 6,
+  "arma_plantilla": "Gladius",
+  "poder_numero": 20,
+  "poder_nombre": "Oathbound Slash",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Elf Huntress",
+   "Viking",
+   "Ice Knight"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Oathbound Slash — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 7,
+  "arma_plantilla": "Falchion",
+  "poder_numero": 21,
+  "poder_nombre": "Ember Fist",
+  "clase_duena_poder": "Orc Brute",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Viking",
+   "Ice Knight"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Ember Fist — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 8,
+  "arma_plantilla": "SerpentSword",
+  "poder_numero": 21,
+  "poder_nombre": "Ember Fist",
+  "clase_duena_poder": "Orc Brute",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Viking",
+   "Ice Knight"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Ember Fist — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 9,
+  "arma_plantilla": "SwordOfSalamander",
+  "poder_numero": 20,
+  "poder_nombre": "Oathbound Slash",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Ice Knight"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Oathbound Slash — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 10,
+  "arma_plantilla": "LightSaber",
+  "poder_numero": 22,
+  "poder_nombre": "Cyclone Guard",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Elf Huntress",
+   "Ice Knight"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Cyclone Guard — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 11,
+  "arma_plantilla": "LegendarySword",
+  "poder_numero": 20,
+  "poder_nombre": "Oathbound Slash",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Ice Knight"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Oathbound Slash — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 12,
+  "arma_plantilla": "HeliacalSword",
+  "poder_numero": 19,
+  "poder_nombre": "Falling Oath",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Ice Knight"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Falling Oath — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 13,
+  "arma_plantilla": "DoubleBlade",
+  "poder_numero": 22,
+  "poder_nombre": "Cyclone Guard",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Elf Huntress",
+   "Ice Knight"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Cyclone Guard — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 14,
+  "arma_plantilla": "LightingSword",
+  "poder_numero": 22,
+  "poder_nombre": "Cyclone Guard",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Elf Huntress",
+   "Ice Knight"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Cyclone Guard — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 15,
+  "arma_plantilla": "GiantSword",
+  "poder_numero": 23,
+  "poder_nombre": "Crimson Slash",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Ice Knight"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Crimson Slash — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 16,
+  "arma_plantilla": "SwordOfDestruction",
+  "poder_numero": 22,
+  "poder_nombre": "Cyclone Guard",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Ice Knight"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Cyclone Guard — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 17,
+  "arma_plantilla": "DarkBreaker",
+  "poder_numero": 23,
+  "poder_nombre": "Crimson Slash",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight"
+  ],
+  "general": false,
+  "orbe": "rojo rubí",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Crimson Slash — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 18,
+  "arma_plantilla": "ThunderBlade",
+  "poder_numero": 23,
+  "poder_nombre": "Crimson Slash",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Ice Knight"
+  ],
+  "general": false,
+  "orbe": "celeste hielo",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Crimson Slash — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 19,
+  "arma_plantilla": "DivineSwordOfArchangel",
+  "poder_numero": 22,
+  "poder_nombre": "Cyclone Guard",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Viking",
+   "Ice Knight"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Cyclone Guard — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 20,
+  "arma_plantilla": "KnightBlade",
+  "poder_numero": 22,
+  "poder_nombre": "Cyclone Guard",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight"
+  ],
+  "general": false,
+  "orbe": "rojo rubí",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Cyclone Guard — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 21,
+  "arma_plantilla": "DarkReignBlade",
+  "poder_numero": 56,
+  "poder_nombre": "Frost Strike",
+  "clase_duena_poder": "Ice Knight",
+  "clases_que_pueden_usarla": [
+   "Ice Knight"
+  ],
+  "general": false,
+  "orbe": "celeste hielo",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Frost Strike — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 22,
+  "arma_plantilla": "BoneBlade",
+  "poder_numero": 22,
+  "poder_nombre": "Cyclone Guard",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight"
+  ],
+  "general": false,
+  "orbe": "rojo rubí",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Cyclone Guard — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 23,
+  "arma_plantilla": "ExplosionBlade",
+  "poder_numero": 56,
+  "poder_nombre": "Frost Strike",
+  "clase_duena_poder": "Ice Knight",
+  "clases_que_pueden_usarla": [
+   "Ice Knight"
+  ],
+  "general": false,
+  "orbe": "celeste hielo",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Frost Strike — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 24,
+  "arma_plantilla": "Daybreak",
+  "poder_numero": 22,
+  "poder_nombre": "Cyclone Guard",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight"
+  ],
+  "general": false,
+  "orbe": "rojo rubí",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Cyclone Guard — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 25,
+  "arma_plantilla": "SwordDancer",
+  "poder_numero": 56,
+  "poder_nombre": "Frost Strike",
+  "clase_duena_poder": "Ice Knight",
+  "clases_que_pueden_usarla": [
+   "Ice Knight"
+  ],
+  "general": false,
+  "orbe": "celeste hielo",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Frost Strike — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 26,
+  "arma_plantilla": "Flamberge",
+  "poder_numero": 22,
+  "poder_nombre": "Cyclone Guard",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight"
+  ],
+  "general": false,
+  "orbe": "rojo rubí",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Cyclone Guard — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 27,
+  "arma_plantilla": "SwordBreaker",
+  "poder_numero": 22,
+  "poder_nombre": "Cyclone Guard",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight"
+  ],
+  "general": false,
+  "orbe": "rojo rubí",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Cyclone Guard — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 28,
+  "arma_plantilla": "ImperialSword",
+  "poder_numero": 56,
+  "poder_nombre": "Frost Strike",
+  "clase_duena_poder": "Ice Knight",
+  "clases_que_pueden_usarla": [
+   "Ice Knight"
+  ],
+  "general": false,
+  "orbe": "celeste hielo",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Frost Strike — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 31,
+  "arma_plantilla": "RuneBlade",
+  "poder_numero": 56,
+  "poder_nombre": "Frost Strike",
+  "clase_duena_poder": "Ice Knight",
+  "clases_que_pueden_usarla": [
+   "Ice Knight"
+  ],
+  "general": false,
+  "orbe": "celeste hielo",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Frost Strike — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 32,
+  "arma_plantilla": "SacredGlove",
+  "poder_numero": 260,
+  "poder_nombre": "Bone Crush",
+  "clase_duena_poder": "Orc Brute",
+  "clases_que_pueden_usarla": [
+   "Orc Brute"
+  ],
+  "general": false,
+  "orbe": "naranja brasa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Bone Crush — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 33,
+  "arma_plantilla": "StormHardGlove",
+  "poder_numero": 261,
+  "poder_nombre": "Beast Uppercut",
+  "clase_duena_poder": "Orc Brute",
+  "clases_que_pueden_usarla": [
+   "Orc Brute"
+  ],
+  "general": false,
+  "orbe": "naranja brasa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Beast Uppercut — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 34,
+  "arma_plantilla": "PiercingBladeGlove",
+  "poder_numero": 260,
+  "poder_nombre": "Bone Crush",
+  "clase_duena_poder": "Orc Brute",
+  "clases_que_pueden_usarla": [
+   "Orc Brute"
+  ],
+  "general": false,
+  "orbe": "naranja brasa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Bone Crush — solo con esta arma equipada"
+ },
+ {
+  "grupo": 0,
+  "numero_item": 35,
+  "arma_plantilla": "PhoenixSoulStar",
+  "poder_numero": 270,
+  "poder_nombre": "Ember Fist Volley",
+  "clase_duena_poder": "Orc Brute",
+  "clases_que_pueden_usarla": [
+   "Orc Brute"
+  ],
+  "general": false,
+  "orbe": "naranja brasa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Ember Fist Volley — solo con esta arma equipada"
+ },
+ {
+  "grupo": 1,
+  "numero_item": 2,
+  "arma_plantilla": "DoubleAxe",
+  "poder_numero": 19,
+  "poder_nombre": "Falling Oath",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Viking",
+   "Ice Knight"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Falling Oath — solo con esta arma equipada"
+ },
+ {
+  "grupo": 1,
+  "numero_item": 3,
+  "arma_plantilla": "Tomahawk",
+  "poder_numero": 19,
+  "poder_nombre": "Falling Oath",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Orc Brute",
+   "Viking",
+   "Ice Knight"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Falling Oath — solo con esta arma equipada"
+ },
+ {
+  "grupo": 1,
+  "numero_item": 5,
+  "arma_plantilla": "BattleAxe",
+  "poder_numero": 19,
+  "poder_nombre": "Falling Oath",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Elf Huntress",
+   "Ice Knight"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Falling Oath — solo con esta arma equipada"
+ },
+ {
+  "grupo": 1,
+  "numero_item": 6,
+  "arma_plantilla": "NikkeaAxe",
+  "poder_numero": 19,
+  "poder_nombre": "Falling Oath",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Elf Huntress",
+   "Ice Knight"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Falling Oath — solo con esta arma equipada"
+ },
+ {
+  "grupo": 1,
+  "numero_item": 7,
+  "arma_plantilla": "LarkanAxe",
+  "poder_numero": 19,
+  "poder_nombre": "Falling Oath",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Ice Knight"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Falling Oath — solo con esta arma equipada"
+ },
+ {
+  "grupo": 1,
+  "numero_item": 8,
+  "arma_plantilla": "CrescentAxe",
+  "poder_numero": 19,
+  "poder_nombre": "Falling Oath",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Dark Sage"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Falling Oath — solo con esta arma equipada"
+ },
+ {
+  "grupo": 2,
+  "numero_item": 1,
+  "arma_plantilla": "MorningStar",
+  "poder_numero": 19,
+  "poder_nombre": "Falling Oath",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Orc Brute",
+   "Viking",
+   "Ice Knight"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Falling Oath — solo con esta arma equipada"
+ },
+ {
+  "grupo": 2,
+  "numero_item": 3,
+  "arma_plantilla": "GreatHammer",
+  "poder_numero": 19,
+  "poder_nombre": "Falling Oath",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Ice Knight",
+   "Orc Brute"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Falling Oath — solo con esta arma equipada"
+ },
+ {
+  "grupo": 2,
+  "numero_item": 4,
+  "arma_plantilla": "CrystalMorningStar",
+  "poder_numero": 19,
+  "poder_nombre": "Falling Oath",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Dark Sage",
+   "Elf Huntress",
+   "Orc Brute"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Falling Oath — solo con esta arma equipada"
+ },
+ {
+  "grupo": 2,
+  "numero_item": 5,
+  "arma_plantilla": "CrystalSword",
+  "poder_numero": 23,
+  "poder_nombre": "Crimson Slash",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Dark Sage",
+   "Elf Huntress"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Crimson Slash — solo con esta arma equipada"
+ },
+ {
+  "grupo": 2,
+  "numero_item": 6,
+  "arma_plantilla": "ChaosDragonAxe",
+  "poder_numero": 23,
+  "poder_nombre": "Crimson Slash",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Ice Knight"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Crimson Slash — solo con esta arma equipada"
+ },
+ {
+  "grupo": 2,
+  "numero_item": 8,
+  "arma_plantilla": "BattleScepter",
+  "poder_numero": 66,
+  "poder_nombre": "Clanwave Shove",
+  "clase_duena_poder": "Viking",
+  "clases_que_pueden_usarla": [
+   "Viking"
+  ],
+  "general": false,
+  "orbe": "ámbar dorado",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Clanwave Shove — solo con esta arma equipada"
+ },
+ {
+  "grupo": 2,
+  "numero_item": 9,
+  "arma_plantilla": "MasterScepter",
+  "poder_numero": 66,
+  "poder_nombre": "Clanwave Shove",
+  "clase_duena_poder": "Viking",
+  "clases_que_pueden_usarla": [
+   "Viking"
+  ],
+  "general": false,
+  "orbe": "ámbar dorado",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Clanwave Shove — solo con esta arma equipada"
+ },
+ {
+  "grupo": 2,
+  "numero_item": 10,
+  "arma_plantilla": "GreatScepter",
+  "poder_numero": 66,
+  "poder_nombre": "Clanwave Shove",
+  "clase_duena_poder": "Viking",
+  "clases_que_pueden_usarla": [
+   "Viking"
+  ],
+  "general": false,
+  "orbe": "ámbar dorado",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Clanwave Shove — solo con esta arma equipada"
+ },
+ {
+  "grupo": 2,
+  "numero_item": 11,
+  "arma_plantilla": "LordScepter",
+  "poder_numero": 66,
+  "poder_nombre": "Clanwave Shove",
+  "clase_duena_poder": "Viking",
+  "clases_que_pueden_usarla": [
+   "Viking"
+  ],
+  "general": false,
+  "orbe": "ámbar dorado",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Clanwave Shove — solo con esta arma equipada"
+ },
+ {
+  "grupo": 2,
+  "numero_item": 12,
+  "arma_plantilla": "GreatLordScepter",
+  "poder_numero": 66,
+  "poder_nombre": "Clanwave Shove",
+  "clase_duena_poder": "Viking",
+  "clases_que_pueden_usarla": [
+   "Viking"
+  ],
+  "general": false,
+  "orbe": "ámbar dorado",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Clanwave Shove — solo con esta arma equipada"
+ },
+ {
+  "grupo": 2,
+  "numero_item": 13,
+  "arma_plantilla": "DivineScepterOfArchangel",
+  "poder_numero": 66,
+  "poder_nombre": "Clanwave Shove",
+  "clase_duena_poder": "Viking",
+  "clases_que_pueden_usarla": [
+   "Viking"
+  ],
+  "general": false,
+  "orbe": "ámbar dorado",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Clanwave Shove — solo con esta arma equipada"
+ },
+ {
+  "grupo": 2,
+  "numero_item": 14,
+  "arma_plantilla": "SoleilScepter",
+  "poder_numero": 66,
+  "poder_nombre": "Clanwave Shove",
+  "clase_duena_poder": "Viking",
+  "clases_que_pueden_usarla": [
+   "Viking"
+  ],
+  "general": false,
+  "orbe": "ámbar dorado",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Clanwave Shove — solo con esta arma equipada"
+ },
+ {
+  "grupo": 2,
+  "numero_item": 15,
+  "arma_plantilla": "ShiningScepter",
+  "poder_numero": 66,
+  "poder_nombre": "Clanwave Shove",
+  "clase_duena_poder": "Viking",
+  "clases_que_pueden_usarla": [
+   "Viking"
+  ],
+  "general": false,
+  "orbe": "ámbar dorado",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Clanwave Shove — solo con esta arma equipada"
+ },
+ {
+  "grupo": 2,
+  "numero_item": 17,
+  "arma_plantilla": "AbsoluteScepter",
+  "poder_numero": 66,
+  "poder_nombre": "Clanwave Shove",
+  "clase_duena_poder": "Viking",
+  "clases_que_pueden_usarla": [
+   "Viking"
+  ],
+  "general": false,
+  "orbe": "ámbar dorado",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Clanwave Shove — solo con esta arma equipada"
+ },
+ {
+  "grupo": 2,
+  "numero_item": 18,
+  "arma_plantilla": "StrykerScepter",
+  "poder_numero": 66,
+  "poder_nombre": "Clanwave Shove",
+  "clase_duena_poder": "Viking",
+  "clases_que_pueden_usarla": [
+   "Viking"
+  ],
+  "general": false,
+  "orbe": "ámbar dorado",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Clanwave Shove — solo con esta arma equipada"
+ },
+ {
+  "grupo": 3,
+  "numero_item": 0,
+  "arma_plantilla": "LightSpear",
+  "poder_numero": 22,
+  "poder_nombre": "Cyclone Guard",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Elf Huntress",
+   "Ice Knight"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Cyclone Guard — solo con esta arma equipada"
+ },
+ {
+  "grupo": 3,
+  "numero_item": 4,
+  "arma_plantilla": "SerpentSpear",
+  "poder_numero": 20,
+  "poder_nombre": "Oathbound Slash",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Elf Huntress",
+   "Ice Knight"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Oathbound Slash — solo con esta arma equipada"
+ },
+ {
+  "grupo": 3,
+  "numero_item": 7,
+  "arma_plantilla": "Berdysh",
+  "poder_numero": 22,
+  "poder_nombre": "Cyclone Guard",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Elf Huntress",
+   "Ice Knight"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Cyclone Guard — solo con esta arma equipada"
+ },
+ {
+  "grupo": 3,
+  "numero_item": 8,
+  "arma_plantilla": "GreatScythe",
+  "poder_numero": 22,
+  "poder_nombre": "Cyclone Guard",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Elf Huntress",
+   "Ice Knight"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Cyclone Guard — solo con esta arma equipada"
+ },
+ {
+  "grupo": 3,
+  "numero_item": 9,
+  "arma_plantilla": "BillOfBalrog",
+  "poder_numero": 22,
+  "poder_nombre": "Cyclone Guard",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Elf Huntress",
+   "Ice Knight"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Cyclone Guard — solo con esta arma equipada"
+ },
+ {
+  "grupo": 3,
+  "numero_item": 10,
+  "arma_plantilla": "DragonSpear",
+  "poder_numero": 22,
+  "poder_nombre": "Cyclone Guard",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight"
+  ],
+  "general": false,
+  "orbe": "rojo rubí",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Cyclone Guard — solo con esta arma equipada"
+ },
+ {
+  "grupo": 3,
+  "numero_item": 11,
+  "arma_plantilla": "Beuroba",
+  "poder_numero": 22,
+  "poder_nombre": "Cyclone Guard",
+  "clase_duena_poder": "Shadow Knight",
+  "clases_que_pueden_usarla": [
+   "Shadow Knight",
+   "Ice Knight"
+  ],
+  "general": true,
+  "orbe": "color de la clase que la equipa",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Cyclone Guard — solo con esta arma equipada"
+ },
+ {
+  "grupo": 4,
+  "numero_item": 0,
+  "arma_plantilla": "ShortBow",
+  "poder_numero": 24,
+  "poder_nombre": "Triple Bloom Shot",
+  "clase_duena_poder": "Elf Huntress",
+  "clases_que_pueden_usarla": [
+   "Elf Huntress"
+  ],
+  "general": false,
+  "orbe": "verde esmeralda",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Triple Bloom Shot — solo con esta arma equipada"
+ },
+ {
+  "grupo": 4,
+  "numero_item": 1,
+  "arma_plantilla": "Bow",
+  "poder_numero": 24,
+  "poder_nombre": "Triple Bloom Shot",
+  "clase_duena_poder": "Elf Huntress",
+  "clases_que_pueden_usarla": [
+   "Elf Huntress"
+  ],
+  "general": false,
+  "orbe": "verde esmeralda",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Triple Bloom Shot — solo con esta arma equipada"
+ },
+ {
+  "grupo": 4,
+  "numero_item": 2,
+  "arma_plantilla": "ElvenBow",
+  "poder_numero": 24,
+  "poder_nombre": "Triple Bloom Shot",
+  "clase_duena_poder": "Elf Huntress",
+  "clases_que_pueden_usarla": [
+   "Elf Huntress"
+  ],
+  "general": false,
+  "orbe": "verde esmeralda",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Triple Bloom Shot — solo con esta arma equipada"
+ },
+ {
+  "grupo": 4,
+  "numero_item": 3,
+  "arma_plantilla": "BattleBow",
+  "poder_numero": 24,
+  "poder_nombre": "Triple Bloom Shot",
+  "clase_duena_poder": "Elf Huntress",
+  "clases_que_pueden_usarla": [
+   "Elf Huntress"
+  ],
+  "general": false,
+  "orbe": "verde esmeralda",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Triple Bloom Shot — solo con esta arma equipada"
+ },
+ {
+  "grupo": 4,
+  "numero_item": 4,
+  "arma_plantilla": "TigerBow",
+  "poder_numero": 24,
+  "poder_nombre": "Triple Bloom Shot",
+  "clase_duena_poder": "Elf Huntress",
+  "clases_que_pueden_usarla": [
+   "Elf Huntress"
+  ],
+  "general": false,
+  "orbe": "verde esmeralda",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Triple Bloom Shot — solo con esta arma equipada"
+ },
+ {
+  "grupo": 4,
+  "numero_item": 5,
+  "arma_plantilla": "SilverBow",
+  "poder_numero": 24,
+  "poder_nombre": "Triple Bloom Shot",
+  "clase_duena_poder": "Elf Huntress",
+  "clases_que_pueden_usarla": [
+   "Elf Huntress"
+  ],
+  "general": false,
+  "orbe": "verde esmeralda",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Triple Bloom Shot — solo con esta arma equipada"
+ },
+ {
+  "grupo": 4,
+  "numero_item": 6,
+  "arma_plantilla": "ChaosNatureBow",
+  "poder_numero": 24,
+  "poder_nombre": "Triple Bloom Shot",
+  "clase_duena_poder": "Elf Huntress",
+  "clases_que_pueden_usarla": [
+   "Elf Huntress"
+  ],
+  "general": false,
+  "orbe": "verde esmeralda",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Triple Bloom Shot — solo con esta arma equipada"
+ },
+ {
+  "grupo": 4,
+  "numero_item": 8,
+  "arma_plantilla": "Crossbow",
+  "poder_numero": 24,
+  "poder_nombre": "Triple Bloom Shot",
+  "clase_duena_poder": "Elf Huntress",
+  "clases_que_pueden_usarla": [
+   "Elf Huntress"
+  ],
+  "general": false,
+  "orbe": "verde esmeralda",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Triple Bloom Shot — solo con esta arma equipada"
+ },
+ {
+  "grupo": 4,
+  "numero_item": 9,
+  "arma_plantilla": "GoldenCrossbow",
+  "poder_numero": 24,
+  "poder_nombre": "Triple Bloom Shot",
+  "clase_duena_poder": "Elf Huntress",
+  "clases_que_pueden_usarla": [
+   "Elf Huntress"
+  ],
+  "general": false,
+  "orbe": "verde esmeralda",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Triple Bloom Shot — solo con esta arma equipada"
+ },
+ {
+  "grupo": 4,
+  "numero_item": 10,
+  "arma_plantilla": "Arquebus",
+  "poder_numero": 24,
+  "poder_nombre": "Triple Bloom Shot",
+  "clase_duena_poder": "Elf Huntress",
+  "clases_que_pueden_usarla": [
+   "Elf Huntress"
+  ],
+  "general": false,
+  "orbe": "verde esmeralda",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Triple Bloom Shot — solo con esta arma equipada"
+ },
+ {
+  "grupo": 4,
+  "numero_item": 11,
+  "arma_plantilla": "LightCrossbow",
+  "poder_numero": 24,
+  "poder_nombre": "Triple Bloom Shot",
+  "clase_duena_poder": "Elf Huntress",
+  "clases_que_pueden_usarla": [
+   "Elf Huntress"
+  ],
+  "general": false,
+  "orbe": "verde esmeralda",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Triple Bloom Shot — solo con esta arma equipada"
+ },
+ {
+  "grupo": 4,
+  "numero_item": 12,
+  "arma_plantilla": "SerpentCrossbow",
+  "poder_numero": 24,
+  "poder_nombre": "Triple Bloom Shot",
+  "clase_duena_poder": "Elf Huntress",
+  "clases_que_pueden_usarla": [
+   "Elf Huntress"
+  ],
+  "general": false,
+  "orbe": "verde esmeralda",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Triple Bloom Shot — solo con esta arma equipada"
+ },
+ {
+  "grupo": 4,
+  "numero_item": 13,
+  "arma_plantilla": "BluewingCrossbow",
+  "poder_numero": 24,
+  "poder_nombre": "Triple Bloom Shot",
+  "clase_duena_poder": "Elf Huntress",
+  "clases_que_pueden_usarla": [
+   "Elf Huntress"
+  ],
+  "general": false,
+  "orbe": "verde esmeralda",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Triple Bloom Shot — solo con esta arma equipada"
+ },
+ {
+  "grupo": 4,
+  "numero_item": 14,
+  "arma_plantilla": "AquagoldCrossbow",
+  "poder_numero": 24,
+  "poder_nombre": "Triple Bloom Shot",
+  "clase_duena_poder": "Elf Huntress",
+  "clases_que_pueden_usarla": [
+   "Elf Huntress"
+  ],
+  "general": false,
+  "orbe": "verde esmeralda",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Triple Bloom Shot — solo con esta arma equipada"
+ },
+ {
+  "grupo": 4,
+  "numero_item": 16,
+  "arma_plantilla": "SaintCrossbow",
+  "poder_numero": 24,
+  "poder_nombre": "Triple Bloom Shot",
+  "clase_duena_poder": "Elf Huntress",
+  "clases_que_pueden_usarla": [
+   "Elf Huntress"
+  ],
+  "general": false,
+  "orbe": "verde esmeralda",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Triple Bloom Shot — solo con esta arma equipada"
+ },
+ {
+  "grupo": 4,
+  "numero_item": 17,
+  "arma_plantilla": "CelestialBow",
+  "poder_numero": 24,
+  "poder_nombre": "Triple Bloom Shot",
+  "clase_duena_poder": "Elf Huntress",
+  "clases_que_pueden_usarla": [
+   "Elf Huntress"
+  ],
+  "general": false,
+  "orbe": "verde esmeralda",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Triple Bloom Shot — solo con esta arma equipada"
+ },
+ {
+  "grupo": 4,
+  "numero_item": 18,
+  "arma_plantilla": "DivineCrossbowOfArchangel",
+  "poder_numero": 24,
+  "poder_nombre": "Triple Bloom Shot",
+  "clase_duena_poder": "Elf Huntress",
+  "clases_que_pueden_usarla": [
+   "Elf Huntress"
+  ],
+  "general": false,
+  "orbe": "verde esmeralda",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Triple Bloom Shot — solo con esta arma equipada"
+ },
+ {
+  "grupo": 4,
+  "numero_item": 19,
+  "arma_plantilla": "GreatReignCrossbow",
+  "poder_numero": 24,
+  "poder_nombre": "Triple Bloom Shot",
+  "clase_duena_poder": "Elf Huntress",
+  "clases_que_pueden_usarla": [
+   "Elf Huntress"
+  ],
+  "general": false,
+  "orbe": "verde esmeralda",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Triple Bloom Shot — solo con esta arma equipada"
+ },
+ {
+  "grupo": 4,
+  "numero_item": 20,
+  "arma_plantilla": "ArrowViperBow",
+  "poder_numero": 24,
+  "poder_nombre": "Triple Bloom Shot",
+  "clase_duena_poder": "Elf Huntress",
+  "clases_que_pueden_usarla": [
+   "Elf Huntress"
+  ],
+  "general": false,
+  "orbe": "verde esmeralda",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Triple Bloom Shot — solo con esta arma equipada"
+ },
+ {
+  "grupo": 4,
+  "numero_item": 21,
+  "arma_plantilla": "SylphWindBow",
+  "poder_numero": 24,
+  "poder_nombre": "Triple Bloom Shot",
+  "clase_duena_poder": "Elf Huntress",
+  "clases_que_pueden_usarla": [
+   "Elf Huntress"
+  ],
+  "general": false,
+  "orbe": "verde esmeralda",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Triple Bloom Shot — solo con esta arma equipada"
+ },
+ {
+  "grupo": 4,
+  "numero_item": 22,
+  "arma_plantilla": "AlbatrossBow",
+  "poder_numero": 24,
+  "poder_nombre": "Triple Bloom Shot",
+  "clase_duena_poder": "Elf Huntress",
+  "clases_que_pueden_usarla": [
+   "Elf Huntress"
+  ],
+  "general": false,
+  "orbe": "verde esmeralda",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Triple Bloom Shot — solo con esta arma equipada"
+ },
+ {
+  "grupo": 4,
+  "numero_item": 23,
+  "arma_plantilla": "StingerBow",
+  "poder_numero": 24,
+  "poder_nombre": "Triple Bloom Shot",
+  "clase_duena_poder": "Elf Huntress",
+  "clases_que_pueden_usarla": [
+   "Elf Huntress"
+  ],
+  "general": false,
+  "orbe": "verde esmeralda",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Triple Bloom Shot — solo con esta arma equipada"
+ },
+ {
+  "grupo": 4,
+  "numero_item": 24,
+  "arma_plantilla": "AirLynBow",
+  "poder_numero": 24,
+  "poder_nombre": "Triple Bloom Shot",
+  "clase_duena_poder": "Elf Huntress",
+  "clases_que_pueden_usarla": [
+   "Elf Huntress"
+  ],
+  "general": false,
+  "orbe": "verde esmeralda",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Triple Bloom Shot — solo con esta arma equipada"
+ },
+ {
+  "grupo": 5,
+  "numero_item": 21,
+  "arma_plantilla": "BookOfSahamutt",
+  "poder_numero": 223,
+  "poder_nombre": "Debt Detonation",
+  "clase_duena_poder": "Witch",
+  "clases_que_pueden_usarla": [
+   "Witch"
+  ],
+  "general": false,
+  "orbe": "magenta sangre",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Debt Detonation — solo con esta arma equipada"
+ },
+ {
+  "grupo": 5,
+  "numero_item": 22,
+  "arma_plantilla": "BookOfNeil",
+  "poder_numero": 224,
+  "poder_nombre": "Void Rift",
+  "clase_duena_poder": "Witch",
+  "clases_que_pueden_usarla": [
+   "Witch"
+  ],
+  "general": false,
+  "orbe": "magenta sangre",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Void Rift — solo con esta arma equipada"
+ },
+ {
+  "grupo": 5,
+  "numero_item": 23,
+  "arma_plantilla": "BookOfLagle",
+  "poder_numero": 225,
+  "poder_nombre": "Rot of Names",
+  "clase_duena_poder": "Witch",
+  "clases_que_pueden_usarla": [
+   "Witch"
+  ],
+  "general": false,
+  "orbe": "magenta sangre",
+  "activacion": "al equiparla el poder aparece en la barra; se castea como poder propio, sin orbe; al desequipar desaparece",
+  "tooltip": "Poder de arma: Rot of Names — solo con esta arma equipada"
+ }
+]
