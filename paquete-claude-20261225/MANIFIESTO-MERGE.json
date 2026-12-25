@@ -1,0 +1,70 @@
+{
+ "capas": {
+  "fusionado": 531,
+  "cuerpos": 36,
+  "fondo-real": 53
+ },
+ "mascotas_glb": [
+  "fenrir-azul.glb",
+  "fenrir-negro.glb",
+  "fenrir-rojo.glb",
+  "fenrir-violeta.glb",
+  "lobo-armadura.glb",
+  "oso-armadura.glb",
+  "unicornio.glb"
+ ],
+ "modelos": 581,
+ "por_carpeta": {
+  "Monster": 205,
+  "Item": 238,
+  "Object1": 17,
+  "Player": 105,
+  "Object75": 9,
+  "Skill": 7
+ },
+ "faltan": [],
+ "sin_sepia": {
+  "fog": [
+   168,
+   198,
+   224
+  ],
+  "terrain_light": [
+   232,
+   238,
+   242
+  ],
+  "tiles_balanceados": [
+   "TileGrass01.OZJ",
+   "TileGrass02.OZJ",
+   "TileGround01.OZJ",
+   "TileGround02.OZJ",
+   "TileGround03.OZJ",
+   "TileRock01.OZJ",
+   "TileRock02.OZJ",
+   "TileRock03.OZJ",
+   "TileRock04.OZJ",
+   "TileRock05.OZJ",
+   "TileRock06.OZJ",
+   "TileRock07.OZJ",
+   "TileWater01.OZJ",
+   "TileWood01.OZJ",
+   "leaf01.ozj",
+   "leaf02.ozj"
+  ],
+  "fondo_ozt_balanceados": [
+   "fondo134.OZT",
+   "fondo140.OZT",
+   "fondo144.OZT",
+   "fondo145.OZT",
+   "fondo148.OZT",
+   "fondo149.OZT",
+   "fondo153.OZT",
+   "fondo154.OZT",
+   "fondo159.OZT"
+  ]
+ },
+ "look_mapa74": true,
+ "glb_en_merge": 448,
+ "archivos": 626
+}

@@ -1,0 +1,120 @@
+# Dripus — Estado Kaggle y decisiones del usuario (2026-12-25)
+
+## Producción GPU: Kaggle Hunyuan3D-2.1 (T4 x2)
+
+Método validado: forma en GPU0, textura/PBR en GPU1, fases
+secuenciales (en paralelo muere por RAM), octree 380, QA con
+componentes ≤ 30. Notebook del usuario en Kaggle (cuenta única
+autorizada; no cambiar de cuenta sin orden suya).
+
+### Conteos exactos por corrida
+
+| Corrida | Lote | Forma | GLB final | QA ok |
+|---|---|---|---|---|
+| v19 | piloto 4 alas + clase | 5/5 | 5/5 | 5/5 |
+| v19 | alas 01–20 | 20/20 | 20/20 | 16/20 |
+| v20/v21 | piloto 7 clases | 7/7 | 7/7 | 4/7 (falla solo fragmentación) |
+| v23 | monstruos 01–20 | 20/20 | 20/20 | 5/20 |
+| v24 | monstruos 21–40 | 20/20 | 20/20 | 9/20 |
+| v25 | «mascotas» (error, ver abajo) | 4/4 | 4/4 | 1/4 |
+| v26 | monstruos 41–60 | corriendo desde 2026-12-25 07:42 Chile | | |
+
+Acumulado monstruos volumétricos: 01–40 = forma 40/40, final 40/40,
+QA 14/40. Ojo: el criterio QA «blob» (extents casi iguales) castiga
+monstruos chunky; los GLB existen aunque QA marque fallo. Se juzgan en
+foto en cliente, no solo por el QA.
+
+### El error de la v25 (no repetir)
+
+La v25 «mascotas dragón oso lobo unicornio» filtró el dataset
+`dripus-objetos-463` por palabras clave y agarró solo 4 piezas, las 4
+monstruos lobo (`monstruo-043-bloody-wolf`, `093-werewolf-hero`,
+`101-splinter-wolf`, `124-werewolf2`; QA 1/4). Causa: ese dataset
+solo contiene alas, armas, escudos y monstruos; las imágenes de
+monturas nunca se subieron. Cero dragones, cero osos, cero unicornios.
+
+Corrección ya hecha: las 7 imágenes reales de monturas están
+identificadas una por una, renombradas y empaquetadas como dataset
+nuevo `dripus-mascotas-correctas` para subirlo a Kaggle. Orden de la
+cadena: termina v26 (monstruos 41–60) → v27 mascotas correctas (las
+7 exactas por nombre) → v28 monstruos 61–80 → 81–100 → … → 201–207.
+Los monstruos 093, 101 y 124 ya se hicieron en v25: excluirlos cuando
+lleguen sus rangos y completar el lote con los siguientes números,
+para no gastar cuota repitiendo.
+
+### Cuota
+
+Verificada en Kaggle el 2026-12-25 ~07:42 Chile: **22 h 37 min
+restantes de 30 h**, con reinicio el mismo día a las **21:00 Chile**
+(30 h frescas). Tiempo medido por lote de 20: v24 = 2 h 36 min,
+v23 = 3 h 23 min (incluía piloto de clases). Orden del usuario:
+aprovechar las 30 horas, Kaggle no queda parado entre lote y lote.
+Colab ya no está vigente (cortó GPU, quedó 1/104 en su shard), así
+que Kaggle hace la cadena completa de monstruos sin solape.
+Hugging Face: cuota de la cuenta principal volvía el 2026-12-25
+10:03 Chile; sirve para pilotos, no para masa.
+
+## Mapeos corregidos (fuente de errores si se usan los viejos)
+
+### Imágenes de clase → clase real
+
+Las etiquetas originales estaban cruzadas. El mapeo correcto,
+verificado imagen por imagen:
+
+- `1000019640` = **Dark**
+- `1000019641` = **Witch**
+- `1000019642` = **Elf**
+- `1000019643` = **Viking**
+- `1000019644` = **Orc**
+- `1000019645` = **Ice**
+- `1000019646` = **Shadow**
+
+Todo GLB de clase generado en Kaggle con la etiqueta vieja debe
+renombrarse según este mapeo antes de montarlo.
+
+### Mascotas/monturas correctas (diseños hand-painted)
+
+- Fenrir rojo → **dragón rojo**
+- Fenrir azul → **dragón azul**
+- Fenrir negro → **dragón negro dorado**
+- Fenrir dorado → **dragón violeta** (ocupa el slot dorado; el
+  nombre UI no calza, renombrar en SQL pendiente)
+- Caballo Oscuro → **lobo con armadura**
+- Dinorant → **oso con armadura** (el usuario confirmó cuál es el
+  oso: la imagen 2 de la serie que se le mostró el 2026-12-25;
+  dos archivos anteriores se le enviaron mal rotulados como oso y
+  los rechazó — no volver a usarlos como oso)
+- Uniria → **unicornio** plata/oro
+
+Las 7 montadas hoy en el merge son proyección 2D inflada:
+**PLACEHOLDER**, se ven 2D y el usuario lo rechazó como final. Las
+volumétricas salen de la v27 de Kaggle. Las 14 mascotas de clase
+(cuervo, búho, zorro…) no tienen slot en el cliente: pendientes.
+
+## Decisiones del usuario (no re-litigar)
+
+- **Merge general, no parches sueltos**: un solo Data, un solo
+  `ModelFiles.json`, quedan todos los reemplazos GLB dichos.
+- **Todo hand-painted**, difuso mate, sin identidad MU y sin turquesa
+  dominante. Mockup aprobado el 2026-12-24: «Así estaría genial».
+- **Monstruos y mascotas volumétricos 3D** como los personajes; la
+  proyección plana es placeholder etiquetado, nunca arte final.
+- **Alas opacas** con plumas separadas, ítem equipable aparte, nunca
+  fusionadas al cuerpo. Igual arma, escudo, set y mascota.
+- **Guantes y brazos juntos**, continuos hombro→muñeca. El set va
+  sobre el cuerpo; cara/pelo/brazos/piel fuera del set se ven.
+- **Monedas: Droins** (normal) y **Runas** (tienda). **Reset nivel
+  600.** PvP libre con castigo, rates generosos, sin cajas.
+- **GPU en paralelo, cliente en serie** (la VM tiene ~8 GB RAM; dos
+  clientes a la vez = OOM). Kaggle no se deja parado.
+- **Validar antes de decir listo**: foto grande en cliente real, en
+  sus condiciones; su vista en vivo manda sobre cualquier reporte.
+  Nada antiguo como progreso; un cambio de tono no es un fondo nuevo;
+  un set no es un cuerpo.
+- **Entregas en .md** con links en texto plano copiable cuando hay
+  descargas. Explicaciones completas, nunca telegráficas.
+- Credenciales solo por tarjeta segura / campos seguros; nunca
+  claves en chat, memoria ni repo. Nada pago ni con tarjeta sin su
+  sí. Una sola cuenta Google para Kaggle/Colab salvo orden contraria.
+- El repo es público por orden suya; aun así nunca suben Data,
+  MuMain, assets de plantilla, secretos ni dumps.
