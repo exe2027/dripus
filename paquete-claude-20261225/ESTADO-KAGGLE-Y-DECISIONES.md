@@ -44,9 +44,15 @@ para no gastar cuota repitiendo.
 
 ### Cuota
 
-Verificada en Kaggle el 2026-12-25 ~07:42 Chile: **22 h 37 min
-restantes de 30 h**, con reinicio el mismo día a las **21:00 Chile**
-(30 h frescas). Tiempo medido por lote de 20: v24 = 2 h 36 min,
+Corregida al lanzar la v29 (2026-12-25 17:42 Chile, cuenta
+sebamontes): quedan **~1 h 28 min de 30 h** antes del reinicio
+de cuota hoy 21:00 Chile (sábado 00:00 UTC). Las cifras anteriores
+de 22 h 37 min (mañana) y ~3 h 52 min (tarde) ya no rigen: la
+cadena v26-v28 consumió la mayor parte de la cuota de la semana.
+La v28 monstruos 61–80 terminó 20/20 GLB, QA ok 7/20; la v29
+monstruos 81–90 (lote chico de 10 para usar la cuota restante)
+quedó corriendo, y tras el reinicio la cadena sigue desde
+monstruo-091 excluyendo 093, 101 y 124. Tiempo medido por lote de 20: v24 = 2 h 36 min,
 v23 = 3 h 23 min (incluía piloto de clases). Orden del usuario:
 aprovechar las 30 horas, Kaggle no queda parado entre lote y lote.
 Colab ya no está vigente (cortó GPU, quedó 1/104 en su shard), así
@@ -118,3 +124,31 @@ volumétricas salen de la v27 de Kaggle. Las 14 mascotas de clase
   sí. Una sola cuenta Google para Kaggle/Colab salvo orden contraria.
 - El repo es público por orden suya; aun así nunca suben Data,
   MuMain, assets de plantilla, secretos ni dumps.
+
+## Actualización 2026-12-25 tarde
+
+- **Mascotas volumétricas repintadas montadas**: las 7 correctas
+  (dragón rojo/azul/negro-dorado/violeta, oso de guerra, lobo
+  blindado, unicornio) salieron de Kaggle, se repintaron desde su
+  imagen fuente (color de diseño legible, alfa 255), dragones
+  reescalados (alto MU 160–165) con jinete visible, nombres UI
+  Dripus (Cuerno del Dragón, Lobo Blindado de Dripus, Cuerno del
+  Oso de Guerra, Cuerno del Unicornio), validadas en cliente real
+  1600×900. Merge general actualizado con estos GLB.
+- **Pasto piloto validado sin instancing**: el cliente no tiene
+  instancing en su camino de dibujo; piloto propio con parches de
+  geometría fusionada en slots Grass01..08, hojas ramificadas
+  12 tris/hoja, viento por clip de huesos, LOD por densidad,
+  validado en cliente real. Aún no entra en el merge.
+- **Kaggle v28 terminada** (monstruos 61–80: 20/20 GLB, QA ok
+  7/20) y **v29 monstruos 81–90 corriendo** (lote chico de 10
+  para usar la cuota restante de ~1 h 28 min / 30 h en sebamontes
+  antes del reinicio hoy 21:00 Chile; las cifras de 22 h 37 min
+  y ~3 h 52 min ya no rigen). Tras el reinicio la cadena sigue
+  desde monstruo-091 excluyendo 093, 101 y 124. Kaggle no queda
+  parado entre lote y lote.
+- **Paquete merge PC v2** reempaquetado con mascotas volumétricas
+  repintadas, nombres UI Dripus y dragones reescalados (14 partes
+  zip ≤55 MB + SHA256, reconstrucción verificada: 791 entradas,
+  448 GLB, ModelFiles 581 modelos 0 faltantes). El binario y sus
+  links de descarga van aparte, nunca en este repo público.
