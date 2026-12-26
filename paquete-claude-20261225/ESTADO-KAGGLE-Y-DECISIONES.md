@@ -152,3 +152,31 @@ volumétricas salen de la v27 de Kaggle. Las 14 mascotas de clase
   zip ≤55 MB + SHA256, reconstrucción verificada: 791 entradas,
   448 GLB, ModelFiles 581 modelos 0 faltantes). El binario y sus
   links de descarga van aparte, nunca en este repo público.
+
+## Actualización 2026-12-26 — merge PC v3
+
+- Kaggle: v26 monstruos 41–60 (20/20, QA 5/20), v27 mascotas
+  correctas (7/7, QA 2/7), v28 monstruos 61–80 (20/20, QA 7/20),
+  v29 falló por validación de nombres con sufijo (0 piezas), v30
+  monstruos 81–90 (10/10, QA 5/10), v31 monstruos 91–112 sin
+  093/101 (20/20, QA 5/20). Generados volumétricos: 110/207.
+  Cadena sigue con 113–207 sin 124: 94 por generar. Cuota tras
+  reinicio 2026-12-25 21:00 Chile: 27 h 31 min disponibles tras v31.
+- Montados en cliente/merge: monstruos volumétricos 41–112 = 70
+  piezas (0 rechazados; repintados 14 de 41–80 y 18 de 81–112),
+  mascotas 7 volumétricas repintadas. 01–40 generados aún sin montar;
+  113–207 placeholder proyectado. Candidatos a regenerar montados:
+  050, 052, 068, 071, 077, 086, 105, 106, 108.
+- **Paquete merge PC v3** (2026-12-26): 16 partes zip ≤55 MB +
+  SHA256, reconstrucción verificada 792 entradas, 449 GLB,
+  ModelFiles 582 modelos 0 faltantes, guía y diagnóstico de
+  personajes antiguos incluidos. Links van aparte, nunca en repo.
+- Recorrido cliente real grabado (selección cuerpos nuevos sin
+  sepia, Capital, pasto piloto, dragón rojo, combate 081/089).
+  Defectos en arreglo: objeto turquesa flotante, minimapa grande,
+  «Happy Hour» sin localizar, pasto sobre losa, arma/escudo poco
+  legibles, cielo selección negro, catedral chica.
+- Si se ven personajes antiguos en PC: el ejecutable lee otra Data,
+  copia anidada Data/Data o parche viejo pisó ModelFiles.json.
+  Verificar 35 GLB en Data/Player y 582 modelos; recopiar merge
+  encima de la Data del .exe y reverificar.
